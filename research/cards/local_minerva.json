@@ -1,0 +1,624 @@
+{
+ "topic": "local_minerva",
+ "updated": "2026-11-18",
+ "cards": [
+  {
+   "id": "MIN-001",
+   "claim": "The public District XII Minerva map offers 596 layers in 42 groups, none of which is a tree cadastre with species, a heat, flood, drainage, noise or green-space-class layer.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 596,
+   "range": null,
+   "unit": "layers",
+   "place": "District XII (whole district)",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Minerva Térinformatikai Rendszer, internet map (Library://XII/map/internet.MapDefinition)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://minerva.bp12ker.hu/minerva/bp12ker/internet.php"
+   },
+   "quote": null,
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Parsed MapDefinition from map agent GETRESOURCECONTENT",
+    "result": "596 MapLayer, 42 MapLayerGroup; no such themes"
+   },
+   "notes": "Quote not applicable (map service). Server repository also names unpublished climate-risk (2026-08-03) and LIDAR tree-cadastre (2023-03) data sets; not opened.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: MapDefinition re-read: 596 MapLayer, 42 MapLayerGroup."
+   }
+  },
+  {
+   "id": "MIN-002",
+   "claim": "In the Minerva base map (2026-07-01) Böszörményi út is land parcel hrsz 7902/1, whose polygon covers about 19,415 m².",
+   "names": {
+    "hu": [
+     "Böszörményi út"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út"
+    ]
+   },
+   "value": 19415,
+   "range": null,
+   "unit": "m²",
+   "place": "Böszörményi út, hrsz 7902/1, District XII",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Minerva Térinformatikai Rendszer, internet map (Library://XII/map/internet.MapDefinition)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://minerva.bp12ker.hu/minerva/bp12ker/internet.php"
+   },
+   "quote": "Célterület adatai Böszörményi út, HRSZ (7902/1)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "All 5 street-name labels fall inside parcel 7902/1 (spatial query); area computed from polygon; hrsz confirmed by LIFE in RUNOFF action plan p.84 (quote)",
+    "result": "match"
+   },
+   "notes": "Area computed by Claude (shoelace formula, EOV metres); a parcel area is not a measured road surface. Quote is from the LIFE in RUNOFF plan p.84.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: parcel 7902/1 polygon (address-search layer) area 19,415 m2 recomputed."
+   }
+  },
+  {
+   "id": "MIN-003",
+   "claim": "The tree-protection decree layer 7/2026 in Minerva marks 2,727 trees or tree rows to keep across the district, and none of these points lies inside the Böszörményi út parcel.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "District XII"
+    ]
+   },
+   "value": 0,
+   "range": null,
+   "unit": "points inside parcel 7902/1",
+   "place": "Böszörményi út, hrsz 7902/1",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Minerva Térinformatikai Rendszer, internet map (Library://XII/map/internet.MapDefinition)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://minerva.bp12ker.hu/minerva/bp12ker/internet.php"
+   },
+   "quote": null,
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Read directly from Minerva MapGuide map agent (SELECTFEATURES with spatial filter) on 2026-11-17/18",
+    "result": "value reproduced from server response"
+   },
+   "notes": "Points carry no attributes (no species, size). 1 point lies within 5 m outside the parcel. 'Megtartandó' means designated to keep under the decree, not a full tree inventory; absence does not mean there are no street trees.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: 7/2026 layer has 2,727 points; 0 inside parcel 7902/1."
+   }
+  },
+  {
+   "id": "MIN-004",
+   "claim": "In the zoning plans shown in Minerva, Böszörményi út is a 'településszerkezeti jelentőségű gyűjtőút' (KÖu-4) and is drawn with 'szerkezeti jelentőségű megtartandó fasor' (structurally important tree row to keep).",
+   "names": {
+    "hu": [
+     "Böszörményi út"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Böszörményi út, hrsz 7902/1",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2025,
+    "title": "Dél-Hegyvidék KÉSZ 36/2021 (XII.14.) (in force 2025-08-06) and Alkotás utca menti területek KÉSZ 18/2021 (V.28.), as layers in Minerva",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://minerva.bp12ker.hu/minerva/bp12ker/internet.php"
+   },
+   "quote": null,
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Read directly from Minerva MapGuide map agent (SELECTFEATURES with spatial filter) on 2026-11-17/18",
+    "result": "value reproduced from server response"
+   },
+   "notes": "Road category from point-in-polygon tests of street-label points. Tree-row layers are line drawings without attributes (62 + 28 pieces intersect), so no tree count follows."
+  },
+  {
+   "id": "MIN-005",
+   "claim": "In the townscape decree character map (TKR 25/2021) the parcel at Böszörményi út 16a-b is 'Nagyvárosias karakter', in the traditional district part Németvölgy.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Németvölgy",
+     "Krisztinaváros"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Németvölgy",
+     "Krisztinaváros"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Parcel hrsz 7739/1 (house-number label 16a-b), Böszörményi út",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2021,
+    "title": "Településképi rendelet 25/2021, 2. melléklet Karaktertérkép, as layer in Minerva",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://minerva.bp12ker.hu/minerva/bp12ker/internet.php"
+   },
+   "quote": null,
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Read directly from Minerva MapGuide map agent (SELECTFEATURES with spatial filter) on 2026-11-17/18",
+    "result": "value reproduced from server response"
+   },
+   "notes": "Match of 16a-b label to the game building (16-16/a, Ugocsa utca corner) is by position only. The street parcel touches nagyvárosias, kisvárosias and történeti telepszerű areas and both Krisztinaváros and Németvölgy."
+  },
+  {
+   "id": "MIN-006",
+   "claim": "The district's LIFE in RUNOFF action plan says Böszörményi út lies at the bottom of a sub-catchment starting on Svábhegy, so in heavy rain water flows down the carriageway and can pour onto roadside plots.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Svábhegy",
+     "Nagyenyed utca",
+     "Déli pályaudvar",
+     "Alkotás utca"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Svábhegy"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Böszörményi út, hrsz 7902/1",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat (LIFE in RUNOFF)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat; LIFE20 CCA/HU/001774",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A Böszörményi út a Svábhegyen kezdődő részvízgyűjtő alján helyezkedik el, tehát a teljes részvízgyűjtőről folyik ide a víz és heves esőzéskor az úttesten hömpölyög",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from hegyvidek.hu, text extracted, page 84 read",
+    "result": "quote found p.84"
+   },
+   "notes": "Page 84. Same page: runoff via Nagyenyed utca adds to floods at Déli pályaudvar – Alkotás utca.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: LIFE action plan PDF p.84 text found."
+   }
+  },
+  {
+   "id": "MIN-007",
+   "claim": "The LIFE in RUNOFF action plan estimates the Böszörményi út rainwater measure (A6) at about 2 billion HUF gross for construction (2024 estimate), with status 'concept plan' in 2026 Q1.",
+   "names": {
+    "hu": [
+     "Böszörményi út"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út"
+    ]
+   },
+   "value": 2000000000,
+   "range": null,
+   "unit": "HUF gross",
+   "place": "Böszörményi út, hrsz 7902/1",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": "LIFE",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat (LIFE in RUNOFF)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat; LIFE20 CCA/HU/001774",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "Kivitelezés: kb. bruttó 2 milliárd Ft (2024-es becslés)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF text, page 85",
+    "result": "quote found"
+   },
+   "notes": "Detailed design c. 20-25 million HUF gross (2025 estimate). Funding listed: Egészséges utcák program. Concept: permeable paving between tree pits, sidewalk water led into green strips, roof water from blocks stored underground; road runoff not retained because of parking lane.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: p.85 'Kivitelezés: kb. bruttó 2 milliárd Ft (2024-es becslés)'."
+   }
+  },
+  {
+   "id": "MIN-008",
+   "claim": "The LIFE in RUNOFF action plan lists the Böszörményi út – Nagyenyed utca junction among places of flooding known from district experience.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Nagyenyed utca"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Nagyenyed utca"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Böszörményi út – Nagyenyed utca junction",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat (LIFE in RUNOFF)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat; LIFE20 CCA/HU/001774",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "Böszörményi út – Nagyenyed utca kereszteződés",
+   "access_date": "2026-11-17",
+   "verified": false,
+   "verification": {
+    "how": "PDF text, page 47",
+    "result": "found in list headed 'Kerületi tapasztalat' / 'Egyes pontokban'"
+   },
+   "notes": "Page 47; p.60 adds flooding at main collectors incl. 'Nagyenyed utca-Böszörményi út' in the 2024-08-15/18 storms analysis. Values of the model maps not extracted.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "NOT reproduced as worded. Re-read the PDF (131 pages): the item 'Böszörményi út – Nagyenyed utca kereszteződés' is on PDF/printed p.59, under 'A szimulációs számítások alapján az alábbi helyszíneken várhatók elöntések: ... Egyes pontokban', i.e. flooding EXPECTED from the sewer simulation of the 2024-08-15 and 2024-08-18 storms, not a list from district experience, and not on p.47. p.47 mentions Böszörményi út only among steep roads where sediment settles. p.60 (main collectors, 'Nagyenyed utca-Böszörményi út') is also simulation-based. Suggested rewording: 'The LIFE in RUNOFF action plan's sewer simulation of the August 2024 storms lists the Böszörményi út – Nagyenyed utca junction among places where flooding is expected (p.59).'"
+   }
+  },
+  {
+   "id": "MIN-009",
+   "claim": "The district environmental programme 2025-2029 lists Böszörményi út among roads whose bordering strips have daytime noise above the limit, based on the 2017 Budapest strategic noise map.",
+   "names": {
+    "hu": [
+     "Böszörményi út"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Strips along Böszörményi út",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+    "year": 2025,
+    "title": "Budapest Főváros XII. kerület Hegyvidék Környezetvédelmi Programja 2025-2029",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/7nr-kornyezetvedelmi"
+   },
+   "quote": "Nappali zajszint határértékét meghaladó zajterhelés a következő területekre jellemző (az ezeket az utakat határoló sávokban)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF text, PDF p.18 / printed p.14",
+    "result": "Böszörményi út in the list following the quote"
+   },
+   "notes": "Noise values (dB) not given in the text; underlying map: zajterkepek.hu 2017-K-Z-Lden-XII.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: env programme PDF p.18 noise list includes Böszörményi út."
+   }
+  },
+  {
+   "id": "MIN-010",
+   "claim": "The district environmental programme names Böszörményi út (some sections) among existing tree rows of townscape-protection importance.",
+   "names": {
+    "hu": [
+     "Böszörményi út"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Böszörményi út",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+    "year": 2025,
+    "title": "Budapest Főváros XII. kerület Hegyvidék Környezetvédelmi Programja 2025-2029",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/7nr-kornyezetvedelmi"
+   },
+   "quote": "Ki kell emelni a településkép-védelmi jelentőségű meglévő fasorokat",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF text, PDF p.31 / printed p.27",
+    "result": "Böszörményi út in the list; 'egyes szakaszai'"
+   },
+   "notes": "Applies to 'egyes szakaszai' (some sections) of the listed streets.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: PDF p.31 list, 'egyes szakaszai'."
+   }
+  },
+  {
+   "id": "MIN-011",
+   "claim": "The district environmental programme places the district's heat-island core (an area 3-6 °C above the surrounding average in summer) around Széll Kálmán tér – Alkotás utca, in the dense area that includes Böszörményi út.",
+   "names": {
+    "hu": [
+     "Széll Kálmán tér",
+     "Alkotás utca",
+     "Böszörményi út",
+     "Városmajor utca",
+     "Magyar Jakobinusok tere",
+     "Jagelló út",
+     "Győri út"
+    ],
+    "scientific": [],
+    "en": [
+     "Széll Kálmán tér"
+    ]
+   },
+   "value": null,
+   "range": [
+    3,
+    6
+   ],
+   "unit": "°C above surrounding (városkörnyéki) average, summer",
+   "place": "Széll Kálmán tér – Alkotás utca area incl. Böszörményi út",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+    "year": 2025,
+    "title": "Budapest Főváros XII. kerület Hegyvidék Környezetvédelmi Programja 2025-2029",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/7nr-kornyezetvedelmi"
+   },
+   "quote": "a hősziget magja (a városkörnyéki átlaghőmérsékletet nyáron 3‐6 °C‐kal meghaladó terüle t) Széll Kálmán tér ‐ Alkotás utca környékére tehető",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF text, PDF p.16 / printed p.12 and PDF p.56 / printed p.52",
+    "result": "quote p.12; p.52 lists the area bounded by Városmajor u. – Magyar Jakobinusok tere – Böszörményi út – Jagelló út – Győri út and Alkotás u."
+   },
+   "notes": "Figure 4 shows surface-temperature difference; source cited Pongrácz R. (2021). Whether 3-6 °C is air or surface temperature is not clear in the text; no value for Böszörményi út itself.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: PDF p.16 '3-6 °C' and PDF p.56 area list including Böszörményi út."
+   }
+  },
+  {
+   "id": "MIN-012",
+   "claim": "The district climate strategy names ash, Japanese pagoda tree, maple, black locust, hackberry and lime as typical tree species of the district's street tree rows.",
+   "names": {
+    "hu": [
+     "kőris",
+     "japánakác",
+     "juhar",
+     "akác",
+     "ostorfa",
+     "hárs",
+     "Hegyvidék"
+    ],
+    "scientific": [
+     "Fraxinus spp.",
+     "Styphnolobium japonicum",
+     "Acer spp.",
+     "Robinia pseudoacacia",
+     "Celtis spp.",
+     "Tilia spp."
+    ],
+    "en": [
+     "ash",
+     "Japanese pagoda tree",
+     "maple",
+     "black locust",
+     "hackberry",
+     "lime (linden)"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "District XII street tree rows (not specific to Böszörményi út)",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+    "year": 2022,
+    "title": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/1nr-klimastrategia"
+   },
+   "quote": "Jellemző fafajok: kőrisek, japánakác, juhar, akác, ostorfa, hársak.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF text, PDF p.28 / printed p.24",
+    "result": "quote found"
+   },
+   "notes": "Hungarian names as in source (plural forms 'kőrisek','hársak' given here in singular). Scientific names added by Claude at genus level except japánakác and akác; check against a Hungarian dendrology source. Document headers mix '2022. DECEMBER' with a consultation-version line 'NEM IDÉZHETŐ, HIVATKOZHATÓ'.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: climate strategy PDF p.28 species list."
+   }
+  },
+  {
+   "id": "MIN-013",
+   "claim": "According to the district's English news page, in February 2022 FŐKERT pruned the Böszörményi út tree row and felled about thirty acacia trees.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "akác"
+    ],
+    "scientific": [
+     "Robinia pseudoacacia"
+    ],
+    "en": [
+     "Böszörményi út",
+     "acacia"
+    ]
+   },
+   "value": 30,
+   "range": null,
+   "unit": "trees felled (about)",
+   "place": "Böszörményi út",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2022,
+    "title": "Renewing rows of trees",
+    "journal_or_publisher": "hegyvidek.hu (English news), 2022-02-15",
+    "doi": null,
+    "url": "https://hegyvidek.hu/english/news/renewing-rows-of-trees"
+   },
+   "quote": "about thirty acacia trees will be cut down by the gardeners",
+   "access_date": "2026-11-17",
+   "verified": false,
+   "verification": {
+    "how": "WebFetch of the English page",
+    "result": "quote found; Hungarian original not found"
+   },
+   "notes": "Planned work (future tense), not confirmed done. 'acacia' in the English text: Hungarian 'akác' (Robinia pseudoacacia) is likely but could be 'japánakác'; not verified from a Hungarian source.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "Quote reproduced (English page re-fetched). Left verified=false: source is future tense ('will start', 'will be cut down'), so the claim's past tense ('pruned', 'felled') is stronger than the source; Hungarian original still not found."
+   }
+  },
+  {
+   "id": "MIN-014",
+   "claim": "According to the district's English news page (November 2022), FŐKERT planned to plant 31 and 13 silver limes on Böszörményi út and Kútvölgyi út.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Kútvölgyi út",
+     "ezüsthárs"
+    ],
+    "scientific": [
+     "Tilia tomentosa"
+    ],
+    "en": [
+     "Böszörményi út",
+     "silver lime (silver linden)"
+    ]
+   },
+   "value": null,
+   "range": [
+    13,
+    31
+   ],
+   "unit": "trees planted (per street not stated)",
+   "place": "Böszörményi út and Kútvölgyi út",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII official source about a District XII street.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2022,
+    "title": "Autumn tree planting",
+    "journal_or_publisher": "hegyvidek.hu (English news), 2022-11-16",
+    "doi": null,
+    "url": "https://hegyvidek.hu/english/news/autumn-tree-planting"
+   },
+   "quote": "31 and 13 silver lindens on Böszörményi road and Kútvölgyi road",
+   "access_date": "2026-11-17",
+   "verified": false,
+   "verification": {
+    "how": "WebFetch of the English page",
+    "result": "quote found; split per street ambiguous; Hungarian original not found"
+   },
+   "notes": "Likely reading 31 on Böszörményi út, 13 on Kútvölgyi út, but the text does not say so. Hungarian name 'ezüsthárs' and Tilia tomentosa not checked against the Hungarian article.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "Quote reproduced (English page re-fetched). Left verified=false: per-street split not stated; Hungarian original not found."
+   }
+  }
+ ]
+}

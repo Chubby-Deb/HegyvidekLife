@@ -1,0 +1,13 @@
+# Audit Antigravity M4 (lines 429-510) progress
+- started 2026-11-18
+- lines 431-441 Csókás 2020 checked (DOI 10.1007/s42977-020-00010-y, pages 39-51; values sow1 only; places/50-150m not in paper)
+- lines 443-445 boar population/trapping checked (Telex 2026-02-17: 83 caught, 9 traps; Telex 2026-03-03: 106; euthanized ASF)
+- line 444 population checked (444.hu 2025-10-13: 300-500 Buda Hills in/just outside city, experts)
+- lines 434,447-457 Bieber&Ruf 2005 (abstract OK) and Vetter 2015 (actually PLOS ONE 10(7) e0132178) checked; equations/frost/λ unverifiable
+- line 463 springs checked vs Zöld Iroda 2024 'Vízben rejlő értékeink' (PDF zold.hegyvidek.hu); Béka-tó amphibians p.26 (Lissotriton vulgaris, Rana dalmatina)
+- line 476 skink checked: Annex IV (HU Art.17 sheet 2013), HUDI20045 = Szigethalmi homokbuckák (wrong code), Sas-hegy on XI/XII border (welovebudapest)
+- line 476 skink: AM Fajmegőrzési terv Pannongyík 2024 (termeszetvedelem.hu) fetched: fokozottan védett 250000 Ft, Annex IV not II, Sas-hegy studies, Robinia/Ailanthus threats; no Kis-Sváb-hegy mention
+- 2026-11-18 restart: Csókás 2020 values re-fetched (Springer page): sow1 KHR90 37.20, summer 29.22, KHR60 6.10, spring 4.69/summer 4.23, MCP aut 729/sum 148/total 1040; sow2 KHR90 9.2; 12th district 2667 ha; no resting/distance/pop data
+- Bieber&Ruf correct DOI 10.1111/j.1365-2664.2005.01094.x (abstract fetched); Vetter PLOS ONE abstract fetched; Telex 2026-02-17 + 444 2025-10-13 refetched
+- audit JSON written (all lines 429-510 judged)
+- cards written: audit_M4.json AGM4-001..014; task complete 2026-11-18

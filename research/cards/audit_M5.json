@@ -1,0 +1,661 @@
+{
+ "topic": "audit_M5",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "AGM5-001",
+   "claim": "The Nagy-Ördög-árok has a 7,319 m Budapest section, a 42.17 km² catchment, a 1% (100-year) outflow of 25.63 m³/s and a heavy-rain runoff of 20.29 m³/s.",
+   "names": {
+    "hu": [
+     "Nagy-Ördög-árok",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Nagy-Ördög-árok stream"
+    ]
+   },
+   "value": 25.63,
+   "range": null,
+   "unit": "m³/s (Q1%)",
+   "place": "Nagy-Ördög-árok, Budapest",
+   "evidence_level": 2,
+   "level_note": "Stream data for the Budapest section; reproduced in the District XII action plan. Stream crosses several districts.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest XII. kerület Hegyvidéki Önkormányzat (LIFE in RUNOFF)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat / LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Nagy-Ördög-árok 7319 25,63 42,17 20,29",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (m01 Table 1)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Original source: Budapest Környezeti Állapotértékelése, 2023. The stream runs underground through District XII and reaches the Danube above Erzsébet híd."
+  },
+  {
+   "id": "AGM5-002",
+   "claim": "The Diós-árok has a 3,351 m Budapest section, a 6.50 km² catchment, a 1% outflow of 11.23 m³/s and a heavy-rain runoff of 5.53 m³/s.",
+   "names": {
+    "hu": [
+     "Diós-árok",
+     "Szent János Kórház",
+     "Sváb-hegy",
+     "Isten-hegy",
+     "Városkút"
+    ],
+    "scientific": [],
+    "en": [
+     "Diós-árok stream"
+    ]
+   },
+   "value": 11.23,
+   "range": null,
+   "unit": "m³/s (Q1%)",
+   "place": "Diós-árok, District XII",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest XII. kerület Hegyvidéki Önkormányzat (LIFE in RUNOFF)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat / LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Diós-árok 3351 11,23 6,50 5,53",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (m01 Table 1)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Original source: Budapest Környezeti Állapotértékelése, 2023. m01 says it drains between Sváb-hegy and Isten-hegy, carries Városkút spring water, and joins the Ördög-árok at Szent János Kórház."
+  },
+  {
+   "id": "AGM5-003",
+   "claim": "The Irhás-árok has a 2,219 m Budapest section, a 2.3 km² catchment and a heavy-rain runoff of 2.74 m³/s.",
+   "names": {
+    "hu": [
+     "Irhás-árok"
+    ],
+    "scientific": [],
+    "en": [
+     "Irhás-árok stream"
+    ]
+   },
+   "value": 2.74,
+   "range": null,
+   "unit": "m³/s (heavy-rain runoff)",
+   "place": "Irhás-árok, District XII",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest XII. kerület Hegyvidéki Önkormányzat (LIFE in RUNOFF)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat / LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Irhás-árok 2219 - 2,3 2,74",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (m01 Table 1)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "No Q1% value given for this stream. Draft's 'Farkas-völgy' addition is not in the source."
+  },
+  {
+   "id": "AGM5-004",
+   "claim": "About 83% (124 km) of District XII's 148 km sewer network is combined (wastewater and rain in one pipe), 14% (20 km) separate wastewater and only 3% (4 km) separate stormwater, against 13% stormwater in Budapest as a whole.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 124,
+   "range": null,
+   "unit": "km (combined sewer)",
+   "place": "District XII sewer network",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest XII. kerület Hegyvidéki Önkormányzat (LIFE in RUNOFF)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat / LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "A XII. kerületben a budapesti átlagtól jelentősen eltérnek az arányok, a csatornahálózatnak mintegy 83%-a egyesített rendszerű, 14%-a elválasztott szennyvíz, 3% elválasztott csapadékvíz (hossz alapján).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (m01 Table 5, p.19)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Data from Fővárosi Csatornázási Művek (FCSM). Another m01 table gives the total as 148.5 km (147.9 km gravity, 0.6 km pressure)."
+  },
+  {
+   "id": "AGM5-005",
+   "claim": "The LIFE in RUNOFF SWMM runoff model of District XII contains about 3,100 street inlets, 5,000 manholes and about 5,000 each of roof, road and other (green and paved) sub-catchments.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 5000,
+   "range": null,
+   "unit": "manholes (approx.)",
+   "place": "District XII",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Trinity Enviro Kft.",
+    "year": 2022,
+    "title": "Lefolyásmodell felépítése, Budapest 12. kerület (D.C3.2)",
+    "journal_or_publisher": "Trinity Enviro Kft., LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/DC3.2_12_lefolyasmodell_epitese_Trinity_fedlappal_with_EN_summary.pdf"
+   },
+   "quote": "about 3100 sinkholes of different types as registered by the Budapest Sewerage Works (FCSM Zrt.), about 5000 manholes, about 5000 roof type of catchments",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (English summary)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Model built in EPA SWMM 5.2 with a coupled 1D sewer / 2D street-surface model; 'sinkholes' means street inlets (víznyelők)."
+  },
+  {
+   "id": "AGM5-006",
+   "claim": "Infiltration parameters for green areas in the District XII runoff model were set from surface infiltration tests at 35 sites in the district.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 35,
+   "range": null,
+   "unit": "test sites",
+   "place": "District XII",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Trinity Enviro Kft.",
+    "year": 2022,
+    "title": "Lefolyásmodell felépítése, Budapest 12. kerület (D.C3.2)",
+    "journal_or_publisher": "Trinity Enviro Kft., LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/DC3.2_12_lefolyasmodell_epitese_Trinity_fedlappal_with_EN_summary.pdf"
+   },
+   "quote": "A zöldfelületek beszivárgási paramétereit a kerületben 35 helyszínen elvégzett felszíni infiltrációs próba eredményei alapján adtuk meg.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (p.22)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Measured rates themselves are not published in DC3.2 or C3.1 (C3.1 shows the sites on a map)."
+  },
+  {
+   "id": "AGM5-007",
+   "claim": "Budapest rain projections for stormwater planning were made from 15 EURO-CORDEX regional climate model runs under the medium emission scenario (RCP4.5), downscaled to ~10-minute rain series for ~2030–2050 and ~2050–2070.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 15,
+   "range": null,
+   "unit": "climate model runs",
+   "place": "Budapest (4 weather stations)",
+   "evidence_level": 2,
+   "level_note": "Budapest-wide; no District XII station (stations include Pestszentlőrinc, District XVIII, and Belterület, District II).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Honti Márk; Varga Laura (Trinity Enviro Kft.)",
+    "year": 2023,
+    "title": "Budapest csapadékvíz-gazdálkodás tervezését támogató éghajlati előrejelzések (D.C3.2)",
+    "journal_or_publisher": "Trinity Enviro Kft., LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2024/05/DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf"
+   },
+   "quote": "A számításokat 15 különböző EURO-CORDEX (1.táblázat) regionális klímamodell szimulációból kiindulva, közepes emisszió forgatókönyv (rcp4.5) figyelembevételével végeztük el.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "The '~10-minute' series are actually 7.5-minute. The report says intensities rise more for 2030–2050 than for 2050–2070, with changes from a few % up to nearly 100%."
+  },
+  {
+   "id": "AGM5-008",
+   "claim": "In Hungarian cities, including Hegyvidék, typically 70–90% of rainwater is drained straight into sewers and is not used locally.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": null,
+   "range": [
+    70,
+    90
+   ],
+   "unit": "% of rainwater",
+   "place": "Hungarian cities incl. District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal CLIMAAX poster; statement is general for Hungarian cities.",
+   "programme": "Horizon",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Hegyvidéki Zöld Iroda",
+    "year": 2025,
+    "title": "Aszály a Hegyvidéken (CLIMAAX poster)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat / Horizon Europe CLIMAAX",
+    "doi": null,
+    "url": "https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/aszaly-hegyvideken"
+   },
+   "quote": "A magyar városokban, így a Hegyvidéken is jellemzően az esővíz 70–90%-át azonnal elvezetik csatornákba, így az nem hasznosul helyben.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Poster PDF downloaded from zold.hegyvidek.hu, text extracted",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Poster gives no underlying study."
+  },
+  {
+   "id": "AGM5-009",
+   "claim": "Hegyvidék municipality used to water young trees regularly until age 3, but now has to do so until age 5 for healthy growth.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 5,
+   "range": null,
+   "unit": "years of watering",
+   "place": "District XII public trees",
+   "evidence_level": 1,
+   "level_note": "District XII municipal practice (CLIMAAX poster).",
+   "programme": "Horizon",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Hegyvidéki Zöld Iroda",
+    "year": 2025,
+    "title": "Aszály a Hegyvidéken (CLIMAAX poster)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat / Horizon Europe CLIMAAX",
+    "doi": null,
+    "url": "https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/aszaly-hegyvideken"
+   },
+   "quote": "Míg az elmúlt évtizedekben a facsemetéket 3 éves korukig öntözte rendszeresen az önkormányzat, most már 5 éves korig szükséges ezt megtenni az egészséges fejlődés eléréséhez.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Poster PDF downloaded from zold.hegyvidek.hu, text extracted",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "m01 adds that in 2023 the watering truck served 144 saplings under 5 years and used about 6,000 m³ of water."
+  },
+  {
+   "id": "AGM5-010",
+   "claim": "The LIFE Városi Eső underground cistern at Diana utca and Gyöngyvirág út holds 30 m³ in three linked 10 m³ units.",
+   "names": {
+    "hu": [
+     "Diana utca",
+     "Gyöngyvirág út",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Diana Street cistern"
+    ]
+   },
+   "value": 30,
+   "range": null,
+   "unit": "m³",
+   "place": "Diana utca – Gyöngyvirág út, District XII",
+   "evidence_level": 1,
+   "level_note": "District XII pilot.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE Városi Eső)",
+    "year": null,
+    "title": "Diana utca – ciszterna",
+    "journal_or_publisher": "varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/dianautca/"
+   },
+   "quote": "3 darab 10 m3-es, egymással összekapcsolt elemből áll",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Project web page fetched; total also in m01 p.15; plans show Leier precast elements",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Water is meant for irrigation by truck; m01 says the pumping kit still needed development."
+  },
+  {
+   "id": "AGM5-011",
+   "claim": "The Öröm utca system (parcel 8817/3) holds 20 m³: a 10 m³ storage tank and a 10 m³ infiltration shaft, with a sand and oil trap, and the stored water irrigates small public green areas.",
+   "names": {
+    "hu": [
+     "Öröm utca",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Öröm Street system"
+    ]
+   },
+   "value": 20,
+   "range": null,
+   "unit": "m³",
+   "place": "Öröm utca 22 (hrsz. 8817/3), District XII",
+   "evidence_level": 1,
+   "level_note": "District XII pilot.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE Városi Eső)",
+    "year": null,
+    "title": "Öröm utca – tározó és szikkasztó",
+    "journal_or_publisher": "varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/oromutca/"
+   },
+   "quote": "teljes kapacitása 20 m3",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Project web page fetched; parcel number from A1.3 plans and D.D1.2 monitoring report",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Built at a low point where rainwater could not drain away (m01 p.47)."
+  },
+  {
+   "id": "AGM5-012",
+   "claim": "In a model run for April–October 2045, raising the natural (all-tree) share of District XII suburban grid cells from 40% to 70% lowered the area-average daily minimum temperature by 0.3–1.2 °C (mostly under 0.6 °C).",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": null,
+   "range": [
+    0.3,
+    1.2
+   ],
+   "unit": "°C decrease in daily minimum temperature",
+   "place": "District XII suburban 1 km grid cells",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Zempléni Zsuzsanna; Szépszó Gabriella (responsible)",
+    "year": 2024,
+    "title": "Budapest XII. kerület – Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1)",
+    "journal_or_publisher": "HungaroMet / Országos Meteorológiai Szolgálat, LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "A zöldterület-arány növelésének hatására a minimum-hőmérséklet csökkenés területi átlaga 0,3–1,2 °C, a legtöbb esetben 0,6 °C alatti.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (C1 memo p.3)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "SURFEX 1 km, RCP4.5 and RCP8.5 (no systematic difference). Reference cells 60% urban/40% natural, 50% trees/50% park. Max at a grid point ≈1.4 °C. Daily maximum changed only 0–0.3 °C."
+  },
+  {
+   "id": "AGM5-013",
+   "claim": "In the same model, cutting the natural share to 10% (all park, no trees) raised the area-average daily minimum temperature by 0.6–1.2 °C.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": null,
+   "range": [
+    0.6,
+    1.2
+   ],
+   "unit": "°C increase in daily minimum temperature",
+   "place": "District XII suburban 1 km grid cells",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Zempléni Zsuzsanna; Szépszó Gabriella (responsible)",
+    "year": 2024,
+    "title": "Budapest XII. kerület – Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1)",
+    "journal_or_publisher": "HungaroMet / Országos Meteorológiai Szolgálat, LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "A zöldterület-arány csökkentésének a hatására a minimum-hőmérséklet növekedés 0,6–1,2 °C.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (C1 memo p.3)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "April–October 2045, SURFEX 1 km. Max at a grid point ≈1.4 °C."
+  },
+  {
+   "id": "AGM5-014",
+   "claim": "In the model, more green space with trees cut tropical nights (minimum above 20 °C) by 3.9 (8–11%), while less green space without trees added 6.8–7.9 (16–19%) over April–October 2045.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": null,
+   "range": [
+    3.9,
+    7.9
+   ],
+   "unit": "tropical nights (change)",
+   "place": "District XII suburban 1 km grid cells",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Zempléni Zsuzsanna; Szépszó Gabriella (responsible)",
+    "year": 2024,
+    "title": "Budapest XII. kerület – Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1)",
+    "journal_or_publisher": "HungaroMet / Országos Meteorológiai Szolgálat, LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "A zöldterület növelésének hatására a csökkenés: 3,9 nap (8–11 %). A zöldterület csökkentésének hatására a növekedés: 6,8–7,9 nap (16–19 %).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (C1 memo p.4)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Grid-point maxima: −8 and +12 nights. Range field spans both directions (−3.9 and +6.8 to +7.9)."
+  },
+  {
+   "id": "AGM5-015",
+   "claim": "HungaroMet concluded that losing 30% green space added about twice as many tropical nights (7–8) as adding 30% green space removed (4), showing the importance of protecting existing green areas.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 2,
+   "range": null,
+   "unit": "ratio (loss vs gain effect on tropical nights)",
+   "place": "District XII suburban 1 km grid cells",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Zempléni Zsuzsanna; Szépszó Gabriella (responsible)",
+    "year": 2024,
+    "title": "Budapest XII. kerület – Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1)",
+    "journal_or_publisher": "HungaroMet / Országos Meteorológiai Szolgálat, LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "Tehát a csökkentés hatására kétszer akkora negatív hatás volt elérhető, mint a növeléssel, ami kiemeli a meglévő zöldterületek megóvásának fontosságát.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (C1 p.13)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Holds for tropical-night counts; for minimum temperature the ranges overlap (0.3–1.2 vs 0.6–1.2 °C)."
+  },
+  {
+   "id": "AGM5-016",
+   "claim": "The Interreg HU-SK #mountgreenfra project (Nov 2024 – Apr 2027), led by Hegyvidék, will route Városkút spring water into a new pond, build underground storage at the Margaréta playground and prepare a surface-water action plan for the Svábhegy–Győri út catchment.",
+   "names": {
+    "hu": [
+     "Városkút",
+     "Margaréta játszótér",
+     "Svábhegy",
+     "Győri út",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Városkút spring",
+     "Margaréta playground"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": "n/a",
+   "place": "District XII",
+   "evidence_level": 1,
+   "level_note": "District XII project.",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest XII. kerület Hegyvidéki Önkormányzat",
+    "year": null,
+    "title": "EU-s projektek adatai – #mountgreenfra (Interreg VI-A Szlovákia–Magyarország)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat (közérdekű adatok)",
+    "doi": null,
+    "url": "https://hegyvidek.hu/onkormanyzat/kozerdeku-adatok/gazdalkodasi-adatok/3-3-mukodes/3-3-3-vi-1-eu"
+   },
+   "quote": "a Városkút vizének az erre a célra kialakítandó tóba történő bevezetése, felszín alatti víztározók létrehozása a Margaréta játszótérnél",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Municipal EU-project data sheet (PDF) fetched and text extracted; dates from Via Carpatia project page https://viacarpatia.eu/en/?p=9609",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Budget 1.379 million EUR in total; Hegyvidék share over 0.5 million EUR. m01 plans two 10 m³ tanks (20 m³) at Margaréta."
+  },
+  {
+   "id": "AGM5-017",
+   "claim": "In heavy rain, manhole covers and inlet grates in District XII can shift or lift as the sewer overflows onto the surface.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": "n/a (qualitative)",
+   "place": "District XII",
+   "evidence_level": 1,
+   "level_note": "District XII data (LIFE in RUNOFF deliverable for Hegyvidék).",
+   "programme": "LIFE",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Budapest XII. kerület Hegyvidéki Önkormányzat (LIFE in RUNOFF)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat / LIFE in RUNOFF",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "A csatonahálózat fedlapjai, víznyelőrácsai elmozdulhatnak, megemelkedhetnek.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from varosieso.hu document library, text extracted and searched (m01 p.43)",
+    "result": "value present in source; strength matches"
+   },
+   "notes": "Draft's rainfall threshold (18–22 mm/10 min) for this has no source."
+  }
+ ]
+}

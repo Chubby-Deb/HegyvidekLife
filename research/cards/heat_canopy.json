@@ -1,0 +1,798 @@
+{
+  "topic": "Urban heat and tree shade/canopy in Budapest",
+  "updated": "2026-11-17",
+  "cards": [
+    {
+      "id": "HEAT-001",
+      "claim": "In 24-hour air-temperature campaigns in inner Ferencváros in July 2016, the fitted daily cycle of the urban heat island peaked at 2.5-3.5 °C between midnight and 3 a.m.; single night-time values exceeded 4.5 °C on busy, wider streets with some trees, and values were lower by day and in parks.",
+      "names": {
+        "hu": [
+          "Ferencváros",
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Ferencváros",
+          "Budapest"
+        ]
+      },
+      "value": null,
+      "range": [
+        2.5,
+        3.5
+      ],
+      "unit": "°C air-temperature UHI intensity (urban point minus Budapest synoptic station), maximum of fitted summer daily cycle",
+      "place": "Ferencváros (District IX), Budapest, 24 street points, July 2016",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). No published air-temperature UHI measurement for District XII found in CLIMAAX, Minerva, hegyvidek.hu or LIFE in RUNOFF documents; MIN-011 gives only a 3-6 °C heat-island core statement without method.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Dian C, Pongrácz R, Incze D, Bartholy J, Talamon A",
+        "year": 2019,
+        "title": "Analysis of the urban heat island intensity based on air temperature measurements in a renovated part of Budapest (Hungary)",
+        "journal_or_publisher": "Geographica Pannonica 23(4):277-288",
+        "doi": "10.5937/gp23-23839",
+        "url": "https://scindeks-clanci.ceon.rs/data/pdf/0354-8724/2019/0354-87241904277D.pdf"
+      },
+      "quote": "The maximum values of the fitted polynomial trendlines are in the range of 2.5–3.5 °C, whereas the highest actual UHI intensity values in the middle of the night exceeded 4.5 °C in category C",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year (scite unavailable: paid plan required); full-text PDF fetched from the publisher (SCIndeks) and value found in the Results section, p. 283",
+        "result": "Confirmed: 2.5-3.5 °C fitted maxima, maxima between midnight and 3 a.m., >4.5 °C in category C, lower values in parks (category E). Claim corrected: category C is 'busy, wider streets with green areas, trees', and the summer campaign dates are 4-6 July 2016."
+      },
+      "notes": "Short 24-h campaigns in calm, clear anticyclonic weather (summer: 4-6 July 2016; autumn: Sept-Oct 2016), one district; UHI measured against the Budapest synoptic station. Night is the peak, but the heat island does not vanish by day: the route-average at noon in summer exceeded 2 °C (midnight route-average 3.57 °C). Autumn fitted maxima were higher (3-5 °C). Level 2 (Budapest, Ferencváros): no comparable District XII air-temperature campaign found.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-002",
+      "claim": "The HungaroMet (then Hungarian Meteorological Service) SURFEX urban model gives Budapest a mean summer night-time (0 UTC) urban heat island of 2.1 °C for 1971-2000, projected to shrink slightly, by 0.22 °C in 2021-2050 and 0.32 °C in 2071-2100 under RCP8.5.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 2.1,
+      "range": null,
+      "unit": "°C, seasonal mean nocturnal 2 m air UHI intensity (JJA, 0 UTC), modelled",
+      "place": "Budapest (SURFEX domain, urban vs rural grid points)",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). CLIMAAX District XII uses SURFEX heat indices (see CLX-002) but gives risk classes, not °C UHI values; no District XII °C value found.",
+      "programme": null,
+      "study_type": "model",
+      "source": {
+        "authors": "Allaga-Zsebeházi G",
+        "year": 2021,
+        "title": "Future temperature and urban heat island changes in Budapest: a comparative study based on the HMS-ALADIN and SURFEX models",
+        "journal_or_publisher": "Időjárás 125(4):675-692 (Hungarian Meteorological Service)",
+        "doi": "10.28974/idojaras.2021.4.7",
+        "url": "https://www.met.hu/downloads.php?fn=/metadmin/newspaper/2021/12/c1fca5b9c15e16dab9c57dfac1d6f400-125-4-7-zsebehazi.pdf"
+      },
+      "quote": "Spring and summer may reckon with the largest change, i.e., -0.27 and -0.22 °C in 2021–2050 and -0.35 and -0.32 °C in 2071–2100 ... largest UHI in the past (2.0 in spring and 2.1 °C in summer).",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/author/year; full-text PDF fetched from met.hu; values found in Table 4 and Section 3.2",
+        "result": "Confirmed: JJA 0 UTC UHI 2.1 °C (1971-2000), changes -0.22 °C (2021-2050) and -0.32 °C (2071-2100), RCP8.5, SURFEX driven by ALADIN5.2."
+      },
+      "notes": "Single model chain (ALADIN5.2 + SURFEX), RCP8.5 only. The heat island shrinks because the rural surroundings dry out and warm faster, not because the city cools; city temperatures still rise. The paper notes SURFEX overestimates the daytime surface heat island extent and, inherited from ALADIN, 'heavily overestimates the summer mean temperature'. Modelled city-wide value, not a District XII street value.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-003",
+      "claim": "In the same HungaroMet model chain, Budapest had about 33 heatwave days (daily mean ≥25 °C) and 33 tropical nights (minimum >20 °C) per year in 1971-2000, and SURFEX projects about 14 and 17 more by 2021-2050 and about 40 and 47 more by 2071-2100 under RCP8.5.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 33,
+      "range": null,
+      "unit": "days per year (1971-2000 mean, SURFEX); changes +14/+17 days (2021-2050) and +40/+47 days (2071-2100)",
+      "place": "Budapest (SURFEX)",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). District XII CLIMAAX layers use the same index type (heat alert days, tropical nights) but publish 1-10 classes only (CLX-002).",
+      "programme": null,
+      "study_type": "model",
+      "source": {
+        "authors": "Allaga-Zsebeházi G",
+        "year": 2021,
+        "title": "Future temperature and urban heat island changes in Budapest: a comparative study based on the HMS-ALADIN and SURFEX models",
+        "journal_or_publisher": "Időjárás 125(4):675-692",
+        "doi": "10.28974/idojaras.2021.4.7",
+        "url": "https://www.met.hu/downloads.php?fn=/metadmin/newspaper/2021/12/c1fca5b9c15e16dab9c57dfac1d6f400-125-4-7-zsebehazi.pdf"
+      },
+      "quote": "Table 3 ... 1971–2000 means days 28 33 13 33 ... change in 2071–2100 % 148 127 374 167 ... days (42) (40) (48) (47)",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves; full-text PDF fetched from met.hu; values found in Table 3 (p. 685) and definitions in Table 1",
+        "result": "Confirmed: SURFEX 1971-2000 means 33 heatwave days and 33 tropical nights; changes +14/+17 days (2021-2050) and +40/+47 days (2071-2100) under RCP8.5. Definitions: heatwave day = daily mean ≥25 °C; tropical night = daily minimum >20 °C."
+      },
+      "notes": "Modelled, RCP8.5 (high emission) only, one model chain. Baselines are model values, not station counts; the model is reported to overestimate summer mean temperature, so the 33-day baselines may be high. ALADIN without urban scheme gives lower baselines (28 and 13). Use as a Budapest-wide average, not a street value. The paper also cites (secondary, Lakatos & Bihari 2011) an observed rise of 17 heatwave days in Budapest 1901-2009.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-004",
+      "claim": "In 22 years of MODIS satellite data, Budapest's monthly mean surface heat island ranged from about -2 to +5 °C; it varied much more by day than at night (night values generally around 1-3 °C), usually peaked in June in the early afternoon, and monthly mean surface temperature on cloud-free days always exceeded 30 °C in summer months and 40 °C in the hottest summers.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": null,
+      "range": [
+        -2,
+        5
+      ],
+      "unit": "°C, monthly mean surface (land-surface-temperature) UHI intensity, urban minus rural",
+      "place": "Budapest and surroundings, MODIS 1 km, 2001-2022",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). District XII summer LST appears only as a 1-10 class in CLIMAAX (CLX-012); no °C values for District XII found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Dezső Zs, Pongrácz R, Bartholy J",
+        "year": 2024,
+        "title": "Surface urban heat island in Budapest during heat waves and droughts - comparing the summers of 2003, 2007 and 2022",
+        "journal_or_publisher": "Urban Climate 55:101899",
+        "doi": "10.1016/j.uclim.2024.101899",
+        "url": "https://edit.elte.hu/bitstreams/5d26b350-8c8b-4dee-871c-7ae3a073f5b2/download"
+      },
+      "quote": "In Budapest, the monthly mean SUHI intensity ranges between -2 and + 5 °C. The monthly mean SUHI intensity values show much greater variability during day-time than night-time.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves; open-access full text (CC BY-NC) fetched from the ELTE repository; values found in Section 3.1 and Conclusions",
+        "result": "Confirmed: '-2 and +5 °C' monthly mean SUHI range, greater daytime variability, night values 'generally ranging around 1-3 °C', peak usually June early afternoon, >30 °C / >40 °C monthly mean LST (cloud-free days). Claim reworded to add the cloud-free-days hedge."
+      },
+      "notes": "Surface (skin) temperature, not air temperature: values are much larger than air UHI (HEAT-001). Monthly means use cloud-free days only. Negative SUHI (urban cool island) in some Feb-Mar months. Highest monthly mean SUHI 5 °C (June 2018). 1 km pixels, far coarser than a street; hilly pixels were excluded, so the Buda hills (District XII) are not represented directly.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-005",
+      "claim": "In the hot, dry summer of 2022 the average afternoon surface temperature exceeded 40 °C for more than a month over both Budapest and its rural surroundings, some parts exceeded 50 °C as a monthly average, and the surface heat island became undetectable because the dry countryside heated as much as the city.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 40,
+      "range": [
+        40,
+        50
+      ],
+      "unit": "°C, afternoon land surface temperature (MODIS Aqua), monthly/8-day means",
+      "place": "Budapest agglomeration, summer 2022 (also 2003, 2007)",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). No District XII-specific heatwave LST value found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Dezső Zs, Pongrácz R, Bartholy J",
+        "year": 2024,
+        "title": "Surface urban heat island in Budapest during heat waves and droughts - comparing the summers of 2003, 2007 and 2022",
+        "journal_or_publisher": "Urban Climate 55:101899",
+        "doi": "10.1016/j.uclim.2024.101899",
+        "url": "https://edit.elte.hu/bitstreams/5d26b350-8c8b-4dee-871c-7ae3a073f5b2/download"
+      },
+      "quote": "the average afternoon surface temperature exceeded 40 °C for more than a month over both the urban and rural areas ... Meanwhile, SUHI was completely undetectable due to the lack of moisture available near the surface",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves; open-access full text fetched from the ELTE repository; values found in Section 3.2 and Conclusions",
+        "result": "Confirmed: 2022 average afternoon LST >40 °C for more than a month over urban and rural areas, some parts >50 °C monthly average, SUHI 'completely undetectable'. Also confirmed 37 days with daily mean >25 °C at Budapest-Lőrinc in summer 2022."
+      },
+      "notes": "In drought heatwaves the city surface is not hotter than the countryside because both are extreme; the authors stress this does not mean more tolerable city conditions. MODIS Aqua afternoon pass, 1 km pixels. Daily mean air temperature at Budapest-Pestszentlőrinc exceeded 25 °C on 37 days in summer 2022 (same paper).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-006",
+      "claim": "Measured under single adult trees in Szeged on 29-30 September 2014, the median share of incoming sunlight passing through the crown was 0.04 for nyugati ostorfa, 0.08 for kislevelű hárs, 0.13 for japánakác and 0.21 for vadgesztenye; for one vadgesztenye the median rose from 0.03 on a midsummer day (4 July) to 0.47 in late October as leaves fell.",
+      "names": {
+        "hu": [
+          "nyugati ostorfa",
+          "kislevelű hárs",
+          "közönséges pagodafa",
+          "japánakác",
+          "közönséges vadgesztenye",
+          "vadgesztenye",
+          "Szeged"
+        ],
+        "scientific": [
+          "Celtis occidentalis",
+          "Tilia cordata",
+          "Styphnolobium japonicum (Sophora japonica)",
+          "Aesculus hippocastanum"
+        ],
+        "en": [
+          "common hackberry",
+          "small-leaved lime",
+          "Japanese pagoda tree",
+          "horse chestnut",
+          "Szeged"
+        ]
+      },
+      "value": null,
+      "range": [
+        0.04,
+        0.21
+      ],
+      "unit": "transmissivity (transmitted / incoming global short-wave radiation, 0-1), median, 29-30 Sep 2014",
+      "place": "Szeged, Hungary, single urban trees",
+      "evidence_level": 4,
+      "level_note": "Level 4 (Hungary). Searched District XII sources and Budapest literature (OpenAlex, PubMed, Hungarian terms) for species-specific shade measurements; none found. Species match District XII street-tree species (MIN-012: japánakác, ostorfa, hárs).",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Takács Á, Kiss M, Gulyás Á, Tanács E, Kántor N",
+        "year": 2016,
+        "title": "Solar permeability of different tree species in Szeged, Hungary",
+        "journal_or_publisher": "Geographica Pannonica 20(1):32-41",
+        "doi": "10.5937/geopan1601032t",
+        "url": "https://scindeks-clanci.ceon.rs/data/pdf/0354-8724/2016/0354-87241601032T.pdf"
+      },
+      "quote": "A. hippocastanum's median transmissivity is 0.21 (mean: 0.25), while C. occidentalis can be characterized with the most effective shading: its median transmissivity is only 0.04 (mean: 0.07).",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; full-text PDF fetched from SCIndeks; values found in abstract, Table 3 and Table 4; Hungarian species names checked on hu.wikipedia",
+        "result": "Confirmed: Table 4 medians 0.04/0.08/0.13/0.21 (C. occidentalis, T. cordata, S. japonica on 29 Sep; A. hippocastanum on 30 Sep). Corrected the draft's 'in full summer foliage values were about 0.02-0.1': that range is the fully shaded interval for the horse chestnut on 4 July only (median 0.03), not for all species."
+      },
+      "notes": "One specimen per species (two horse chestnuts in sequence because the first was attacked by leaf miner), one city, measured near the end of the season when the horse chestnut was already half leafless; the ranking may differ in midsummer. A related paper (Takács et al. 2016, Hung. Geogr. Bull. 65(2), doi 10.15201/hungeobull.65.2.6) ranks T. cordata > A. hippocastanum > S. japonica for shading capacity (not re-checked here). Level 4: Szeged, not Budapest; no Budapest transmissivity measurement found. Hungarian names from hu.wikipedia (Nyugati ostorfa, Kislevelű hárs, Közönséges pagodafa 'vagy japánakác', Közönséges vadgesztenye).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-007",
+      "claim": "On five warm days in May-June 2015 on a Szeged square, standing under a large japánakác instead of in the sun lowered median air temperature by only 0.5 °C but mean radiant temperature by about 20-22 °C and the felt-heat index PET by 9.3 °C, which the authors equate to about two heat-stress categories (from strong to slight).",
+      "names": {
+        "hu": [
+          "közönséges pagodafa",
+          "japánakác",
+          "Szeged"
+        ],
+        "scientific": [
+          "Styphnolobium japonicum (Sophora japonica)"
+        ],
+        "en": [
+          "Japanese pagoda tree",
+          "Szeged"
+        ]
+      },
+      "value": 9.3,
+      "range": null,
+      "unit": "°C PET reduction (median, 10:00-18:00); air temperature -0.5 °C; Tmrt -20.1 °C (results) / -22.1 °C (abstract)",
+      "place": "Szeged square, one large tree over grass vs sunny paved spot, five days in May-June 2015",
+      "evidence_level": 4,
+      "level_note": "Level 4 (Hungary). No Budapest or District XII paired sun/shade human-biometeorological measurement found in OpenAlex/PubMed/Hungarian searches.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Kántor N, Kovács A, Takács Á",
+        "year": 2016,
+        "title": "Small-scale human-biometeorological impacts of shading by a large tree",
+        "journal_or_publisher": "Open Geosciences 8:231-245",
+        "doi": "10.1515/geo-2016-0021",
+        "url": "http://real.mtak.hu/35199/1/2016_OG_Kantor_et_al_u.pdf"
+      },
+      "quote": "Compared to the sunny location, we found 0.5°C lower air temperature ... The tree reduced the mean radiant temperature by 22.1°C and the physiological equivalent temperature by 9.3 °C",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; author manuscript full text fetched from REAL (MTA repository); values found in abstract and Section 3.1",
+        "result": "Confirmed: 0.5 °C lower air temperature (median, 10:00-18:00), Tmrt -22.1 °C (abstract) / -20.1 °C (results), PET -9.3 °C, 'two categories', strong to slight heat stress. Claim corrected: measurement days were in May and June 2015, on a square, not 'summer days' on a street."
+      },
+      "notes": "Internal inconsistency in the paper: Tmrt -22.1 °C (abstract) vs -20.1 °C (results); range kept. One tree (11.5 m tall, 13 m crown), shade station over grass, sun station over pavement, so surface also differs. On one clear day (20 May 2015) sun Tmrt was above 55 °C for seven hours and approached 65 °C. Level 4 (Szeged); no comparable Budapest shade/sun PET measurement verified in this pass.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-008",
+      "claim": "In the EU co-funded EuroHEAT study, daily deaths from natural causes among Budapest residents aged 65+ were 21.1% higher on heat-wave days than on non-heat-wave days in June-August (Budapest data 1992-2003, with summer 2003 analysed separately), and Budapest had 3-18 heat-wave days per summer.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 21.1,
+      "range": [
+        17.3,
+        24.9
+      ],
+      "unit": "% increase in daily natural-cause mortality, age 65+, heat-wave vs non-heat-wave days (90% CI)",
+      "place": "Budapest, summers (June-August) 1992-2003",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). No District XII health data found (CLIMAAX gives vulnerability indicators only, CLX-011).",
+      "programme": "other",
+      "study_type": "measurement",
+      "source": {
+        "authors": "D'Ippoliti D, Michelozzi P, Marino C, et al. (incl. Páldy A)",
+        "year": 2010,
+        "title": "The impact of heat waves on mortality in 9 European cities: results from the EuroHEAT project",
+        "journal_or_publisher": "Environmental Health 9:37",
+        "doi": "10.1186/1476-069X-9-37",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2914717/"
+      },
+      "quote": "Budapest 21.1 (17.3 - 24.9) ... City specific estimates of the effect of heat waves on daily mortality (% increase and 90% CI) by cause of death among people aged 65+ years.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; open-access full text fetched via Europe PMC (PMC2914717); values found in Table 1 and Table 2",
+        "result": "Confirmed: Budapest 21.1% (90% CI 17.3-24.9) for all natural deaths, age 65+; Budapest study period 1992-2003; 3-18 annual heat-wave days in June-August; only June-August included; 2003 analysed separately. Claim reworded: comparison is with non-heat-wave summer days."
+      },
+      "notes": "Heat wave = ≥2 days with maximum apparent temperature above the monthly 90th percentile, or ≥2 days with Tmin above the 90th percentile and Tappmax above the monthly median. Observational time-series; the authors state lag effects and harvesting could not be investigated. Long heat waves had 1.5-3 times higher daily mortality than other heat waves. EuroHEAT was coordinated by WHO Europe and co-funded by the European Commission DG SANCO (not LIFE/Horizon), so programme 'other'.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-009",
+      "claim": "In Budapest in 1993-2001, once the daily mean temperature (averaged over the day of death and the day before) rose above about 24 °C, the risk of death for people aged 75 and over rose by about 7-10% for each additional 1 °C.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 24.4,
+      "range": [
+        1.07,
+        1.1
+      ],
+      "unit": "cut-point °C (95th percentile of daily mean temperature, lag 0-1); range = relative risk of death per 1 °C above it, ages 75-84 and 85+ (men and women)",
+      "place": "Budapest, 1993-2001",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). No District XII mortality analysis found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Ishigami A, Hajat S, Kovats RS, Bisanti L, Rognoni M, Russo A, Páldy A",
+        "year": 2008,
+        "title": "An ecological time-series study of heat-related mortality in three European cities",
+        "journal_or_publisher": "Environmental Health 7:5",
+        "doi": "10.1186/1476-069X-7-5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18226218/"
+      },
+      "quote": "Male 1.10 (95%CI: 1.07-1.12) and Female 1.07 (1.05-1.10) for 75-84 years, (ii) M 1.10 (1.06-1.14) and F 1.08 (1.06-1.11) for ≥85 years in Budapest (≥24 degrees C)",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; open-access full text fetched via Europe PMC (PMC2266730); values found in abstract, Methods and Table 1",
+        "result": "Confirmed: RR per °C above cut-point M 1.10 / F 1.07 (75-84 y) and M 1.10 / F 1.08 (≥85 y) in Budapest. Full text resolves the draft's open question: the cut-point is the 95th percentile of daily MEAN temperature averaged over lag 0-1, 24.4 °C; Budapest study period 1993-2001."
+      },
+      "notes": "Observational ecological time-series; point estimates with 95% CIs 1.05-1.14. Linear-threshold model. No clear socio-economic gradient in Budapest. Budapest average June-August temperature in the dataset: 21.3 °C.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-010",
+      "claim": "During the record 10-day heat wave of 16-25 July 2007, the national environmental health institute (OKI) counted 1,158 excess deaths in Hungary (+36.2% over normal daily mortality), of which 267 were in Budapest, where district excess mortality ranged from -2.9% to 148.6%.",
+      "names": {
+        "hu": [
+          "Budapest",
+          "Magyarország"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest",
+          "Hungary"
+        ]
+      },
+      "value": 267,
+      "range": [
+        -2.9,
+        148.6
+      ],
+      "unit": "excess deaths in Budapest (value); range = % excess total mortality across Budapest districts",
+      "place": "Hungary and Budapest districts, 16-25 July 2007",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). The district-level map in the source includes District XII but its value is shown only graphically and could not be read from the text; no District XII number found elsewhere.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Páldy A, Bobvos J, Juhász A, Nagy Cs (Országos Környezetegészségügyi Intézet; ÁNTSZ Közép-magyarországi Regionális Intézete)",
+        "year": 2010,
+        "title": "A hőhullámok várható alakulása és a következményes egészségi hatásai (36. Meteorológiai Tudományos Napok, 2010. november 18-19.)",
+        "journal_or_publisher": "Országos Meteorológiai Szolgálat (presentation slides)",
+        "doi": null,
+        "url": "https://www.met.hu/doc/rendezvenyek/metnapok-2010/15_Paldy.pdf"
+      },
+      "quote": "A 10 napos hőhullám alatt az országban 1158 többlethalálozás eset történt, ami 36,2% növekedést jelent ... Budapesten a teljes többlethalálozási arányok -2,9% és 148,6% között változtak, összességében 267 esetszámmal.",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: slide PDF fetched from met.hu (36. Meteorológiai Tudományos Napok 2010) and values found on slides 13, 16-17 and 21",
+        "result": "Confirmed: 2007 július 16-25 heat wave; 1158 excess deaths nationally (+36.2%); Budapest district excess mortality -2.9% to 148.6%, 267 cases; 90.5% coverage of real-time data; SES association -13.8%/unit (p=0.015) excluding District VIII; 12-16% more deaths on days above 25 °C, about 200 extra deaths per year."
+      },
+      "notes": "Conference slides by the national environmental health institute, not peer-reviewed; based on real-time collected death data (90.5% coverage of official deaths in 2007). Same slides: excluding the outlier District VIII, Budapest district excess mortality fell 13.8% per unit of a socio-economic status index (p=0.015), i.e. better-off districts had lower excess. Also: on days above 25 °C daily mean, total mortality rose 12-16% in the central and southern Hungarian regions studied (1996-2004), about 200 extra deaths a year. The District XII value is shown only on a map and could not be read from the PDF text. Record 41.9 °C at Kiskunhalas on 20 July 2007 (same slides).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-011",
+      "claim": "A health impact model of 93 European cities, partly funded by EU Horizon 2020 projects, estimated Budapest's summer (June-August 2015) population-weighted urban heat island at 1.9 °C, with about 94% of adult residents exposed to more than 1 °C of it, and attributed about 378 summer deaths (8.8% of summer mortality) to the heat island.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 378,
+      "range": [
+        316,
+        425
+      ],
+      "unit": "summer deaths attributable to the UHI (95% CI); also UHI 1.60 °C city average, 1.90 °C population-weighted; 25.7 deaths/100,000 (age-standardised); 8.77% of summer deaths",
+      "place": "Budapest, summer 2015, 250 m grid",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest value from a 93-city European model). No District XII value.",
+      "programme": "Horizon",
+      "study_type": "model",
+      "source": {
+        "authors": "Iungman T, Cirach M, Marando F, et al., Nieuwenhuijsen MJ",
+        "year": 2023,
+        "title": "Cooling cities through urban green infrastructure: a health impact assessment of European cities",
+        "journal_or_publisher": "The Lancet 401(10376):577-589",
+        "doi": "10.1016/S0140-6736(22)02585-5",
+        "url": "https://researchonline.lshtm.ac.uk/id/eprint/4668939/1/Iungman_etal_2023_Cooling-cities-through-urban-green.pdf"
+      },
+      "quote": "Budapest 24.82 1.60 1.90 93.95 378.10 (316.06 - 425.43) 25.71 (21.34 - 28.92) 8.77 (7.33 - 9.86)",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; accepted manuscript full text fetched from LSHTM Research Online; values found in Table 2 and abstract",
+        "result": "Confirmed: Budapest row 24.82 / 1.60 / 1.90 / 93.95 / 378.10 (316.06-425.43) / 25.71 / 8.77. Europe-wide: 30% tree cover gave average city cooling 0.4 °C (range 0.0-1.3 °C). Funding statement names GoGreenRoutes and the EU Horizon 2020 project Exhaustion among others; claim softened from 'Horizon 2020-funded' to 'partly funded'."
+      },
+      "notes": "Modelled (UrbClim temperatures, one summer, 2015; adults ≥20 years); counterfactual is a city with no UHI. Budapest is in Table 2's group of ten cities with the highest attributable mortality impacts. Europe-wide: raising tree cover to 30% cooled cities by 0.4 °C on average (city range 0-1.3 °C) and could prevent about one third of UHI-attributable deaths (2,644 of 6,700). In the accepted manuscript the last column of Table 2 is headed 'Summer preventable impact on deaths (%)', but the values match the abstract's UHI-attributable share of summer mortality (e.g. Barcelona 14.8%), so 8.77% is read as attributable. Numbers from the accepted manuscript; the final published version may differ slightly. The grant number in the draft (869764) is not stated in the manuscript and was removed.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-012",
+      "claim": "Across 392 European urban areas, each extra 1% of tree cover went with about 0.075 °C lower early-afternoon surface temperature (satellite) but only about 0.006 °C lower air temperature (citizen weather stations); at night the surface and air values were similar to each other.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 0.006,
+      "range": [
+        0.001,
+        0.01
+      ],
+      "unit": "°C air-temperature reduction per 1% fractional tree cover, daytime ~13:30 (95% CI); surface: 0.075 [0.069, 0.082] °C per %",
+      "place": "392 European urban clusters (Budapest shown as an example in a figure)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Europe incl. Central Europe). Searched District XII, Budapest and Hungarian literature for a °C-per-%-canopy value; none found. Budapest appears only graphically in this paper.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Du M, Li N, Hu T, Yang Q, Chakraborty TC, Venter ZS, Yao R",
+        "year": 2024,
+        "title": "Daytime cooling efficiencies of urban trees derived from land surface temperature are much higher than those for air temperature",
+        "journal_or_publisher": "Environmental Research Letters 19(4):044037",
+        "doi": "10.1088/1748-9326/ad30a3",
+        "url": "https://iopscience.iop.org/article/10.1088/1748-9326/ad30a3/pdf"
+      },
+      "quote": "On average, for European cities, daytime CE Ts reaches 0.075 °C %−1, which is significantly higher (by an order of magnitude) than the corresponding CE Ta of 0.006 °C %−1.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; open-access full text fetched from IOP; values found in abstract and Section 3",
+        "result": "Confirmed: daytime (~13:30) CE Ts 0.075 [0.069, 0.082] °C per %, CE Ta 0.006 [0.001, 0.010] °C per %. Draft claim 'almost no change at night for either' corrected: the abstract says night values approximate zero, but the Results give night-time CE Ta of 0.018 [0.014, 0.021] °C per % at ~01:30 (positive in over 70% of clusters), larger than the daytime air value."
+      },
+      "notes": "Internal inconsistency: abstract says average night-time CE for surface and air 'both approximating zero'; Results report 0.018 °C per % for both at ~01:30 and about -0.004 (surface) / 0.008 (air) at ~22:30. Air temperature from Netatmo citizen stations (often near buildings); city-scale correlation, not a planting experiment. Budapest is one of six example clusters shown in Fig. 5 (no Budapest-specific number in the text). Use: +10% canopy is about -0.06 °C air but about -0.75 °C surface by day. Felt heat under a tree is a different, much larger effect (HEAT-007).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-013",
+      "claim": "In satellite surface temperatures for 293 European cities in summer and during hot extremes, places fully covered by urban trees were estimated to be 8-12 K cooler than continuous built-up areas in Central European regions (including Eastern Europe), and treeless green spaces cooled about 2-4 times less than trees.",
+      "names": {
+        "hu": [],
+        "scientific": [],
+        "en": []
+      },
+      "value": null,
+      "range": [
+        8,
+        12
+      ],
+      "unit": "K (= °C) land surface temperature difference, urban trees vs continuous urban fabric, hot extremes",
+      "place": "293 European cities; values quoted are for the Central Europe regions (France, Alps/Mid-Europe, British Isles, Eastern Europe)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Central Europe). Whether and which Hungarian cities are in the sample was not checked (country bars appear only in Fig. 1); no Budapest-specific value is given in the text.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Schwaab J, Meier R, Mussetti G, Seneviratne SI, Bürgi C, Davin EL",
+        "year": 2021,
+        "title": "The role of urban trees in reducing land surface temperatures in European cities",
+        "journal_or_publisher": "Nature Communications 12:6763",
+        "doi": "10.1038/s41467-021-26768-w",
+        "url": "https://www.nature.com/articles/s41467-021-26768-w.pdf"
+      },
+      "quote": "The LST difference is especially high in cities in Central Europe, including the regions of France, Alps/Mid-Europe, British Isles and Eastern Europe, (−12 to −8 K)",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; open-access full text fetched from nature.com; values found in abstract, Results and Fig. 1 caption",
+        "result": "Confirmed: '8-12 K lower in Central Europe' (abstract), '-12 to -8 K' for France, Alps/Mid-Europe, British Isles and Eastern Europe (Results), treeless green spaces '2-4 times lower' cooling. Claim reworded: the difference is for areas covered 100% by trees vs 100% continuous urban fabric (Fig. 1)."
+      },
+      "notes": "Surface (skin) temperature from Landsat (daytime overpass), not air temperature. In Eastern Europe the tree-vs-built difference during hot extremes is lower than in average summer conditions (paper). Treeless lawns cool less, especially in drought. Level 5: no Hungary-specific number read from the text (country bars only in Fig. 1).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-014",
+      "claim": "In leaf measurements on three common Budapest roadside trees in May, August and October 2021 (a somewhat dry year), ezüst hárs had the highest average net photosynthesis (7.63 µmol m⁻² s⁻¹), ahead of korai juhar (5.77) and magas kőris (5.29); all three photosynthesised most at the forested Normafa site, which the authors suggest may be due to traffic pollution, sealed surfaces drying the soil, or the heat island at Deák Ferenc tér and the Budai Arborétum.",
+      "names": {
+        "hu": [
+          "ezüst hárs",
+          "korai juhar",
+          "magas kőris",
+          "Normafa",
+          "Deák Ferenc tér",
+          "Budai Arborétum"
+        ],
+        "scientific": [
+          "Tilia tomentosa",
+          "Acer platanoides",
+          "Fraxinus excelsior"
+        ],
+        "en": [
+          "silver lime",
+          "Norway maple",
+          "European ash",
+          "Normafa",
+          "Deák Ferenc tér",
+          "Buda Arboretum"
+        ]
+      },
+      "value": 7.63,
+      "range": [
+        5.29,
+        7.63
+      ],
+      "unit": "µmol CO2 m⁻² s⁻¹, mean net photosynthesis over the season (T. tomentosa highest, F. excelsior lowest)",
+      "place": "Budapest: Deák Ferenc tér (city centre), Budai Arborétum (foot of Gellért-hegy), Normafa (forest, District XII)",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest), with one reference site (Normafa) inside District XII. No District XII street-tree physiology study found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Chen H, Kardós L, Flórián K, Szabó V",
+        "year": 2025,
+        "title": "Assessing the photosynthetic activities of woody plants as a metric of adaptability to the urban environment in Budapest",
+        "journal_or_publisher": "Acta Horticulturae 1429:307-316",
+        "doi": "10.17660/ActaHortic.2025.1429.38",
+        "url": "http://publicatio.bibl.u-szeged.hu/38079/1/Article14.pdf"
+      },
+      "quote": "The average photosynthesis of T. tomentosa (7.63 µmol m-2 s-1) was significantly higher than that of A. platanoides (5.77 µmol m-2 s-1) and F. excelsior (5.29 µmol m-2 s-1).",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; full text fetched from the University of Szeged repository (publicatio.bibl.u-szeged.hu); values found in abstract and Results; Hungarian names checked on hu.wikipedia",
+        "result": "Confirmed: 7.63 / 5.77 / 5.29 µmol m⁻² s⁻¹, highest at Normafa for all species. Corrected the draft: the authors do not attribute the site differences mainly to drought; they list traffic pollution, sealed surfaces reducing soil moisture, or the heat island as possible causes. Separately, stomatal conductance explained 84% of predicted net photosynthesis, which they read as drought being the primary factor affecting all species. Measurement year 2021 added."
+      },
+      "notes": "Conference proceedings paper (ISHS GreenCities2024). Five trees per species per site, three dates in one year (2021, 464.8 mm rain, 'somewhat dry'). Site differences mix sealing, traffic, pollution and heat; the authors cannot separate them. The Normafa site lies in District XII, but the study is Budapest-wide, so level 2. The draft linked silver lime to FŐKERT's Böszörményi út planting plan (MIN-014); that local card is itself still unverified. Hungarian names from hu.wikipedia (Ezüst hárs, Korai juhar, Magas kőris).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-015",
+      "claim": "A model of 601 European cities, funded by the EU Joint Research Centre, found that urban vegetation cools cities by 1.07 °C on average (up to 2.9 °C) compared with a no-vegetation scenario, and that a tree cover of at least 16% is needed to lower summer urban temperature by 1 °C.",
+      "names": {
+        "hu": [],
+        "scientific": [],
+        "en": []
+      },
+      "value": 16,
+      "range": null,
+      "unit": "% tree cover needed for a 1 °C drop in modelled summer urban temperature; average cooling 1.07 °C (max 2.9 °C)",
+      "place": "601 European cities (Functional Urban Areas)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Europe). No Budapest- or District XII-specific canopy-to-temperature relation found in the text searched.",
+      "programme": "other",
+      "study_type": "model",
+      "source": {
+        "authors": "Marando F, Heris MP, Zulian G, Udías Á, Mentaschi L, Chrysoulakis N, Parastatidis D, Maes J",
+        "year": 2022,
+        "title": "Urban heat island mitigation by green infrastructure in European Functional Urban Areas",
+        "journal_or_publisher": "Sustainable Cities and Society 77:103564",
+        "doi": "10.1016/j.scs.2021.103564",
+        "url": "https://doi.org/10.1016/j.scs.2021.103564"
+      },
+      "quote": "UGI is found to cool European cities by 1.07 °C on average, and up to 2.9 °C, but in order to achieve a 1 °C drop in urban temperatures, a tree cover of at least 16% is required.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year (Crossref lists funder: European Commission Joint Research Centre); abstract fetched via OpenAlex states the values",
+        "result": "Confirmed: 'cool European cities by 1.07 °C on average, and up to 2.9 °C', 'tree cover of at least 16% is required' for a 1 °C drop; model compares baseline vs no-vegetation scenario. 'JRC model' reworded to 'funded by the EU JRC' (the funder is in Crossref; author affiliations were not checked)."
+      },
+      "notes": "Model comparison with a no-vegetation scenario at city scale; not a street-level value. Budapest-specific values are not in the abstract (full text not read). Compare HEAT-012 (observed 0.006 °C air per 1% canopy by day) and HEAT-011 (30% tree cover gives 0.4 °C average cooling): different methods give different sizes of effect. Volume 77 is dated February 2022 (online 2021).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-017",
+      "claim": "Hungary's official heat alert has three levels set by the national chief medical officer from HungaroMet forecasts: level I when the daily mean temperature is forecast to reach 25 °C for one day, level II when it reaches 25 °C on at least three consecutive days, and level III when it reaches 27 °C on at least three consecutive days.",
+      "names": {
+        "hu": [
+          "hőségriasztás",
+          "hőségriadó",
+          "Magyarország"
+        ],
+        "scientific": [],
+        "en": [
+          "heat alert",
+          "Hungary"
+        ]
+      },
+      "value": 25,
+      "range": [
+        25,
+        27
+      ],
+      "unit": "°C daily mean temperature (mean of 01, 07, 13, 19 h CET), forecast; level III threshold 27 °C",
+      "place": "Hungary (national system, applies to Budapest)",
+      "evidence_level": 4,
+      "level_note": "Level 4 (Hungary-wide official rule; there is no separate Budapest or District XII threshold).",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Nógrád Vármegyei Kormányhivatal Népegészségügyi Főosztály",
+        "year": 2026,
+        "title": "Ajánlások, módszertani segédanyagok (2026. évi felülvizsgált és bővített kiadás) - Hőségriasztás fokozatai, fogalom-meghatározások",
+        "journal_or_publisher": "Nógrád Vármegyei Kormányhivatal (kormanyhivatalok.hu)",
+        "doi": null,
+        "url": "https://kormanyhivatalok.hu/system/files/dokumentum/nograd/2026-06/modszertan_2026juni.pdf"
+      },
+      "quote": "III. fokozat (riadó jelzés): Kritériuma: az előrejelzések szerint várhatóan legalább három egymást követő napra eléri vagy meghaladja a napi középhőmérséklet a 27°C-ot.",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: PDF fetched from kormanyhivatalok.hu (Nógrád Vármegyei Kormányhivatal, '2026. évi felülvizsgált és bővített kiadás'); definitions found on p. 4",
+        "result": "Confirmed: three-level alert issued by the national chief medical officer from HungaroMet forecasts; level I one day ≥25 °C daily mean, level II ≥3 consecutive days ≥25 °C, level III ≥3 consecutive days ≥27 °C; daily mean = (t01+t07+t13+t19)/4 CET. Also confirmed: ~15% national rise in daily mortality on heat-wave days over the past ten years; summer 2015, five heat waves, 34 days, +17%, over 1,740 excess deaths."
+      },
+      "notes": "Secondary government document (county public-health department) restating the national system; the national NNGYK PDF was not fetched (HTTP 403 in the draft run). The mortality figures in the same document are given without a cited method. Useful as a game trigger rule (alert days).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-018",
+      "claim": "The March 2021 submission draft of the Budapest climate strategy states that the surface temperature of densely built areas can be up to 7 °C higher than that of the green belt around the city, and gives an indicative funding need of roughly 250 million HUF a year for planting new public trees and 400 million HUF a year for maintaining existing tree rows.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 7,
+      "range": null,
+      "unit": "°C (up to) surface-temperature excess of dense areas over the peri-urban green belt; budgets: ~250 and ~400 million HUF per year",
+      "place": "Budapest",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest official strategy). District XII equivalent (MIN-011: 3-6 °C heat-island core) is already a level-1 card; this adds city budget figures not found for District XII.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Budapest Főváros Városépítési Tervező Kft. (Tatai Zs et al.) for Budapest Főváros Önkormányzata",
+        "year": 2021,
+        "title": "Budapesti Klímastratégia és Fenntartható Energia- és Klíma Akcióterv (előterjesztési anyag, 2021. március)",
+        "journal_or_publisher": "Budapest Főváros Önkormányzata",
+        "doi": null,
+        "url": "https://static.telex.hu/pdf/bpklima.pdf"
+      },
+      "quote": "a sűrűn beépített területek felszínhőmérséklete akár 7 °C-kal is magasabb lehet, mint a városkörnyéki zöldövezeteké ... (új fák telepítése kb. 250 millió Ft évente meglévő fasorok fenntartása kb. 400 millió Ft évente)",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: PDF fetched from static.telex.hu (title page: 'Előterjesztési anyag 2021. március', authors BFVT Kft.); values found in the Climate section and the street-tree measure sheet",
+        "result": "Confirmed: 'akár 7 °C-kal is magasabb lehet' (surface temperature, dense areas vs peri-urban green belt); funding need 'közterületi fásítási terv alapján meghatározandó (új fák telepítése kb. 250 millió Ft évente, meglévő fasorok fenntartása kb. 400 millió Ft évente)'. Claim reworded: the figures are indicative, to be set by a public tree-planting plan, and come from the draft."
+      },
+      "notes": "Copy is the March 2021 submission draft hosted by a news site; the city-hosted copy (archiv.budapest.hu) could not be reached on 2026-11-18, and the adopted version (Fővárosi Közgyűlés 638/2021, per search results) may differ. 'Up to 7 °C' is surface, not air, temperature, and no source or method is given. Same document: 19% of Budapest residents were 65+ (2011 census). District XII level-1 context: MIN-011 (heat-island core 3-6 °C above surroundings around Széll Kálmán tér - Alkotás utca) in local_minerva.json.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "HEAT-019",
+      "claim": "In a tree-ring study of urban trees in seven cities worldwide, kislevelű hárs (measured in Berlin, Munich and Würzburg) was among the most drought-sensitive species in annual stem growth, fehér akác (Munich, Würzburg and Santiago de Chile) among the most drought-resistant, and vadgesztenye (Munich) grew less in drought years but recovered fast.",
+      "names": {
+        "hu": [
+          "kislevelű hárs",
+          "fehér akác",
+          "közönséges vadgesztenye",
+          "vadgesztenye",
+          "Berlin",
+          "München",
+          "Würzburg",
+          "Santiago de Chile"
+        ],
+        "scientific": [
+          "Tilia cordata",
+          "Robinia pseudoacacia",
+          "Aesculus hippocastanum"
+        ],
+        "en": [
+          "small-leaved lime",
+          "black locust",
+          "horse chestnut",
+          "Berlin",
+          "Munich",
+          "Würzburg",
+          "Santiago de Chile"
+        ]
+      },
+      "value": null,
+      "range": null,
+      "unit": "qualitative drought-response ranking (annual stem diameter increment)",
+      "place": "Urban trees in Munich, Würzburg, Berlin, Paris, Houston, Cape Town, Santiago de Chile",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Central Europe) applies only to the lime, horse chestnut and most black locust data, which come from German cities; the study also includes Paris (plane), Houston (water oak), Cape Town (pedunculate oak) and Santiago de Chile (black locust). No Hungarian or Budapest tree-ring drought study was found in this pass.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Dervishi V, Poschenrieder W, Rötzer T, Moser-Reischl A, Pretzsch H",
+        "year": 2022,
+        "title": "Effects of Climate and Drought on Stem Diameter Growth of Urban Tree Species",
+        "journal_or_publisher": "Forests 13(5):641",
+        "doi": "10.3390/f13050641",
+        "url": "https://www.mdpi.com/1999-4907/13/5/641"
+      },
+      "quote": "...and R. pseudoacacia appeared as the most drought-resistant species. The highest sensitivity to drought was detected in T. cordata and Q. robur. A. hippocastanum and Q. nigra showed a lower diameter growth during drought events, followed by a fast recovery.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves to cited title/authors/year; abstract fetched via OpenAlex (publisher page returned HTTP 403)",
+        "result": "Confirmed from abstract: 1178 trees in seven cities worldwide; P. × hispanica and R. pseudoacacia most drought-resistant; T. cordata and Q. robur most sensitive; A. hippocastanum lower growth in drought then fast recovery. Draft corrected: the seven cities are worldwide, not Central European; the plane was measured in Paris and the pedunculate oak in Cape Town, so those two species were removed from the claim, and the pooled 8.3% value was moved to notes."
+      },
+      "notes": "Growth (stem increment), not cooling or survival. Each species was sampled in different cities, so species rankings are confounded with local climate. Pooled over all cities, trees had 8.3% lower stem diameter at age 100 under arid than humid climate (abstract). Black locust is drought-tolerant here but is invasive in Hungary; it also grew less in semi-dry than humid climate. The draft's link to the Böszörményi út acacia felling (MIN-013) rests on a local card that is still unverified. Hungarian names from hu.wikipedia (Kislevelű hárs, Fehér akác, Közönséges vadgesztenye).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "claim": "In an ENVI-met computer model of four Budapest city-block types on a typical July day, adding deciduous trees to 40% of the open space cooled the air near the ground by over 3.5 °C by day in the open perimeter block, but slightly raised median daytime canopy air temperature (by 0.1-0.2 °C) in blocks already shaded by buildings, while lowering night-time heat island values in all four types.",
+      "names": {
+        "hu": [
+          "Budapest"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest"
+        ]
+      },
+      "value": 3.5,
+      "range": [
+        -0.2,
+        3.5
+      ],
+      "unit": "°C daytime air-temperature reduction near the ground (open perimeter block); range low end = 0.1-0.2 °C warming of median canopy air in already-shaded blocks (modelled)",
+      "place": "Budapest (four idealised block typologies: 19th-century courtyard block, perimeter block, Zeilenbau rows, hybrid towers on a base), typical July day",
+      "evidence_level": 2,
+      "level_note": "Budapest block typologies and Budapest July climate; idealised model, not a specific District XII street. No District XII tree-microclimate model was found.",
+      "programme": null,
+      "study_type": "model",
+      "source": {
+        "authors": "Gál CV",
+        "year": 2014,
+        "title": "The influence of built form and vegetation on the canopy layer microclimate within urban blocks",
+        "journal_or_publisher": "Acta Climatologica et Chorologica Universitatis Szegediensis 47-48:43-52",
+        "doi": null,
+        "url": "https://geosci.u-szeged.hu/intezetunkrol/tomus-47-48-2014/gal-cv-the-influence-of"
+      },
+      "quote": "During the day, the greatest absolute cooling is achieved by T2 with over 3.5°C reduction near the ground ... where mutual shading was already present (T1, T4) vegetation increased median canopy temperatures by 0.1–0.2°C during the day.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Journal PDF fetched from the University of Szeged journal page; values found in Section 3 (p. 49) and the Fig. 10 discussion",
+        "result": "Confirmed: >3.5 °C daytime cooling near the ground in T2 (perimeter block) with trees; +0.1-0.2 °C median daytime canopy air temperature in T1 and T4; vegetation 'decreased nocturnal values in all cases'. Added as a new card because it qualifies the simple 'more trees, cooler air' reading of HEAT-012 and HEAT-015."
+      },
+      "notes": "Single-author simulation (ENVI-met 3.1), idealised blocks with uniform 24 m buildings, 48-h run from 7 July, results relative to a no-building baseline; ENVI-met cannot account for heat stored in building envelopes (author). The daytime warming in shaded blocks is attributed to reduced air mixing. The author places the result alongside studies that found the daytime cooling by trees 'limited or controversial'. Mean radiant temperature (felt heat) responds much more than air temperature (compare HEAT-007).",
+      "id": "HEAT-020"
+    }
+  ]
+}

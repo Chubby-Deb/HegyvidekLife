@@ -1,0 +1,437 @@
+{
+ "topic": "audit_M2",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "AGM2-001",
+   "claim": "The Denevér úti védett gyepfolt in District XII is a capital-protected grassland patch of 0.8686 ha (designation 20/40/TT/94).",
+   "names": {
+    "hu": [
+     "Denevér úti védett gyepfolt",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Denevér út protected grassland patch"
+    ]
+   },
+   "value": 0.8686,
+   "range": null,
+   "unit": "ha",
+   "place": "Denevér út, Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII site, official designation list reproduced in NGO brochure.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Kis Klára, Telek György, Bajor Zoltán, Lampert Rita",
+    "year": null,
+    "title": "Természetismereti séta a Kis-Sváb-hegyen",
+    "journal_or_publisher": "Magyar Természetvédők Szövetsége (MTVSZ)",
+    "doi": null,
+    "url": "https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf"
+   },
+   "quote": "XII. kerület, Hegyvidék - Denevér úti védett gyepfolt (20/40/TT/94) - 0,8686 ha",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded and text extracted; value found in protected-area list (p.21)",
+    "result": "value present"
+   },
+   "notes": "Brochure year not printed in extracted text; area may have changed after later re-designations. Same list gives Kis-Sváb-hegy 6.6898 ha and Ördög-orom 9.4368 ha (draft's 12.1 and 12.0 ha were wrong)."
+  },
+  {
+   "id": "AGM2-002",
+   "claim": "Ördög-orom is a dolomite block rising almost 50 m above Edvi Illés út, with open woods and dense shrubs on its south slopes and shady hornbeam-oak woods on its north slopes.",
+   "names": {
+    "hu": [
+     "Ördög-orom",
+     "Edvi Illés út",
+     "gyertyános-tölgyes",
+     "Farkas-völgy"
+    ],
+    "scientific": [],
+    "en": [
+     "Ördög-orom",
+     "hornbeam-oak forest"
+    ]
+   },
+   "value": 50,
+   "range": null,
+   "unit": "m (height of dolomite block above road, 'almost')",
+   "place": "Ördög-orom, Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII site description.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Bajor-Lampert Rita, Bajor Zoltán",
+    "year": 2018,
+    "title": "Természetismereti tanösvények Budapesten",
+    "journal_or_publisher": "Magyar Madártani és Természetvédelmi Egyesület (ISBN 978-615-80925-1-7)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf"
+   },
+   "quote": "A terület markáns dolomittömbje majd' 50 méterrel emelkedik az északi oldalán haladó Edvi Illés út aszfaltcsíkja fölé.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded and text extracted; passage found (pp.82-83)",
+    "result": "statement present"
+   },
+   "notes": "Same book says Ördög-orom protection began 1982 and now 'approaches 20 ha'; an older capital list gives 9.4368 ha. Sources differ on area."
+  },
+  {
+   "id": "AGM2-003",
+   "claim": "The strictly protected magyar gurgolya (Seseli leucospermum) grows on the north-facing scarps of Ördög-orom in District XII.",
+   "names": {
+    "hu": [
+     "magyar gurgolya",
+     "Ördög-orom"
+    ],
+    "scientific": [
+     "Seseli leucospermum"
+    ],
+    "en": [
+     "Hungarian seseli"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Ördög-orom, Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "Direct District XII occurrence record.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Bajor-Lampert Rita, Bajor Zoltán",
+    "year": 2018,
+    "title": "Természetismereti tanösvények Budapesten",
+    "journal_or_publisher": "Magyar Madártani és Természetvédelmi Egyesület (ISBN 978-615-80925-1-7)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf"
+   },
+   "quote": "Az északi letöréseken találkozhatunk a gombos varjúkörömmel (Phyteuma orbiculare), a nagy pacsirtafűvel (Polygala major) és a fokozottan védett magyar gurgolyával (Seseli leucospermum).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded and text extracted; passage found (p.83)",
+    "result": "statement present"
+   },
+   "notes": "The draft's 'strict Pannonic endemic' and 'Buda seseli' were not verified here; the Hungarian name in the source is 'magyar gurgolya'. Same book: Buda Hills populations of S. leucospermum are among the largest in Hungary."
+  },
+  {
+   "id": "AGM2-004",
+   "claim": "Leánykökörcsin (Pulsatilla grandis) and hegyi árvalányhaj (Stipa pennata) still grow on Kis-Sváb-hegy, but only on the shrinking small rock-grassland patches and hard to find.",
+   "names": {
+    "hu": [
+     "leánykökörcsin",
+     "hegyi árvalányhaj",
+     "Kis-Sváb-hegy"
+    ],
+    "scientific": [
+     "Pulsatilla grandis",
+     "Stipa pennata"
+    ],
+    "en": [
+     "greater pasque flower",
+     "feather grass"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Kis-Sváb-hegy, Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "Direct District XII occurrence record.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Kis Klára, Telek György, Bajor Zoltán, Lampert Rita",
+    "year": null,
+    "title": "Természetismereti séta a Kis-Sváb-hegyen",
+    "journal_or_publisher": "Magyar Természetvédők Szövetsége (MTVSZ)",
+    "doi": null,
+    "url": "https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf"
+   },
+   "quote": "A hegyi árvalányhaj (Stipa pennata) is az egyre fogyó kis sziklagyep foltok növénye.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded and text extracted; passages found (pp.7-8)",
+    "result": "statement present"
+   },
+   "notes": "Brochure also says the pasque flower can be found 'only after careful search'. MME 2018 book also lists leánykökörcsin across Ördög-orom."
+  },
+  {
+   "id": "AGM2-005",
+   "claim": "On Kis-Sváb-hegy the commonest alien plants are közönséges orgona, feketefenyő, aranyeső, bálványfa, zöld juhar and kanadai aranyvessző, most of the woody ones probably brought in by the 1978 park-forest planting.",
+   "names": {
+    "hu": [
+     "Kis-Sváb-hegy",
+     "közönséges orgona",
+     "feketefenyő",
+     "közönséges aranyesőfa",
+     "bálványfa",
+     "zöld juhar",
+     "kanadai aranyvessző"
+    ],
+    "scientific": [
+     "Syringa vulgaris",
+     "Pinus nigra",
+     "Laburnum anagyroides",
+     "Ailanthus altissima",
+     "Acer negundo",
+     "Solidago canadensis"
+    ],
+    "en": [
+     "common lilac",
+     "black pine",
+     "common laburnum",
+     "tree of heaven",
+     "box elder",
+     "Canadian goldenrod"
+    ]
+   },
+   "value": 1978,
+   "range": null,
+   "unit": "year of park-forest planting",
+   "place": "Kis-Sváb-hegy, Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "Direct District XII observation.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Kis Klára, Telek György, Bajor Zoltán, Lampert Rita",
+    "year": null,
+    "title": "Természetismereti séta a Kis-Sváb-hegyen",
+    "journal_or_publisher": "Magyar Természetvédők Szövetsége (MTVSZ)",
+    "doi": null,
+    "url": "https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf"
+   },
+   "quote": "A legtöbb fásszárú tájidegen növény feltehetően az 1978-as parkerdő telepítés során került a Kis-Sváb-hegyre.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded and text extracted; passages found (pp.8-9)",
+    "result": "statement present"
+   },
+   "notes": "Source hedges with 'feltehetően' (probably). Contradicts the draft's claim that these aliens escaped from villa gardens. Brochure uses 'aranyeső fa' and 'közönséges aranyesőfa'."
+  },
+  {
+   "id": "AGM2-006",
+   "claim": "After the Second World War the old oak and beech woods of Kis-Sváb-hegy were felled and virágos kőris (Fraxinus ornus) stands grew in their place.",
+   "names": {
+    "hu": [
+     "Kis-Sváb-hegy",
+     "virágos kőris"
+    ],
+    "scientific": [
+     "Fraxinus ornus",
+     "Quercus",
+     "Fagus sylvatica"
+    ],
+    "en": [
+     "manna ash",
+     "oak",
+     "beech"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Kis-Sváb-hegy, Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "Direct District XII land-use history.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Bajor-Lampert Rita, Bajor Zoltán",
+    "year": 2018,
+    "title": "Természetismereti tanösvények Budapesten",
+    "journal_or_publisher": "Magyar Madártani és Természetvédelmi Egyesület (ISBN 978-615-80925-1-7)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf"
+   },
+   "quote": "A II. világháborút követően a terület idős tölgy- és bükkerdeit letermelték, helyükre virágos kőrises (Fraxinus ornus) állományok települtek",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded and text extracted; caption found (Kis-Sváb-hegy section, pp.80-81)",
+    "result": "statement present"
+   },
+   "notes": "Photo caption in a popular guidebook."
+  },
+  {
+   "id": "AGM2-007",
+   "claim": "The Hungarian Forestry Aridity Index is FAI = 100 × mean July–August temperature (°C) / (May–July precipitation + July–August precipitation, mm); higher FAI means warmer, drier summers.",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": null,
+   "unit": "dimensionless index",
+   "place": "Hungary",
+   "evidence_level": 4,
+   "level_note": "National method; no District XII calculation found.",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Führer E., Horváth L., Jagodics A., Machon A., Szabados I.",
+    "year": 2011,
+    "title": "Application of a new aridity index in Hungarian forestry practice",
+    "journal_or_publisher": "Időjárás 115(3):205-216",
+    "doi": null,
+    "url": "https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf"
+   },
+   "quote": "FAI = 100 TVII-VIII/(PV-VII + PVII-VIII)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full journal issue PDF downloaded; formula Eq.(1) p.208 and abstract p.205",
+    "result": "formula present"
+   },
+   "notes": "Czúcz et al. 2011 attribute the simplified FAI to Führer & Járó 1992. The paper says correction factors for exposure and slope are still to be developed, so applying aspect corrections is not from the source."
+  },
+  {
+   "id": "AGM2-008",
+   "claim": "Führer et al. (2011) place Hungarian forest climate zones at FAI below 4.75 for beech, 4.75–6.00 for hornbeam-oak, 6.00–7.25 for sessile oak–Turkey oak, and above 7.25 for forest-steppe.",
+   "names": {
+    "hu": [
+     "bükk",
+     "gyertyános-tölgyes",
+     "kocsánytalan tölgy",
+     "csertölgy",
+     "erdőssztyepp"
+    ],
+    "scientific": [
+     "Fagus sylvatica",
+     "Carpinus betulus",
+     "Quercus petraea",
+     "Quercus cerris"
+    ],
+    "en": [
+     "beech",
+     "hornbeam-oak",
+     "sessile oak",
+     "Turkey oak",
+     "forest-steppe"
+    ]
+   },
+   "value": 7.25,
+   "range": [
+    4.75,
+    7.25
+   ],
+   "unit": "FAI",
+   "place": "Hungary",
+   "evidence_level": 4,
+   "level_note": "National classification; no District XII value found.",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Führer E., Horváth L., Jagodics A., Machon A., Szabados I.",
+    "year": 2011,
+    "title": "Application of a new aridity index in Hungarian forestry practice",
+    "journal_or_publisher": "Időjárás 115(3):205-216",
+    "doi": null,
+    "url": "https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf"
+   },
+   "quote": "FAI values representative for different species are beech: <4.75; hornbeam-oak: 4.75-6.00; sessile oak and Turkey oak: 6.00-7.25; forest-steppe: >7.25.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full issue PDF; abstract p.205 and p.213",
+    "result": "values present"
+   },
+   "notes": "No 8.50 'arid steppe' class exists in the source (draft was wrong). Highest station FAI in the paper: 8.3 (Csongrád)."
+  },
+  {
+   "id": "AGM2-009",
+   "claim": "Ellenberg's climate quotient is EQ = 1000 × July mean temperature / annual precipitation, and a Hungarian distribution model put the xeric limit of beech at about EQ 28.9.",
+   "names": {
+    "hu": [
+     "bükk"
+    ],
+    "scientific": [
+     "Fagus sylvatica"
+    ],
+    "en": [
+     "European beech"
+    ]
+   },
+   "value": 28.9,
+   "range": null,
+   "unit": "EQ (°C/mm ×1000)",
+   "place": "Hungary (low-altitude zonal beech)",
+   "evidence_level": 4,
+   "level_note": "Hungarian national dataset; nothing for District XII found.",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Czúcz B., Gálhidy L., Mátyás C.",
+    "year": 2011,
+    "title": "Present and forecasted xeric climatic limits of beech and sessile oak distribution at low altitudes in Central Europe",
+    "journal_or_publisher": "Annals of Forest Science 68(1):99-108",
+    "doi": "10.1007/s13595-011-0011-4",
+    "url": "https://hal.science/hal-00930678"
+   },
+   "quote": "Present analysis Ann. mean, 9.3 Ann. mean, 680 28.9",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "HAL full text downloaded; formula p.3 and Table 4",
+    "result": "values present"
+   },
+   "notes": "This is a modelled distribution limit, not a dominance shift (draft wrong). Mátyás et al. 2010 tie mass mortality to recurrent droughts above EQ 40-42."
+  },
+  {
+   "id": "AGM2-010",
+   "claim": "After the 2000–2004 droughts in Zala county (SW Hungary), mass mortality of mature beech followed regeneration cuts that opened the canopy, with outbreaks of the beech buprestid Agrilus viridis together with Biscogniauxia nummularia and beech bark beetle.",
+   "names": {
+    "hu": [
+     "bükk",
+     "Zala megye"
+    ],
+    "scientific": [
+     "Fagus sylvatica",
+     "Agrilus viridis",
+     "Biscogniauxia nummularia",
+     "Taphrorychus bicolor"
+    ],
+    "en": [
+     "European beech",
+     "beech buprestid",
+     "beech bark beetle"
+    ]
+   },
+   "value": 70000,
+   "range": null,
+   "unit": "m³ sanitary felling in 2005 (Zalaegerszeg district, 'close to')",
+   "place": "Zala county, SW Hungary",
+   "evidence_level": 4,
+   "level_note": "Hungarian field observation; no Normafa/District XII beech mortality record found.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Mátyás C., Berki I., Czúcz B., Gálos B., Móricz N., Rasztovits E.",
+    "year": 2010,
+    "title": "Future of beech in Southeast Europe from the perspective of evolutionary ecology",
+    "journal_or_publisher": "Acta Silvatica et Lignaria Hungarica 6:91-110",
+    "doi": "10.37045/aslh-2010-0007",
+    "url": "https://journal.uni-sopron.hu/index.php/aslh/article/download/Acta-Silvatica-Lignaria-Hungarica-2010-Vol06-091-110/Acta-Silvatica-Lignaria-Hungarica-2010-Vol06-091-110"
+   },
+   "quote": "mass mortality was triggered in mature beech stands after regeneration cuts, when the canopy closure was opened up. This led to the outbreak of the otherwise harmless beech buprestid (Agrilus viridis).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full text PDF downloaded; passage pp.100-101",
+    "result": "statement present"
+   },
+   "notes": "Hungarian names for the insect and fungus not found in a Hungarian source during this audit; add before use in game. Source says ~70,000 m³ ('close to') sanitary felling in 2005."
+  }
+ ]
+}

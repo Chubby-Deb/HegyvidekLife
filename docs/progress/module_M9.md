@@ -1,0 +1,7 @@
+# M9 progress
+- 2026-11-17: fresh start (no prior progress). Read spec, ARCHITECTURE, contracts. Plan: Game/Boot (GameBootstrap, SimulationRunner, GameFlow, SaveLoadService, SettingsService, HotkeyRouter, PlaytestTelemetry, BootLaunchArgs), Editor/Project (ProjectBuilder, ProjectSettingsBuilder, UrpAssetsBuilder, SceneBuilder, MacBuild), Tests/PlayMode (SceneFixture, SmokeTests, ScreenshotTests, PlaytestTests), Tests/EditMode/Project. Next: Game/Boot.
+- Game/Boot written (BootArgs, GameBootstrap, SimulationRunner, SettingsService, SaveLoadService, GameFlow, HotkeyRouter, PlaytestTelemetry); check.sh Contracts+Core+Boot OK. Next: Editor/Project (ProjectSettingsBuilder, UrpAssets, SceneBuilder, ProjectBuilder, MacBuild).
+- Editor/Project written (SerializedSettings, ProjectSettingsBuilder, SceneBuilder, ProjectBuilder, MacBuild); check OK. Next: PlayMode tests (fixture, smoke, screenshots, playtest), EditMode/Project tests.
+- PlayMode tests written (GameTestUtil, SmokeTests, ScreenshotUtil, ScreenshotTests, PlaytestTests); OK with patched check (tools/check.sh misses NUnit net472 -> docs/requests/M9.md). Next: EditMode/Project tests, docs/modules/M9.md, state.
+- EditMode/Project tests written; screenshot capture made a coroutine (canvas scaler settles at 1440x900); all M9 code OK with patched check. Next: docs/modules/M9.md and state file.
+- Wrote docs/modules/M9.md and docs/state/module_M9.json (done). Final checks OK.

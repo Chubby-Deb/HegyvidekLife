@@ -1,0 +1,2 @@
+- 2026-11-17 closure check: 8 topic files validated; 4 null units and 1 malformed dropped file fixed (format only).
+- FINAL SUMMARY: literature stage done. 195 cards (L1 71, L2 52, L3 3, L4 32, L5 37); dropped 2. State: docs/edu/state/literature.json

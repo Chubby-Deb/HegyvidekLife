@@ -1,0 +1,3 @@
+- 2026-11-17 started part6
+- lines 9736-11275 read; notes written to chunk up to [10:22:44]
+- 2026-11-17 part6 COMPLETE (all lines 9776-11729 read, file ends with COMPLETE)

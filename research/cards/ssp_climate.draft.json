@@ -1,0 +1,1037 @@
+{
+ "topic": "ssp_climate",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "SSP-001",
+   "claim": "For District XII, HungaroMet's KLIMADAT gives a 1991-2020 annual mean temperature of 10.3 °C and projects medians of 11.0 °C (2026-2055), 11.7 °C (2046-2075) and 12.3 °C (2066-2095), with a range of 10.5-12.5 °C across four model runs (RCP4.5 and RCP8.5 pooled) for 2046-2075.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest District XII"
+    ]
+   },
+   "value": 11.68,
+   "range": [
+    10.47,
+    12.51
+   ],
+   "unit": "°C (30-year mean annual temperature)",
+   "place": "Budapest District XII (KLIMADAT 'kerületi' average of ~1 km SURFEX grid cells, area code BPK12)",
+   "evidence_level": 1,
+   "level_note": "District XII-specific values (district average) from HungaroMet KLIMADAT; level 1 by place. CLIMAAX map 2402 carries only hazard scores for heat (RCP4.5/8.5, 2031-2060), not day counts.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – városi klíma információk (graph_data table, data_tables MapServer layer 7)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "BPK12 ta ann: 1991-2020 MERT_ADAT 10.30; 2026-2055 MIN 10.61 MEDIAN 10.98 MAX 11.33; 2046-2075 MIN 10.47 MEDIAN 11.68 MAX 12.51; 2066-2095 MIN 10.85 MEDIAN 12.32 MAX 13.37",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=BPK12) on 2026-11-18; area code confirmed in the KLIMADAT app.js (keruletSelect sets 'BPK'+id; id 12 = '12. kerület'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14).",
+    "result": "confirmed: all values in claim and quote present in the official data service; draft notes on model set corrected (4 runs, ALADIN-Climate + REMO, not 2 ALADIN runs)"
+   },
+   "notes": "1971-2000 value: 9.63 °C. District XII is cooler than the Budapest average (BPK00 1991-2020: 11.27 °C) (likely elevation and forest cover; our reading, not stated by the source). NOT SSP: the KLIMADAT urban projections pool 4 SURFEX runs (1 km) driven by ALADIN-Climate and REMO, each under RCP4.5 and RCP8.5 (current user guide, PDF dated 2026-07-14; an older 2022 guide listed only 2 ALADIN-driven runs, which the draft had relied on). MIN/MEDIAN/MAX are across these 4 runs with scenarios pooled, so they cannot be mapped to SSP1-2.6/2-4.5/5-8.5. The low end is not necessarily the lower-emission run: REMO2015 warms much less than ALADIN5.2 (SSP-026), and in the ALADIN-driven SURFEX runs RCP4.5 showed larger heat-index changes than RCP8.5 for 2031-2060 (SSP-009). Windows: 30-year moving windows in 5-year steps; 2026-2055, 2046-2075 and 2066-2095 are centred on 2040.5, 2060.5 and 2080.5. Future values = model daily data corrected to the HuClim 1971-2000 reference plus the SURFEX urban heat-island signal; 1971-2025 values are HuClim gridded observations plus the modelled SURFEX heat-island signal, not pure station data. Value/range in this card = 2046-2075 median and min-max across the 4 runs."
+  },
+  {
+   "id": "SSP-002",
+   "claim": "For District XII, KLIMADAT gives a 1991-2020 summer (June-August) mean temperature of 20.3 °C and projects medians of 20.8 °C (2026-2055), 21.5 °C (2046-2075) and 21.9 °C (2066-2095); across four model runs (RCP4.5 and RCP8.5 pooled) the 2066-2095 range is 20.6-23.2 °C.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest District XII"
+    ]
+   },
+   "value": 21.46,
+   "range": [
+    20.15,
+    22.14
+   ],
+   "unit": "°C (30-year mean June-August temperature)",
+   "place": "Budapest District XII (KLIMADAT 'kerületi' average of ~1 km SURFEX grid cells, area code BPK12)",
+   "evidence_level": 1,
+   "level_note": "District XII-specific values (district average) from HungaroMet KLIMADAT; level 1 by place. CLIMAAX map 2402 carries only hazard scores for heat (RCP4.5/8.5, 2031-2060), not day counts.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – városi klíma információk (graph_data table, data_tables MapServer layer 7)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "BPK12 ta JJA: 1991-2020 MERT_ADAT 20.32; 2026-2055 MIN 20.31 MEDIAN 20.75 MAX 21.17; 2046-2075 MIN 20.15 MEDIAN 21.46 MAX 22.14; 2066-2095 MIN 20.59 MEDIAN 21.92 MAX 23.24",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=BPK12) on 2026-11-18; area code confirmed in the KLIMADAT app.js (keruletSelect sets 'BPK'+id; id 12 = '12. kerület'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14).",
+    "result": "confirmed: all values in claim and quote present in the official data service; draft notes on model set corrected (4 runs, ALADIN-Climate + REMO, not 2 ALADIN runs)"
+   },
+   "notes": "1971-2000: 19.21 °C. Observed 1996-2025 (20.57 °C) is already near the projected 2026-2055 median: observed warming is running ahead of the model median (our reading; the source gives no explanation). NOT SSP: the KLIMADAT urban projections pool 4 SURFEX runs (1 km) driven by ALADIN-Climate and REMO, each under RCP4.5 and RCP8.5 (current user guide, PDF dated 2026-07-14; an older 2022 guide listed only 2 ALADIN-driven runs, which the draft had relied on). MIN/MEDIAN/MAX are across these 4 runs with scenarios pooled, so they cannot be mapped to SSP1-2.6/2-4.5/5-8.5. The low end is not necessarily the lower-emission run: REMO2015 warms much less than ALADIN5.2 (SSP-026), and in the ALADIN-driven SURFEX runs RCP4.5 showed larger heat-index changes than RCP8.5 for 2031-2060 (SSP-009). Windows: 30-year moving windows in 5-year steps; 2026-2055, 2046-2075 and 2066-2095 are centred on 2040.5, 2060.5 and 2080.5. Future values = model daily data corrected to the HuClim 1971-2000 reference plus the SURFEX urban heat-island signal; 1971-2025 values are HuClim gridded observations plus the modelled SURFEX heat-island signal, not pure station data. Value/range in this card = 2046-2075 median and min-max across the 4 runs."
+  },
+  {
+   "id": "SSP-003",
+   "claim": "For District XII, KLIMADAT counts 19 hot days a year (daily maximum at least 30 °C) in 1991-2020 and projects medians of 23 (2026-2055), 27 (2046-2075) and 32 (2066-2095) hot days, with a range of 20-41 days across four model runs (RCP4.5 and RCP8.5 pooled) for 2066-2095.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest District XII"
+    ]
+   },
+   "value": 26.86,
+   "range": [
+    16.44,
+    34.12
+   ],
+   "unit": "days per year with Tmax ≥ 30 °C (hőségnap)",
+   "place": "Budapest District XII (KLIMADAT 'kerületi' average of ~1 km SURFEX grid cells, area code BPK12)",
+   "evidence_level": 1,
+   "level_note": "District XII-specific values (district average) from HungaroMet KLIMADAT; level 1 by place. CLIMAAX map 2402 carries only hazard scores for heat (RCP4.5/8.5, 2031-2060), not day counts.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – városi klíma információk (graph_data table, data_tables MapServer layer 7)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "BPK12 hd ann: 1991-2020 19.33; 2026-2055 MIN 16.81 MEDIAN 22.76 MAX 26.71; 2046-2075 MIN 16.44 MEDIAN 26.86 MAX 34.12; 2066-2095 MIN 19.95 MEDIAN 31.57 MAX 40.89",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=BPK12) on 2026-11-18; area code confirmed in the KLIMADAT app.js (keruletSelect sets 'BPK'+id; id 12 = '12. kerület'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14).",
+    "result": "confirmed: all values in claim and quote present in the official data service; draft notes on model set corrected (4 runs, ALADIN-Climate + REMO, not 2 ALADIN runs)"
+   },
+   "notes": "Definition (guide): 'Hőségnap: A napi maximumhőmérséklet eléri a 30 °C-ot'. 1971-2000: 11.2 days; observed-based 1996-2025: 21.9 days, i.e. already close to the 2026-2055 median. Budapest-wide (BPK00) 1991-2020: 27.7 days, 2066-2095 median 39.7 (27.9-47.7). Days with Tmax ≥ 35 °C (forró nap) in District XII: 1.2 (1991-2020) -> median 5.7 (1.9-12.8) in 2066-2095. NOT SSP: the KLIMADAT urban projections pool 4 SURFEX runs (1 km) driven by ALADIN-Climate and REMO, each under RCP4.5 and RCP8.5 (current user guide, PDF dated 2026-07-14; an older 2022 guide listed only 2 ALADIN-driven runs, which the draft had relied on). MIN/MEDIAN/MAX are across these 4 runs with scenarios pooled, so they cannot be mapped to SSP1-2.6/2-4.5/5-8.5. The low end is not necessarily the lower-emission run: REMO2015 warms much less than ALADIN5.2 (SSP-026), and in the ALADIN-driven SURFEX runs RCP4.5 showed larger heat-index changes than RCP8.5 for 2031-2060 (SSP-009). Windows: 30-year moving windows in 5-year steps; 2026-2055, 2046-2075 and 2066-2095 are centred on 2040.5, 2060.5 and 2080.5. Future values = model daily data corrected to the HuClim 1971-2000 reference plus the SURFEX urban heat-island signal; 1971-2025 values are HuClim gridded observations plus the modelled SURFEX heat-island signal, not pure station data. Value/range in this card = 2046-2075 median and min-max across the 4 runs."
+  },
+  {
+   "id": "SSP-004",
+   "claim": "For District XII, KLIMADAT counts about 3 very warm nights a year (daily minimum above 20 °C) in 1991-2020 and projects medians of 10 (2026-2055), 15 (2046-2075) and 19 (2066-2095), with a range of 10-36 nights across four model runs (RCP4.5 and RCP8.5 pooled) for 2066-2095.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest District XII"
+    ]
+   },
+   "value": 14.77,
+   "range": [
+    7.45,
+    21.61
+   ],
+   "unit": "nights per year with Tmin > 20 °C (túl meleg éjszaka / trópusi éjszaka)",
+   "place": "Budapest District XII (KLIMADAT 'kerületi' average of ~1 km SURFEX grid cells, area code BPK12)",
+   "evidence_level": 1,
+   "level_note": "District XII-specific values (district average) from HungaroMet KLIMADAT; level 1 by place. CLIMAAX map 2402 carries only hazard scores for heat (RCP4.5/8.5, 2031-2060), not day counts.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – városi klíma információk (graph_data table, data_tables MapServer layer 7)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "BPK12 tr ann: 1991-2020 3.36; 2026-2055 MIN 7.89 MEDIAN 10.38 MAX 12.22; 2046-2075 MIN 7.45 MEDIAN 14.77 MAX 21.61; 2066-2095 MIN 10.37 MEDIAN 18.67 MAX 35.93",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=BPK12) on 2026-11-18; area code confirmed in the KLIMADAT app.js (keruletSelect sets 'BPK'+id; id 12 = '12. kerület'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14).",
+    "result": "confirmed: all values in claim and quote present in the official data service; draft notes on model set corrected (4 runs, ALADIN-Climate + REMO, not 2 ALADIN runs)"
+   },
+   "notes": "Definition (guide: \"A napi minimumhőmérséklet meghaladja a 20 °C-ot\"): Tmin > 20 °C (strictly above, not ≥ 20 °C as the task wording says). 1971-2000: 1.5 nights. Budapest-wide (BPK00): 6.7 nights in 1991-2020, 2066-2095 median 24.6 (14.0-44.3); the inner city is warmer at night than hilly District XII. NOT SSP: the KLIMADAT urban projections pool 4 SURFEX runs (1 km) driven by ALADIN-Climate and REMO, each under RCP4.5 and RCP8.5 (current user guide, PDF dated 2026-07-14; an older 2022 guide listed only 2 ALADIN-driven runs, which the draft had relied on). MIN/MEDIAN/MAX are across these 4 runs with scenarios pooled, so they cannot be mapped to SSP1-2.6/2-4.5/5-8.5. The low end is not necessarily the lower-emission run: REMO2015 warms much less than ALADIN5.2 (SSP-026), and in the ALADIN-driven SURFEX runs RCP4.5 showed larger heat-index changes than RCP8.5 for 2031-2060 (SSP-009). Windows: 30-year moving windows in 5-year steps; 2026-2055, 2046-2075 and 2066-2095 are centred on 2040.5, 2060.5 and 2080.5. Future values = model daily data corrected to the HuClim 1971-2000 reference plus the SURFEX urban heat-island signal; 1971-2025 values are HuClim gridded observations plus the modelled SURFEX heat-island signal, not pure station data. Value/range in this card = 2046-2075 median and min-max across the 4 runs."
+  },
+  {
+   "id": "SSP-005",
+   "claim": "For District XII, KLIMADAT counts 8 heatwave days a year (daily mean temperature at least 25 °C) in 1991-2020 and projects medians of 14 (2026-2055), 19 (2046-2075) and 23 (2066-2095), with a range of 13-35 days across four model runs (RCP4.5 and RCP8.5 pooled) for 2066-2095.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest District XII"
+    ]
+   },
+   "value": 19.34,
+   "range": [
+    10.03,
+    25.06
+   ],
+   "unit": "days per year with daily mean ≥ 25 °C (elsőfokú hőhullámos nap)",
+   "place": "Budapest District XII (KLIMADAT 'kerületi' average of ~1 km SURFEX grid cells, area code BPK12)",
+   "evidence_level": 1,
+   "level_note": "District XII-specific values (district average) from HungaroMet KLIMADAT; level 1 by place. CLIMAAX map 2402 carries only hazard scores for heat (RCP4.5/8.5, 2031-2060), not day counts.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – városi klíma információk (graph_data table, data_tables MapServer layer 7)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "BPK12 hwdi1 ann: 1991-2020 8.03; 2026-2055 MIN 10.74 MEDIAN 14.48 MAX 17.21; 2046-2075 MIN 10.03 MEDIAN 19.34 MAX 25.06; 2066-2095 MIN 13.00 MEDIAN 23.32 MAX 34.55",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=BPK12) on 2026-11-18; area code confirmed in the KLIMADAT app.js (keruletSelect sets 'BPK'+id; id 12 = '12. kerület'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14).",
+    "result": "confirmed: all values in claim and quote present in the official data service; draft notes on model set corrected (4 runs, ALADIN-Climate + REMO, not 2 ALADIN runs)"
+   },
+   "notes": "Definition (guide: \"Elsőfokú hőhullámos nap: A napi átlaghőmérséklet eléri a 25 °C-ot\"). Daily mean ≥ 25 °C is the HungaroMet first-degree heat-alert threshold. Stricter index (mean ≥ 25 °C on at least 3 consecutive days, másodfokú hőhullámos nap): 6.0 (1991-2020) -> medians 12.3 / 17.1 / 20.7, 2066-2095 range 10.6-32.2. NOT SSP: the KLIMADAT urban projections pool 4 SURFEX runs (1 km) driven by ALADIN-Climate and REMO, each under RCP4.5 and RCP8.5 (current user guide, PDF dated 2026-07-14; an older 2022 guide listed only 2 ALADIN-driven runs, which the draft had relied on). MIN/MEDIAN/MAX are across these 4 runs with scenarios pooled, so they cannot be mapped to SSP1-2.6/2-4.5/5-8.5. The low end is not necessarily the lower-emission run: REMO2015 warms much less than ALADIN5.2 (SSP-026), and in the ALADIN-driven SURFEX runs RCP4.5 showed larger heat-index changes than RCP8.5 for 2031-2060 (SSP-009). Windows: 30-year moving windows in 5-year steps; 2026-2055, 2046-2075 and 2066-2095 are centred on 2040.5, 2060.5 and 2080.5. Future values = model daily data corrected to the HuClim 1971-2000 reference plus the SURFEX urban heat-island signal; 1971-2025 values are HuClim gridded observations plus the modelled SURFEX heat-island signal, not pure station data. Value/range in this card = 2046-2075 median and min-max across the 4 runs."
+  },
+  {
+   "id": "SSP-006",
+   "claim": "For District XII, KLIMADAT counts 90 frost days a year (daily minimum below 0 °C) in 1991-2020 and projects medians of 74 (2026-2055), 64 (2046-2075) and 52 (2066-2095), with a range of 39-85 days across four model runs (RCP4.5 and RCP8.5 pooled) for 2066-2095.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest District XII"
+    ]
+   },
+   "value": 63.91,
+   "range": [
+    46.2,
+    86.29
+   ],
+   "unit": "days per year with Tmin < 0 °C (fagyos nap)",
+   "place": "Budapest District XII (KLIMADAT 'kerületi' average of ~1 km SURFEX grid cells, area code BPK12)",
+   "evidence_level": 1,
+   "level_note": "District XII-specific values (district average) from HungaroMet KLIMADAT; level 1 by place. CLIMAAX map 2402 carries only hazard scores for heat (RCP4.5/8.5, 2031-2060), not day counts.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – városi klíma információk (graph_data table, data_tables MapServer layer 7)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "BPK12 fd ann: 1991-2020 90.32; 2026-2055 MIN 64.06 MEDIAN 74.34 MAX 85.54; 2046-2075 MIN 46.20 MEDIAN 63.91 MAX 86.29; 2066-2095 MIN 39.09 MEDIAN 52.27 MAX 84.51",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=BPK12) on 2026-11-18; area code confirmed in the KLIMADAT app.js (keruletSelect sets 'BPK'+id; id 12 = '12. kerület'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14).",
+    "result": "confirmed: all values in claim and quote present in the official data service; draft notes on model set corrected (4 runs, ALADIN-Climate + REMO, not 2 ALADIN runs)"
+   },
+   "notes": "Winter-side counterpart, useful for snow/ice or pest-overwintering mechanics. NOT SSP: the KLIMADAT urban projections pool 4 SURFEX runs (1 km) driven by ALADIN-Climate and REMO, each under RCP4.5 and RCP8.5 (current user guide, PDF dated 2026-07-14; an older 2022 guide listed only 2 ALADIN-driven runs, which the draft had relied on). MIN/MEDIAN/MAX are across these 4 runs with scenarios pooled, so they cannot be mapped to SSP1-2.6/2-4.5/5-8.5. The low end is not necessarily the lower-emission run: REMO2015 warms much less than ALADIN5.2 (SSP-026), and in the ALADIN-driven SURFEX runs RCP4.5 showed larger heat-index changes than RCP8.5 for 2031-2060 (SSP-009). Windows: 30-year moving windows in 5-year steps; 2026-2055, 2046-2075 and 2066-2095 are centred on 2040.5, 2060.5 and 2080.5. Future values = model daily data corrected to the HuClim 1971-2000 reference plus the SURFEX urban heat-island signal; 1971-2025 values are HuClim gridded observations plus the modelled SURFEX heat-island signal, not pure station data. Value/range in this card = 2046-2075 median and min-max across the 4 runs."
+  },
+  {
+   "id": "SSP-007",
+   "claim": "In KLIMADAT, observed-based District XII hot days for 1996-2025 (21.9 a year) are already above the four-run model median for 2001-2030 (15.6) and close to the median for 2026-2055 (22.8).",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest District XII"
+    ]
+   },
+   "value": 21.9,
+   "range": [
+    15.58,
+    22.76
+   ],
+   "unit": "days per year with Tmax ≥ 30 °C",
+   "place": "Budapest District XII (KLIMADAT district average, BPK12)",
+   "evidence_level": 1,
+   "level_note": "District XII data from HungaroMet KLIMADAT (level 1).",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – városi klíma információk (graph_data table, data_tables MapServer layer 7)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "BPK12 hd ann: MERT_ADAT 1996-2025 21.9; model 2001-2030 MEDIAN 15.58 (MIN 12.31, MAX 21.99); model 2026-2055 MEDIAN 22.76",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=BPK12) on 2026-11-18; area code confirmed in the KLIMADAT app.js (id 12 = '12. kerület'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14).",
+    "result": "confirmed: values present (1996-2025 MERT_ADAT 21.9; 2001-2030 median 15.58, min 12.31, max 21.99; 2026-2055 median 22.76); comparison is our reading; interpretive clause removed from claim"
+   },
+   "notes": "Design implication (ours): the game's 'present' should use observed values (about 20-22 hot days in District XII), and future episodes should not show a drop. The user guide says future values start from model daily data corrected to the HuClim 1971-2000 reference; neither the guide nor the data service explains the gap with 1996-2025 observations, so the draft's phrase 'projections start from a cooler baseline' was removed as our interpretation. Peer-reviewed validation found raw REMO2015 output profoundly underestimates hot days (SSP-026). Tropical nights do not show the same pattern: 1996-2025 observed-based 4.3 vs model 2001-2030 median 5.4. Observed-based 1996-2025 values are HuClim gridded observations plus the modelled SURFEX heat-island signal."
+  },
+  {
+   "id": "SSP-008",
+   "claim": "The CLIMAAX drought hazard index for District XII (WASP, one value for the whole district) is 0.663 historically, 0.628 under SSP1-2.6, 0.707 under SSP5-8.5 and 0.788 under SSP5-8.5 far future; no SSP2-4.5 layer was published.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest District XII"
+    ]
+   },
+   "value": 0.707,
+   "range": [
+    0.628,
+    0.788
+   ],
+   "unit": "WASP drought hazard index, raw value (0-1 scale); map score 1-10 = 6.97 hist, 6.65 SSP1-2.6, 7.36 SSP5-8.5, 8.09 SSP5-8.5 far future",
+   "place": "Whole of Budapest District XII (all 1827 blocks share one value)",
+   "evidence_level": 1,
+   "level_note": "CLIMAAX catalogue map 2402 (District XII), level 1 by definition. The only SSP-labelled District XII climate data found.",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt team, Hegyvidék Municipality (Budapest District XII)",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402), layers hegyvidek_droughts_hazard_wasp_*_vector",
+    "journal_or_publisher": "CLIMAAX Data repository (GeoNode), Horizon Europe GA 101093864",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "WFS value_raw: wasp_hist 0.663; wasp_ssp126 0.628; wasp_ssp370 0.747; wasp_ssp585 0.707; wasp_ssp585_ff 0.788 (numberMatched 1827 for each layer)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. CLIMAAX GeoServer WFS GetFeature re-run 2026-11-18 for hegyvidek_droughts_hazard_wasp_{hist,ssp126,ssp370,ssp585,ssp585_ff}_vector: 1827 features each, one unique value_raw per layer; an ssp245 layer request returns InvalidParameterValue (no such layer). Deliverable PDF (gebrada.upc.es CLIMAAX_Deliverable_2_MARCAdapt_BP12_January2026.pdf) fetched and read for model set and period wording.",
+    "result": "confirmed: 0.663 / 0.628 / 0.747 / 0.707 / 0.788 and map scores 6.97 / 6.65 / 7.72 / 7.36 / 8.09 present; time windows still unstated in layer metadata"
+   },
+   "notes": "Time windows are not stated in the layer metadata ('TODO'); project docs call SSP3-7.0/SSP5-8.5 'near future'. SSP3-7.0 (0.747) is outside the game's three scenarios. Higher = more drought hazard. SSP1-2.6 slightly below historical. Index, not a physical unit: usable only as a relative drought dial. The CLIMAAX Phase 2 deliverable (MARCAdapt BP12, January 2026) states the hazard 'used an average of five CMIP6 global climate models (GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, and UKESM1-0-LL)' and calls the SSP3-7.0 and SSP5-8.5 maps 'near future'. WASP = Weighted Anomaly of Standardized Precipitation: a precipitation-only index (no temperature or evaporation term)."
+  },
+  {
+   "id": "SSP-009",
+   "claim": "For Budapest, HungaroMet's SURFEX urban runs project 12-24 more first-degree heat-alert days a year (daily mean at least 25 °C) under RCP4.5 and 7-14 more under RCP8.5 for 2031-2060 compared with 1971-2000.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": null,
+   "range": [
+    7,
+    24
+   ],
+   "unit": "additional days per year (change vs 1971-2000)",
+   "place": "Budapest (grid points inside the city boundary)",
+   "evidence_level": 2,
+   "level_note": "Values are for Budapest (city grid points), published in a District XII LIFE project deliverable; level 2 because the numbers are city-wide ranges. Searched level 1 (CLIMAAX, LIFE Városi Eső action plan): only hazard scores, no day counts.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Megyeri-Korotaj O.A., Allaga-Zsebeházi G., Szépszó G. (HungaroMet)",
+    "year": 2024,
+    "title": "Budapest XII. kerület – Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1. Helyi éghajlatváltozási modellek kidolgozása); chapter 'Budapest éghajlatváltozással szembeni kitettségének számszerűsítése' (2023)",
+    "journal_or_publisher": "HungaroMet for LIFE Városi Eső / LIFE in RUNOFF (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "Az elsőfokú hőségriadós napok éves száma a SURFEX modell RCP4.5-ös szcenáriója alapján 12-24 nappal, míg az RCP8.5-ös szcenárióval végzett szimulációval 7-14 nappal növekedhet.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. C1 PDF re-downloaded from varosieso.hu 2026-11-18, text extracted with pypdf; quote found verbatim in chapter 'Budapest éghajlatváltozással szembeni kitettségének számszerűsítése' (Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó, 16 Feb 2023; volume dated April 2024). Method section confirms 2031-2060 vs 1971-2000 (baseline also simulated), 2 SURFEX runs for temperature indices and 4 regional runs for precipitation indices. LIFE20 CCA/HU/001774 confirmed on varosieso.hu.",
+    "result": "confirmed: value and quote present in source"
+   },
+   "notes": "RCP, not SSP; one SURFEX run per scenario (driven by ALADIN-Climate 5.2 / CNRM-CM5), so the 12-24 and 7-14 day ranges must be spatial across the city grid points, not ensemble spread (our reading; the text gives no ensemble). The source states that the RCP4.5 run shows larger changes in the temperature indices, with up to 4-10 days difference between the two runs ('nagyobb mértékű változást mutatnak az RCP4.5 forgatókönyvvel készült kísérlet eredményei'); it gives no reason, so the draft's 'internal variability' explanation was removed. Smallest increase over the Buda Hills (Budai-hegység, District XII area) under RCP4.5 (the source says this pattern does not appear under RCP8.5), largest on the Pest side. Second-degree heat-alert days (defined here as daily mean ≥ 27 °C on at least 3 days, which differs from KLIMADAT's ≥ 25 °C index): +10-24 (RCP4.5), +7-14 (RCP8.5). Baseline 1971-2000 values are simulated, not observed."
+  },
+  {
+   "id": "SSP-010",
+   "claim": "For Budapest, HungaroMet's SURFEX urban runs project 12-26 more tropical nights a year (daily minimum above 20 °C) for 2031-2060 compared with 1971-2000.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": null,
+   "range": [
+    12,
+    26
+   ],
+   "unit": "additional nights per year (change vs 1971-2000)",
+   "place": "Budapest (grid points inside the city boundary)",
+   "evidence_level": 2,
+   "level_note": "Values are for Budapest (city grid points), published in a District XII LIFE project deliverable; level 2 because the numbers are city-wide ranges. Searched level 1 (CLIMAAX, LIFE Városi Eső action plan): only hazard scores, no day counts.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Megyeri-Korotaj O.A., Allaga-Zsebeházi G., Szépszó G. (HungaroMet)",
+    "year": 2024,
+    "title": "Budapest XII. kerület – Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1. Helyi éghajlatváltozási modellek kidolgozása); chapter 'Budapest éghajlatváltozással szembeni kitettségének számszerűsítése' (2023)",
+    "journal_or_publisher": "HungaroMet for LIFE Városi Eső / LIFE in RUNOFF (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "A trópusi éjszakák éves száma esetén 12-26 napos növekedés várható.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. C1 PDF re-downloaded from varosieso.hu 2026-11-18, text extracted with pypdf; quote found verbatim in chapter 'Budapest éghajlatváltozással szembeni kitettségének számszerűsítése' (Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó, 16 Feb 2023; volume dated April 2024). Method section confirms 2031-2060 vs 1971-2000 (baseline also simulated), 2 SURFEX runs for temperature indices and 4 regional runs for precipitation indices. LIFE20 CCA/HU/001774 confirmed on varosieso.hu.",
+    "result": "confirmed: value and quote present in source"
+   },
+   "notes": "RCP4.5 and RCP8.5 (the sentence does not split by scenario; 2 SURFEX runs); range is spatial across the city (our reading). The source adds that the city's warmest core stays in the inner city. Definition in the source: 'Trópusi éjszaka: A napi minimumhőmérséklet meghaladja a 20 °C-ot'. Compare SSP-004: KLIMADAT District XII median 10.4 nights for 2031-2060 vs 1.5 in 1971-2000 (+8.9; 4 runs, different post-processing); District XII sits at the low end of the city-wide range."
+  },
+  {
+   "id": "SSP-011",
+   "claim": "Budapest had about 16 days a year with more than 10 mm of rain in 1971-2000, and four regional model runs project 2-3 more such days under RCP4.5 and 2-4 more under RCP8.5 for 2031-2060.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 16,
+   "range": [
+    18,
+    20
+   ],
+   "unit": "days per year with daily precipitation > 10 mm (baseline 16; range = baseline + projected change)",
+   "place": "Budapest (grid points inside the city boundary)",
+   "evidence_level": 2,
+   "level_note": "Values are for Budapest (city grid points), published in a District XII LIFE project deliverable; level 2 because the numbers are city-wide ranges. Searched level 1 (CLIMAAX, LIFE Városi Eső action plan): only hazard scores, no day counts.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Megyeri-Korotaj O.A., Allaga-Zsebeházi G., Szépszó G. (HungaroMet)",
+    "year": 2024,
+    "title": "Budapest XII. kerület – Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1. Helyi éghajlatváltozási modellek kidolgozása); chapter 'Budapest éghajlatváltozással szembeni kitettségének számszerűsítése' (2023)",
+    "journal_or_publisher": "HungaroMet for LIFE Városi Eső / LIFE in RUNOFF (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "10 mm feletti csapadék az 1971–2000 időszakban Budapesten területi és időbeli átlagban kb. évi 16 napon hullott. 2031–2060-ra ... RCP4.5 2-3 nap, míg az RCP8.5 forgatókönyvvel 2-4 nap növekedésre",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. C1 PDF re-downloaded from varosieso.hu 2026-11-18, text extracted with pypdf; quote found verbatim in chapter 'Budapest éghajlatváltozással szembeni kitettségének számszerűsítése' (Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó, 16 Feb 2023; volume dated April 2024). Method section confirms 2031-2060 vs 1971-2000 (baseline also simulated), 2 SURFEX runs for temperature indices and 4 regional runs for precipitation indices. LIFE20 CCA/HU/001774 confirmed on varosieso.hu.",
+    "result": "confirmed: value and quote present in source"
+   },
+   "notes": "RCP not SSP. 4 runs: ALADIN-Climate and REMO, each RCP4.5 and RCP8.5, 0.1° grid, 5 grid points for Budapest. Days > 20 mm: about 4 a year in 1971-2000; change direction unclear for 2031-2060 (between -1.5 and +1 day). Quote shortened with ellipsis. The 16-day baseline is from the 0.1° gridded observational dataset (source footnote), the changes are simulated."
+  },
+  {
+   "id": "SSP-012",
+   "claim": "The longest dry spell (consecutive days under 1 mm) in Budapest averaged about 32 days a year in 1971-2000, and the change by 2031-2060 is unclear: -2 to +1 days under RCP4.5 and 2-4 days shorter under RCP8.5.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 32,
+   "range": [
+    -4,
+    1
+   ],
+   "unit": "days (baseline maximum dry spell); range = projected change in days",
+   "place": "Budapest (grid points inside the city boundary)",
+   "evidence_level": 2,
+   "level_note": "Values are for Budapest (city grid points), published in a District XII LIFE project deliverable; level 2 because the numbers are city-wide ranges. Searched level 1 (CLIMAAX, LIFE Városi Eső action plan): only hazard scores, no day counts.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Megyeri-Korotaj O.A., Allaga-Zsebeházi G., Szépszó G. (HungaroMet)",
+    "year": 2024,
+    "title": "Budapest XII. kerület – Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1. Helyi éghajlatváltozási modellek kidolgozása); chapter 'Budapest éghajlatváltozással szembeni kitettségének számszerűsítése' (2023)",
+    "journal_or_publisher": "HungaroMet for LIFE Városi Eső / LIFE in RUNOFF (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "Az egymást követő száraz napok éves maximális száma az 1971–2000 időszakban Budapesten területi és időbeli átlagban kb. évi 32 nap volt. Nem egyértelmű a változás iránya 2031–2060-ra.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. C1 PDF re-downloaded from varosieso.hu 2026-11-18, text extracted with pypdf; quote found verbatim in chapter 'Budapest éghajlatváltozással szembeni kitettségének számszerűsítése' (Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó, 16 Feb 2023; volume dated April 2024). Method section confirms 2031-2060 vs 1971-2000 (baseline also simulated), 2 SURFEX runs for temperature indices and 4 regional runs for precipitation indices. LIFE20 CCA/HU/001774 confirmed on varosieso.hu.",
+    "result": "confirmed: value and quote present in source"
+   },
+   "notes": "RCP not SSP; 4 regional runs. A dry-spell index, not a full drought index (no evaporation). For drought mechanics combine with SSP-008 (CLIMAAX WASP, SSP-labelled) and the summer-rain cards. Source: the ALADIN RCP4.5 run shows longer dry spells, the other three runs shorter ones."
+  },
+  {
+   "id": "SSP-013",
+   "claim": "For Budapest, KLIMADAT gives 62 mm a month of summer (June-August) rain in 1991-2020 and projects medians of 57 mm (2026-2055, 2046-2075 and 2066-2095 alike), with a model range of 50-68 mm a month for 2066-2095.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 56.83,
+   "range": [
+    53.49,
+    67.91
+   ],
+   "unit": "mm per month, June-August mean (2046-2075 median and min-max)",
+   "place": "Budapest (KLIMADAT regional 'megye' average, HUM020)",
+   "evidence_level": 2,
+   "level_note": "KLIMADAT precipitation is not available for District XII (urban SURFEX model does not simulate rain); Budapest county-level average used. Level 1 searched: CLIMAAX gives one coarse value for heavy rain only.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – regionális klíma információk, Budapest (graph_data table, area code HUM020)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "HUM020 pr JJA: 1991-2020 62.40; 2026-2055 MIN 44.29 MEDIAN 57.12 MAX 65.35; 2046-2075 MIN 53.49 MEDIAN 56.83 MAX 67.91; 2066-2095 MIN 49.80 MEDIAN 57.18 MAX 68.04",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=HUM020) on 2026-11-18; area code confirmed in the KLIMADAT app.js (megyeSelect sets 'HUM'+id; megye id 020 = 'Budapest'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14). HungaroMet statements on summer/winter precipitation re-checked on slide 18 of the Megyeri-Korotaj 2024 workshop PDF (met.hu).",
+    "result": "confirmed: values present in the official data service; quoted HungaroMet statements present on the slide"
+   },
+   "notes": "1971-2000: 53.9 mm/month. Summer change direction is uncertain (models span drier and wetter); HungaroMet (workshop slide 18, 27 June 2024): 'Nyáron bizonytalan' (summer uncertain) and 'Nagy mértékű kibocsátás esetén inkább csökkenés várható nagyobb valószínűséggel'. NOT SSP: min/median/max across 4 regional runs (user guide) (ALADIN-Climate and REMO, each RCP4.5 and RCP8.5, 10 km), corrected with HuClim; scenarios pooled. Baseline = HuClim gridded observations. 30-year windows centred 2040.5/2060.5/2080.5. Precipitation unit in KLIMADAT is mm/month (monthly mean over the season); ×3 gives the seasonal total."
+  },
+  {
+   "id": "SSP-014",
+   "claim": "For Budapest, KLIMADAT gives 36 mm a month of winter (December-February) precipitation in 1991-2020 and projects medians of about 38-39 mm a month for 2026-2055, 2046-2075 and 2066-2095, with all runs in 37-39.5 mm.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 38.38,
+   "range": [
+    37.19,
+    39.46
+   ],
+   "unit": "mm per month, December-February mean (2046-2075 median and min-max)",
+   "place": "Budapest (KLIMADAT regional average, HUM020)",
+   "evidence_level": 2,
+   "level_note": "As SSP-013; no District XII precipitation projections exist in KLIMADAT.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Országos Meteorológiai Szolgálat); KLIMADAT project (KEHOP-1.1.0-15)",
+    "year": 2021,
+    "title": "KLIMADAT térinformatikai rendszer – regionális klíma információk, Budapest (graph_data table, area code HUM020)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://gis01.met.hu/server/rest/services/PROD_Klimadat/data_tables/MapServer/7/query"
+   },
+   "quote": "HUM020 pr DJF: 1991-2020 35.91; 2026-2055 MIN 37.87 MEDIAN 38.43 MAX 38.94; 2046-2075 MIN 37.19 MEDIAN 38.38 MAX 39.46; 2066-2095 MIN 37.73 MEDIAN 38.71 MAX 39.24",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. KLIMADAT graph_data table re-queried via public ArcGIS REST (FELBONTAS=HUM020) on 2026-11-18; area code confirmed in the KLIMADAT app.js (megyeSelect sets 'HUM'+id; megye id 020 = 'Budapest'); every value in the quote re-read from the JSON; variable definition, run set and post-processing checked in the current user guide gis01.met.hu/klimadat/Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14). HungaroMet statements on summer/winter precipitation re-checked on slide 18 of the Megyeri-Korotaj 2024 workshop PDF (met.hu).",
+    "result": "confirmed: values present in the official data service; quoted HungaroMet statements present on the slide"
+   },
+   "notes": "1971-2000: 33.4 mm/month. All four runs agree on a small winter increase, consistent with HungaroMet's statement 'Télen csapadéknövekedés várható' (workshop slide 18, 27 June 2024). NOT SSP: min/median/max across 4 regional runs (ALADIN-Climate and REMO, each RCP4.5 and RCP8.5, 10 km), corrected with HuClim; scenarios pooled. Baseline = HuClim gridded observations. 30-year windows centred 2040.5/2060.5/2080.5. Precipitation unit in KLIMADAT is mm/month (monthly mean over the season); ×3 gives the seasonal total."
+  },
+  {
+   "id": "SSP-015",
+   "claim": "HungaroMet's Budapest climate page gives 1991-2020 normals of 0.0 °C in January and 22.5 °C in July (August 22.3 °C) for Budapest Pestszentlőrinc, and 586 mm of precipitation a year for Budapest, with July the wettest month (75 mm).",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Pestszentlőrinc"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 586,
+   "range": null,
+   "unit": "mm per year (annual precipitation normal); temperatures in °C",
+   "place": "Budapest Pestszentlőrinc station (XVIII. district, flat Pest side)",
+   "evidence_level": 2,
+   "level_note": "Official station normal for Budapest. No published 1991-2020 station normal found for District XII itself (searched hegyvidek.hu, met.hu); District XII gridded values are in SSP-001 to SSP-005.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "HungaroMet",
+    "year": 2026,
+    "title": "Budapest éghajlati jellemzői (Városok éghajlati jellemzői)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt., met.hu",
+    "doi": null,
+    "url": "https://www.met.hu/eghajlat/magyarorszag_eghajlata/varosok_jellemzoi/Budapest/"
+   },
+   "quote": "Budapest Pestszentlőrinc sokévi (1991-2020) átlagos havi középhőmérsékleteit tekintve ... a leghidegebb hónap a január, míg a legmelegebb a július. ... Budapest átlagos évi csapadékösszege 586 mm.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. met.hu page re-fetched 2026-11-18; text and Table 1 parsed; arithmetic re-done",
+    "result": "confirmed; claim narrowed so the station name is attached only to the temperatures"
+   },
+   "notes": "From the page's monthly table (our arithmetic, not stated on the page): annual mean ≈ 11.5 °C; June-August mean ≈ 21.8 °C; summer rain 202 mm (66+75+61); winter rain 104 mm (Dec 40 + Jan 31 + Feb 33). Mean daily max in July 28.1 °C, min 16.7 °C. Hot-day and tropical-night counts are not on this page. Pestszentlőrinc is lower and flatter than District XII, so it runs warmer. The page ties the temperature text to Pestszentlőrinc but states the 586 mm and the monthly table for 'Budapest' without naming the station; the draft's claim attributed the rain to Pestszentlőrinc, which the page does not say. Monthly sums re-added: 31+33+32+36+67+66+75+61+52+45+48+40 = 586 mm."
+  },
+  {
+   "id": "SSP-016",
+   "claim": "HungaroMet's homogenised series shows Budapest's annual mean temperature rising by 1.77 °C over the last 125 years (1901-2025), against 2.27 °C in the raw series.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 1.77,
+   "range": null,
+   "unit": "°C (linear-trend change over 125 years)",
+   "place": "Budapest (homogenised station series)",
+   "evidence_level": 2,
+   "level_note": "Budapest observed trend; no District XII long series found.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Bihari Z., Allaga-Zsebeházi G., Bokros K., et al. (ed. Zaveczki-Hoffmann L.)",
+    "year": 2026,
+    "title": "Éghajlatkutatás (ISBN 978-963-9931-25-1)",
+    "journal_or_publisher": "HungaroMet Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://eghajlat.met.hu/wp-content/uploads/2026/06/Eghajlatkutatas-TELJES-FINAL-0529.pdf"
+   },
+   "quote": "Az idősorok lineáris trendjének becslése szerint a homogenizált adatsor 1,77 °C-os, míg az eredeti sor 2,27 °C-os emelkedést mutat az elmúlt 125 év alatt.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. PDF re-downloaded from eghajlat.met.hu 2026-11-18; sentence found verbatim (PDF p. 5, printed p. 3, with Fig. 1 'Az eredeti és a homogenizált éves budapesti középhőmérsékletek alakulása 1901 és 2025 között'); authors and ISBN 978-963-9931-25-1 on the imprint page",
+    "result": "confirmed: value present in source"
+   },
+   "notes": "Same report: Hungary warmed 1.7 °C (90% interval 1.3-2.1 °C) over 125 years; Hungary 1971-2000 mean was 10 °C. The report states HungaroMet projections use RCP4.5 and RCP8.5 only (ALADIN-Climate, REMO, 10 km, 1950-2100); no SSP-based HungaroMet projections were found."
+  },
+  {
+   "id": "SSP-017",
+   "claim": "HungaroMet's four regional runs project 2-8 more hot days a year (daily maximum at least 30 °C) in Hungary for 2021-2050 and 6-27 more for 2071-2100, compared with an observed 1971-2000 reference value of 17.2 days (HuClim gridded data).",
+   "names": {
+    "hu": [
+     "Magyarország"
+    ],
+    "scientific": [],
+    "en": [
+     "Hungary"
+    ]
+   },
+   "value": 17.2,
+   "range": [
+    2,
+    27
+   ],
+   "unit": "days per year (baseline 17.2; range = projected increase across periods and runs)",
+   "place": "Hungary (national average)",
+   "evidence_level": 4,
+   "level_note": "National HungaroMet summary; District XII and Budapest values for the same index are in SSP-003. Used here for the national frame.",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Megyeri-Korotaj O. (HungaroMet)",
+    "year": 2024,
+    "title": "A jövőbeli éghajlatváltozás vizsgálata és a 21. században várható változások Magyarországon (workshop presentation, 27 June 2024)",
+    "journal_or_publisher": "HungaroMet, met.hu",
+    "doi": null,
+    "url": "https://met.hu/klimainfo/doc/workshop20240627/Eloadas_20240627_MegyeriO.pdf"
+   },
+   "quote": "Hőségnapok éves számában (Tmax ≥ 30 °C) 2-8 és 6-27 nap növekedés várható",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. Presentation PDF re-downloaded from met.hu 2026-11-18; slide 15 text extracted and the slide rendered to an image to read the colour legend",
+    "result": "confirmed: values present; period mapping confirmed from legend colours; claim wording for the baseline aligned to the slide"
+   },
+   "notes": "RCP4.5 and RCP8.5 pooled (ALADIN5.2 and REMO2015, listed on the same slide deck). The slide's chart legend colours the ranges (yellow 2021-2050, orange 2071-2100) and the text uses the same colours: 2-8 is yellow, 6-27 is orange, so the period mapping is confirmed (rendered slide checked; the draft had marked it uncertain). The slide says 'Megfigyelt értékek az 1971-2000-es referencia időszakban (HUCLIM adatbázis)'; it does not use the words 'national average' for 17.2. Same slide: summer days +2-18 / +14-36; frost days -14 to -58 by century end. Slide 16: national average of nights with Tmin > 20 °C was 1 per year in 1971-2000. REMO2015 hot-day bias: see SSP-026."
+  },
+  {
+   "id": "SSP-018",
+   "claim": "A single regional model run (WRF driven by MPI-ESM1-2-LR, SSP5-8.5) projects Hungary to be 1 °C warmer in winter and 0.7 °C warmer in summer in 2020-2045 than in 1985-2010, with 12% more winter precipitation and no significant summer change.",
+   "names": {
+    "hu": [
+     "Magyarország"
+    ],
+    "scientific": [],
+    "en": [
+     "Hungary"
+    ]
+   },
+   "value": 0.7,
+   "range": null,
+   "unit": "°C summer warming (2020-2045 vs 1985-2010); winter +1 °C; winter precipitation +12%",
+   "place": "Hungary (spatial average, 10 km grid)",
+   "evidence_level": 4,
+   "level_note": "The only peer-reviewed SSP-driven regional (downscaled) projection for Hungary found; no SSP downscaling for Budapest or District XII found.",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Varga Á.J., Zempléni Z., Breuer H.",
+    "year": 2026,
+    "title": "The WRF model as a new tool for investigating climate change in the Carpathian region - Near-future projections of temperature and precipitation",
+    "journal_or_publisher": "Hungarian Geographical Bulletin 75(3)",
+    "doi": "10.15201/hungeobull.75.3.1",
+    "url": "https://doi.org/10.15201/hungeobull.75.3.1"
+   },
+   "quote": "WRF projects a spatially averaged temperature increase of 1 °C in winter, 0.7 °C in summer, and 0.6 °C in spring and autumn over Hungary. Precipitation is projected to increase by 12 percent in winter",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. Crossref: DOI 10.15201/hungeobull.75.3.1 resolves to the cited title, authors Varga, Zempléni, Breuer, Hungarian Geographical Bulletin 75(3):279-291, 2026; OpenAlex and Crossref abstract contain the values and the multi-model hedge",
+    "result": "confirmed"
+   },
+   "notes": "One model, one scenario, one period: the authors say assessments should use multiple simulations. Only SSP5-8.5 and only to 2045; no SSP1-2.6/SSP2-4.5 counterpart. Spring +31%, autumn +21% precipitation."
+  },
+  {
+   "id": "SSP-019",
+   "claim": "Across 32 CMIP6 models, Western and Central Europe's land is projected under SSP1-2.6 to be 1.2 °C (2031-2050), 1.4 °C (2051-2070) and 1.4 °C (2071-2090) warmer than in 1995-2014 (median; 10th-90th percentile 1.0-2.3 °C for 2071-2090).",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": [
+     "Western and Central Europe"
+    ]
+   },
+   "value": 1.35,
+   "range": [
+    0.99,
+    2.34
+   ],
+   "unit": "°C annual mean change vs 1995-2014 (2071-2090 median, 10th-90th percentile)",
+   "place": "IPCC AR6 reference region WCE (Western and Central Europe), land grid cells; Hungary lies inside it",
+   "evidence_level": 5,
+   "level_note": "Levels 1-4 searched (CLIMAAX, KLIMADAT, LIFE Városi Eső, HungaroMet reports, Hungarian journals): no projections for SSP1-2.6, SSP2-4.5 and SSP5-8.5 side by side. CMIP6 regional aggregate used. Verified=false only because the values are our computation.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Iturbide M., Fernández J., Gutiérrez J.M., et al. (IPCC WGI Atlas); regions: Iturbide et al. 2020",
+    "year": 2021,
+    "title": "Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas – datasets-aggregated-regionally/CMIP6 (tas_land, pr_land), region WCE",
+    "journal_or_publisher": "Zenodo / GitHub IPCC-WG1/Atlas",
+    "doi": "10.5281/zenodo.3691645",
+    "url": "https://github.com/IPCC-WG1/Atlas/tree/main/datasets-aggregated-regionally/data/CMIP6"
+   },
+   "quote": "Derived from the dataset (no prose quote): ssp126 ANN 2031-2050 med 1.18 [0.74-1.79]; 2051-2070 med 1.41 [0.84-2.24]; 2071-2090 med 1.35 [0.99-2.34]; n=32",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. DataCite: DOI 10.5281/zenodo.3691645 resolves to 'Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas' (Iturbide, Fernández, Gutiérrez et al., Zenodo, v2.0-final, 2021). 268 regional-mean CSVs (CMIP6_tas_land and CMIP6_pr_land; historical, ssp126, ssp245, ssp585; one run per model; WCE column) re-downloaded from GitHub IPCC-WG1/Atlas on 2026-11-18 and recomputed with a new script written by the verifier (20-year window means, change vs 1995-2014 per model, then median, 10th/90th percentile, min and max across models).",
+    "result": "confirmed: every median, percentile and min/max in claim, value, range, quote and notes reproduced to 2 decimals; numbers are derived from the dataset, not printed in a publication, and may differ slightly from the IPCC Interactive Atlas display"
+   },
+   "notes": "Warming levels off after mid-century under SSP1-2.6. Min-max 2071-2090: 0.59-3.69 °C. Level 5: AR6 region WCE (Western & Central Europe, land only) covers France to western Russia; Budapest-specific CMIP6 values were not found in any publication. Budapest summers warm somewhat more than the WCE average in most models (continental location), so treat as a lower-bound-ish regional signal; this is our expectation, not a source statement. Baseline 1995-2014 (AR6 convention); changes vs 1991-2020 differ by <0.1 °C for temperature. Range = 10th-90th percentile across models (min-max also given). Raw GCMs, no bias correction. Add to a 1991-2020 baseline (e.g. SSP-001/SSP-015) to get absolute values. Models with both historical and scenario files: tas n=32. Names: no Hungarian-source name for the AR6 region 'WCE' was found (search 2026-11-18), so names.hu is empty; the draft's 'Nyugat- és Közép-Európa' was our own translation. A Hungarian label needs a Hungarian source before it ships. Derived numbers: the claim is a computation from the dataset by us (Claude), checked by a second independent computation."
+  },
+  {
+   "id": "SSP-020",
+   "claim": "Across 34 CMIP6 models, Western and Central Europe's land is projected under SSP2-4.5 to be 1.4 °C (2031-2050), 1.8 °C (2051-2070) and 2.2 °C (2071-2090) warmer than in 1995-2014 (median; 10th-90th percentile 1.8-3.4 °C for 2071-2090).",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": [
+     "Western and Central Europe"
+    ]
+   },
+   "value": 2.18,
+   "range": [
+    1.75,
+    3.43
+   ],
+   "unit": "°C annual mean change vs 1995-2014 (2071-2090 median, 10th-90th percentile)",
+   "place": "IPCC AR6 reference region WCE (Western and Central Europe), land grid cells; Hungary lies inside it",
+   "evidence_level": 5,
+   "level_note": "Levels 1-4 searched (CLIMAAX, KLIMADAT, LIFE Városi Eső, HungaroMet reports, Hungarian journals): no projections for SSP1-2.6, SSP2-4.5 and SSP5-8.5 side by side. CMIP6 regional aggregate used. ",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Iturbide M., Fernández J., Gutiérrez J.M., et al. (IPCC WGI Atlas); regions: Iturbide et al. 2020",
+    "year": 2021,
+    "title": "Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas – datasets-aggregated-regionally/CMIP6 (tas_land, pr_land), region WCE",
+    "journal_or_publisher": "Zenodo / GitHub IPCC-WG1/Atlas",
+    "doi": "10.5281/zenodo.3691645",
+    "url": "https://github.com/IPCC-WG1/Atlas/tree/main/datasets-aggregated-regionally/data/CMIP6"
+   },
+   "quote": "Derived: ssp245 ANN 2031-2050 med 1.35 [1.00-2.04]; 2051-2070 med 1.81 [1.45-2.90]; 2071-2090 med 2.18 [1.75-3.43]; n=34",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. DataCite: DOI 10.5281/zenodo.3691645 resolves to 'Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas' (Iturbide, Fernández, Gutiérrez et al., Zenodo, v2.0-final, 2021). 268 regional-mean CSVs (CMIP6_tas_land and CMIP6_pr_land; historical, ssp126, ssp245, ssp585; one run per model; WCE column) re-downloaded from GitHub IPCC-WG1/Atlas on 2026-11-18 and recomputed with a new script written by the verifier (20-year window means, change vs 1995-2014 per model, then median, 10th/90th percentile, min and max across models).",
+    "result": "confirmed: every median, percentile and min/max in claim, value, range, quote and notes reproduced to 2 decimals; numbers are derived from the dataset, not printed in a publication, and may differ slightly from the IPCC Interactive Atlas display"
+   },
+   "notes": "Min-max 2071-2090: 1.47-4.65 °C. Level 5: AR6 region WCE (Western & Central Europe, land only) covers France to western Russia; Budapest-specific CMIP6 values were not found in any publication. Budapest summers warm somewhat more than the WCE average in most models (continental location), so treat as a lower-bound-ish regional signal; this is our expectation, not a source statement. Baseline 1995-2014 (AR6 convention); changes vs 1991-2020 differ by <0.1 °C for temperature. Range = 10th-90th percentile across models (min-max also given). Raw GCMs, no bias correction. Add to a 1991-2020 baseline (e.g. SSP-001/SSP-015) to get absolute values. Models with both historical and scenario files: tas n=34. Names: no Hungarian-source name for the AR6 region 'WCE' was found (search 2026-11-18), so names.hu is empty; the draft's 'Nyugat- és Közép-Európa' was our own translation. A Hungarian label needs a Hungarian source before it ships. Derived numbers: the claim is a computation from the dataset by us (Claude), checked by a second independent computation."
+  },
+  {
+   "id": "SSP-021",
+   "claim": "Across 34 CMIP6 models, Western and Central Europe's land is projected under SSP5-8.5 to be 1.8 °C (2031-2050), 3.0 °C (2051-2070) and 4.5 °C (2071-2090) warmer than in 1995-2014 (median; 10th-90th percentile 3.2-5.8 °C for 2071-2090).",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": [
+     "Western and Central Europe"
+    ]
+   },
+   "value": 4.46,
+   "range": [
+    3.16,
+    5.77
+   ],
+   "unit": "°C annual mean change vs 1995-2014 (2071-2090 median, 10th-90th percentile)",
+   "place": "IPCC AR6 reference region WCE (Western and Central Europe), land grid cells; Hungary lies inside it",
+   "evidence_level": 5,
+   "level_note": "Levels 1-4 searched (CLIMAAX, KLIMADAT, LIFE Városi Eső, HungaroMet reports, Hungarian journals): no projections for SSP1-2.6, SSP2-4.5 and SSP5-8.5 side by side. CMIP6 regional aggregate used. ",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Iturbide M., Fernández J., Gutiérrez J.M., et al. (IPCC WGI Atlas); regions: Iturbide et al. 2020",
+    "year": 2021,
+    "title": "Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas – datasets-aggregated-regionally/CMIP6 (tas_land, pr_land), region WCE",
+    "journal_or_publisher": "Zenodo / GitHub IPCC-WG1/Atlas",
+    "doi": "10.5281/zenodo.3691645",
+    "url": "https://github.com/IPCC-WG1/Atlas/tree/main/datasets-aggregated-regionally/data/CMIP6"
+   },
+   "quote": "Derived: ssp585 ANN 2031-2050 med 1.75 [1.18-2.45]; 2051-2070 med 3.04 [2.13-3.75]; 2071-2090 med 4.46 [3.16-5.77]; n=34",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. DataCite: DOI 10.5281/zenodo.3691645 resolves to 'Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas' (Iturbide, Fernández, Gutiérrez et al., Zenodo, v2.0-final, 2021). 268 regional-mean CSVs (CMIP6_tas_land and CMIP6_pr_land; historical, ssp126, ssp245, ssp585; one run per model; WCE column) re-downloaded from GitHub IPCC-WG1/Atlas on 2026-11-18 and recomputed with a new script written by the verifier (20-year window means, change vs 1995-2014 per model, then median, 10th/90th percentile, min and max across models).",
+    "result": "confirmed: every median, percentile and min/max in claim, value, range, quote and notes reproduced to 2 decimals; numbers are derived from the dataset, not printed in a publication, and may differ slightly from the IPCC Interactive Atlas display"
+   },
+   "notes": "Min-max 2071-2090: 2.80-7.58 °C. Scenarios barely differ by 2031-2050 (1.2 / 1.4 / 1.8 °C) and diverge strongly by 2071-2090 (1.4 / 2.2 / 4.5 °C): a key design fact for when player choices should show effects. Level 5: AR6 region WCE (Western & Central Europe, land only) covers France to western Russia; Budapest-specific CMIP6 values were not found in any publication. Budapest summers warm somewhat more than the WCE average in most models (continental location), so treat as a lower-bound-ish regional signal; this is our expectation, not a source statement. Baseline 1995-2014 (AR6 convention); changes vs 1991-2020 differ by <0.1 °C for temperature. Range = 10th-90th percentile across models (min-max also given). Raw GCMs, no bias correction. Add to a 1991-2020 baseline (e.g. SSP-001/SSP-015) to get absolute values. Models with both historical and scenario files: tas n=34. Names: no Hungarian-source name for the AR6 region 'WCE' was found (search 2026-11-18), so names.hu is empty; the draft's 'Nyugat- és Közép-Európa' was our own translation. A Hungarian label needs a Hungarian source before it ships. Derived numbers: the claim is a computation from the dataset by us (Claude), checked by a second independent computation."
+  },
+  {
+   "id": "SSP-022",
+   "claim": "In CMIP6 models, Western and Central European summers (June-August) warm by a median 1.4/1.7/1.7 °C under SSP1-2.6, 1.5/2.0/2.6 °C under SSP2-4.5 and 2.0/3.3/5.1 °C under SSP5-8.5 for 2031-2050/2051-2070/2071-2090 compared with 1995-2014.",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": [
+     "Western and Central Europe"
+    ]
+   },
+   "value": 5.07,
+   "range": [
+    3.31,
+    7.0
+   ],
+   "unit": "°C June-August mean change vs 1995-2014 (value/range = SSP5-8.5 2071-2090 median, 10th-90th percentile)",
+   "place": "IPCC AR6 reference region WCE (Western and Central Europe), land grid cells; Hungary lies inside it",
+   "evidence_level": 5,
+   "level_note": "Levels 1-4 searched (CLIMAAX, KLIMADAT, LIFE Városi Eső, HungaroMet reports, Hungarian journals): no projections for SSP1-2.6, SSP2-4.5 and SSP5-8.5 side by side. CMIP6 regional aggregate used. n=32/34/34 models.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Iturbide M., Fernández J., Gutiérrez J.M., et al. (IPCC WGI Atlas); regions: Iturbide et al. 2020",
+    "year": 2021,
+    "title": "Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas – datasets-aggregated-regionally/CMIP6 (tas_land, pr_land), region WCE",
+    "journal_or_publisher": "Zenodo / GitHub IPCC-WG1/Atlas",
+    "doi": "10.5281/zenodo.3691645",
+    "url": "https://github.com/IPCC-WG1/Atlas/tree/main/datasets-aggregated-regionally/data/CMIP6"
+   },
+   "quote": "Derived: JJA medians [p10-p90] 2071-2090: ssp126 1.65 [1.01-2.98]; ssp245 2.57 [1.77-4.11]; ssp585 5.07 [3.31-7.00]",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. DataCite: DOI 10.5281/zenodo.3691645 resolves to 'Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas' (Iturbide, Fernández, Gutiérrez et al., Zenodo, v2.0-final, 2021). 268 regional-mean CSVs (CMIP6_tas_land and CMIP6_pr_land; historical, ssp126, ssp245, ssp585; one run per model; WCE column) re-downloaded from GitHub IPCC-WG1/Atlas on 2026-11-18 and recomputed with a new script written by the verifier (20-year window means, change vs 1995-2014 per model, then median, 10th/90th percentile, min and max across models).",
+    "result": "confirmed: every median, percentile and min/max in claim, value, range, quote and notes reproduced to 2 decimals; numbers are derived from the dataset, not printed in a publication, and may differ slightly from the IPCC Interactive Atlas display"
+   },
+   "notes": "2031-2050 p10-p90: SSP1-2.6 0.85-1.92; SSP2-4.5 0.90-2.15; SSP5-8.5 1.20-2.86. 2051-2070: 0.92-2.63; 1.33-3.18; 2.39-4.67. Summer warms faster than the annual mean. Level 5: AR6 region WCE (Western & Central Europe, land only) covers France to western Russia; Budapest-specific CMIP6 values were not found in any publication. Budapest summers warm somewhat more than the WCE average in most models (continental location), so treat as a lower-bound-ish regional signal; this is our expectation, not a source statement. Baseline 1995-2014 (AR6 convention); changes vs 1991-2020 differ by <0.1 °C for temperature. Range = 10th-90th percentile across models (min-max also given). Raw GCMs, no bias correction. Add to a 1991-2020 baseline (e.g. SSP-001/SSP-015) to get absolute values. Models with both historical and scenario files: tas n=32 (SSP1-2.6) / 34 / 34. Names: no Hungarian-source name for the AR6 region 'WCE' was found (search 2026-11-18), so names.hu is empty; the draft's 'Nyugat- és Közép-Európa' was our own translation. A Hungarian label needs a Hungarian source before it ships. Derived numbers: the claim is a computation from the dataset by us (Claude), checked by a second independent computation."
+  },
+  {
+   "id": "SSP-023",
+   "claim": "In CMIP6 models, Western and Central European summer (June-August) rainfall changes by a median -2 to -4% under SSP1-2.6, -4 to -7% under SSP2-4.5 and -5% (2031-2050), -11% (2051-2070) and -19% (2071-2090) under SSP5-8.5 compared with 1995-2014.",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": [
+     "Western and Central Europe"
+    ]
+   },
+   "value": -19.37,
+   "range": [
+    -33.41,
+    -7.62
+   ],
+   "unit": "% change in June-August precipitation vs 1995-2014 (value/range = SSP5-8.5 2071-2090 median, 10th-90th percentile)",
+   "place": "IPCC AR6 reference region WCE (Western and Central Europe), land grid cells; Hungary lies inside it",
+   "evidence_level": 5,
+   "level_note": "Levels 1-4 searched (CLIMAAX, KLIMADAT, LIFE Városi Eső, HungaroMet reports, Hungarian journals): no projections for SSP1-2.6, SSP2-4.5 and SSP5-8.5 side by side. CMIP6 regional aggregate used. n=31/32/33 models.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Iturbide M., Fernández J., Gutiérrez J.M., et al. (IPCC WGI Atlas); regions: Iturbide et al. 2020",
+    "year": 2021,
+    "title": "Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas – datasets-aggregated-regionally/CMIP6 (tas_land, pr_land), region WCE",
+    "journal_or_publisher": "Zenodo / GitHub IPCC-WG1/Atlas",
+    "doi": "10.5281/zenodo.3691645",
+    "url": "https://github.com/IPCC-WG1/Atlas/tree/main/datasets-aggregated-regionally/data/CMIP6"
+   },
+   "quote": "Derived: JJA pr medians [p10-p90]: ssp126 2031-2050 -2.7 [-9.5,+3.9], 2071-2090 -2.5 [-11.4,+4.7]; ssp245 2051-2070 -6.3 [-15.4,+0.4], 2071-2090 -6.5 [-14.9,+1.5]; ssp585 2051-2070 -10.9 [-20.1,-1.1], 2071-2090 -19.4 [-33.4,-7.6]",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. DataCite: DOI 10.5281/zenodo.3691645 resolves to 'Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas' (Iturbide, Fernández, Gutiérrez et al., Zenodo, v2.0-final, 2021). 268 regional-mean CSVs (CMIP6_tas_land and CMIP6_pr_land; historical, ssp126, ssp245, ssp585; one run per model; WCE column) re-downloaded from GitHub IPCC-WG1/Atlas on 2026-11-18 and recomputed with a new script written by the verifier (20-year window means, change vs 1995-2014 per model, then median, 10th/90th percentile, min and max across models).",
+    "result": "confirmed: every median, percentile and min/max in claim, value, range, quote and notes reproduced to 2 decimals; numbers are derived from the dataset, not printed in a publication, and may differ slightly from the IPCC Interactive Atlas display"
+   },
+   "notes": "Only under SSP5-8.5 after 2050 do 90% of models agree on drier summers; under SSP1-2.6 the range spans drier and wetter. Consistent in direction with HungaroMet's statement that summer change is uncertain and a decrease is more likely under high emissions. Level 5: AR6 region WCE (Western & Central Europe, land only) covers France to western Russia; Budapest-specific CMIP6 values were not found in any publication. Budapest summers warm somewhat more than the WCE average in most models (continental location), so treat as a lower-bound-ish regional signal; this is our expectation, not a source statement. Baseline 1995-2014 (AR6 convention); changes vs 1991-2020 differ by <0.1 °C for temperature. Range = 10th-90th percentile across models (min-max also given). Raw GCMs, no bias correction. Add to a 1991-2020 baseline (e.g. SSP-001/SSP-015) to get absolute values. Models with both historical and scenario files: pr n=31 (SSP1-2.6) / 32 (SSP2-4.5) / 33 (SSP5-8.5). Names: no Hungarian-source name for the AR6 region 'WCE' was found (search 2026-11-18), so names.hu is empty; the draft's 'Nyugat- és Közép-Európa' was our own translation. A Hungarian label needs a Hungarian source before it ships. Derived numbers: the claim is a computation from the dataset by us (Claude), checked by a second independent computation."
+  },
+  {
+   "id": "SSP-024",
+   "claim": "In CMIP6 models, Western and Central European winter (December-February) precipitation rises by a median 5-7% under SSP1-2.6, 5-8% under SSP2-4.5 and 5% (2031-2050), 10% (2051-2070) and 14% (2071-2090) under SSP5-8.5 compared with 1995-2014.",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": [
+     "Western and Central Europe"
+    ]
+   },
+   "value": 13.91,
+   "range": [
+    6.99,
+    29.2
+   ],
+   "unit": "% change in December-February precipitation vs 1995-2014 (value/range = SSP5-8.5 2071-2090 median, 10th-90th percentile)",
+   "place": "IPCC AR6 reference region WCE (Western and Central Europe), land grid cells; Hungary lies inside it",
+   "evidence_level": 5,
+   "level_note": "Levels 1-4 searched (CLIMAAX, KLIMADAT, LIFE Városi Eső, HungaroMet reports, Hungarian journals): no projections for SSP1-2.6, SSP2-4.5 and SSP5-8.5 side by side. CMIP6 regional aggregate used. n=31/32/33 models.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Iturbide M., Fernández J., Gutiérrez J.M., et al. (IPCC WGI Atlas); regions: Iturbide et al. 2020",
+    "year": 2021,
+    "title": "Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas – datasets-aggregated-regionally/CMIP6 (tas_land, pr_land), region WCE",
+    "journal_or_publisher": "Zenodo / GitHub IPCC-WG1/Atlas",
+    "doi": "10.5281/zenodo.3691645",
+    "url": "https://github.com/IPCC-WG1/Atlas/tree/main/datasets-aggregated-regionally/data/CMIP6"
+   },
+   "quote": "Derived: DJF pr medians [p10-p90] 2071-2090: ssp126 7.0 [-1.3,15.5]; ssp245 7.9 [2.2,16.9]; ssp585 13.9 [7.0,29.2]; 2031-2050 medians 4.7 / 5.2 / 5.3",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. DataCite: DOI 10.5281/zenodo.3691645 resolves to 'Repository supporting the implementation of FAIR principles in the IPCC-WGI Atlas' (Iturbide, Fernández, Gutiérrez et al., Zenodo, v2.0-final, 2021). 268 regional-mean CSVs (CMIP6_tas_land and CMIP6_pr_land; historical, ssp126, ssp245, ssp585; one run per model; WCE column) re-downloaded from GitHub IPCC-WG1/Atlas on 2026-11-18 and recomputed with a new script written by the verifier (20-year window means, change vs 1995-2014 per model, then median, 10th/90th percentile, min and max across models).",
+    "result": "confirmed: every median, percentile and min/max in claim, value, range, quote and notes reproduced to 2 decimals; numbers are derived from the dataset, not printed in a publication, and may differ slightly from the IPCC Interactive Atlas display"
+   },
+   "notes": "Annual totals change little (median 0-3%), so the signal is a shift from summer to winter. Warmer winters mean more of it falls as rain, not snow (expectation, not computed here). Level 5: AR6 region WCE (Western & Central Europe, land only) covers France to western Russia; Budapest-specific CMIP6 values were not found in any publication. Budapest summers warm somewhat more than the WCE average in most models (continental location), so treat as a lower-bound-ish regional signal; this is our expectation, not a source statement. Baseline 1995-2014 (AR6 convention); changes vs 1991-2020 differ by <0.1 °C for temperature. Range = 10th-90th percentile across models (min-max also given). Raw GCMs, no bias correction. Add to a 1991-2020 baseline (e.g. SSP-001/SSP-015) to get absolute values. Models with both historical and scenario files: pr n=31 / 32 / 33. Names: no Hungarian-source name for the AR6 region 'WCE' was found (search 2026-11-18), so names.hu is empty; the draft's 'Nyugat- és Közép-Európa' was our own translation. A Hungarian label needs a Hungarian source before it ships. Derived numbers: the claim is a computation from the dataset by us (Claude), checked by a second independent computation."
+  },
+  {
+   "id": "SSP-025",
+   "claim": "The IPCC assesses global warming relative to 1850-1900 at 1.5/1.7/1.8 °C under SSP1-2.6, 1.5/2.0/2.7 °C under SSP2-4.5 and 1.6/2.4/4.4 °C under SSP5-8.5 for 2021-2040/2041-2060/2081-2100 (best estimates; SSP5-8.5 very likely 3.3-5.7 °C in 2081-2100).",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": []
+   },
+   "value": 2.4,
+   "range": [
+    1.9,
+    3.0
+   ],
+   "unit": "°C global surface temperature change vs 1850-1900 (value/range = SSP5-8.5 2041-2060 best estimate, very likely range)",
+   "place": "Global",
+   "evidence_level": 5,
+   "level_note": "Global context (below level 5 in geographic terms); included to label the three game scenarios with their official warming levels.",
+   "programme": null,
+   "study_type": "review",
+   "source": {
+    "authors": "IPCC",
+    "year": 2021,
+    "title": "Summary for Policymakers. In: Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report",
+    "journal_or_publisher": "Cambridge University Press",
+    "doi": "10.1017/9781009157896.001",
+    "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf"
+   },
+   "quote": "SSP1-2.6 1.5 1.2 to 1.8 1.7 1.3 to 2.2 1.8 1.3 to 2.4 / SSP2-4.5 1.5 ... 2.0 1.6 to 2.5 2.7 2.1 to 3.5 / SSP5-8.5 1.6 ... 2.4 1.9 to 3.0 4.4 3.3 to 5.7",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. SPM PDF re-downloaded from ipcc.ch 2026-11-18; Table SPM.1 rows for SSP1-2.6, SSP2-4.5, SSP5-8.5 re-read; the 0.85 °C offset to 1995-2014 found in the Table SPM.1 caption; Crossref: DOI 10.1017/9781009157896.001 resolves to 'Summary for Policymakers' in 'Climate Change 2021 – The Physical Science Basis'",
+    "result": "confirmed: all best estimates and very likely ranges present"
+   },
+   "notes": "Very likely ranges: SSP1-2.6 1.2-1.8 / 1.3-2.2 / 1.3-2.4; SSP2-4.5 1.2-1.8 / 1.6-2.5 / 2.1-3.5; SSP5-8.5 1.3-1.9 / 1.9-3.0 / 3.3-5.7 °C. Subtract 0.85 °C to express vs 1995-2014. The IPCC windows (2041-2060, 2081-2100) differ from the game's 2060/2080 episodes. DOI 10.1017/9781009157896.001 resolves to 'Summary for Policymakers' (doi.org)."
+  },
+  {
+   "id": "SSP-026",
+   "claim": "In HungaroMet's evaluation of its two regional climate models against Hungarian observations, REMO2015 underestimated daily maximum temperature so that summer days and hot days were profoundly underestimated, and REMO2015 projected a much more moderate temperature increase than ALADIN5.2.",
+   "names": {
+    "hu": [
+     "Kárpát-medence",
+     "Magyarország"
+    ],
+    "scientific": [],
+    "en": [
+     "Carpathian Basin",
+     "Hungary"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": "qualitative (model bias and spread)",
+   "place": "Carpathian Basin; evaluation against the CarpatClim-HU dataset for Hungary, 1981-2000; projections 2021-2050 and 2071-2100 (RCP4.5, RCP8.5)",
+   "evidence_level": 4,
+   "level_note": "Hungary-wide model evaluation; it concerns the same two models (ALADIN-Climate, REMO) that feed the level-1/2 KLIMADAT cards, so it is kept as a caveat on them. No Budapest-specific evaluation of these runs was found.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Megyeri-Korotaj O.A., Bán B., Suga R., Allaga-Zsebeházi G., Szépszó G.",
+    "year": 2023,
+    "title": "Assessment of Climate Indices over the Carpathian Basin Based on ALADIN5.2 and REMO2015 Regional Climate Model Simulations",
+    "journal_or_publisher": "Atmosphere 14(3), 448 (MDPI)",
+    "doi": "10.3390/atmos14030448",
+    "url": "https://doi.org/10.3390/atmos14030448"
+   },
+   "quote": "the maximum temperature was underestimated; thus, the derived indices, such as the occurrence of summer days and hot days, were profoundly underestimated ... the results of REMO2015 show a much more moderate increase in temperature than ALADIN5.2",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "scite MCP unavailable (paid plan required) on 2026-11-18, so Crossref/OpenAlex/DataCite and direct document fetches were used. Crossref query and DOI record: 10.3390/atmos14030448 resolves to the cited title, authors and Atmosphere 14, article 448 (2023); OpenAlex abstract contains both quoted passages.",
+    "result": "confirmed from the abstract; full text not read"
+   },
+   "notes": "Added during verification as conflicting/qualifying evidence for SSP-001..007, 013, 014 and 017. The bias findings are for raw model output; KLIMADAT corrects model daily data to HuClim observations before computing indices (user guide), which should reduce the bias, but the REMO-vs-ALADIN difference in warming remains in the spread, so the low end of KLIMADAT ranges probably reflects REMO runs rather than lower emissions (our inference; KLIMADAT does not label runs). Same abstract: REMO2015 overestimated summer minimum temperature, which 'might affect the number of tropical nights'; ALADIN5.2 overestimated hot days; summer precipitation change had the highest uncertainty (REMO decrease, ALADIN increase of similar size). The authors say the reasons for the REMO/ALADIN warming difference 'are yet unknown'."
+  }
+ ]
+}

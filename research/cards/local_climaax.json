@@ -1,0 +1,538 @@
+{
+ "topic": "local_climaax",
+ "updated": "2026-11-18",
+ "cards": [
+  {
+   "id": "CLX-001",
+   "claim": "In the CLIMAAX map of District XII, the urban block containing Böszörményi út 16-16/a has a modelled heatwave risk score of 9.5 on the 1-10 scale for 2031-2060 under both RCP4.5 and RCP8.5.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Hegyvidék",
+     "XII. kerület",
+     "Ugocsa utca"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Hegyvidék (Budapest District XII)",
+     "Ugocsa utca"
+    ]
+   },
+   "value": 9.5,
+   "range": null,
+   "unit": "CLIMAAX 1-10 score (within-district decile rank; 10 = highest tenth)",
+   "place": "Urban block polygon_757 (approx. 34,000 m2) containing Böszörményi út 16-16/a, Budapest XII",
+   "evidence_level": 1,
+   "level_note": "District XII map published by the municipality in the CLIMAAX catalogue (level 1 by definition).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt team, Hegyvidék Municipality (Budapest District XII)",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (GeoNode), CLIMAAX project",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek) under the RCP4.5 scenario for 2031-2060",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full layer downloaded via public GeoServer WFS (GeoJSON); house located by point-in-polygon on OSM way 250516315; cross-checked with WMS GetFeatureInfo",
+    "result": "value present; GetFeatureInfo at house returned the same polygon values"
+   },
+   "notes": "Layer geonode:hegyvidek_heatwaves_risk_composite_rcp45_2031_2060_vector (and rcp85). Only 6.0% of the 1827 units score 9.5 or more. Score is a relative rank inside District XII, not an absolute heat level; value covers the whole block, not the house alone.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: WFS re-download; polygon_757 value 9.5 (class 10); house point inside polygon_757."
+   }
+  },
+  {
+   "id": "CLX-002",
+   "claim": "Along the whole of Böszörményi út, the CLIMAAX heatwave hazard layer (heat alert days and tropical nights from the SURFEX model, 2031-2060) puts every adjacent unit in the top two classes, 9-10 of 10, under both RCP4.5 and RCP8.5.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Hegyvidék"
+    ]
+   },
+   "value": null,
+   "range": [
+    9,
+    10
+   ],
+   "unit": "CLIMAAX 1-10 score (within-district decile rank; 10 = highest tenth)",
+   "place": "28 blocks and street sections within 20 m of Böszörményi út, Budapest XII",
+   "evidence_level": 1,
+   "level_note": "District XII map published by the municipality in the CLIMAAX catalogue (level 1 by definition).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt team, Hegyvidék Municipality (Budapest District XII)",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (GeoNode), CLIMAAX project",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "derived from heat wave duration index and tropical nights from OMSZ regional climate projections under the RCP4.5 scenario for 2031-2060",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full layer downloaded via public GeoServer WFS (GeoJSON); house located by point-in-polygon on OSM way 250516315; cross-checked with WMS GetFeatureInfo",
+    "result": "value present; GetFeatureInfo at house returned the same polygon values"
+   },
+   "notes": "Hazard input is SURFEX/TEB at 1 x 1 km (D2 p.20), so neighbouring blocks share values. District median is 5. Raw values (unit not stated) are lower under RCP8.5 than RCP4.5 in 1821 of 1827 units, which conflicts with D2 p.21 text; do not use raw values for scenario comparison.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: heat hazard RCP4.5 polygon_757 = 10 (raw 22.40), streets 1705 = 10, 1707 = 9."
+   }
+  },
+  {
+   "id": "CLX-003",
+   "claim": "In the CLIMAAX heavy-rainfall risk map (RCP4.5, 2041-2070), the Böszörményi út street section next to house no. 16 scores 10 of 10, while the house's own urban block scores 5.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Hegyvidék"
+    ]
+   },
+   "value": 10,
+   "range": [
+    4,
+    10
+   ],
+   "unit": "CLIMAAX 1-10 score (within-district decile rank; 10 = highest tenth)",
+   "place": "Street-section polygon_1705 (approx. 12 m from Böszörményi út 16-16/a); range = 28 units within 20 m of the street",
+   "evidence_level": 1,
+   "level_note": "District XII map published by the municipality in the CLIMAAX catalogue (level 1 by definition).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt team, Hegyvidék Municipality (Budapest District XII)",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (GeoNode), CLIMAAX project",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek) under the RCP4.5 scenario for 2041-2070",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full layer downloaded via public GeoServer WFS (GeoJSON); house located by point-in-polygon on OSM way 250516315; cross-checked with WMS GetFeatureInfo",
+    "result": "value present; GetFeatureInfo at house returned the same polygon values"
+   },
+   "notes": "House block polygon_757 = 5; second adjacent street section polygon_1707 = 9; along-street median 8. Under RCP8.5 polygon_1705 = 8. Hazard is a single district value (12 km EURO-CORDEX), so differences come from exposure/vulnerability indicators (sealed land cover, SWMM flood points). Not a flood-depth model.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: heavy-rain risk RCP4.5 polygon_1705 = 10 (raw 61.3), 1707 = 9, polygon_757 = 5 (raw 30.65)."
+   }
+  },
+  {
+   "id": "CLX-004",
+   "claim": "The CLIMAAX flood-point indicator, built from a sewer model (SWMM) of where stormwater spills from the drains, places both Böszörményi út street sections next to house no. 16 in the top tenth of District XII.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Hegyvidék"
+    ]
+   },
+   "value": 10,
+   "range": [
+    2,
+    10
+   ],
+   "unit": "CLIMAAX 1-10 score (within-district decile rank; 10 = highest tenth)",
+   "place": "Street sections polygon_1705 and polygon_1707 next to Böszörményi út 16-16/a; range = 28 units along the street",
+   "evidence_level": 1,
+   "level_note": "District XII map published by the municipality in the CLIMAAX catalogue (level 1 by definition).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt team, Hegyvidék Municipality (Budapest District XII)",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (GeoNode), CLIMAAX project",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "The SWMM estimates how much rainwater is likely to spill off from the underground drainage network to the surface at different sewer sections, flooding the roads and the neighboring buildings.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full layer downloaded via public GeoServer WFS (GeoJSON); house located by point-in-polygon on OSM way 250516315; cross-checked with WMS GetFeatureInfo; method description read in D2 p.26",
+    "result": "value present; method text present"
+   },
+   "notes": "Layer geonode:hegyvidek_heavy_rain_vulnerability_flood_points_vector. Quote from D2 p.26 (Zenodo 10.5281/zenodo.18303828). Model by Technical University of Budapest within LIFE in RUNOFF (LIFE20 CCA/HU/001774). House block itself = 5.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: flood points polygon_1705 = 10, 1707 = 10, polygon_757 = 5."
+   }
+  },
+  {
+   "id": "CLX-005",
+   "claim": "In the CLIMAAX relative-drought risk map for urban green space, the Böszörményi út street sections next to house no. 16 score 9 of 10 under historical conditions and 10 of 10 under SSP3-7.0 and SSP5-8.5 (far future).",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Hegyvidék"
+    ]
+   },
+   "value": 9,
+   "range": [
+    9,
+    10
+   ],
+   "unit": "CLIMAAX 1-10 score (within-district decile rank; 10 = highest tenth)",
+   "place": "Street sections polygon_1705 and polygon_1707 next to Böszörményi út 16-16/a",
+   "evidence_level": 1,
+   "level_note": "District XII map published by the municipality in the CLIMAAX catalogue (level 1 by definition).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt team, Hegyvidék Municipality (Budapest District XII)",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (GeoNode), CLIMAAX project",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "This vector dataset presents the droughts risk for Budapest District XII (Hegyvidek) under the Historical scenario",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full layer downloaded via public GeoServer WFS (GeoJSON); house located by point-in-polygon on OSM way 250516315; cross-checked with WMS GetFeatureInfo",
+    "result": "value present; GetFeatureInfo at house returned the same polygon values"
+   },
+   "notes": "House block polygon_757: historical 7, SSP3-7.0 8, SSP5-8.5 far future 8. Drought time periods are \"TODO\" in the metadata; D2 calls the scenarios \"near future\". Drought hazard is one value for the whole district, so ranking is driven by exposure/vulnerability (land cover, tree density, surface temperature, visitor traffic).",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: drought risk historical polygon_1705/1707 = 9 (raw 69.7), polygon_757 = 7 (raw 55.76)."
+   }
+  },
+  {
+   "id": "CLX-006",
+   "claim": "For heavy rainfall and drought, the CLIMAAX map of District XII gives one hazard value for the whole district, because the climate models used (12 km EURO-CORDEX, global CMIP6) are coarser than the district.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék (Budapest District XII)"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": "n/a",
+   "place": "Whole of Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII map published by the municipality in the CLIMAAX catalogue (level 1 by definition).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "Décsi E., Laki N., Bogdány V., Janosov M., Fejes L., Teveli-Horváth D., Szőllőssy A.",
+    "year": 2026,
+    "title": "MARCAdapt Phase 2 supporting documentation, Technical documentation/04_output/heavy_rainfall/Rainfall_hazard.xlsx",
+    "journal_or_publisher": "Hegyvidék Municipality / CLIMAAX (Horizon Europe GA 101093864), Zenodo",
+    "doi": "10.5281/zenodo.18303828",
+    "url": "https://zenodo.org/records/18303828"
+   },
+   "quote": "given the low spatial resolution of the climate models, the entire territory of Hegyvidék Municipality corresponds to a single data point. As a result, the same hazard value is attributed to all urban blocks",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Remote extraction of heavy_rainfall_output_summary.pdf from Zenodo zip (p.3) + WFS check: all 1827 polygons share one hazard value in each heavy-rain and drought hazard layer",
+    "result": "confirmed in text and data"
+   },
+   "notes": "Quote is for heavy rainfall (output summary p.3); D2 p.29 states the same limitation for drought. Map values: heavy-rain hazard 6.13 (RCP4.5) / 4.69 (RCP8.5); WASP drought hazard 6.97 hist, 6.65 SSP1-2.6, 7.72 SSP3-7.0, 7.36 SSP5-8.5, 8.09 SSP5-8.5 far future.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: WFS heavy-rain hazard RCP4.5 = 6.13 (raw 22.06) and WASP historical = 6.97 (raw 0.663) in all 1827 polygons; quote found in heavy_rainfall_output_summary.pdf (Technical documentation.zip, read via HTTP range)."
+   }
+  },
+  {
+   "id": "CLX-007",
+   "claim": "The district-level climate model output used by MARCAdapt projects a larger rise in 3-hour maximum rainfall for 2041-2070 under RCP4.5 (change value 34.1) than under RCP8.5 (17.4), and the authors call this non-linear rather than an error.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék (Budapest District XII)"
+    ]
+   },
+   "value": 34.1,
+   "range": [
+    17.39,
+    34.1
+   ],
+   "unit": "change vs reference period (unit not stated in source column; likely %)",
+   "place": "Whole of Budapest District XII (single 12 km model point, EC-Earth/RACMO22E)",
+   "evidence_level": 1,
+   "level_note": "District XII pilot report of the municipality (level 1).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "Décsi E., Laki N., Bogdány V., Janosov M., Fejes L., Teveli-Horváth D., Szőllőssy A.",
+    "year": 2026,
+    "title": "MARCAdapt Phase 2 supporting documentation, Technical documentation/04_output/heavy_rainfall/Rainfall_hazard.xlsx",
+    "journal_or_publisher": "Hegyvidék Municipality / CLIMAAX (Horizon Europe GA 101093864), Zenodo",
+    "doi": "10.5281/zenodo.18303828",
+    "url": "https://zenodo.org/records/18303828"
+   },
+   "quote": "RCP4.5 shows a stronger increase in heavy rainfall –related risk in some locations does not represent an inconsistency but rather reflects the inherently non -linear response of precipitation extremes to climate warming.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Rainfall_hazard.xlsx parsed (columns idf_3h_..._rcp45_2041-2070_change = 34.104936978886769; idf_3h_..._rcp85_2041-2070_change = 17.39158720785683); quote from D2 p.28",
+    "result": "values present"
+   },
+   "notes": "Single model chain (EC-Earth/RACMO22E), so model uncertainty is large. 24-h change: 29.68 (RCP4.5, column labelled 2041-2060) vs 23.40 (RCP8.5). The municipality chose RCP4.5 as reference for planning (D2 p.28). GeoNode raw hazard values (22.06/15.86) differ from these means; not resolved.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: Rainfall_hazard.xlsx: 3h 34.10 / 17.39, 24h 29.68 / 23.40, means 31.89 / 20.40; D2 p.28 quote found."
+   }
+  },
+  {
+   "id": "CLX-008",
+   "claim": "Hegyvidék Municipality rated the severity of heatwave, heavy-rainfall and urban-drought risk as moderate (2 of 4) now and substantial (3 of 4) under future climate.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék (Budapest District XII)"
+    ]
+   },
+   "value": 3,
+   "range": [
+    2,
+    3
+   ],
+   "unit": "severity level, 1-4 scale",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII pilot report of the municipality (level 1).",
+   "programme": "Horizon",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Décsi E., Laki N., Krúdyné Bogdány V., Czira T., Szőllőssy A.",
+    "year": 2026,
+    "title": "Deliverable Phase 3 – Climate risk management. MARCAdapt",
+    "journal_or_publisher": "Hegyvidék Municipality / CLIMAAX (Horizon Europe GA 101093864), Zenodo",
+    "doi": "10.5281/zenodo.21722710",
+    "url": "https://zenodo.org/records/21722710"
+   },
+   "quote": "Under current climate conditions heavy rainfall, heatwaves and drought risks severity is assessed as moderate (2), while under future climate conditions the severity increases to substantial (3).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "D3 PDF (Zenodo) text extracted; D3 p.8 and D2 p.37-38 checked",
+    "result": "value present in both"
+   },
+   "notes": "Qualitative key risk assessment by the municipal team with stakeholders, not a model output. Future = 2031-2060 for heat, 2041-2070 for heavy rain (D2 p.37).",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: D3 p.8 quote found."
+   }
+  },
+  {
+   "id": "CLX-009",
+   "claim": "Hegyvidék Municipality gave heavy rainfall and urban drought a \"Very high\" risk priority and heatwaves a \"High\" priority, with urgency 4 (immediate action) for rain and drought and 3 for heat.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék (Budapest District XII)"
+    ]
+   },
+   "value": null,
+   "range": [
+    3,
+    4
+   ],
+   "unit": "urgency level, 1-4 scale; priority class",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII pilot report of the municipality (level 1).",
+   "programme": "Horizon",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Décsi E., Laki N., Krúdyné Bogdány V., Czira T., Szőllőssy A.",
+    "year": 2026,
+    "title": "Deliverable Phase 3 – Climate risk management. MARCAdapt",
+    "journal_or_publisher": "Hegyvidék Municipality / CLIMAAX (Horizon Europe GA 101093864), Zenodo",
+    "doi": "10.5281/zenodo.21722710",
+    "url": "https://zenodo.org/records/21722710"
+   },
+   "quote": "risk priority is evaluated “Very high” in case of heavy rainfall and drought, while “High” priority is attributed to heatwaves.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "D3 p.8 Figure 1 dashboard and D2 p.42 Table 4 read",
+    "result": "values present"
+   },
+   "notes": "Resilience capacity: heavy rain 3, heat 3, drought 2 (medium) (D3 p.8). D3 explains heat is less urgent because basic emergency measures are already in place.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: D3 p.8 Figure 1 table: heavy rain 2/3/4/3 Very high, heat 2/3/3/3 High, drought 2/3/4/2 Very high."
+   }
+  },
+  {
+   "id": "CLX-010",
+   "claim": "The MARCAdapt Phase 2 report finds heatwave risk highest in the eastern, more densely built parts of District XII and lowest in the western forests and garden neighbourhoods.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék (Budapest District XII)"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": "n/a",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII pilot report of the municipality (level 1).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "Décsi E., Laki N., Bogdány V., Janosov M., Fejes L., Teveli-Horváth D., Szőllőssy A.",
+    "year": 2026,
+    "title": "Deliverable Phase 2 – Climate risk assessment. MARCAdapt (v1.0)",
+    "journal_or_publisher": "Hegyvidék Municipality / CLIMAAX (Horizon Europe GA 101093864), Zenodo",
+    "doi": "10.5281/zenodo.18303828",
+    "url": "https://zenodo.org/records/18303828"
+   },
+   "quote": "heatwave risk is highest in the Eastern areas of the municipality with higher building density and more intensive urban land use . In these neighborhoods green spaces are scarce",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "D2 PDF text extracted, p.24",
+    "result": "statement present"
+   },
+   "notes": "Böszörményi út lies in the eastern part of the district; map values (CLX-001/002) are consistent with this. D2 also notes that the highest risk scores are almost identical under RCP4.5 and RCP8.5.",
+   "spot_check": {
+    "date": "2026-11-18",
+    "result": "OK: D2 p.24 quote found."
+   }
+  },
+  {
+   "id": "CLX-011",
+   "claim": "In the CLIMAAX census indicators, the urban block containing Böszörményi út 16-16/a ranks in the top tenth of District XII for building age (oldest buildings) and scores 8 of 10 for residents with mobility impairment and 7 for residents aged 65+.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Hegyvidék"
+    ]
+   },
+   "value": 10,
+   "range": null,
+   "unit": "CLIMAAX 1-10 score (within-district decile rank; 10 = highest tenth)",
+   "place": "Urban block polygon_757 containing Böszörményi út 16-16/a",
+   "evidence_level": 1,
+   "level_note": "District XII map published by the municipality in the CLIMAAX catalogue (level 1 by definition).",
+   "programme": "Horizon",
+   "study_type": "official data",
+   "source": {
+    "authors": "MARCAdapt team, Hegyvidék Municipality (Budapest District XII)",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (GeoNode), CLIMAAX project",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "Time of construction of the buildings on urban block level. Older buildings are more vulnerable to heatwaves.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full layer downloaded via public GeoServer WFS (GeoJSON); house located by point-in-polygon on OSM way 250516315; cross-checked with WMS GetFeatureInfo; indicator definition from heatwave_feature_list.xlsx (Zenodo)",
+    "result": "values present"
+   },
+   "notes": "Source data KSH census, scored by MARCAdapt. For the census counts, 950 of 1827 units (no residents) are set to 1, so the 2-10 deciles rank only populated units. The scores are counts, not shares of residents."
+  },
+  {
+   "id": "CLX-012",
+   "claim": "Next to Böszörményi út 16-16/a, the CLIMAAX land-cover and summer land-surface-temperature indicators both place the street sections in the top tenth of District XII.",
+   "names": {
+    "hu": [
+     "Böszörményi út",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Böszörményi út",
+     "Hegyvidék"
+    ]
+   },
+   "value": 10,
+   "range": [
+    9,
+    10
+   ],
+   "unit": "CLIMAAX 1-10 score (within-district decile rank; 10 = highest tenth)",
+   "place": "Street sections polygon_1705 and polygon_1707 next to Böszörményi út 16-16/a",
+   "evidence_level": 1,
+   "level_note": "District XII map published by the municipality in the CLIMAAX catalogue (level 1 by definition).",
+   "programme": "Horizon",
+   "study_type": "measurement",
+   "source": {
+    "authors": "MARCAdapt team, Hegyvidék Municipality (Budapest District XII)",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (GeoNode), CLIMAAX project",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "Surface temperature based on LANDSAT, similar to the CLIMAAX Handbook. The aggregated land surface temperature (LST) indicator includes the mean summer LST and the median summer LST over the last ten-year period.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full layer downloaded via public GeoServer WFS (GeoJSON); house located by point-in-polygon on OSM way 250516315; cross-checked with WMS GetFeatureInfo; indicator definition D2 p.22",
+    "result": "values present"
+   },
+   "notes": "Land cover 10/10, LST 9 (1705) and 10 (1707). House block: land cover 5, LST 9. Landsat LST is surface temperature (about 30-100 m pixels), not air temperature. Satellite data scored by MARCAdapt; the score is a rank, not degrees."
+  }
+ ]
+}

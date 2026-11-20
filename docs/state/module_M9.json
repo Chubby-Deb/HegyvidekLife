@@ -1,0 +1,29 @@
+{
+  "status": "done",
+  "summary": "M9 implemented. Editor (HL.EditorTools): ProjectBuilder.BuildAll (project settings -> module builders in BuilderNames.Order, each isolated -> save/refresh -> SceneBuilder: Main.unity with SceneNames.All roots, NavMesh bake to Assets/Scenes/Main/NavMesh.asset, build settings -> [HL] BUILDALL OK/FAILED, exit 1 in batch on failure), ProjectSettingsBuilder (TagManager layers/tags, linear, Input System only, URP HL_URP + Forward+ renderer in Assets/Settings tuned for spec 6 and assigned in Graphics and every Quality level, NavMesh agent, macOS player settings, lighting settings), MacBuild.Build -> Builds/HegyvidekLife.app, menu items Hegyvidek/Build All, Build Mac App, Rebuild Scene Only. Runtime (HL.Game.Boot): GameBootstrap composition root, SimulationRunner, GameFlow (IGameFlow; -autostart/-continue/-seed), SaveLoadService (ISaveService, tmp+replace, validation, autosave every 6 game hours and on quit), SettingsService (ISettingsService, PlayerPrefs, volume/autonomy), HotkeyRouter, PlaytestTelemetry. Tests: EditMode/Project build-output tests; PlayMode Smoke (scene/services/no errors, NavMesh, residents reach a menu 'Go here' point, needs change, conversation + bubbles, heat sun/shade, home view shell, build place/move/sell/money, save/load round trip), Screenshots (10 PNGs 1440x900 via render texture + URP StandardRequest, HUD via temporary screen-space-camera canvases), Playtest (Logs/playtest.json).",
+  "files": [
+    "Assets/Scripts/Game/Boot/BootArgs.cs",
+    "Assets/Scripts/Game/Boot/GameBootstrap.cs",
+    "Assets/Scripts/Game/Boot/SimulationRunner.cs",
+    "Assets/Scripts/Game/Boot/GameFlow.cs",
+    "Assets/Scripts/Game/Boot/SaveLoadService.cs",
+    "Assets/Scripts/Game/Boot/SettingsService.cs",
+    "Assets/Scripts/Game/Boot/HotkeyRouter.cs",
+    "Assets/Scripts/Game/Boot/PlaytestTelemetry.cs",
+    "Assets/Scripts/Editor/Project/ProjectBuilder.cs",
+    "Assets/Scripts/Editor/Project/ProjectSettingsBuilder.cs",
+    "Assets/Scripts/Editor/Project/SceneBuilder.cs",
+    "Assets/Scripts/Editor/Project/MacBuild.cs",
+    "Assets/Scripts/Editor/Project/SerializedSettings.cs",
+    "Assets/Scripts/Tests/PlayMode/GameTestUtil.cs",
+    "Assets/Scripts/Tests/PlayMode/SmokeTests.cs",
+    "Assets/Scripts/Tests/PlayMode/ScreenshotUtil.cs",
+    "Assets/Scripts/Tests/PlayMode/ScreenshotTests.cs",
+    "Assets/Scripts/Tests/PlayMode/PlaytestTests.cs",
+    "Assets/Scripts/Tests/EditMode/Project/ProjectBuildOutputTests.cs",
+    "docs/modules/M9.md",
+    "docs/requests/M9.md"
+  ],
+  "notDone": [],
+  "notes": "Type check: tools/check.sh (runtime+editor) OK for Contracts, Core, Game/Boot, Editor/Project. The real tools/check.sh --tests cannot compile ANY test folder because it looks for nunit.framework.dll under net40 while this Unity ships net472 (request in docs/requests/M9.md); with that one glob fixed in a private copy, all M9 folders including both test folders type-check with zero errors and zero CS0618. Nothing was run in Unity (agents may not launch it): BuildAll, the NavMesh bake, URP Camera render requests and the PlayMode tests are unverified at runtime. The first BuildAll switches active input handling to the Input System (applies at the next editor start). macOS CPU architecture left at Unity's default; Mono backend. The build-mode ghost screenshot relies on M7 following IInputService.PointerPosition; the pointer is injected in capture-resolution pixels."
+}

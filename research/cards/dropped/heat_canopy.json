@@ -1,0 +1,52 @@
+{
+  "topic": "Urban heat and tree shade/canopy in Budapest",
+  "updated": "2026-11-17",
+  "cards": [
+    {
+      "id": "HEAT-016",
+      "claim": "The District XII municipality's heatwave page states that, according to HungaroMet station data, during heatwaves the János-hegy station measures 3-5 °C lower temperatures than Széna tér, the station nearest to the district's densely built streets, and that heatwave risk is highest around Déli pályaudvar and Városmajor.",
+      "names": {
+        "hu": [
+          "János-hegy",
+          "Széna tér",
+          "Déli pályaudvar",
+          "Városmajor",
+          "Hegyvidék"
+        ],
+        "scientific": [],
+        "en": [
+          "János Hill",
+          "Széna tér"
+        ]
+      },
+      "value": null,
+      "range": [
+        3,
+        5
+      ],
+      "unit": "°C air temperature difference, János-hegy vs Széna tér stations, during heatwaves",
+      "place": "District XII (János-hegy, ~527 m) vs Széna tér (Districts I/II/XII border, lowland)",
+      "evidence_level": 1,
+      "level_note": "Level 1 (District XII official page citing HungaroMet).",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat (Zöld Hegyvidék)",
+        "year": null,
+        "title": "Hőhullámok Hegyvidéken",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat, zold.hegyvidek.hu",
+        "doi": null,
+        "url": "https://zold.hegyvidek.hu/lakossagnak/felhivasok/hohullamok-hegyvideken"
+      },
+      "quote": "",
+      "verified": false,
+      "verification": {
+        "how": "Fetched the cited URL with curl and WebFetch on 2026-11-18; checked Wayback Machine (availability API and CDX); searched the web for a moved copy",
+        "result": "Not verifiable: the URL returns HTTP 404 (page removed; site notice says it is no longer updated), no Wayback snapshot exists, and no other copy was found. A web-search index summary repeats the 3-5 °C János-hegy vs Széna tér statement, but the document itself could not be fetched or quoted."
+      },
+      "notes": "Re-fetch before use. Part of the difference is altitude (János-hegy is several hundred metres higher), not tree cover alone. Same page reportedly mentions the 'Árnyas Hegyvidék' programme (street greening, shading, removing paving). An independent check would need HungaroMet station records for both stations.",
+      "access_date": "2026-11-17",
+      "drop_reason": "Source URL dead (HTTP 404) and not archived; grey literature counts as verified only if the document is fetched and the value found in it. To restore: find the current hegyvidek.hu page or HungaroMet station data for János-hegy and Széna tér. Related verified level-1 cards: CLX-010 (heat risk highest in the dense east of District XII) and MIN-011 (heat-island core 3-6 °C)."
+    }
+  ]
+}

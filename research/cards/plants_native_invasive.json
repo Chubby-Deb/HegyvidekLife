@@ -1,0 +1,1349 @@
+{
+  "topic": "Native vs invasive plants of the Buda Hills / District XII",
+  "updated": "2026-11-17",
+  "cards": [
+    {
+      "id": "FLORA-001",
+      "claim": "The district climate strategy gives District XII's forest area as 1,160 ha, dominated by sessile oak, with beech, hornbeam, Turkey oak and common ash frequent, and small-leaved lime, Norway maple, downy oak, wild service tree and manna ash present in notable amounts.",
+      "names": {
+        "hu": [
+          "kocsánytalan tölgy",
+          "bükk",
+          "gyertyán",
+          "cser",
+          "magas kőris",
+          "kislevelű hárs",
+          "korai juhar",
+          "molyhos tölgy",
+          "barkóca berkenye",
+          "virágos kőris",
+          "Hegyvidék"
+        ],
+        "scientific": [
+          "Quercus petraea",
+          "Fagus sylvatica",
+          "Carpinus betulus",
+          "Quercus cerris",
+          "Fraxinus excelsior",
+          "Tilia cordata",
+          "Acer platanoides",
+          "Quercus pubescens",
+          "Sorbus torminalis",
+          "Fraxinus ornus"
+        ],
+        "en": [
+          "sessile oak",
+          "European beech",
+          "hornbeam",
+          "Turkey oak",
+          "common ash",
+          "small-leaved lime",
+          "Norway maple",
+          "downy oak",
+          "wild service tree",
+          "manna ash"
+        ]
+      },
+      "value": 1160,
+      "range": null,
+      "unit": "ha forest area in District XII",
+      "place": "District XII (Hegyvidék) forests, incl. Normafa, János-hegy area",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII official climate strategy.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+        "year": 2022,
+        "title": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat",
+        "doi": null,
+        "url": "https://hegyvidek.hu/1nr-klimastrategia"
+      },
+      "quote": "A Hegyvidék erdőterületének nagysága 1 160 ha, fafaj összetétele a következő: domináns a kocsánytalan tölgy, magas gyakoriságú a bükk, a gyertyán, a cser, a magas kőris.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/1nr-klimastrategia (redirects to download.php?docID=87949, PDF, 2022 December cover, Env-in-Cent Kft.); text extracted and searched",
+        "result": "Confirmed verbatim on PDF p.16 (document p.12), section 2.1.2 'ERDŐK': 1 160 ha, species list as in claim."
+      },
+      "notes": "Species names exactly as in source; scientific/English names added by Claude (standard equivalents). Cover and impressum say 2022 December, but some later page headers still read 'TÁRSADALMI EGYEZTETÉSI VÁLTOZAT – NEM IDÉZHETŐ, HIVATKOZHATÓ! 2022. ÁPRILIS' (consultation draft text left in). No date or original survey given for the forest figures. Same page: closure-deficient stands ~50%, over-mature stands ~30% (FLORA-002).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-002",
+      "claim": "The district climate strategy states that the share of good-quality forest in District XII is low, about 25% of the total forest area, that nearly 50% of forests have incomplete canopy closure and about 30% are over-mature (túltartott).",
+      "names": {
+        "hu": [
+          "Hegyvidék",
+          "Normafa",
+          "Anna-rét",
+          "Harang-völgy"
+        ],
+        "scientific": [],
+        "en": []
+      },
+      "value": 25,
+      "range": null,
+      "unit": "% of forest area rated good quality (approx.)",
+      "place": "District XII forests",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII official climate strategy.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+        "year": 2022,
+        "title": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat",
+        "doi": null,
+        "url": "https://hegyvidek.hu/1nr-klimastrategia"
+      },
+      "quote": "A záródás hiányos erdők aránya magas, közel 50%. Szintén nagy gondot okoz a túltartott erdők magas aránya (kb. 30%). ... A jó minőségű erdők aránya alacsony, a teljes erdőterület kb. 25%-a.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched climate strategy PDF (hegyvidek.hu docID=87949); text searched",
+        "result": "Confirmed on PDF p.16 (document p.12): 'közel 50%', 'kb. 30%', 'A jó minőségű erdők aránya alacsony, a teljes erdőterület kb. 25%-a.' Claim reworded to follow the source's wording ('low' instead of 'only')."
+      },
+      "notes": "Source attributes poor quality mainly to site conditions, lack of rain, soil pollution, concentrated visitor pressure, diseases and pests. Names Normafa slope, Harang-völgy, Anna-rét as heavily loaded. Quote shortened with ellipsis.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-003",
+      "claim": "The district climate strategy states, in a passage on the botanical value of the Ördögorom, that more than 600 species occur there, 44 of them protected, and in its description of the Farkasvölgy karst scrub forest, that 11 protected plant species were found on a near-natural rocky slope steppe.",
+      "names": {
+        "hu": [
+          "Ördögorom",
+          "Farkasvölgy",
+          "mészkedvelő tölgyes",
+          "lejtősztyepp",
+          "karsztbokorerdő"
+        ],
+        "scientific": [],
+        "en": [
+          "Ördögorom",
+          "Farkasvölgy",
+          "thermophilous (calcicolous) oak wood",
+          "slope steppe",
+          "karst scrub forest"
+        ]
+      },
+      "value": 600,
+      "range": null,
+      "unit": "species (more than), of which 44 protected",
+      "place": "Ördögorom, District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII official climate strategy.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+        "year": 2022,
+        "title": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat",
+        "doi": null,
+        "url": "https://hegyvidek.hu/1nr-klimastrategia"
+      },
+      "quote": "Az Ördögorom jelentős botanikai értéket képvisel. Területén több mint 600 faj található, köztük 44 védett.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched climate strategy PDF (hegyvidek.hu docID=87949); text searched",
+        "result": "Confirmed on PDF p.17 (document p.13): 'Területén több mint 600 faj található, köztük 44 védett' and '...sziklafüves lejtősztyepp, ahol 11 védett növényfajt találtak.' Claim softened: source does not say all 600 are plants, and the 11-species sentence follows the Farkasvölgy sentence without repeating the place name."
+      },
+      "notes": "'600 faj' is not explicitly restricted to plants. No survey date or original source given in the strategy. Same page lists native communities: Turkey oak-sessile oak woods (cseres-tölgyesek), oak-hornbeam woods (gyertyános-tölgyesek), beech, limestone and dolomite rock grasslands (sziklagyepek), karst scrub forests with smoke tree and manna ash (cserszömörcékkel, virágos kőrisekkel gazdag karszt-bokorerdők).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-004",
+      "claim": "The district climate strategy says the risk from invasive species inside District XII's protected areas is not yet very high, but infested neighbouring land directly threatens them, naming tree of heaven, knotweed and goldenrod, and calls the spread of invasive species, above all tree of heaven, a serious problem in recent years in the joined-up green areas of the district's large residential plots.",
+      "names": {
+        "hu": [
+          "bálványfa",
+          "japán keserűfű",
+          "aranyvessző",
+          "özönfaj",
+          "Budai Tájvédelmi Körzet"
+        ],
+        "scientific": [
+          "Ailanthus altissima",
+          "Fallopia sp.",
+          "Solidago sp."
+        ],
+        "en": [
+          "tree of heaven",
+          "Japanese knotweed",
+          "goldenrod",
+          "invasive species",
+          "Buda Landscape Protection Area"
+        ]
+      },
+      "value": null,
+      "range": null,
+      "unit": "qualitative (no numeric value)",
+      "place": "District XII protected areas and residential gardens",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII official climate strategy (qualitative; no District XII invasive-cover figures found).",
+      "programme": null,
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+        "year": 2022,
+        "title": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat",
+        "doi": null,
+        "url": "https://hegyvidek.hu/1nr-klimastrategia"
+      },
+      "quote": "A védett természeti területeken az özönfajok okozta a veszély még nem túl nagy. A védett területekkel határos, azokhoz kapcsolódó területek fertőzöttsége azonban közvetlen veszélyt jelent",
+      "verified": true,
+      "verification": {
+        "how": "Fetched climate strategy PDF (hegyvidek.hu docID=87949); text searched",
+        "result": "Confirmed on PDF p.17 (doc p.13) for protected areas and neighbouring land with the three named species, and PDF p.27-28 (doc p.23-24): large plots' green areas 'összeérnek ... zöldfelületet alkotnak. Az utóbbi években ... súlyos probléma az özönfajok – elsősorban a bálványfa – terjedése.' Source attributes it partly to maintenance difficulties, partly to lack of knowledge."
+      },
+      "notes": "Qualitative only. p.28 attributes spread partly to maintenance difficulties and lack of knowledge. Action A(3) (residential gardens) says invasive plants appeared on unmanaged surfaces and aims to stop their spread. Budapest-wide street survey found tree of heaven in 42% of 1,613 street sections and squares and in all districts including XII (FLORA-028).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-005",
+      "claim": "The district climate strategy states that outside forests, District XII green spaces have a high share of evergreens, mostly non-native species, which is unfavourable for nature conservation, and that residential garden vegetation is monotonous, mainly lawn and evergreens.",
+      "names": {
+        "hu": [
+          "Hegyvidék",
+          "örökzöld"
+        ],
+        "scientific": [],
+        "en": [
+          "evergreen"
+        ]
+      },
+      "value": null,
+      "range": null,
+      "unit": "qualitative (no numeric value)",
+      "place": "District XII green spaces and residential gardens",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII official climate strategy (qualitative).",
+      "programme": null,
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+        "year": 2022,
+        "title": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat",
+        "doi": null,
+        "url": "https://hegyvidek.hu/1nr-klimastrategia"
+      },
+      "quote": "az erdőkön kívül a zöldfelületek fa és cserjefaj összetételében magas az örökzöldek aránya. Ez a jelenség természetvédelmi szempontból nem kedvező, mivel ezek többnyire nem őshonos, tájidegen fajok.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched climate strategy PDF (hegyvidek.hu docID=87949); text searched",
+        "result": "Confirmed on PDF p.28 (doc p.24) and in measure A(3) table: 'A növényállomány egyhangú, elsősorban gyepből és örökzöldekből áll.'"
+      },
+      "notes": "No percentage given. The source adds that evergreens are ecologically useful because they assimilate year-round. A(3): 'A növényállomány egyhangú, elsősorban gyepből és örökzöldekből áll.'",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-006",
+      "claim": "A LIFE4OakForests project news post reports that the Duna-Ipoly National Park Directorate suppressed invasive plants on 12 ha, out of a planned 30 ha across five project sites including Sas-hegy and Fóti-Somlyó, using injection and chemical stump-cut treatment, and states without giving a source that infested areas hold only 40-50 insect or plant species while native forests host up to 500-600 per hectare.",
+      "names": {
+        "hu": [
+          "akác",
+          "bálványfa",
+          "nyugati ostorfa",
+          "Sas-hegy",
+          "Fóti-Somlyó",
+          "Duna-Ipoly Nemzeti Park"
+        ],
+        "scientific": [
+          "Robinia pseudoacacia",
+          "Ailanthus altissima",
+          "Celtis occidentalis"
+        ],
+        "en": [
+          "black locust",
+          "tree of heaven",
+          "common hackberry",
+          "Sas-hegy",
+          "Fóti-Somlyó",
+          "Duna-Ipoly National Park"
+        ]
+      },
+      "value": 12,
+      "range": null,
+      "unit": "ha treated (of 30 ha planned)",
+      "place": "Sas-hegy (Budapest, District XI) and Fóti-Somlyó (Pest county); Duna-Ipoly NP project sites",
+      "evidence_level": 2,
+      "level_note": "Level 2: Sas-hegy is in Budapest District XI, Fóti-Somlyó is in Pest county; no District XII site in this post.",
+      "programme": "LIFE",
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "LIFE4OakForests project (Duna-Ipoly Nemzeti Park Igazgatóság, DINPD)",
+        "year": 2020,
+        "title": "We have suppressed the invasive plant species in 12 ha in the DINPD",
+        "journal_or_publisher": "life4oakforests.eu (LIFE project website), 2020-02-20",
+        "doi": null,
+        "url": "https://www.life4oakforests.eu/?p=1843"
+      },
+      "quote": "In contrast to the infected areas where only 40-50 insects or plant species can be found, native forests hosts up to 500-600 insects or plant species per hectare.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://www.life4oakforests.eu/?p=1843 (redirects to /2020/02/20/we-have-suppressed-the-invasive-plant-species-in-12-ha-in-the-dinpd/); raw HTML text searched",
+        "result": "Title states 12 ha; body names black locust, ailanthus, common hackberry 'and 15 other invasive and alien plants on a total of 30 hectares across five project sites', injection and chemical stump-cut treatment at Fóti-Somlyó and Sas-hegy, and the 40-50 vs 'up to 500-600 insects or plant species per hectare' sentence. Claim reworded; range field removed because it mixed units."
+      },
+      "notes": "Project news post, not a measurement report; the 40-50 vs 500-600 comparison has no method or citation, mixes insects and plants, and gives 'per hectare' only for native forest. Treat it as a project claim, not data. 'common hackberry' scientific name added by Claude (Celtis occidentalis; Hungarian 'nyugati ostorfa'); page gives no scientific names. LIFE project number not shown on the fetched page. Sas-hegy project page names common lilac (Syringa vulgaris) as the most invasive shrub there (FLORA-016). Measured evidence on tree-of-heaven impact in Hungary: FLORA-029 (correlational, no species-count comparison like this one).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-007",
+      "claim": "In a survey of about 2,100 ha in Southern Börzsöny, 482 tree-of-heaven occurrences were recorded in two settlements, most often in neglected public green areas (38%), neglected gardens (21%) and along railway lines (18%), and 193 in forests, mainly along forest roads (42%) and in open stands (69%).",
+      "names": {
+        "hu": [
+          "bálványfa",
+          "Börzsöny",
+          "Zebegény",
+          "Nagymaros"
+        ],
+        "scientific": [
+          "Ailanthus altissima"
+        ],
+        "en": [
+          "tree of heaven"
+        ]
+      },
+      "value": 482,
+      "range": null,
+      "unit": "occurrences in settlements (shares: 38% neglected public green, 21% neglected gardens, 18% railway lines)",
+      "place": "Zebegény and Nagymaros settlements and forests, Southern Börzsöny, Pest county",
+      "evidence_level": 3,
+      "level_note": "Level 3: Central Hungary. District XII and Budapest searched (climate strategy names tree of heaven as main garden invader but gives no distribution numbers); no Budapest street-level Ailanthus survey found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Vig T., Erdélyi A., Malatinszky Á.",
+        "year": 2023,
+        "title": "The distribution of the tree of heaven (Ailanthus altissima (Mill.) Swingle) in the settlements and forests of Southern Börzsöny, Hungary",
+        "journal_or_publisher": "Botanikai Közlemények 110(2): 167-190",
+        "doi": "10.17716/botkozlem.2023.110.2.167",
+        "url": "https://doi.org/10.17716/botkozlem.2023.110.2.167"
+      },
+      "quote": "We recorded 482 occurrences of tree of heaven in the two settlements and found that it occurs most frequently in neglected public green areas (38%) and neglected gardens (21%), and often shows up along railway lines (18%).",
+      "verified": true,
+      "verification": {
+        "how": "scite unavailable (no subscription); Crossref API: DOI resolves to exact title, authors Vig, Erdélyi, Malatinszky, Botanikai Közlemények 110:167-190, 2023; abstract (Crossref) read",
+        "result": "All values (approx. 2,100 ha, 482 occurrences, 38%, 21%, 18%, 193 forest occurrences, 42%, 69%) stated verbatim in the abstract."
+      },
+      "notes": "Authors expect exponential spread ('The tree is expected to spread exponentially in the future') but give no rate. National Forest Inventory data showed 23 subcompartments vs 56 in this survey (and 60 in earlier surveys) - official data undercount. Small-town and forest setting in the Börzsöny (Pest county), not Budapest; level 3 because no District XII or Budapest occurrence survey of the same kind was found in this check.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-008",
+      "claim": "In a 2016-2019 Hungarian survey, only 59% of responding local governments recognised tree of heaven, and where it was present 36% of local governments applied eradication compared with 86% of national park directorates and 88% of state forestry units.",
+      "names": {
+        "hu": [
+          "bálványfa",
+          "Magyarország"
+        ],
+        "scientific": [
+          "Ailanthus altissima"
+        ],
+        "en": [
+          "tree of heaven"
+        ]
+      },
+      "value": 59,
+      "range": [
+        36,
+        88
+      ],
+      "unit": "% of local governments recognising the species (range = % applying eradication: local gov. 36, NPDs 86, forestry 88)",
+      "place": "Hungary (nationwide questionnaire)",
+      "evidence_level": 4,
+      "level_note": "Level 4: national survey; no District XII or Budapest breakdown in the abstract.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Demeter A., Saláta D., Czóbel Sz., Csépányi P., Limp T., Tormáné Kovács E.",
+        "year": 2025,
+        "title": "Perception of Stakeholder Groups on Ailanthus altissima in Hungary",
+        "journal_or_publisher": "Land 14: 2133",
+        "doi": "10.3390/land14112133",
+        "url": "https://doi.org/10.3390/land14112133"
+      },
+      "quote": "the species was recognised by only 59% of respondents representing local governments ... eradication was applied in a significantly higher percent of NPDs (86%) and SFUs (88%) than regarding local governments (36%)",
+      "verified": true,
+      "verification": {
+        "how": "scite unavailable; Crossref API: DOI resolves to exact title and six authors, Land 14:2133, 2025; abstract read",
+        "result": "Abstract states: 2016-2019 nationwide surveys; 'recognised by only 59% of respondents representing local governments'; eradication 86% NPDs, 88% SFUs, 36% local governments where the species was present."
+      },
+      "notes": "Low response rate for local governments (8.8%, 221 responses) vs 100% NPDs (10) and 97.5% SFUs (110), so the 59% may not represent all municipalities. The 36% applies to the subsample that recognised the species and had it present. Abstract also: 75% of local governments that recognised the species asked for information.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-009",
+      "claim": "After Commission Implementing Regulation (EU) 2025/1422 the EU list of invasive alien species of Union concern holds 114 species; the 2025 additions include Japanese, Bohemian and Sakhalin knotweed, the first two described by a Hungarian government office as widespread in the wild in Hungary.",
+      "names": {
+        "hu": [
+          "japán óriáskeserűfű",
+          "cseh óriáskeserűfű",
+          "szahalini óriáskeserűfű",
+          "kínai papíreper"
+        ],
+        "scientific": [
+          "Reynoutria japonica",
+          "Reynoutria × bohemica",
+          "Reynoutria sachalinensis",
+          "Broussonetia papyrifera"
+        ],
+        "en": [
+          "Japanese knotweed",
+          "Bohemian knotweed",
+          "giant (Sakhalin) knotweed",
+          "paper mulberry"
+        ]
+      },
+      "value": 114,
+      "range": null,
+      "unit": "species on the EU Union list",
+      "place": "European Union / Hungary",
+      "evidence_level": 4,
+      "level_note": "Level 4: Hungarian government office notice on EU/Hungarian law; applies nationally, not District XII-specific.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Bács-Kiskun Vármegyei Kormányhivatal",
+        "year": 2025,
+        "title": "Tájékoztatás az Európai Unió számára veszélyt jelentő idegenhonos inváziós fajok jegyzékének bővítéséről",
+        "journal_or_publisher": "kormanyhivatalok.hu",
+        "doi": null,
+        "url": "https://kormanyhivatalok.hu/system/files/dokumentum/bacs-kiskun/2025-12/tajekoztatas-az-eu-invazos-jegyzekenek-ismetelt-boviteserol.pdf"
+      },
+      "quote": "a Bizottság (EU) 2025/1422 végrehajtási rendeletével ismételten bővült 26 fajjal, amelyen immár összesen 114 faj található meg. ... Reynoutria japonica – japán óriáskeserűfű, természetben széles körben elterjedt",
+      "verified": true,
+      "verification": {
+        "how": "Fetched the Bács-Kiskun Vármegyei Kormányhivatal PDF (kormanyhivatalok.hu, 2 pages) and cross-checked against the termeszetvedelem.hu EU-list page",
+        "result": "PDF states the list 'ismételten bővült 26 fajjal, amelyen immár összesen 114 faj található meg'; Reynoutria japonica and R. × bohemica 'természetben széles körben elterjedt', R. sachalinensis 'természetben előforduló, de nem elterjedt'; rules apply from 2025-08-07 for group I. termeszetvedelem.hu also gives 114 species (49 plants, 65 animals)."
+      },
+      "notes": "Rules for the group I species apply from 7 August 2025; keeping, breeding, selling, releasing them is banned under Art. 7(1) of Reg. 1143/2014 (as stated in the notice). The 114 total includes animals (65) and plants (49). The district climate strategy names 'japán keserűfű (Fallopia sp.)' - Fallopia and Reynoutria are alternative genus names used for these knotweeds. Black locust (akác) is not among the 2025 additions or on the list.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-010",
+      "claim": "On 1 January 2014 black locust (akác) occupied 24.2% of Hungary's forest area, the largest share of any tree-species group, and its share was still rising.",
+      "names": {
+        "hu": [
+          "akác",
+          "cser",
+          "bükk",
+          "Magyarország"
+        ],
+        "scientific": [
+          "Robinia pseudoacacia"
+        ],
+        "en": [
+          "black locust"
+        ]
+      },
+      "value": 24.2,
+      "range": null,
+      "unit": "% of Hungarian forest area",
+      "place": "Hungary",
+      "evidence_level": 4,
+      "level_note": "Level 4: national forest statistics; District XII strategy lists akác only among street trees (MIN-012), no share given.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Vidékfejlesztési Minisztérium",
+        "year": 2014,
+        "title": "Miniszteri tájékoztató Magyarország erdőállományának főbb adatairól (2013. évről)",
+        "journal_or_publisher": "kormany.hu",
+        "doi": null,
+        "url": "https://2015-2019.kormany.hu/download/2/e1/20000/EVgF-98%20Miniszteri_t%C3%A1j_2013%20%C3%A9vr%C5%91l_honlapra%2010%2002.pdf"
+      },
+      "quote": "A fafajcsoportok közül a legnagyobb területet az akác foglalja el 24,2 százalékkal. A fafajok közötti megoszlásban, a megelőző évekhez hasonlóan, tovább folytatódott az akác arányának növekedése",
+      "verified": true,
+      "verification": {
+        "how": "Fetched the ministry PDF (2015-2019.kormany.hu, 7 pages); text extracted and searched",
+        "result": "Table 'Fafajmegoszlás' gives Akác 24,1 (2013. I. 1.) and 24,2 (2014. I. 1.); text: 'A fafajcsoportok közül a legnagyobb területet az akác foglalja el 24,2 százalékkal ... tovább folytatódott az akác arányának növekedése'."
+      },
+      "notes": "Data are for 1 January 2014; no newer official percentage was found in this check. The NÉBIH 2018 forest leaflet (portal.nebih.gov.hu, Leporello-2018) says only that between 2005 and 2017 black locust became more widespread, without a percentage - consistent with the rising trend. Same table: oak 20.7%, Turkey oak 11.2%, beech 5.9%. The same PDF says the rise is mainly due to private forestry, where black locust is one of the most popular species for planting and regeneration. Black locust is a valued forestry and honey tree in Hungary but invasive in natural grasslands (see FLORA-023, FLORA-027).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-011",
+      "claim": "In the 2021 warden survey of Budapest's locally protected nature areas, the Ördög-orom nature area was graded 3 (10-25% infestation) for black locust and for Austrian pine, 2 (5-10%) for small balsam and 1 (0-5%) for black cherry.",
+      "names": {
+        "hu": [
+          "Ördög-orom",
+          "fehér akác",
+          "feketefenyő",
+          "kisvirágú nebáncsvirág",
+          "kései meggy"
+        ],
+        "scientific": [
+          "Robinia pseudoacacia",
+          "Pinus nigra",
+          "Impatiens parviflora",
+          "Prunus serotina"
+        ],
+        "en": [
+          "Ördög-orom",
+          "black locust",
+          "Austrian (black) pine",
+          "small balsam",
+          "black cherry"
+        ]
+      },
+      "value": 3,
+      "range": [
+        1,
+        3
+      ],
+      "unit": "infestation grade (1 = 0-5%, 2 = 5-10%, 3 = 10-25%, 4 = 25-50%, 5 = 50-75%, 6 = 75-100%)",
+      "place": "Ördög-orom local nature reserve, District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: Ördög-orom lies in District XII (Magasút; hu.wikipedia) and the District XII climate strategy lists it among district nature sites. Data are from a Budapest city report, but the site is in District XII.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Fővárosi Önkormányzat (data: FÖRI, the city's municipal nature wardens, own survey 2021)",
+        "year": 2022,
+        "title": "Budapest Környezeti Állapotértékelése 2022 – I.1. Természeti környezet (Függelék F.2, 1. táblázat)",
+        "journal_or_publisher": "Budapest Főváros Önkormányzata",
+        "doi": null,
+        "url": "https://service-einfoszab.budapest.hu/api/dvd/188105"
+      },
+      "quote": "17. Ördög-orom természetvédelmi terület fehér akác (Robinia pseudoacacia) 3 kisvirágú nebáncsvirág (Impatiens parviflora) 2 feketefenyő (Pinus nigra) 3 kései meggy (Prunus serotina) 1",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://service-einfoszab.budapest.hu/api/dvd/188105 (PDF 'I.1. Természeti környezet', Budapest Környezeti Állapotértékelése 2022, created 2022-11-29); text extracted and searched",
+        "result": "Appendix table (PDF p.13-14) row '17. Ördög-orom természetvédelmi terület': fehér akác 3, kisvirágú nebáncsvirág 2, feketefenyő 3, kései meggy 1; legend '1 = 0-5%, 2 = 5-10%, 3 = 10-25%, 4 = 25-50%, 5 = 50-75%, 6 = 75-100%'; survey by FÖRI wardens ('saját adatfelvétel: 2021')."
+      },
+      "notes": "Grades are wardens' cover estimates under a protocol, not plot measurements. The table covers 'özönnövények és egyéb tájidegen növényfajok' (invasive and other non-native plants); Austrian pine was planted and is not a legally listed invasive. The source names the site 'Ördög-orom'; the district strategy writes 'Ördögorom'.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-012",
+      "claim": "In the same 2021 Budapest survey, Kis-Sváb-hegy was graded 4 (25-50%) for planted Austrian pine, 2 (5-10%) for tree of heaven and box elder, and 1 (0-5%) for lilac and golden rain tree.",
+      "names": {
+        "hu": [
+          "Kis-Sváb-hegy",
+          "feketefenyő",
+          "bálványfa",
+          "zöld juhar",
+          "közönséges orgona",
+          "bugás csörgőfa"
+        ],
+        "scientific": [
+          "Pinus nigra",
+          "Ailanthus altissima",
+          "Acer negundo",
+          "Syringa vulgaris",
+          "Koelreuteria paniculata"
+        ],
+        "en": [
+          "Kis-Sváb-hegy",
+          "Austrian (black) pine",
+          "tree of heaven",
+          "box elder",
+          "common lilac",
+          "golden rain tree"
+        ]
+      },
+      "value": 4,
+      "range": [
+        1,
+        4
+      ],
+      "unit": "infestation grade (1 = 0-5% ... 4 = 25-50%)",
+      "place": "Kis-Sváb-hegy local nature reserve, District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: Kis-Sváb-hegy is in District XII. Data are from a Budapest city report.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Fővárosi Önkormányzat (data: FÖRI, the city's municipal nature wardens, own survey 2021)",
+        "year": 2022,
+        "title": "Budapest Környezeti Állapotértékelése 2022 – I.1. Természeti környezet (Függelék F.2, 1. táblázat)",
+        "journal_or_publisher": "Budapest Főváros Önkormányzata",
+        "doi": null,
+        "url": "https://service-einfoszab.budapest.hu/api/dvd/188105"
+      },
+      "quote": "18. Kis-Sváb-hegy természetvédelmi terület feketefenyő (Pinus nigra) telepítés 4 közönséges orgona (Syringa vulgaris) 1 zöld juhar (Acer negundo) 2 bálványfa (Ailanthus altissima) 2 bugás csörgőfa (Koelreuteria paniculata) 1",
+      "verified": true,
+      "verification": {
+        "how": "Fetched Budapest Környezeti Állapotértékelése 2022, I.1 PDF (service-einfoszab.budapest.hu/api/dvd/188105); text searched",
+        "result": "Table row '18. Kis-Sváb-hegy természetvédelmi terület': feketefenyő (Pinus nigra) telepítés 4, közönséges orgona 1, zöld juhar 2, bálványfa 2, bugás csörgőfa 1. Matches claim."
+      },
+      "notes": "Warden cover estimates, not plot measurements. Pine is a past planting ('telepítés').",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-013",
+      "claim": "In the 2021 Budapest warden survey, the Denevér utca grassland patch nature area was graded 3 (10-25%) for common lilac and Russian olive, 2 (5-10%) for small balsam and 1 (0-5%) for tree of heaven and black locust; the city report says treatments there locally and temporarily pushed back lilac but the chance of re-infestation is very high.",
+      "names": {
+        "hu": [
+          "Denevér utcai gyepfolt",
+          "Denevér úti gyepfolt",
+          "közönséges orgona",
+          "keskenylevelű ezüstfa",
+          "kisvirágú nebáncsvirág",
+          "bálványfa",
+          "fehér akác",
+          "sziklagyep"
+        ],
+        "scientific": [
+          "Syringa vulgaris",
+          "Elaeagnus angustifolia",
+          "Impatiens parviflora",
+          "Ailanthus altissima",
+          "Robinia pseudoacacia"
+        ],
+        "en": [
+          "Denevér utca grassland patch",
+          "common lilac",
+          "Russian olive",
+          "small balsam",
+          "tree of heaven",
+          "black locust",
+          "rock grassland"
+        ]
+      },
+      "value": 3,
+      "range": [
+        1,
+        3
+      ],
+      "unit": "infestation grade (1 = 0-5%, 2 = 5-10%, 3 = 10-25%)",
+      "place": "Denevér utcai gyepfolt local nature reserve, District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: the District XII climate strategy lists the 'Denevér úti gyepfolt' (dolomite rock grassland) among district nature sites, and Denevér út is a District XII street (Budapest address directory). Data are from a Budapest city report.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Fővárosi Önkormányzat (data: FÖRI, the city's municipal nature wardens, own survey 2021)",
+        "year": 2022,
+        "title": "Budapest Környezeti Állapotértékelése 2022 – I.1. Természeti környezet (Függelék F.2, 1. táblázat)",
+        "journal_or_publisher": "Budapest Főváros Önkormányzata",
+        "doi": null,
+        "url": "https://service-einfoszab.budapest.hu/api/dvd/188105"
+      },
+      "quote": "A végrehajtott természetvédelmi kezelések lokálisan átmenetileg vissza tudják szorítani egy özönnövény faj terjedését (pl. ... Denevér úti gyepfolt: közönséges orgona), azonban az újrafertőződés esélye igen nagy",
+      "verified": true,
+      "verification": {
+        "how": "Fetched Budapest Környezeti Állapotértékelése 2022, I.1 PDF (service-einfoszab.budapest.hu/api/dvd/188105); text searched",
+        "result": "Table row '19. Denevér utcai-gyepfolt természetvédelmi terület': bálványfa 1, fehér akác 1, közönséges orgona 3, kisvirágú nebáncsvirág 2, keskenylevelű ezüstfa 3. Text p.5: treatments 'lokálisan átmenetileg vissza tudják szorítani ... (Denevér úti gyepfolt: közönséges orgona), azonban az újrafertőződés esélye igen nagy'. Dolomite rock grassland description is from the District XII climate strategy p.13."
+      },
+      "notes": "Table row: 'bálványfa 1, fehér akác 1, közönséges orgona 3, kisvirágú nebáncsvirág 2, keskenylevelű ezüstfa 3'. Same report: 'Míg a fásszárúak esetében a folyamatos és szakszerű eltávolítás eredményes tud lenni, addig a lágyszárú inváziós fajok terjedésének megállítása rendszeresebb és intenzívebb beavatkozást igényel' (steady professional removal can work for woody invaders; herbaceous invaders need more regular and intensive work). The report names it 'Denevér utcai-gyepfolt' in the table and 'Denevér úti gyepfolt' in the text.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-014",
+      "claim": "Budapest's environment report states that more than 1,400 of Hungary's roughly 2,700 native plant species occur in the capital, of which 197 are legally protected and 14 strictly protected, and that three protected plants occur in Hungary only in Budapest.",
+      "names": {
+        "hu": [
+          "Budapest",
+          "homoktövis",
+          "sárgás habszegfű",
+          "vajszínű atracél"
+        ],
+        "scientific": [
+          "Hippophae rhamnoides",
+          "Silene flavescens",
+          "Anchusa ochroleuca"
+        ],
+        "en": [
+          "Budapest",
+          "sea buckthorn",
+          "yellowish catchfly",
+          "yellow alkanet"
+        ]
+      },
+      "value": 1400,
+      "range": null,
+      "unit": "native plant species in Budapest (more than); 197 protected, 14 strictly protected",
+      "place": "Budapest",
+      "evidence_level": 2,
+      "level_note": "Level 2: Budapest-wide figure; District XII climate strategy gives only site counts (Ördögorom >600, see FLORA-003), no district total found.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Fővárosi Önkormányzat",
+        "year": 2022,
+        "title": "Budapest Környezeti Állapotértékelése 2022 – I.1. Természeti környezet",
+        "journal_or_publisher": "Budapest Főváros Önkormányzata",
+        "doi": null,
+        "url": "https://service-einfoszab.budapest.hu/api/dvd/188105"
+      },
+      "quote": "A hazánkban előforduló mintegy 2.700 őshonos növényfajból több mint 1.400 megtalálható a fővárosban, amelyek közül 197 élvez törvényes oltalmat, 14 faj fokozottan védett kategóriába tartozik.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched Budapest Környezeti Állapotértékelése 2022, I.1 PDF (service-einfoszab.budapest.hu/api/dvd/188105); text searched. Scientific names checked against the protected-species decree 13/2001. (V. 9.) KöM rendelet (net.jogtar.hu, consolidated text)",
+        "result": "PDF p.1-2: 'mintegy 2.700 őshonos növényfajból több mint 1.400 megtalálható a fővárosban, amelyek közül 197 élvez törvényes oltalmat, 14 faj fokozottan védett'; 'Három védett növényfaj (homoktövis, sárgás habszegfű, vajszínű atracél) az országban kizárólag csak Budapesten fordul elő'. Decree lists Hippophae rhamnoides homoktövis, Silene flavescens sárgás habszegfű, Anchusa ochroleuca vajszínű atracél."
+      },
+      "notes": "Scientific names confirmed in 13/2001 KöM rendelet; English names added by Claude. The report gives no survey date or method for the 1,400 figure (footnote to an earlier report). Same page: Harangvölgy at Normafa is the last Carpathian Basin habitat of the csíkos boglárka (a butterfly, not a plant).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-015",
+      "claim": "District XII's 2020 pollinator plant list, compiled by apiculture experts of the national biodiversity and gene conservation centre with university and other experts, marks native species with an asterisk and recommends, for balconies and pots, native plants such as meadow clary, woodland sage, whorled clary, ox-eye daisy, vervain and chamomile, and for front and small gardens native shrubs such as hawthorn, cornelian cherry, blackthorn, wild privet and dog rose.",
+      "names": {
+        "hu": [
+          "mezei zsálya",
+          "ligeti zsálya",
+          "lózsálya",
+          "réti margitvirág",
+          "közönséges vasfű",
+          "orvosi székfű",
+          "egybibés galagonya",
+          "húsos som",
+          "kökény",
+          "közönséges fagyal",
+          "gyepűrózsa",
+          "Hegyvidék"
+        ],
+        "scientific": [
+          "Salvia pratensis",
+          "Salvia nemorosa",
+          "Salvia verticillata",
+          "Leucanthemum vulgare",
+          "Verbena officinalis",
+          "Matricaria chamomilla",
+          "Crataegus monogyna",
+          "Cornus mas",
+          "Prunus spinosa",
+          "Ligustrum vulgare",
+          "Rosa canina"
+        ],
+        "en": [
+          "meadow clary",
+          "woodland sage",
+          "whorled clary",
+          "ox-eye daisy",
+          "common vervain",
+          "chamomile",
+          "common hawthorn",
+          "cornelian cherry",
+          "blackthorn",
+          "wild privet",
+          "dog rose"
+        ]
+      },
+      "value": null,
+      "range": null,
+      "unit": "qualitative (no numeric value)",
+      "place": "District XII balconies, front gardens and gardens",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII municipal publication.",
+      "programme": null,
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "Donkó K. S., Rácz T. (NBGK), with Sütöriné Diószegi M., Csontos P., Sipos J.; Hegyvidéki Zöld Iroda",
+        "year": 2020,
+        "title": "Mit ültessünk? Beporzóbarát növények listája",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat (Méhbarát Kerület program)",
+        "doi": null,
+        "url": "https://hegyvidek.hu/elet-hegyvideken/zold-hegyvidek/hzi-beporzok-lista-fuzet"
+      },
+      "quote": "A listában a növények neve mellett feltüntetett * = csillag jelöli a Magyarországon természetes módon is előforduló, őshonos fajokat.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/elet-hegyvideken/zold-hegyvidek/hzi-beporzok-lista-fuzet (redirects to download.php?docID=76567, PDF, 4 pages); text extracted and searched",
+        "result": "Asterisk definition verbatim on p.2; section 1 'ERKÉLYRE, TERASZRA, BALKONLÁDÁBA, CSERÉPBE ÜLTETHETŐ NÖVÉNYEK' lists Salvia pratensis*, S. nemorosa*, S. verticillata*, Leucanthemum vulgare*, Verbena officinalis*, Matricaria chamomilla*; section 2 'ELŐKERTBE, KISKERTBE' shrubs list Crataegus monogyna*, Cornus mas*, Prunus spinosa*, Ligustrum vulgare*, Rosa canina*. Credits p.4: Donkó K. S. and Rácz T. (NBGK apiculture department), with Sütöriné Diószegi M. (Szent István University), Csontos P., Sipos J.; publisher Hegyvidéki Zöld Iroda, 2020."
+      },
+      "notes": "Hungarian and scientific names exactly as in the list (English names added by Claude). 'Gyepűrózsa' appears as 'Vadrózsa vagy Gyepűrózsa (Rosa canina)*'. The list mixes native and non-native plants (petunia, lavender, basil, Buddleja). The asterisk means native to Hungary, not specifically to the Buda Hills. Claude's caution (not checked against a flora): the list also marks Laburnum anagyroides (közönséges aranyeső) as native, which may be questionable, so individual asterisks should not be treated as authoritative. See FLORA-016 for a conflict with invasive-species data.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-016",
+      "claim": "The same District XII pollinator list recommends common lilac and butterfly bush for gardens without a native mark, while the Budapest 2021 warden survey graded common lilac at 10-25% cover on the Denevér utca rock grassland and the LIFE4OakForests site page calls it the most invasive shrub on Sas-hegy.",
+      "names": {
+        "hu": [
+          "közönséges orgona",
+          "illatos nyáriorgona",
+          "Denevér utcai gyepfolt",
+          "Sas-hegy"
+        ],
+        "scientific": [
+          "Syringa vulgaris",
+          "Buddleja davidii"
+        ],
+        "en": [
+          "common lilac",
+          "butterfly bush"
+        ]
+      },
+      "value": 3,
+      "range": [
+        1,
+        3
+      ],
+      "unit": "lilac infestation grade (3 = 10-25% at Denevér utca grassland patch; 1 = 0-5% at Kis-Sváb-hegy)",
+      "place": "District XII gardens vs District XII and Budapest protected grasslands",
+      "evidence_level": 1,
+      "level_note": "Level 1 for the district list and the Denevér utca and Kis-Sváb-hegy grades (District XII sites); the Sas-hegy statement is level 2 (Sas-hegy is in District XI).",
+      "programme": "LIFE",
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Zöld Iroda (2020); Fővárosi Önkormányzat (2022); LIFE4OakForests",
+        "year": 2022,
+        "title": "Mit ültessünk? Beporzóbarát növények listája; Budapest Környezeti Állapotértékelése 2022 (Függelék F.2); LIFE4OakForests – Budai Sas-hegy project site",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat; Budapest Főváros Önkormányzata; life4oakforests.eu",
+        "doi": null,
+        "url": "https://hegyvidek.hu/elet-hegyvideken/zold-hegyvidek/hzi-beporzok-lista-fuzet ; https://service-einfoszab.budapest.hu/api/dvd/188105 ; https://www.life4oakforests.eu/budai-sas-hegy/"
+      },
+      "quote": "Közönséges orgona (Syringa vulgaris) és fajtái ... Illatos nyáriorgona (Buddleja davidii) és fajtái [district list]; 'Most invasive shrub species is the Syringa vulgaris.' [LIFE4OakForests]",
+      "verified": true,
+      "verification": {
+        "how": "Fetched all three sources: district pollinator list PDF (hegyvidek.hu docID=76567), Budapest Környezeti Állapotértékelése 2022 I.1 PDF, and https://www.life4oakforests.eu/budai-sas-hegy/ raw HTML",
+        "result": "List p.3 section 2 shrubs: 'Közönséges orgona (Syringa vulgaris) és fajtái' and 'Illatos nyáriorgona (Buddleja davidii) és fajtái', both without asterisk; Budapest table: Denevér utcai-gyepfolt közönséges orgona 3, Kis-Sváb-hegy közönséges orgona 1; LIFE4OakForests page: 'Most invasive shrub species is the Syringa vulgaris.'"
+      },
+      "notes": "Combined card linking three sources; none of them states the conflict itself - that is Claude's juxtaposition. Lilac is not on the EU Union list (FLORA-025). Butterfly bush: no Budapest invasion data found in these sources; do not claim it is invasive in District XII. LIFE4OakForests quote now confirmed in raw HTML.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-017",
+      "claim": "After a dialogue started by the district, the Budapest waterworks company cut mowing on its grasslands from five times to twice a year, and the district reports that this increased near-natural habitat in District XII by almost 2.5 ha, at Orbán tér, the top of Diana utca and Eötvös út.",
+      "names": {
+        "hu": [
+          "Orbán tér",
+          "Diana utca",
+          "Eötvös út",
+          "Fővárosi Vízművek",
+          "Hegyvidék"
+        ],
+        "scientific": [],
+        "en": [
+          "Budapest Waterworks"
+        ]
+      },
+      "value": 2.5,
+      "range": null,
+      "unit": "ha of near-natural habitat added (almost); mowing 5 -> 2 times per year",
+      "place": "Three Budapest Waterworks sites in District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII municipal article about District XII sites.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Barta (Hegyvidéki Önkormányzat)",
+        "year": 2020,
+        "title": "Virágok nyílnak a Vízművek telephelyein",
+        "journal_or_publisher": "hegyvidek.hu, 2020-07-01",
+        "doi": null,
+        "url": "https://hegyvidek.hu/elet-a-hegyvideken/zold-hegyvidek/viragok-nyilnak-vizmuvek"
+      },
+      "quote": "Az évi kaszálások számának ötről kettőre történő csökkentése hatására a lágy szárú növények elég időt kapnak, hogy virágozzanak ... közel két és fél hektárral növelte meg a természetközeli élőhelyek felületét",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/elet-a-hegyvideken/zold-hegyvidek/viragok-nyilnak-vizmuvek (redirects to download.php?docID=76366, PDF, 3 pages, dated 2020.07.01, signed '(Barta)'); text searched",
+        "result": "Text: 'Az évi kaszálások számának ötről kettőre történő csökkentése ... közel két és fél hektárral növelte meg a természetközeli élőhelyek felületét – az Orbán téren, a Diana utca tetején és az Eötvös úton'; three District XII sites plus one in District XI; dialogue started under the district's Bee-friendly District programme."
+      },
+      "notes": "'Near-natural habitat' here means less-mown grassland; no species counts were measured. The Méhbarát Kerület brochure (2020, FLORA-018 source) gives the pilot as 'a korábbi évi öt alkalomról két-három alkalomra' (5 to 2-3 mowings) - small inconsistency. Süle et al. 2023 (FLORA-020) warn invasive Erigeron annuus and Solidago may spread in rarely mown sites.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-018",
+      "claim": "District XII reports that in spring 2020 it created bee pastures by seed sowing on a total of 800 m² of public green space, and since spring 2018 runs an experimental urban meadow on the Istenhegyi út embankment, hand-mown twice a year at about 10 cm to restore native grassland vegetation.",
+      "names": {
+        "hu": [
+          "méhlegelő",
+          "városi kaszáló",
+          "Istenhegyi út",
+          "Hegyvidék"
+        ],
+        "scientific": [],
+        "en": [
+          "bee pasture",
+          "urban meadow"
+        ]
+      },
+      "value": 800,
+      "range": null,
+      "unit": "m² of bee pastures sown (2020)",
+      "place": "District XII public green spaces; Istenhegyi út embankment",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII municipal brochure.",
+      "programme": "other",
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2020,
+        "title": "Gazdagítsuk a városi dzsungelt méhekkel! BeePathNet projekt – Méhbarát Kerület program",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat",
+        "doi": null,
+        "url": "https://hegyvidek.hu/elet-hegyvideken/zold-hegyvidek/mehbarat-kerulet"
+      },
+      "quote": "2020 tavaszán Sipos József növényorvos közreműködésével összesen 800 m2 közterületi zöldfelületen létesítettünk magszórással méhlegelőket.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/elet-hegyvideken/zold-hegyvidek/mehbarat-kerulet (redirects to download.php?docID=76582, PDF, 19 pages, 'Készült: Hegyvidéki Zöld Iroda, 2020. július 14.'); text searched",
+        "result": "Text: '2020 tavaszán ... összesen 800 m2 közterületi zöldfelületen létesítettünk magszórással méhlegelőket'; 'Városi kaszáló program 2018 tavaszán az Istenhegyi utat övező rézsűn' with Duna-Ipoly NP (Budai Sas-hegy), Magyar Biológiai Társaság Botanikai Szakosztálya and Zöld Iroda; hand mowing 'évente két alkalommal', 'magas tőmeghagyású (kb. 10 cm)', aim 'helyreállítjuk az őshonos növényzetet'."
+      },
+      "notes": "The brochure cover names 'BEEPATHNET PROJEKT'; that BeePathNet is an URBACT network is Claude's background knowledge, not stated in the brochure (programme set to 'other'). No outcome data on species numbers given. The meadow's aim (restoring native vegetation) is stated as a goal, not a measured result.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-019",
+      "claim": "In District XII's spring 2020 pollinator survey (1,282 responses, 93% from the district), 67% of respondents had a garden or plot, 55% a balcony and 8% looked after public green space, while 13% said they were afraid of bees.",
+      "names": {
+        "hu": [
+          "Hegyvidék"
+        ],
+        "scientific": [],
+        "en": []
+      },
+      "value": 1282,
+      "range": null,
+      "unit": "responses; shares: 67% garden/plot, 55% balcony, 8% care for public green, 13% afraid of bees",
+      "place": "District XII residents (self-selected respondents)",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII municipal survey.",
+      "programme": "other",
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2020,
+        "title": "Gazdagítsuk a városi dzsungelt méhekkel! BeePathNet projekt – Méhbarát Kerület program",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat",
+        "doi": null,
+        "url": "https://hegyvidek.hu/elet-hegyvideken/zold-hegyvidek/mehbarat-kerulet"
+      },
+      "quote": "A kérdőívre összesen 1282 válasz érkezett, a válaszadók 93%-a kerületi. ... 67% rendelkezik kerttel vagy telekkel, 55%-nak van balkonja, 8% gondoz közterületi zöldfelületet.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched Méhbarát Kerület brochure PDF (hegyvidek.hu docID=76582); text searched",
+        "result": "Text: 'A kérdőívre összesen 1282 válasz érkezett, a válaszadók 93%-a kerületi ... 67% rendelkezik kerttel vagy telekkel, 55%-nak van balkonja, 8% gondoz közterületi zöldfelületet'; 'csupán 13% fél a méhektől'; 87% higher education."
+      },
+      "notes": "Self-selected questionnaire sample: 87% had higher education, so not representative of all residents. Same page: 41% live in the densely built urban part, 52% in the family-house zone.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-020",
+      "claim": "A Horizon 2020-funded study reports that District XII's 'Bee-friendly District' programme (started 2018) sows annual bee pastures, and compared six sites sown with a Hungarian mix of 44 native and adventive species with six sites sown with a Dutch ornamental mix of 40 varieties containing at least 10 North American annuals; the authors write that the mainly native mix provided a longer flowering period from June.",
+      "names": {
+        "hu": [
+          "méhlegelő",
+          "Hegyvidék",
+          "egynyári seprence",
+          "aranyvessző"
+        ],
+        "scientific": [
+          "Erigeron annuus",
+          "Solidago sp."
+        ],
+        "en": [
+          "bee pasture",
+          "annual fleabane",
+          "goldenrod"
+        ]
+      },
+      "value": 44,
+      "range": [
+        40,
+        44
+      ],
+      "unit": "species in native/adventive mix (vs 40 varieties in ornamental mix)",
+      "place": "12 sown sites in District XII (Budapest), 2022",
+      "evidence_level": 1,
+      "level_note": "Level 1: study sites are District XII bee pastures.",
+      "programme": "Horizon",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Süle G., Kovács-Hostyánszki A., Sárospataki M., Kelemen T. I., Halassy G., Horváth A., Demeter I., Báldi A., Szigeti V.",
+        "year": 2023,
+        "title": "First steps of pollinator-promoting interventions in Eastern European urban areas – positive outcomes, challenges, and recommendations",
+        "journal_or_publisher": "Urban Ecosystems 26: 1783-1797",
+        "doi": "10.1007/s11252-023-01420-1",
+        "url": "https://doi.org/10.1007/s11252-023-01420-1"
+      },
+      "quote": "we sampled six sites sown with a herbaceous seed mixture of 44 native and adventive plant species originating from a Hungarian distributor (Mix1 ...), and another six sites sown with an ornamental seed mixture of 40 different flower varieties",
+      "verified": true,
+      "verification": {
+        "how": "Crossref API: DOI resolves to exact title, Urban Ecosystems 26:1783-1797 (2023), nine authors (draft listed six; corrected); open-access full text read on link.springer.com in browser",
+        "result": "Full text states the 2018 programme start, 'six sites sown with a herbaceous seed mixture of 44 native and adventive plant species', '40 different flower varieties ... containing at least 10 North American annual species', 'Mix 1, the mainly native mixture ... provided a longer flowering period from June', and funding 'Horizon 2020 ... grant agreement No. 101003476'."
+      },
+      "notes": "Overall effects of the interventions were 'relatively minor' due to the 2022 drought and management inaccuracies (abstract). The flowering-period sentence is in the discussion, not a tested statistical result. Mix 1 also contains adventive (non-native) species. Paper warns invasive Erigeron annuus and Solidago sp. 'potentially could spread in the rarely mown sites' and that 'Seed mixes containing non-native plants pose a potential risk to urban green spaces, as well as semi-natural and protected areas in the neighbourhood'. Hungarian name 'egynyári seprence' confirmed in the Budapest environment report 2022 table ('egynyári seprence (Stenactis annua)').",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-021",
+      "claim": "District XII's 'Kertemben a természet' scheme recognises near-natural gardens of at least 50 m² with natural soil, judged on seven criteria including plant and animal diversity, soil life and keeping rainwater on site, and may award gift vouchers of 100,000, 50,000 or 25,000 Ft.",
+      "names": {
+        "hu": [
+          "Kertemben a természet",
+          "Méhbarát Hegyvidék",
+          "Hegyvidék"
+        ],
+        "scientific": [],
+        "en": []
+      },
+      "value": 50,
+      "range": null,
+      "unit": "m² minimum garden size",
+      "place": "District XII gardens (private, condominium, company, school, care institutions)",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII municipal call for 2026.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2026,
+        "title": "Kertjeinkben a természet program – „Kertemben a természet” pályázati felhívás",
+        "journal_or_publisher": "zold.hegyvidek.hu",
+        "doi": null,
+        "url": "https://zold.hegyvidek.hu/lakossagnak/kertemben-termeszet/kertemben-termeszet-2026-260217"
+      },
+      "quote": "Pályázni minimum 50 m2 alapterületű, természetes talajkapcsolattal rendelkező kerttel ... lehet. ... arany fokozat: 100.000 Ft értékű ajándékutalvány",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://zold.hegyvidek.hu/lakossagnak/kertemben-termeszet/kertemben-termeszet-2026-260217 (redirects to download.php?docID=101893, PDF, 3 pages); text read in full",
+        "result": "Text: 'minimum 50 m2 alapterületű, természetes talajkapcsolattal rendelkező kerttel'; seven listed criteria (1 plant and animal diversity, 2 soil life, 3 keeping rainwater on site / wetland habitats, ...); 'Minden évben a zsűri külön díjazhat' gold 100.000, silver 50.000, bronze 25.000 Ft vouchers. Range field removed because it mixed units (Ft vs m²)."
+      },
+      "notes": "Recognition scheme, not a planting subsidy. Every garden judged near-natural gets a 'Kertemben a természet' sign; prizes are optional each year. Native plants are not an explicit criterion; diversity is. Applications are open year-round; those in by 10 May are judged that year.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-022",
+      "claim": "A survey of 12 Hungarian garden centres across spring, summer and autumn recorded 93,788 individuals of 67 alien plant species, seven of them recorded for the first time in Hungary, and the authors conclude garden centres can act as invasion hubs.",
+      "names": {
+        "hu": [
+          "Magyarország",
+          "kertészet"
+        ],
+        "scientific": [],
+        "en": [
+          "garden centre"
+        ]
+      },
+      "value": 93788,
+      "range": null,
+      "unit": "alien plant individuals recorded (67 species, 7 new for Hungary) in 12 garden centres",
+      "place": "12 garden centres in Hungary",
+      "evidence_level": 4,
+      "level_note": "Level 4: national study; site list (whether any Budapest garden centre was included) not checked; no District XII or Budapest-specific garden-centre data found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Sonkoly J., Molnár V. A., Török P., Süveges K., Takács A. S.",
+        "year": 2025,
+        "title": "Nurseries and garden centres act as hubs of alien plant invasions: a case study from Hungary",
+        "journal_or_publisher": "Preslia 97(4): 659-675",
+        "doi": "10.23855/preslia.2025.659",
+        "url": "https://doi.org/10.23855/preslia.2025.659"
+      },
+      "quote": "A total of 93,788 individuals of 67 alien species were recorded, seven of which were recorded for the first time in this country.",
+      "verified": true,
+      "verification": {
+        "how": "scite unavailable; Crossref API: DOI resolves to title + subtitle 'a case study from Hungary', authors Sonkoly, Molnár V., Török, Süveges, Takács, Preslia 97(4):659-675, 2025; abstract read",
+        "result": "Abstract states 12 garden centres, three seasons, 'A total of 93,788 individuals of 67 alien species were recorded, seven of which were recorded for the first time in this country', and 'garden centres can act as invasion hubs'."
+      },
+      "notes": "Counts include weeds growing in pots, flowerbeds and pavement cracks of the garden centres, not only plants for sale. Authors say seeds in containers 'are likely to be transported to distant areas by customers' - an inference, not measured.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-023",
+      "claim": "In a questionnaire covering 144 Hungarian protected areas, managers ranked invasive alien species as the top threat (European managers ranked habitat loss first), and black locust was named the most harmful species in most Hungarian protected areas, together with the domestic cat.",
+      "names": {
+        "hu": [
+          "fehér akác",
+          "házimacska",
+          "Magyarország"
+        ],
+        "scientific": [
+          "Robinia pseudoacacia",
+          "Felis catus"
+        ],
+        "en": [
+          "black locust",
+          "domestic cat"
+        ]
+      },
+      "value": 144,
+      "range": null,
+      "unit": "protected areas evaluated",
+      "place": "Hungarian protected areas",
+      "evidence_level": 4,
+      "level_note": "Level 4: national survey; Budapest-level infestation grades are in FLORA-011..013.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Csiszár Á., Kézdy P., Korda M., Bartha D.",
+        "year": 2020,
+        "title": "Occurrence and management of invasive alien species in Hungarian protected areas compared to Europe",
+        "journal_or_publisher": "Folia Oecologica 47(2): 178-191",
+        "doi": "10.2478/foecol-2020-0021",
+        "url": "https://doi.org/10.2478/foecol-2020-0021"
+      },
+      "quote": "In most Hungarian PAs domestic cat (Felis catus Linnaeus, 1758) and black locust (Robinia pseudoacacia L.) were indicated as most harmful species.",
+      "verified": true,
+      "verification": {
+        "how": "scite unavailable; Crossref API: DOI resolves to exact title, authors Csiszár, Kézdy, Korda, Bartha, Folia Oecologica 47:178-191, 2020; abstract read",
+        "result": "Abstract states results from 144 PAs; 'Hungarian respondents put IAS in first place' vs European habitat loss and fragmentation; domestic cat and black locust 'indicated as most harmful species' in most Hungarian PAs."
+      },
+      "notes": "Opinion survey of managers, not field measurement; the questionnaire was itself about invasive species, which may have pushed respondents to rank them first. The European comparison is a previous study of 21 countries. Contrast with FLORA-010: black locust is Hungary's largest forestry tree group by area.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-024",
+      "claim": "Hungarian law obliges every land user to prevent common ragweed from forming flower buds on their property and keep it so until the end of the growing season; a report of neglect must be checked on site within 5 days, public-interest control must then be ordered, and the person who failed to comply must repay its costs within 15 days.",
+      "names": {
+        "hu": [
+          "parlagfű",
+          "ürömlevelű parlagfű"
+        ],
+        "scientific": [
+          "Ambrosia artemisiifolia"
+        ],
+        "en": [
+          "common ragweed"
+        ]
+      },
+      "value": 5,
+      "range": null,
+      "unit": "days to on-site inspection after a report",
+      "place": "Hungary (all land, incl. Budapest gardens)",
+      "evidence_level": 4,
+      "level_note": "Level 4: national law; no District XII ragweed data found (Budapest survey lists ragweed at grade 1 on several reserves, none in District XII).",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Országgyűlés",
+        "year": 2008,
+        "title": "2008. évi XLVI. törvény az élelmiszerláncról és hatósági felügyeletéről (consolidated text)",
+        "journal_or_publisher": "Nemzeti Jogszabálytár / net.jogtar.hu",
+        "doi": null,
+        "url": "https://net.jogtar.hu/jogszabaly?docid=a0800046.tv"
+      },
+      "quote": "A földhasználó köteles az ingatlanon a parlagfű virágbimbójának kialakulását megakadályozni, és ezt követően ezt az állapotot a vegetációs időszak végéig folyamatosan fenntartani.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched consolidated text of 2008. évi XLVI. törvény at net.jogtar.hu; HTML text searched",
+        "result": "17. § (4): 'A földhasználó köteles az ingatlanon a parlagfű virágbimbójának kialakulását megakadályozni...'; (4a): report of breach -> '5 napon belül ... helyszíni ellenőrzést kell lefolytatni' for ordering 'parlagfű elleni közérdekű védekezés'; cost section: costs advanced from the budget, the defaulter must repay 'tizenöt napon belül', otherwise collected; ragweed control 'kell elrendelni' if the land user fails the 17. § (4) duty."
+      },
+      "notes": "Fine amounts not verified (secondary sources say 15,000-5,000,000 Ft; unchecked). Older versions had a 30 June deadline; the current consolidated text has no date. Where control cannot be done without damaging crops, it may be ordered only if ragweed cover exceeds 30%. Ragweed is not on the EU Union list (confirmed: not in the termeszetvedelem.hu table of 49 Union-list plants, see FLORA-025). Standard Hungarian name in the Budapest report table: 'ürömlevelű parlagfű'; the law uses 'parlagfű'.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-025",
+      "claim": "The Hungarian nature conservation authority's table of the 49 plant species on the EU Union list marks five as widespread in the wild in Hungary: tree of heaven (listed 15 Aug 2019), common milkweed, Himalayan balsam, Japanese knotweed and Bohemian knotweed; black locust, goldenrods and common ragweed are not in the table.",
+      "names": {
+        "hu": [
+          "mirigyes bálványfa",
+          "közönséges selyemkóró",
+          "bíbor nebáncsvirág",
+          "japán óriáskeserűfű",
+          "cseh óriáskeserűfű",
+          "akác",
+          "aranyvessző",
+          "parlagfű"
+        ],
+        "scientific": [
+          "Ailanthus altissima",
+          "Asclepias syriaca",
+          "Impatiens glandulifera",
+          "Reynoutria japonica",
+          "Reynoutria × bohemica",
+          "Robinia pseudoacacia",
+          "Solidago spp.",
+          "Ambrosia artemisiifolia"
+        ],
+        "en": [
+          "tree of heaven",
+          "common milkweed",
+          "Himalayan balsam",
+          "Japanese knotweed",
+          "Bohemian knotweed",
+          "black locust",
+          "goldenrods",
+          "common ragweed"
+        ]
+      },
+      "value": 49,
+      "range": null,
+      "unit": "plant species on the EU Union list (5 marked widespread in Hungary)",
+      "place": "EU / Hungary",
+      "evidence_level": 4,
+      "level_note": "Level 4: national authority page on EU law; applies in District XII but no district-specific list exists.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Agrárminisztérium (termeszetvedelem.hu; page footer 'Minden jog fenntartva - Agrárminisztérium')",
+        "year": 2025,
+        "title": "Idegenhonos inváziós fajok jogszabályi vonatkozásai – EU-s jegyzék",
+        "journal_or_publisher": "termeszetvedelem.hu",
+        "doi": null,
+        "url": "https://termeszetvedelem.hu/idegenhonos-invazios-fajok-jogszabalyi-vonatkozasai-eu-s-jegyzek/"
+      },
+      "quote": "Az uniós jegyzéken szereplő 49 növényfaj legfontosabb adatai: ... Ailanthus altissima mirigyes bálványfa 2019.08.15. természetben széles körben elterjedt",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://termeszetvedelem.hu/idegenhonos-invazios-fajok-jogszabalyi-vonatkozasai-eu-s-jegyzek/ ; parsed the plant table (49 rows) and counted rows marked 'természetben széles körben elterjedt'",
+        "result": "Exactly five plant rows marked widespread: Ailanthus altissima mirigyes bálványfa (2019.08.15.), Asclepias syriaca közönséges selyemkóró (2017.08.02.), Impatiens glandulifera bíbor nebáncsvirág (2017.08.02.), Reynoutria × bohemica and R. japonica (2025.07.17.). No Robinia, Solidago or Ambrosia in the page."
+      },
+      "notes": "Dates are the table's 'Jegyzékre kerülés időpontja' (listing date). The Hungarian name in this table is 'mirigyes bálványfa'; the district strategy and the Budapest report use 'bálványfa'. The table misspells 'cseh órisákeserűfű'; the standard form 'cseh óriáskeserűfű' is used in the government office notice (FLORA-009). Black locust, goldenrods and ragweed are not covered by the EU IAS rules, although ragweed control is mandatory under national law (FLORA-024). Whether Hungary has a separate national list of invasive species was not checked here.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-026",
+      "claim": "Under Hungarian Government Decree 408/2016, the 'invasive fine' for breaches concerning invasive alien species ranges from 10,000-200,000 Ft for administrative breaches, 100,000-500,000 Ft for activity deviating from a permit, 100,000-2,000,000 Ft for unlicensed activity, and 500,000-20,000,000 Ft where the breach causes significant damage.",
+      "names": {
+        "hu": [
+          "inváziós bírság",
+          "Magyarország"
+        ],
+        "scientific": [],
+        "en": [
+          "invasive-species fine"
+        ]
+      },
+      "value": null,
+      "range": [
+        10000,
+        20000000
+      ],
+      "unit": "Ft (fine range across categories)",
+      "place": "Hungary",
+      "evidence_level": 4,
+      "level_note": "Level 4: national decree.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Magyarország Kormánya",
+        "year": 2016,
+        "title": "408/2016. (XII. 13.) Korm. rendelet az idegenhonos inváziós fajok betelepítésének vagy behurcolásának és terjedésének megelőzéséről és kezeléséről (consolidated text)",
+        "journal_or_publisher": "net.jogtar.hu",
+        "doi": null,
+        "url": "https://net.jogtar.hu/jogszabaly?docid=a1600408.kor"
+      },
+      "quote": "a) adminisztrációs kötelezettségek megsértése esetén 10 000 Ft – 200 000 Ft, ... d) ha a jogsértés jelentős mértékű kárt okoz, 500 000 Ft – 20 000 000 Ft.",
+      "verified": true,
+      "verification": {
+        "how": "Fetched consolidated text of 408/2016. (XII. 13.) Korm. rendelet at net.jogtar.hu; HTML text searched",
+        "result": "10. § (1) a)-d) states the four ranges verbatim, as the fine under Tvt. 80/A. § ('inváziós bírság'). Draft omitted category b); added."
+      },
+      "notes": "The fine is imposed by the nature conservation authority for breaches concerning invasive alien species (e.g. keeping, selling, releasing listed species without a permit). This check did not establish whether a private garden owner can be fined for simply having a listed plant growing on their land; do not claim that. Consolidated version date not recorded from the page.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "FLORA-027",
+      "claim": "A Central European review states that black locust threatens especially dry and semi-dry grasslands, among the region's most species-rich and endangered habitats, through changes in light regime, microclimate and soil, that a limited pool of native woody species, lack of natural enemies and dense grass and sedge cover can favour black locust monodominant stands over 70 years old, and it recommends tolerance in some areas and strict eradication at valuable sites.",
+      "names": {
+        "hu": [
+          "akác"
+        ],
+        "scientific": [
+          "Robinia pseudoacacia"
+        ],
+        "en": [
+          "black locust",
+          "dry grassland"
+        ]
+      },
+      "value": 70,
+      "range": null,
+      "unit": "years (age of monodominant stands, 'over')",
+      "place": "Central Europe",
+      "evidence_level": 5,
+      "level_note": "Level 5: Central European review. Lower levels searched: District XII and Budapest give black locust cover grades (FLORA-011, -013) but no impact mechanism; Hungary-level PA survey (FLORA-023) is opinion-based.",
+      "programme": null,
+      "study_type": "review",
+      "source": {
+        "authors": "Vítková M., Müllerová J., Sádlo J., Pergl J., Pyšek P.",
+        "year": 2017,
+        "title": "Black locust (Robinia pseudoacacia) beloved and despised: A story of an invasive tree in Central Europe",
+        "journal_or_publisher": "Forest Ecology and Management 384: 287-302",
+        "doi": "10.1016/j.foreco.2016.10.057",
+        "url": "https://doi.org/10.1016/j.foreco.2016.10.057"
+      },
+      "quote": "Robinia is considered invasive, threatening especially dry and semi-dry grasslands, some of the most species-rich and endangered types of habitat in the region, causing extinction of many endangered light-demanding plants and invertebrates",
+      "verified": true,
+      "verification": {
+        "how": "scite unavailable; Crossref: DOI resolves to exact title, Forest Ecology and Management 384:287-302 (2017), authors Vítková, Müllerová, Sádlo, Pergl, Pyšek; abstract read via Semantic Scholar API (open copy PMC6143167)",
+        "result": "Abstract states the grassland threat 'due to changes in light regime, microclimate and soil conditions', the factors favouring 'Robinia monodominant stands over 70 years old', and 'A stratified approach, which combines both tolerance in some areas and strict eradication at valuable sites'. Claim corrected: draft named only grass cover."
+      },
+      "notes": "Review, mostly Czech data; level 5 (Central Europe). Also: 'Without forestry, black locust abundance would decrease during succession in forests with highly competitive and shade tolerant trees.' Relevant to District XII rock grasslands (Denevér út, Ördög-orom) but not measured there. Hungarian 'szárazgyep' is a general term chosen by Claude for 'dry grassland', not from a source; removed from names.hu.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "claim": "A 2018-2023 survey of the plants growing in 1,613 street sections and squares across all Budapest districts (natural habitats excluded) found tree of heaven in 42% and annual fleabane in 43% of the surveyed units, and recorded tree of heaven in all 23 districts, including District XII.",
+      "names": {
+        "hu": [
+          "bálványfa",
+          "egynyári seprence",
+          "Budapest",
+          "Hegyvidék"
+        ],
+        "scientific": [
+          "Ailanthus altissima",
+          "Erigeron annuus"
+        ],
+        "en": [
+          "tree of heaven",
+          "annual fleabane"
+        ]
+      },
+      "value": 42,
+      "range": null,
+      "unit": "% of 1,613 surveyed street sections and squares with tree of heaven present",
+      "place": "Budapest, urban built-up secondary habitats (streets and squares) in all 23 districts",
+      "evidence_level": 2,
+      "level_note": "Level 2: Budapest-wide survey; the inventory lists District XII among the districts where tree of heaven occurred, but no District XII-specific frequency is given.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Rigó A., Malatinszky Á., Barina Z.",
+        "year": 2023,
+        "title": "Inventory of the urban flora of Budapest (Hungary) highlighting new and noteworthy floristic records",
+        "journal_or_publisher": "Biodiversity Data Journal 11: e110450",
+        "doi": "10.3897/bdj.11.e110450",
+        "url": "https://doi.org/10.3897/bdj.11.e110450"
+      },
+      "quote": "We covered 1,613 street sections and squares in all districts of Budapest ... Erigeron annuus (L.) Pers. (43%), Ailanthus altissima (Mill.) Swingle (42%)",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref API: DOI resolves to exact title, authors Rigó, Malatinszky, Barina, Biodiversity Data Journal 11 e110450 (2023); full text read via Europe PMC (PMC10696606) XML",
+        "result": "Full text states the 2018-2023 survey of 1,613 street sections and squares in all districts, secondary habitats only, and lists Ailanthus altissima (42%) and Erigeron annuus (43%) among the 20 most frequent species; inventory row for Ailanthus altissima 'neo' lists districts I-XXIII."
+      },
+      "notes": "New card added during verification (Budapest-level measurement found while checking for higher-level evidence on tree of heaven). Percentages are presence in survey units (street sections/squares), not cover. Natural and semi-natural habitats such as the Buda Hills forests were not surveyed. 'neo' = neophyte (introduced after about 1500). Hungarian names from the Budapest environment report 2022 table ('bálványfa'; 'egynyári seprence (Stenactis annua)', a synonym of Erigeron annuus).",
+      "id": "FLORA-028"
+    },
+    {
+      "claim": "A field study of nine heavily invaded stands in Hungary (at least 70% tree-of-heaven cover; 50 quadrats of 10 × 10 m surveyed in 2016-2017) concludes that fully grown tree-of-heaven-dominated stands can displace other plants by shading and allelopathy, reducing canopy layer diversity.",
+      "names": {
+        "hu": [
+          "bálványfa",
+          "Fóti-Somlyó"
+        ],
+        "scientific": [
+          "Ailanthus altissima"
+        ],
+        "en": [
+          "tree of heaven"
+        ]
+      },
+      "value": 9,
+      "range": null,
+      "unit": "invaded study sites (50 quadrats of 100 m²)",
+      "place": "Nine sites in Hungary: Bócsa, Fóti-Somlyó, Galgahévíz, Gyermely, Isaszeg, Makád, Tök, Tököl, Várvölgy",
+      "evidence_level": 4,
+      "level_note": "Level 4: sites spread across Hungary (most in Pest county, but Bócsa and Várvölgy lie outside Central Hungary). No District XII or Budapest study of tree-of-heaven effects on plant diversity was found in this check.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Demeter A., Saláta D., Tormáné Kovács E., Szirmai O., Trenyik P., Meinhardt S., Rusvai K., Verbényiné Neumann K., Schermann B., Szegleti Zs., Czóbel Sz.",
+        "year": 2021,
+        "title": "Effects of the Invasive Tree Species Ailanthus altissima on the Floral Diversity and Soil Properties in the Pannonian Region",
+        "journal_or_publisher": "Land 10(11): 1155",
+        "doi": "10.3390/land10111155",
+        "url": "https://doi.org/10.3390/land10111155"
+      },
+      "quote": "fully grown A. altissima-dominated stands can displace other taxa by their shading and allelopathy, thereby reducing canopy layer diversity.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref API: DOI resolves to exact title, 11 authors, Land 10:1155 (2021); abstract (Crossref) and open-access full text (mdpi.com, read in browser) checked",
+        "result": "Abstract gives the quoted conclusion; Methods 2.1-2.2 list the nine Hungarian sites with minimum 70% A. altissima cover, 50 quadrats of 10 × 10 m, survey June-July 2016 and 2017."
+      },
+      "notes": "New card added during verification as measured evidence on tree-of-heaven impact, to set beside the unsourced LIFE4OakForests figure in FLORA-006 (40-50 vs 500-600 species). The study compares stands within invaded sites only (correlations between cover, diversity and soil); it has no uninvaded control plots, so it does not give a percentage loss of species. The 'can displace' wording is the authors' conclusion. The authors also see diverse shrub and floor layers as an opportunity for regeneration of invaded areas. Fóti-Somlyó is also a LIFE4OakForests site.",
+      "id": "FLORA-029"
+    }
+  ]
+}

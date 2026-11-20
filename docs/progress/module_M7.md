@@ -1,0 +1,6 @@
+# module_M7 progress
+- 2026-11-17: started; read spec, architecture, HomeBuild contracts, ASSETS furniture/finishes, M6 HomeRoot/StarterFurnisher usage. Probed FBX: kit back is +Z in file space -> model yaw 180 so front = +Z. Next: write Game/Build runtime (CatalogueAsset, PlacementValidator, BuildHistory, GhostPreview, BuildService, BuildInput, BuildModeRoot).
+- Runtime Game/Build written: CatalogueAsset(+CatalogItemExtra), PlacementValidator, BuildHistory, GhostPreview, CatalogueLamp, BuildService, BuildInput, BuildModeRoot; check.sh Contracts+Core+Game/Build OK. Finish price = Ft per m2 (request to ARCH pending). Next: Editor/Build builder (item table, FBX import, prefabs, thumbnails, finishes, pictures, catalogue asset, root prefab).
+- Editor/Build: KitSizes, ItemTable (~95 items), SlotFactory, FurnitureImport, BuilderUtil written. Next: PictureArt, FinishBuilder, ThumbnailRenderer, BuildModeBuilder; then check.sh --editor.
+- All Editor/Build files written (PictureArt, FinishBuilder, ThumbnailRenderer, BuildModeBuilder); check.sh on the 4 brief folders OK. Next: review logic (validator vs M6 starter, wall items, slots), docs/requests/M7.md, docs/modules/M7.md, state.
+- 2026-11-17: requests/M7.md, modules/M7.md written; validator harness 14/14 as designed; final check.sh OK. State written: done.

@@ -1,0 +1,451 @@
+{
+ "module": "M5",
+ "source_draft": "/Users/csabadebreceni/.gemini/antigravity/Projects/HegyvidekSims/docs/literature/DISTRICT_XII_ECOLOGICAL_LITERATURE_REVIEW.md",
+ "lines": "511-603 (+ bibliography 681-716)",
+ "access_date": "2026-11-17",
+ "audited": "2026-11-18",
+ "method_note": "scite/PubMed not needed: all M5 sources are grey literature. Verification by downloading the LIFE in RUNOFF deliverables from varosieso.hu/dokumentumtar (m01, C1, C3.1, DC3.2 model build, DC3.2 climate, A1.3 plans, D.D1.2, Szepesi raingarden), CLIMAAX posters from zold.hegyvidek.hu, Hegyvidék EU-project data sheet and Via Carpatia page; text extracted and searched.",
+ "items": [
+  {
+   "line": 515,
+   "claim": "LIFE in RUNOFF / Városi Eső has code LIFE20 CCA/HU/001774 and is led by the District XII (Hegyvidék) municipality",
+   "verdict": "VERIFIED",
+   "evidence": "m01 cover: 'LIFE20 CCA/HU/001774'; DC3.2 climate report p.2: project 'a Budapest Főváros XII. kerület Hegyvidéki Önkormányzat vezetésével' (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf; https://varosieso.hu/wp-content/uploads/2024/05/DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 516,
+   "claim": "Deliverable C3.1 is by BME Department of Sanitary and Environmental Engineering",
+   "verdict": "WRONG",
+   "evidence": "C3.1 cover says only 'Budapesti Műszaki Egyetem', 2022. augusztus; no department named (https://varosieso.hu/wp-content/uploads/2024/01/C3.1_BP12-Vizgyujtok.pdf)",
+   "correct_value": "Budapesti Műszaki Egyetem, August 2022 (department not stated)"
+  },
+  {
+   "line": 516,
+   "claim": "C3.1 covers a 35-site in situ infiltration campaign across District XII",
+   "verdict": "VERIFIED",
+   "evidence": "C3.1 p.2 map shows infiltration measurement sites (green dots, count not in text); DC3.2 model-build report p.22: 'A zöldfelületek beszivárgási paramétereit a kerületben 35 helyszínen elvégzett felszíni infiltrációs próba eredményei alapján adtuk meg.' (https://varosieso.hu/wp-content/uploads/2026/06/DC3.2_12_lefolyasmodell_epitese_Trinity_fedlappal_with_EN_summary.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 517,
+   "claim": "DC3.2 (Trinity Enviro) is a coupled 1D-2D EPA SWMM 5.2 runoff and sewer model of District XII",
+   "verdict": "VERIFIED",
+   "evidence": "DC3.2 summary: model built in EPA SWMM; 'By coupling the subsurface 1D channel model with the 2D surface model'; software developed for 'EPA SWMM (5.2)'. Trinity Enviro Kft., 2022 május (https://varosieso.hu/wp-content/uploads/2026/06/DC3.2_12_lefolyasmodell_epitese_Trinity_fedlappal_with_EN_summary.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 518,
+   "claim": "DC3.2 climate deliverable used 15 EURO-CORDEX RCM-GCM pairs downscaled to 10-minute precipitation for 2030-2050 and 2050-2070",
+   "verdict": "VERIFIED",
+   "evidence": "DC3.2 climate report: '15 különböző EURO-CORDEX (1.táblázat) regionális klímamodell szimulációból kiindulva, közepes emisszió forgatókönyv (rcp4.5)'; '~10 perces (7,5 perc) idősorokat'; horizons '~2030-2050, ~2050-2070'. Caveat: RCP4.5 only, ~10 min = 7.5 min (https://varosieso.hu/wp-content/uploads/2024/05/DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 519,
+   "claim": "District XII Stormwater Action Plan (m01) dated December 2025",
+   "verdict": "VERIFIED",
+   "evidence": "m01 cover: 'Budapest, 2025. december' (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 519,
+   "claim": "Vulnerability assessment (Serulekenysegvizsgalat_Budapest_VEGLEGES) dated February 2026",
+   "verdict": "VERIFIED",
+   "evidence": "Cover: 'Life in Runoff projekt (LIFE20 CCA/HU/001774) 2026. február'; it is a methodology document for Budapest prepared by Atais Mérnökiroda (https://varosieso.hu/wp-content/uploads/2026/11/Serulekenysegvizsgalat_Budapest_VEGLEGES.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 520,
+   "claim": "Interreg HU-SK #mountgreenfra runs Nov 2024 - Apr 2027, led by District XII, includes Svábhegy-Győri út catchment work and Margaréta playground underground storage",
+   "verdict": "VERIFIED",
+   "evidence": "Via Carpatia project page: 'November 1, 2024 – April 30, 2027' (https://viacarpatia.eu/en/?p=9609); Hegyvidék EU-project data sheet: Hegyvidéki Önkormányzat 'vezető partnerként'; 'felszín alatti víztározók létrehozása a Margaréta játszótérnél'; 'a Svábhegy és a Győri út közötti vízgyűjtő területre vonatkozóan egy integrált felszíni vízgazdálkodási akcióterv' (https://hegyvidek.hu/onkormanyzat/kozerdeku-adatok/gazdalkodasi-adatok/3-3-mukodes/3-3-3-vi-1-eu)",
+   "correct_value": "Svábhegy-Győri út item is an integrated surface-water action plan, not built green infrastructure"
+  },
+  {
+   "line": 520,
+   "claim": "#mountgreenfra includes Város-kút pond restoration",
+   "verdict": "WRONG",
+   "evidence": "Data sheet: 'a Városkút vizének az erre a célra kialakítandó tóba történő bevezetése' i.e. routing Városkút water into a pond still to be built (https://hegyvidek.hu/onkormanyzat/kozerdeku-adatok/gazdalkodasi-adatok/3-3-mukodes/3-3-3-vi-1-eu)",
+   "correct_value": "routing Városkút spring water into a new pond (not restoration of an existing pond)"
+  },
+  {
+   "line": 522,
+   "claim": "Catchment parameters come from the FCSM / Trinity Enviro SWMM 5.2 model",
+   "verdict": "WRONG",
+   "evidence": "m01 Table 1 source line: 'Forrás: Budapest Környezeti Állapotértékelése, 2023' (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "Budapest Környezeti Állapotértékelése 2023, as reproduced in m01 Table 1"
+  },
+  {
+   "line": 524,
+   "claim": "Nagy-Ördög-árok: length 7,319 m, catchment 42.17 km2, Q1% 25.63 m3/s, heavy-rain runoff 20.29 m3/s",
+   "verdict": "VERIFIED",
+   "evidence": "m01 Table 1: 'Nagy-Ördög-árok 7319 25,63 42,17 20,29' with columns Fővárosi szakasz hossza (m), Kilépő vízhozam (Q1%), Vízgyűjtőterület (km2), Heves lefolyás (m3/s). Caveat: 7,319 m is the length within Budapest, not 'total length' (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "7,319 m is the Budapest section length ('fővárosi szakasz hossza')"
+  },
+  {
+   "line": 524,
+   "claim": "Nagy-Ördög-árok collects runoff via Zugliget/Hűvösvölgy, runs in a culvert beneath Városmajor/Krisztinaváros and enters the Danube at Erzsébet-híd",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "m01 p.9 only says the stream goes underground before entering the district and resurfaces 'az Erzsébet-híd feletti dunai torkolatnál'; Zugliget/Hűvösvölgy/Városmajor routing not stated (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "Danube mouth above Erzsébet híd is supported; the rest is not"
+  },
+  {
+   "line": 525,
+   "claim": "Diós-árok: length 3,351 m, catchment 6.50 km2, Q1% 11.23 m3/s, heavy-rain runoff 5.53 m3/s",
+   "verdict": "VERIFIED",
+   "evidence": "m01 Table 1: 'Diós-árok 3351 11,23 6,50 5,53' (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 525,
+   "claim": "Diós-árok drains a Svábhegy-Kútvölgy-Szent János Kórház-Városmajor axis",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "m01 p.9: Diós-árok joins at Szent János Kórház, lowest ~2 km is closed conduit, carries Városkút spring water, rain and layer water 'a Sváb- és az Isten-hegy között'. Kútvölgy/Városmajor not stated (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "between Sváb-hegy and Isten-hegy, joining at Szent János Kórház"
+  },
+  {
+   "line": 526,
+   "claim": "Irhás-árok (with Farkas-völgy): length 2,219 m, catchment 2.30 km2, heavy-rain runoff 2.74 m3/s",
+   "verdict": "VERIFIED",
+   "evidence": "m01 Table 1: 'Irhás-árok 2219 - 2,3 2,74' (no Q1% given). 'Farkas-völgy' and Csillebérc-Farkasrét-Gazdagrét drainage area are not in the source (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "Irhás-árok only; Farkas-völgy not mentioned"
+  },
+  {
+   "line": 528,
+   "claim": "Total District XII sewer length 148.5 km",
+   "verdict": "VERIFIED",
+   "evidence": "m01 Table 6: 'összesen 148.5 km 100%' (gravity 147.9 km, pressure 0.6 km; source FCSM) (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 529,
+   "claim": "Combined sewer 124.0 km (83.5%) carries wastewater and stormwater together",
+   "verdict": "VERIFIED",
+   "evidence": "m01 Table 5: 'Egyesített ... 124 83' (km, %); text 'mintegy 83%-a egyesített rendszerű' (source FCSM). 83.5% is over-precise (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "124 km, about 83%"
+  },
+  {
+   "line": 530,
+   "claim": "Separate sanitary sewer 20.2 km (13.6%)",
+   "verdict": "WRONG",
+   "evidence": "m01 Table 5: 'Szennyvíz ... 20 14'; text '14%-a elválasztott szennyvíz' (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "20 km, about 14%"
+  },
+  {
+   "line": 531,
+   "claim": "Separate stormwater sewer only 4.3 km (2.9%), vs Budapest average 13%",
+   "verdict": "WRONG",
+   "evidence": "m01 Table 5: 'Csapadék 612 13 4 3'; text 'kevés elválasztott csapadékcsatorna van (3% a budapesti 13%-hoz képest)'. Budapest 13% is correct; 4.3 km/2.9% over-precise (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "4 km, about 3% (Budapest 13% correct)"
+  },
+  {
+   "line": 532,
+   "claim": "SWMM model has ~5,000 manholes, ~3,100 storm inlets, ~5,000 roof, ~5,000 road and ~5,000 green/yard sub-catchments",
+   "verdict": "VERIFIED",
+   "evidence": "DC3.2 summary: 'about 3100 sinkholes of different types ... about 5000 manholes, about 5000 roof type of catchments, about 5000 road surface type og catchments, about 5000 green and paved surface type of catchments' (https://varosieso.hu/wp-content/uploads/2026/06/DC3.2_12_lefolyasmodell_epitese_Trinity_fedlappal_with_EN_summary.pdf)",
+   "correct_value": "'green and paved' (other) surfaces rather than 'green/yard'"
+  },
+  {
+   "line": 534,
+   "claim": "Road gradients of 8-22% on named streets accelerate sheet flow to 2.0-4.5 m/s",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found giving these slopes or velocities; m01 only says water flows fast on paved streets ('nagy sebességgel folyik le a víz') without numbers",
+   "correct_value": null
+  },
+  {
+   "line": 535,
+   "claim": "At v>2 m/s storm grates bypass 40-65% of approaching runoff",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source states 40-65%. m01 p.47 qualitatively: on steeper roads 'sokszor nem tudják elnyelni a víznyelők' (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 536,
+   "claim": "Surcharging pressurises lower collectors and lifts manhole covers (qualitative)",
+   "verdict": "VERIFIED",
+   "evidence": "m01 p.43: 'A csatonahálózat fedlapjai, víznyelőrácsai elmozdulhatnak, megemelkedhetnek'; p.57-58 SWMM shows surface flooding where water flows up from manholes, larger floods at lower points (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 536,
+   "claim": "Flooding occurs whenever 10-minute rainfall exceeds 18-22 mm/10 min; named collectors (Németvölgy, Alkotás u., Déli pu. etc.)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No threshold in any source. m01 says the combined network is mostly sized for a 2-year 10-minute rain in hilly areas; SWMM-critical 2024 events were 10-25 mm in 90-120 min (~2-4-year return) (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 544,
+   "claim": "Runoff coefficients come from the 35 test sites and SWMM calibration",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "DC3.2 states the 35 tests set green-area infiltration parameters, but no runoff coefficient (psi) values are published in DC3.2 or C3.1 (https://varosieso.hu/wp-content/uploads/2026/06/DC3.2_12_lefolyasmodell_epitese_Trinity_fedlappal_with_EN_summary.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 545,
+   "claim": "Impervious roofs/roads (slope>5%) psi = 0.85-0.95",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not stated in C3.1, DC3.2 or the CLIMAAX drought poster",
+   "correct_value": null
+  },
+  {
+   "line": 545,
+   "claim": "70-90% of urban precipitation runs off immediately into sewers (CLIMAAX drought poster)",
+   "verdict": "VERIFIED",
+   "evidence": "Aszály poster: 'A magyar városokban, így a Hegyvidéken is jellemzően az esővíz 70–90%-át azonnal elvezetik csatornákba' (https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/aszaly-hegyvideken)",
+   "correct_value": null
+  },
+  {
+   "line": 546,
+   "claim": "Compacted turf on Kiscell clay: fc 5-15 mm/h; cloudbursts 19-33 mm/10 min; psi 0.45-0.65 on slopes >8%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives these values; DC3.2 does not publish infiltration rates; no 19-33 mm/10 min range found",
+   "correct_value": null
+  },
+  {
+   "line": 547,
+   "claim": "Reduced-mowing meadow: fc 25-45 mm/h, psi 0.20-0.35, +15-22% soil moisture recharge",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found",
+   "correct_value": null
+  },
+  {
+   "line": 548,
+   "claim": "Closed oak-beech-hornbeam forest: fc 60-120 mm/h, interception 3.5-6.0 mm, psi 0.05-0.15 (0.18-0.28 in extreme storms)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No District XII or cited source gives these values",
+   "correct_value": null
+  },
+  {
+   "line": 549,
+   "claim": "Degraded/Ailanthus slope: interception 1.5-2.5 mm, hydrophobicity -40-60% infiltration, psi 0.35-0.55, 3.2-5.5x erosion",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found",
+   "correct_value": null
+  },
+  {
+   "line": 552,
+   "claim": "Diana utca-Gyöngyvirág cistern: 30 m3 total, 3 x 10 m3 units",
+   "verdict": "VERIFIED",
+   "evidence": "varosieso.hu/dianautca: tank '3 darab 10 m3-es, egymással összekapcsolt elemből áll', 'összesen 30 m3-es'; m01 p.15 '30 m3'. Street is Gyöngyvirág út, not utca (https://varosieso.hu/dianautca/; https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "Gyöngyvirág út"
+  },
+  {
+   "line": 552,
+   "claim": "Cistern units are Leier",
+   "verdict": "VERIFIED",
+   "evidence": "Construction plans: 'Ciszterna: (Leier előregyártott elemekből)' (https://varosieso.hu/wp-content/uploads/2024/01/A1.3_BP12_ciszterna_Gyongyvirag_Diana_tervek.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 552,
+   "claim": "Cistern intercepts road runoff before it reaches Istenhegyi út",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not stated; varosieso.hu says it catches water running off the hill to protect lower streets",
+   "correct_value": null
+  },
+  {
+   "line": 553,
+   "claim": "Öröm utca parcel 8817/3: 20 m3 = 10 m3 storage + 10 m3 infiltration, sand trap, water for irrigating municipal beds",
+   "verdict": "VERIFIED",
+   "evidence": "Plans: 'Öröm utca hrsz.: 8817/3'; D.D1.2: 'Öröm utca vége (HRSZ: 8817/3)'; varosieso.hu/oromutca: '10 m3-es tározó', '10 m3-es szikkasztó', 'teljes kapacitása 20 m3', 'homokfogóval és olajfogóval', used for 'öntözésére' of small public green areas (https://varosieso.hu/wp-content/uploads/2024/01/A1.3_BP12_ciszterna_Orom-utca_tervek.pdf; https://varosieso.hu/wp-content/uploads/2026/07/D.D1.2_Demo-helyszinek-monitoring_Trinity.pdf; https://varosieso.hu/oromutca/)",
+   "correct_value": "'bee pastures' not stated for Öröm utca"
+  },
+  {
+   "line": 554,
+   "claim": "Szepesi/Pagony rain gardens: fc>100 mm/h media, 15-25 cm ponding, retain 0.25-0.40 m3/m2, cut peaks 40-75%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Szepesi design describes a stepped ditch with 40 cm deep 'mederlencse' pools, no infiltration rate or peak reduction; m01 gives Pagony system ~65 m3 retention. None of the draft's numbers found (https://varosieso.hu/wp-content/uploads/2026/06/D.A1.3_BP12_raingarden_Szepesi.pdf; https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "Pagony utca system ~65 m3 (m01)"
+  },
+  {
+   "line": 555,
+   "claim": "KÉSZ/Action Plan mandate 1.0-2.5 m3 on-lot storage per 100 m2 impervious reduces combined sewer overflow 28-45%",
+   "verdict": "WRONG",
+   "evidence": "m01 regulation table: rules differ by KÉSZ: 1 m3 per started 500 m2, per 50 m2, or per 20 m2 of paved/built area; no overflow-reduction figure anywhere (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "1 m3 per 500, 50 or 20 m2 depending on KÉSZ (=0.2, 2 or 5 m3 per 100 m2); 28-45% unverifiable"
+  },
+  {
+   "line": 560,
+   "claim": "C1 by Zempléni & Szépszó (2023/2024), HungaroMet, title 'Klímamodellezés és érzékenységi szimulációk Budapest XII. kerületére'",
+   "verdict": "WRONG",
+   "evidence": "C1 cover: 'Budapest XII. kerület Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről, C1. - Helyi éghajlatváltozási modellek kidolgozása'; memos 'Készítette: Zempléni Zsuzsanna, Felelős: Szépszó Gabriella', OMSZ 2023 szept. / HungaroMet 2024 febr. (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": "Zempléni Zsuzsanna (author), Szépszó Gabriella (responsible); title '...alkalmazkodási lehetőségekről'"
+  },
+  {
+   "line": 563,
+   "claim": "District XII grid cells are 60% urban / 40% natural, natural split 50% trees / 50% park",
+   "verdict": "VERIFIED",
+   "evidence": "C1 p.9 (summary) and memo p.2: 'Az ilyen rácspontok 60 %-a városi, 40 %-a természetes felszín'; 'referencia: 50 % fa, 50 % park' (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 563,
+   "claim": "5 modification scenarios over 2045-2055 plus extreme summer 2052",
+   "verdict": "WRONG",
+   "evidence": "C1: three experiment groups (ALBEDÓ, ZÖLDÍTÉS, ÖNTÖZÉS). Greening ran April-October 2045; albedo 2046-2055 for all Budapest; watering two 4-day August 2045 periods. No 2052 anywhere (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": "3 experiment groups; greening = April-Oct 2045 only"
+  },
+  {
+   "line": 569,
+   "claim": "Baseline reference ~48 tropical nights and ~34 heatwave days; roof/road albedo 0.15-0.20",
+   "verdict": "WRONG",
+   "evidence": "No reference counts in C1. Albedo baseline: 'az utak albedója 0,08-ról 0,58-ra, a tetőké 0,15-ről 0,65-re' (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": "roads 0.08, roofs 0.15; reference counts not given"
+  },
+  {
+   "line": 570,
+   "claim": "NATURE (30/70, all trees): Tmin -0.3 to -1.2 °C (max -1.4)",
+   "verdict": "VERIFIED",
+   "evidence": "C1 memo p.3: 'minimum-hőmérséklet csökkenés területi átlaga 0,3–1,2 °C, a legtöbb esetben 0,6 °C alatti'; 'Adott rácspontban a csökkenés és a növekedés maximuma is ≈1,4 °C' (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 570,
+   "claim": "NATURE: tropical nights -3.9 d (-8 to -11%), max -8 d",
+   "verdict": "VERIFIED",
+   "evidence": "C1 memo p.4: 'A zöldterület növelésének hatására a csökkenés: 3,9 nap (8–11 %)'; 'csökkenés maximuma 8 nap' (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 570,
+   "claim": "NATURE: Tmax -0.1 to -0.4 °C",
+   "verdict": "WRONG",
+   "evidence": "C1: Tmax change '0–0,3 °C különbség (legtöbb esetben 0,2 °C alatt)', grid-point max ≈0.4 °C, and no clear cooling signal (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": "0-0.3 °C, no clear direction; grid max ≈0.4"
+  },
+  {
+   "line": 570,
+   "claim": "NATURE: heatwave days (Tmean>=25) -1.8 to -2.3 d (-5 to -10%)",
+   "verdict": "WRONG",
+   "evidence": "C1: first-degree days '1,8–2,2 nap (5–7 %)'; second-degree '1,0–2,3 nap (2–10 %)'. Draft mixed the two (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": "-1.8 to -2.2 d (5-7%) first-degree"
+  },
+  {
+   "line": 571,
+   "claim": "URBAN (90/10, all park): Tmin +0.6 to +1.2 °C (max +1.4)",
+   "verdict": "VERIFIED",
+   "evidence": "C1 memo p.3: 'minimum-hőmérséklet növekedés 0,6–1,2 °C'; max ≈1.4 °C (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 571,
+   "claim": "URBAN: tropical nights +6.8 to +7.9 d (+16 to +19%), max +12 d",
+   "verdict": "VERIFIED",
+   "evidence": "C1 memo p.4: 'növekedés: 6,8–7,9 nap (16–19 %)'; 'növekedésé 12 nap' (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 571,
+   "claim": "URBAN: Tmax +0.2 to +0.6 °C",
+   "verdict": "WRONG",
+   "evidence": "C1: Tmax change 0-0.3 °C, grid max ≈0.4 °C",
+   "correct_value": "0-0.3 °C"
+  },
+  {
+   "line": 571,
+   "claim": "URBAN: heatwave days +3.0 to +5.6 d (+7 to +25%)",
+   "verdict": "WRONG",
+   "evidence": "C1: first-degree '3,0–4,4 nap (7–16 %)'; second-degree '2,4–5,6 nap (6–25 %)'. Draft mixed the two",
+   "correct_value": "+3.0 to +4.4 d (7-16%) first-degree"
+  },
+  {
+   "line": 571,
+   "claim": "Asymmetric penalty: losing trees warms nights ~2x more than greening cools them",
+   "verdict": "VERIFIED",
+   "evidence": "C1 p.13: 30% green increase cut tropical nights by 4, 30% decrease raised them by 7-8 in April-October; 'a csökkentés hatására kétszer akkora negatív hatás volt elérhető'. Applies to tropical-night counts, not Tmin degrees (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 572,
+   "claim": "ALBEDO 0.65: Tmin -0.1 to -0.4 °C, tropical nights -1.5 to -3.0 d, Tmax -0.2 to -0.5 °C, heatwave -1.5 to -3.2 d; most effective daytime lever",
+   "verdict": "WRONG",
+   "evidence": "C1 p.8: Tmin and tropical nights 'alig látható változás'; Tmax 'egyes rácspontokban 0,2–0,3 °C, míg teljes területre ez maximum 0,16 °C'; surface Tmax >10 °C lower in summer; run for whole Budapest 2046-2055 (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": "Tmin/tropical nights barely change; Tmax max 0.16 °C area-wide; heatwave counts not reported in summary"
+  },
+  {
+   "line": 573,
+   "claim": "WATER: 1 mm on roads at 06:00 UTC daily; ~0 °C Tmin, -0.02 to -0.05 °C Tmax; ineffective; evaporates <1 h",
+   "verdict": "WRONG",
+   "evidence": "C1 p.10-11: 8 timing runs (0-21 UTC), 1 mm over 3 h; Tmin cut 0.05-0.29 °C (2 m), Tmax 0.01-0.7 °C, daily mean 0.16-0.31 °C; timing does not affect daily mean. No 'ineffective' or <1 h statement (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": "1 mm/3 h at 8 times; daily-mean 2 m cooling 0.16-0.31 °C"
+  },
+  {
+   "line": 574,
+   "claim": "ALL combined run: Tmin -0.5 to -1.5 °C, tropical nights -5.5 to -9.5 d, offsets ~35-50% of warming",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "C1 contains no combined experiment (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 581,
+   "claim": "10-yr 10-min intensity present 19.0 mm/10 min; SSP trajectories 25.5-41.8 mm; '+72%/+63%' from DC3.2",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "DC3.2 climate uses RCP4.5 only (no SSPs), for station 44527 Budapest-Pestszentlőrinc (District XVIII), with IDF tables (10-yr, 10-min median 150.10 near future, 154.83 far future, unit not printed in text). No 19.0 mm or +72/+63% found (https://varosieso.hu/wp-content/uploads/2024/05/DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 585,
+   "claim": "Peak hillside storm runoff 25.8 m3/s now, rising to 34-66 m3/s by scenario (SWMM DC3.2)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No such SWMM output; DC3.2 model report only ran fictitious test storms; m01 SWMM results are flood volumes for Aug 2024 events (https://varosieso.hu/wp-content/uploads/2026/06/DC3.2_12_lefolyasmodell_epitese_Trinity_fedlappal_with_EN_summary.pdf; https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 589,
+   "claim": "Sewer surcharge frequency 1/decade now to 1.8-4.8/decade; poster says '10-yr rain every 4 years'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Heavy-rain CLIMAAX poster contains no numbers and no such phrase (https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/heves-esozesek)",
+   "correct_value": null
+  },
+  {
+   "line": 593,
+   "claim": "Summer root-zone soil moisture index 0.48/0.36 now, falling to 0.15/0.09 (CLIMAAX WASP + SURFEX)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found; C1 SURFEX runs report temperature indices only",
+   "correct_value": null
+  },
+  {
+   "line": 594,
+   "claim": "Young trees require 5+ years irrigation (CLIMAAX)",
+   "verdict": "VERIFIED",
+   "evidence": "Aszály poster: earlier saplings were watered to age 3, 'most már 5 éves korig szükséges ezt megtenni' (https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/aszaly-hegyvideken)",
+   "correct_value": "up to age 5 (not '5+ years')"
+  },
+  {
+   "line": 597,
+   "claim": "15 springs in the 2018 municipal cadastre; 9/15 active in August now, falling to 1-8/15",
+   "verdict": "WRONG",
+   "evidence": "m01 Table 2 (from the 2018 spring cadastre) lists 15 entries, of which 2 are ponds (Béka-tó, Istenszeme-tó); 5 springs marked 'elapadt'. No August activity data or projections (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf)",
+   "correct_value": "13 springs + 2 ponds; trajectories unverifiable"
+  },
+  {
+   "line": 690,
+   "claim": "C3.1 dated 2023, BME Vízi Közmű és Környezetmérnöki Tanszék",
+   "verdict": "WRONG",
+   "evidence": "C3.1 cover: 'Budapesti Műszaki Egyetem 2022. augusztus' (https://varosieso.hu/wp-content/uploads/2024/01/C3.1_BP12-Vizgyujtok.pdf)",
+   "correct_value": "BME, August 2022"
+  },
+  {
+   "line": 691,
+   "claim": "DC3.2 runoff model dated 2024",
+   "verdict": "WRONG",
+   "evidence": "Cover: 'Trinity Enviro Kft. 2022 május' (https://varosieso.hu/wp-content/uploads/2026/06/DC3.2_12_lefolyasmodell_epitese_Trinity_fedlappal_with_EN_summary.pdf)",
+   "correct_value": "May 2022"
+  },
+  {
+   "line": 692,
+   "claim": "DC3.2 climate projections by Trinity Enviro & BME (2024)",
+   "verdict": "WRONG",
+   "evidence": "Cover: 'Trinity Enviro Kft. 2023 március'; authors Dr. Honti Márk, Varga Laura (https://varosieso.hu/wp-content/uploads/2024/05/DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf)",
+   "correct_value": "Trinity Enviro, March 2023 (Honti, Varga)"
+  }
+ ],
+ "totals": {
+  "items": 62,
+  "VERIFIED": 25,
+  "WRONG": 19,
+  "UNVERIFIABLE": 18,
+  "cards_written": 17
+ }
+}

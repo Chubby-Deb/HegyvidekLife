@@ -1,0 +1,5 @@
+- 2026-11-18 started verification
+- 2026-11-18 unit 1 done: script check all «» quotes verbatim+near timestamp (all pass); speaker/vote/number checks of sections 1, 2.1-2.8, 3 done
+- 2026-11-18 unit 2 done: 10 spot-checks (00:35:10, 02:38:02, 04:34:55, 04:40:27, 05:23:36, 05:30:49, 05:32:09, 05:15:50, 05:20:13, 04:16:14) + extra grep (játszótér 00:55:25)
+- 2026-11-18 unit 3 done: OMtquTsbzFg.md rewritten with marks; 202 quotes re-machine-checked, 0 bad
+- 2026-11-18 unit 4 done: OMtquTsbzFg.verification.md written. ALL DONE <!-- COMPLETE -->

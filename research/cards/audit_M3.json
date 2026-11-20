@@ -1,0 +1,212 @@
+{
+ "topic": "audit_M3",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "AGM3-001",
+   "claim": "The EU LIFE project 'LIFE 4 Oak Forests' (LIFE16 NAT/IT/000245) restores Natura 2000 oak forests in Italy and Hungary and runs from 1 July 2017 to 31 December 2026; the Duna-Ipoly National Park Directorate is one of its associated beneficiaries.",
+   "names": {
+    "hu": [
+     "Duna-Ipoly Nemzeti Park Igazgatóság",
+     "Magyarország"
+    ],
+    "scientific": [
+     "Quercus"
+    ],
+    "en": [
+     "Danube-Ipoly National Park Directorate",
+     "oak"
+    ]
+   },
+   "value": null,
+   "range": [
+    2017,
+    2026
+   ],
+   "unit": "project years",
+   "place": "Natura 2000 oak forests in Hungary and Italy",
+   "evidence_level": 4,
+   "level_note": "Project covers Hungary (and Italy); no District XII or Budapest site confirmed on the project page (HUDI20009 not mentioned).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "LIFE 4 Oak Forests consortium",
+    "year": null,
+    "title": "1. About the project",
+    "journal_or_publisher": "LIFE 4 Oak Forests project website",
+    "doi": null,
+    "url": "https://www.life4oakforests.eu/?p=30"
+   },
+   "quote": "Associated beneficiaries: BfNPD, BNPD, DINPD, MTA Ecological RC, ETTE, WWF",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Project page life4oakforests.eu/?p=30 fetched; reference code and dates confirmed via EU LIFE database search result",
+    "result": "code, dates and DINPD as associated beneficiary confirmed; quote is from project page"
+   },
+   "notes": "Draft wrongly says DINPI leads the Hungarian part; coordinator is Italian ('MAR'). No deadwood figures (draft's 25.3 to 40.4 m3/ha) were found in any project page. Code and dates also listed in the EU LIFE public database (webgate.ec.europa.eu/life/publicWebsite/project/LIFE16-NAT-IT-000245/...)."
+  },
+  {
+   "id": "AGM3-002",
+   "claim": "The LIFE 4 Oak Forests project plans to restore about 1555 ha of oak forest in Hungary and about 511 ha in Italy, in 24 project areas (19 in Hungary).",
+   "names": {
+    "hu": [
+     "Magyarország"
+    ],
+    "scientific": [
+     "Quercus"
+    ],
+    "en": [
+     "oak"
+    ]
+   },
+   "value": 1555,
+   "range": null,
+   "unit": "ha (planned restoration area, Hungary)",
+   "place": "Project areas in Hungary",
+   "evidence_level": 4,
+   "level_note": "Country-level project total; no District XII share stated.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "LIFE 4 Oak Forests consortium",
+    "year": null,
+    "title": "1. About the project",
+    "journal_or_publisher": "LIFE 4 Oak Forests project website",
+    "doi": null,
+    "url": "https://www.life4oakforests.eu/?p=30"
+   },
+   "quote": "In Hungary about 1555 ha and in Italy about 511 ha will be restored by the project",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Project page fetched; value found in Section 1.3 Objective 2",
+    "result": "value present"
+   },
+   "notes": "Planned target ('will be restored'), not an achieved result. The 19 Hungarian units are called project areas, not Natura 2000 sites."
+  },
+  {
+   "id": "AGM3-003",
+   "claim": "Budapest District XII (Hegyvidék) was a transfer partner of the URBACT network BeePathNet (2018-2021), led by Ljubljana, and hosted the network's Phase II kick-off in 2019.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "Budapest XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék",
+     "Budapest 12th District"
+    ]
+   },
+   "value": null,
+   "range": [
+    2018,
+    2021
+   ],
+   "unit": "project years",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII is itself the named partner.",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "URBACT",
+    "year": null,
+    "title": "BeePathNet",
+    "journal_or_publisher": "URBACT (EU Interreg programme)",
+    "doi": null,
+    "url": "https://urbact.eu/networks/beepathnet"
+   },
+   "quote": "Transfer partners: 12th District of Budapest (Hegyvidék) - Hungary, Amarante - Portugal, Bydgoszcz - Poland, Cesena - Italy, Nea Propontida - Greece",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "URBACT network page fetched",
+    "result": "partner listed; dates 04/04/2018-06/04/2021"
+   },
+   "notes": "Hegyvidék is not listed as a BeePathNet Reloaded (2021-2022) partner, contrary to the draft. Quote assembled from the page's partner list."
+  },
+  {
+   "id": "AGM3-004",
+   "claim": "The first Hungarian specimen of the brown marmorated stink bug was a male collected on 11 October 2013 inside a building of the Buda Arboretum in Budapest.",
+   "names": {
+    "hu": [
+     "ázsiai márványospoloska",
+     "Budai Arborétum",
+     "Budapest"
+    ],
+    "scientific": [
+     "Halyomorpha halys"
+    ],
+    "en": [
+     "brown marmorated stink bug",
+     "Buda Arboretum"
+    ]
+   },
+   "value": 2013,
+   "range": null,
+   "unit": "year of first Hungarian record",
+   "place": "Buda Arboretum, Budapest (District XI)",
+   "evidence_level": 2,
+   "level_note": "Budapest record (Buda Arboretum is in District XI); no first-record source specific to District XII found.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Vétek G., Papp V., Haltrich A., Rédei D.",
+    "year": 2014,
+    "title": "First record of the brown marmorated stink bug, Halyomorpha halys (Hemiptera: Heteroptera: Pentatomidae), in Hungary, with description of the genitalia of both sexes",
+    "journal_or_publisher": "Zootaxa 3780(1): 194-200",
+    "doi": "10.11646/zootaxa.3780.1.8",
+    "url": "https://tb.plazi.org/GgServer/xhtml/03F8AF32FF88FFF058EF7CFB67EBFDAA"
+   },
+   "quote": "Hungary, Budapest: Buda Arboretum [47.4804°N, 19.0409°E], 11.x.2013, inside building ‘A’, G. Vétek leg. (1 ♂)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves to cited title; Plazi treatment 'Material examined' read",
+    "result": "date and place present"
+   },
+   "notes": "EPPO Reporting Service gives September 2013 for the same find; the paper's material list says 11 October 2013. Hungarian name from izeltlabuak.hu."
+  },
+  {
+   "id": "AGM3-005",
+   "claim": "In a 2024-2025 study in continental Croatia, brown marmorated stink bug development was tracked with degree-days above a lower threshold of 12.2 °C, and two complete generations developed in both years.",
+   "names": {
+    "hu": [
+     "ázsiai márványospoloska"
+    ],
+    "scientific": [
+     "Halyomorpha halys"
+    ],
+    "en": [
+     "brown marmorated stink bug"
+    ]
+   },
+   "value": 12.2,
+   "range": null,
+   "unit": "°C (lower developmental threshold used)",
+   "place": "Continental Croatia (semi-outdoor rearing)",
+   "evidence_level": 5,
+   "level_note": "Central/SE European study; no Hungarian or Budapest degree-day study for this species found in this audit.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Pajač Beus M., Lemić D., Mešić A., Pajač Živković I.",
+    "year": 2026,
+    "title": "Seasonal Phenology and Developmental Potential of Halyomorpha halys Under Temperate Continental Conditions",
+    "journal_or_publisher": "Biology (MDPI) 15(16): 1397",
+    "doi": "10.3390/biology15161397",
+    "url": "https://doi.org/10.3390/biology15161397"
+   },
+   "quote": "Degree-days were calculated above a lower developmental threshold of 12.2 °C. Two complete egg-to-adult generations developed in both years.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to cited title + abstract states value",
+    "result": "value present"
+   },
+   "notes": "12.2 °C is the threshold the authors used, not one they measured. Same abstract: immature development took 468.5-562.7 DD12.2, and indoor overwintering survival was only 7.8-9.4% (contradicts draft's >85%). Nielsen et al. 2008 give 537.63 DD for egg-to-adult with their own threshold."
+  }
+ ]
+}

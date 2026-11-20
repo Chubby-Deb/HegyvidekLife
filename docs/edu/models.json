@@ -1,0 +1,11 @@
+{
+  "_note": "Roles are 'provider|model'. OpenRouter ids and prices checked 2026-11-18 via https://openrouter.ai/api/v1/models. One Keychain item hegyvidek-openrouter serves all three roles.",
+  "role_coder": "openrouter|deepseek/deepseek-v4-pro",
+  "role_tester": "openrouter|x-ai/grok-4.7",
+  "role_grounding": "openrouter|perplexity/sonar-deep-research",
+  "openrouter": "deepseek/deepseek-v4-pro",
+  "deepseek": null, "xai": null, "perplexity": null, "leonardo": null,
+  "codex": "codex exec (CLI default model)",
+  "gemini_antigravity": "agy -p --model <id from `agy models`>",
+  "copilot": "Buzz Goose agent, provider github_copilot"
+}

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac90ea413bda644609b0bfc5ca754fca, type: 3}
+  m_Name: CharacterLibrary
+  m_EditorClassIdentifier: HL.Game::HL.Game.Residents.CharacterLibrary
+  prefabs:
+  - {fileID: 8445021449709216436, guid: 24b79efff586241ed8f6496ca6bcff56, type: 3}
+  - {fileID: 5603735327219891547, guid: 29f5ebf31849f4caba0a04d3441b6e5b, type: 3}
+  - {fileID: 202928857192639323, guid: dbfa12083d9404b829c7c4ec2bbf5fbb, type: 3}
+  - {fileID: 7080316358422254923, guid: 45427d6c1d2174af2be34a3910efa745, type: 3}
+  - {fileID: 8831727497137106433, guid: e31821d01409347739c79a9098684993, type: 3}
+  - {fileID: 8716335228449001859, guid: d44c2b24d600b4c86b3b1fad733f361b, type: 3}
+  - {fileID: 398077124456413765, guid: 7b998a0ccb70a4f439dba5de126261cc, type: 3}
+  - {fileID: 5434902853710677206, guid: 2a7b8c3157cc74304870b7f7a85af0de, type: 3}
+  - {fileID: 1217569669724371206, guid: e80e22e2d19c640f187c4ca0045106dd, type: 3}
+  - {fileID: 6882122454726456985, guid: 59ad6b03b53494d6f945b6d8f2531127, type: 3}
+  - {fileID: 2743100842919731458, guid: 3d20d28ab86064957a022949ab4cd469, type: 3}
+  - {fileID: 2345080840905352590, guid: cb0e9046d8ee545a79f672e443d99f9d, type: 3}
+  - {fileID: 19251586025742589, guid: 45cc853e2e3484088a52a0412d907e05, type: 3}
+  - {fileID: 3662509192263629196, guid: 9186b3fc4ec7349efad482df69edd890, type: 3}
+  - {fileID: 2819245951425889446, guid: 520d5901c67bc4afd941746e0c3414fe, type: 3}
+  - {fileID: 2729234948754059720, guid: 735046f13d7f749f19d55328ac10d106, type: 3}
+  - {fileID: 8148216933921647829, guid: 05758cdf1d2f84f99a12941ab8a868b4, type: 3}
+  - {fileID: 4005150198841132583, guid: ae2b2ef1f5ccd43feb57a19031a96dd5, type: 3}
+  looks:
+  - "humanMaleA \xD71.02"
+  - "humanFemaleA \xD70.98"
+  - "skaterMaleA \xD71.00"
+  - "humanFemaleB \xD70.97"
+  - "criminalMaleA \xD71.04"
+  - "humanMaleB \xD70.99"
+  - "skaterFemaleA \xD70.96"
+  - "humanMaleC \xD71.03"
+  - "humanFemaleC \xD71.01"
+  - "humanMaleA \xD70.96"
+  - "humanFemaleA \xD71.03"
+  - "skaterMaleA \xD71.05"
+  - "humanFemaleB \xD71.01"
+  - "criminalMaleA \xD70.97"
+  - "humanMaleB \xD71.04"
+  - "skaterFemaleA \xD71.00"
+  - "humanMaleC \xD70.95"
+  - "humanFemaleC \xD70.98"
+  ringSprite: {fileID: 21300000, guid: 82f54156a0553493ba8853c44b179c88, type: 3}

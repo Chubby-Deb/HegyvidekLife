@@ -1,0 +1,5 @@
+- read+noted lines 3853-4392 (item 8, start item 9 Böszörményi, start MOM Sport)
+- noted item 9 Böszörményi (04:09-04:11)
+- read+noted lines 4393-4892 (mayor MOM item vote 11/3, start item 10)
+- read+noted lines 4893-5379 (item 10 presentation, committee votes, Jagelló park/moratorium)
+- read+noted lines 5380-5838; summary, index, COMPLETE marker written

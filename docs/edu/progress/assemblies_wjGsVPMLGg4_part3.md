@@ -1,0 +1,4 @@
+- 2026-11-18 started; read lines 3870-4409
+- read 4410-4909; wrote section A (item 2 vote)
+- read 4910-5409; wrote section B part 1
+- read 5410-5869; wrote sections B part 2, C-F; COMPLETE

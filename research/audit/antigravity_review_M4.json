@@ -1,0 +1,435 @@
+{
+ "module": "M4",
+ "source_draft": "/Users/csabadebreceni/.gemini/antigravity/Projects/HegyvidekSims/docs/literature/DISTRICT_XII_ECOLOGICAL_LITERATURE_REVIEW.md lines 429-510",
+ "audited": "2026-11-18",
+ "access_date": "2026-11-17",
+ "items": [
+  {
+   "line": 433,
+   "claim": "Csókás et al. (2020) Biologia Futura 71, pages 307-317",
+   "verdict": "WRONG",
+   "evidence": "Crossref: Csókás et al. 2020, Biologia Futura 71:39-51, DOI 10.1007/s42977-020-00010-y (Crossref resolves; article page read 2026-11-17/18). Title and authors match; pages are 39-51, not 307-317.",
+   "correct_value": "Biologia Futura 71: 39-51 (2020), DOI 10.1007/s42977-020-00010-y"
+  },
+  {
+   "line": 433,
+   "claim": "Csókás 2020 is GPS/GSM telemetry of resident sows in Budapest District XII",
+   "verdict": "VERIFIED",
+   "evidence": "Csókás et al. 2020, Biologia Futura 71:39-51, DOI 10.1007/s42977-020-00010-y (Crossref resolves; article page read 2026-11-17/18): two sows with GPS/GSM collars; study area mainly the 12th district (2667 ha); a few fixes in Budaörs and District II. Sample size is only two animals.",
+   "correct_value": null
+  },
+  {
+   "line": 433,
+   "claim": "District XII & Pilisi Parkerdő Zrt. remote-controlled live-trapping and camera-trap monitoring programme",
+   "verdict": "VERIFIED",
+   "evidence": "Telex 2026-02-17: 'A kerület a Pilisi Parkerdő Zrt.-vel együttműködésben kezeli a vaddisznóhelyzetet'; 9 traps. Telex 2026-03-03: a 'vadkamera' photographed people releasing caught boars. 'Remote-controlled' not confirmed.",
+   "correct_value": "Joint trapping by District XII and Pilisi Parkerdő; 9 traps (Feb 2026)"
+  },
+  {
+   "line": 434,
+   "claim": "Bieber & Ruf (2005) J Appl Ecol: Leslie matrix elasticity of Sus scrofa to mast and winter severity",
+   "verdict": "VERIFIED",
+   "evidence": "Correct DOI 10.1111/j.1365-2664.2005.01094.x (J Appl Ecol 42(6):1203-1213). Abstract: Leslie matrix + elasticity analysis under poor/intermediate/good conditions combining beech/oak mast and winter climate. Note: the bibliography gives no DOI; a guessed DOI ...01105.x is a different paper.",
+   "correct_value": null
+  },
+  {
+   "line": 434,
+   "claim": "Vetter et al. (2015), Global Change Biology 21(8):2902-2911",
+   "verdict": "WRONG",
+   "evidence": "The paper 'What Is a Mild Winter? Regional Differences in Within-Species Responses to Climate Change' (Vetter, Ruf, Bieber, Arnold) is PLOS ONE 10(7): e0132178, DOI 10.1371/journal.pone.0132178 (Crossref). Content (mild winters, region-specific thresholds, beech mast) matches the description.",
+   "correct_value": "PLOS ONE 10(7): e0132178 (2015)"
+  },
+  {
+   "line": 437,
+   "claim": "Boars in Hegyvidék's villa belt are permanent resident city dwellers, not transient",
+   "verdict": "VERIFIED",
+   "evidence": "Csókás et al. 2020, Biologia Futura 71:39-51, DOI 10.1007/s42977-020-00010-y (Crossref resolves; article page read 2026-11-17/18). Abstract: 'we accepted our first hypothesis, as the wild boars had not left the area of Budapest.' Based on 2 sows only; 'permanent' over 265-430 days of tracking.",
+   "correct_value": null
+  },
+  {
+   "line": 438,
+   "claim": "KHR90 = 37.20 ha overall, 29.22 ha in summer",
+   "verdict": "VERIFIED",
+   "evidence": "Csókás et al. 2020, Biologia Futura 71:39-51, DOI 10.1007/s42977-020-00010-y (Crossref resolves; article page read 2026-11-17/18): Sow1 KHR90 total 37.20 ha, summer 29.22 ha. Values are for ONE sow (Sow1); Sow2 KHR90 total was 9.2 ha.",
+   "correct_value": null
+  },
+  {
+   "line": 438,
+   "claim": "3 to 30 times smaller than non-urban home ranges (115-1,410 ha)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Csókás et al. 2020, Biologia Futura 71:39-51, DOI 10.1007/s42977-020-00010-y (Crossref resolves; article page read 2026-11-17/18): 115-1410 ha is a KHR90 range the paper cites from Jánoska et al.; authors only say 'remarkably smaller' and give no 'times smaller' factor (arithmetic: 37.2 vs 115-1410 ha = 3.1-38x). The paper also cites 17.7-109 ha KHR90 for Balaton-shore settlements.",
+   "correct_value": null
+  },
+  {
+   "line": 439,
+   "claim": "KHR60 = 6.10 ha overall, 4.23-4.69 ha in spring/summer",
+   "verdict": "VERIFIED",
+   "evidence": "Csókás et al. 2020, Biologia Futura 71:39-51, DOI 10.1007/s42977-020-00010-y (Crossref resolves; article page read 2026-11-17/18): Sow1 KHR60 total 6.10 ha; spring 4.69, summer 4.23 ha. One sow only (Sow2 total 2.41 ha).",
+   "correct_value": null
+  },
+  {
+   "line": 439,
+   "claim": "Daytime beds in neglected scrub lots and ravines (Farkas-völgy, Denevér út, Kútvölgy, Virányos, Orbánhegy, Mártonhegy, Zugliget) within 50-150 m of houses",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Csókás et al. 2020, Biologia Futura 71:39-51, DOI 10.1007/s42977-020-00010-y (Crossref resolves; article page read 2026-11-17/18): resting sites, distances to houses and these place names are not in the paper. The paper only says boars preferred forested, vegetation-rich urban areas with high human presence.",
+   "correct_value": null
+  },
+  {
+   "line": 440,
+   "claim": "MCP100 148 ha (summer) to 729 ha (autumn); total annual MCP 1,040 ha",
+   "verdict": "VERIFIED",
+   "evidence": "Csókás et al. 2020, Biologia Futura 71:39-51, DOI 10.1007/s42977-020-00010-y (Crossref resolves; article page read 2026-11-17/18): Sow1 MCP summer 2015 148 ha, autumn 2014 729 ha, total 1040 ha (430 days, not one year; authors say total inflated by a few extreme points in early November).",
+   "correct_value": null
+  },
+  {
+   "line": 442,
+   "claim": "District XII forest + garden-villa matrix ~1,800 ha",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not found in any source checked. Csókás 2020 gives 2667 ha for the whole 12th district; Zöld Iroda 2024 says 42% of District XII is forested.",
+   "correct_value": null
+  },
+  {
+   "line": 442,
+   "claim": "Population ~280-420 individuals (15.5-23.3 ind./km²)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives this. 444.hu 2025-10-13: experts estimate 300-500 boars within and just outside the city limits in the Buda Hills (not District XII alone). 444.hu 2026-08 reports exact stock unknown.",
+   "correct_value": "Experts: 300-500 in the Buda Hills inside and just outside Budapest (444.hu 2025-10-13)"
+  },
+  {
+   "line": 442,
+   "claim": "4-8 ind./km² in natural forests",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source cited or found.",
+   "correct_value": null
+  },
+  {
+   "line": 443,
+   "claim": "District XII removed 170-180+ boars over initial campaigns",
+   "verdict": "WRONG",
+   "evidence": "Telex 2026-02-17: 83 caught so far with 9 traps; Telex 2026-03-03: 'Eddig összesen 106 vaddisznót fogtak be.' Trapping restarted autumn 2025 (first 2 euthanized Oct 2025, 444.hu); none since 2019.",
+   "correct_value": 106
+  },
+  {
+   "line": 443,
+   "claim": "Sustained removal capacity 50-80 individuals/yr",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source states an annual capacity.",
+   "correct_value": null
+  },
+  {
+   "line": 443,
+   "claim": "Under ASF rules captured urban boars cannot be translocated and are euthanized",
+   "verdict": "VERIFIED",
+   "evidence": "Telex 2026-02-17: 'A befogott állatokat elaltatják, mivel a sertéspestis miatt nem lehet őket máshová áttelepíteni.'",
+   "correct_value": null
+  },
+  {
+   "line": 446,
+   "claim": "Dynamics follow Bieber & Ruf (2005) and Vetter (2015) coupled with Module 1-3 parameters",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Neither paper contains a District XII model; the coupling is the draft's own construction.",
+   "correct_value": null
+  },
+  {
+   "line": 448,
+   "claim": "Frosts Tmin < -10°C caused 30-45% juvenile mortality in non-mast years",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not in Bieber & Ruf 2005 or Vetter 2015 abstracts; no source found.",
+   "correct_value": null
+  },
+  {
+   "line": 449,
+   "claim": "Severe frost days 4.3 -> 1.8 -> 0.3 days/yr; juvenile survival 0.65 -> 0.84-0.91",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source given or found (frost-day numbers would need to be checked in M1 sources; survival values not in cited papers).",
+   "correct_value": null
+  },
+  {
+   "line": 449,
+   "claim": "λ shifts from 1.15-1.22 to 1.32-1.45 per yr",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Bieber & Ruf 2005 abstract gives elasticities (e(Padult)=0.36/0.16, e(Pjuvenile)=0.22/0.28) and says more full masts lead to a 'rapid increase in λ'; no λ values tied to District XII or SSPs.",
+   "correct_value": null
+  },
+  {
+   "line": 449,
+   "claim": "Mean litter size 5.4-6.5 piglets/sow, earlier maturity",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not checked against full text of Bieber & Ruf (not accessible); not in abstract. Not District XII data.",
+   "correct_value": null
+  },
+  {
+   "line": 451,
+   "claim": "K_forest in Zone A depends on mast of Fagus sylvatica and Quercus petraea/cerris",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "General idea consistent with Bieber & Ruf/Vetter (beech/oak mast matter for boar) but no source quantifies a Zone A carrying capacity.",
+   "correct_value": null
+  },
+  {
+   "line": 453,
+   "claim": "Mast energy falls -32% (SSP2-4.5) to -58% (SSP5-8.5); 82-99% beech decline; 25-45% acorn mass reduction from Corythucha",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source states these numbers; they are derived from other unverified draft modules.",
+   "correct_value": null
+  },
+  {
+   "line": 454,
+   "claim": "2018 District XII Spring Cadastre: 15 springs mapped, 6 dry",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No '2018 spring cadastre' found. Zöld Iroda 2024 'Vízben rejlő értékeink' describes springs but gives no 15/6 count.",
+   "correct_value": null
+  },
+  {
+   "line": 454,
+   "claim": "Dry springs: Budakeszi úti, Disznófő, Hangya, Ibolya, Szarvas-kút, Istenszeme-tó",
+   "verdict": "WRONG",
+   "evidence": "Zöld Iroda 2024 (pp.27-38): Budakeszi úti-forrás and Hangya-forrás 'elapadt'; Szarvas-kút 'már a múlté'; Ibolya-forrás still has a little water ('kevés víz'); Disznófő and Istenszeme-tó were ponds (a fishpond at Disznófő dried in the 1863 drought; Istenszeme-tó is a former pond), not springs.",
+   "correct_value": "Dried up: Budakeszi úti-forrás, Hangya-forrás; gone: Szarvas-kút; Ibolya-forrás low flow"
+  },
+  {
+   "line": 454,
+   "claim": "Summer precipitation change -16% to -26% under SSP3-7.0/5-8.5",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not checked in this module (belongs to M1 climate sources); no source cited here.",
+   "correct_value": null
+  },
+  {
+   "line": 454,
+   "claim": "Zone A water reduced to 2-3 artificially maintained outflows (Vaddisznó-forrás, Béka-tó, Város-kút)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Zöld Iroda 2024 says Vaddisznó-forrás appeared first on 1982 maps with no further description; Béka-tó is a standing pond; nothing on artificial maintenance.",
+   "correct_value": null
+  },
+  {
+   "line": 456,
+   "claim": "Villa gardens provide irrigated lawns, fallen fruit, bulbs, compost that draw boars from Zone A",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No District XII source quantifies this; Csókás 2020 only notes food sources in vegetated urban areas.",
+   "correct_value": null
+  },
+  {
+   "line": 457,
+   "claim": "I_conflict equation with exponent γ and mitigation η",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives this equation.",
+   "correct_value": null
+  },
+  {
+   "line": 458,
+   "claim": "Garden intrusions +48%/+82%/+105% by EP3-EP4; mitigation package reduces conflict 70-85%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 465,
+   "claim": "Roe deer provenance Pilisi Parkerdő/Budakeszi Erdészet + MATE",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No document found from these bodies with District XII roe deer data.",
+   "correct_value": null
+  },
+  {
+   "line": 466,
+   "claim": "Roe deer 6.5-9.0 ind./100 ha, ~110-160 individuals in District XII",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Web search found no roe deer density for the Buda Hills or District XII.",
+   "correct_value": null
+  },
+  {
+   "line": 466,
+   "claim": "Roe deer browse oak, hornbeam, maple, Sorbus but completely avoid Ailanthus",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source cited; 'completely avoiding' is not supported by any source checked.",
+   "correct_value": null
+  },
+  {
+   "line": 467,
+   "claim": "Fawn recruitment -15% to -38% under SSPs",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 469,
+   "claim": "MATE Urban Wildlife Group (Heltai, Tóth, Szabó) mesocarnivore data for District XII",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No specific publication cited or found.",
+   "correct_value": null
+  },
+  {
+   "line": 470,
+   "claim": "4-8 foxes/km², 6-12 stone martens/km²; +10% to +25% under SSPs",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 470,
+   "claim": "Red fox primary reservoir for urban Echinococcus multilocularis and distemper",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source cited; not checked for Budapest.",
+   "correct_value": null
+  },
+  {
+   "line": 471,
+   "claim": "Badger 2.5-4.5 ind./km²; 50-70% of diet earthworms; body condition -18% to -30%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source cited; no District XII or Budapest badger data found.",
+   "correct_value": null
+  },
+  {
+   "line": 473,
+   "claim": "Hedgehog provenance Zöld Iroda + MME/Petőfi-sziget surveys",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No such survey found.",
+   "correct_value": null
+  },
+  {
+   "line": 474,
+   "claim": "Hedgehog density 18-32 ind./km²; -25% to -45% foraging; Sünbarát kert boosts survival +40-55%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source. Web search found no District XII 'Sünbarát kert' programme; the district runs 'Kertemben a természet' garden competition under Méhbarát Hegyvidék.",
+   "correct_value": null
+  },
+  {
+   "line": 476,
+   "claim": "Béka-tó amphibians: Rana dalmatina, Bufo bufo, Lissotriton vulgaris",
+   "verdict": "WRONG",
+   "evidence": "Zöld Iroda 2024 'Vízben rejlő értékeink' p.26 lists for Béka-tó only pettyes gőte (Lissotriton vulgaris) and erdei béka (Rana dalmatina); Bufo bufo not listed.",
+   "correct_value": "Lissotriton vulgaris, Rana dalmatina"
+  },
+  {
+   "line": 476,
+   "claim": "Béka-tó at 450 m a.s.l., natural temporary pond",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Altitude not found in sources checked. Zöld Iroda 2024 calls it 'a Budai-hegység egyik ritka állóvize' near Normafa (standing water, not described as temporary).",
+   "correct_value": null
+  },
+  {
+   "line": 476,
+   "claim": "Hydroperiod needs ~100-110 days; Normafa Park already supplements water; <65 days under SSP2-4.5; fails 7/10 years; 80-95% reproductive failure",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found for water supplementation or any hydroperiod figure.",
+   "correct_value": null
+  },
+  {
+   "line": 477,
+   "claim": "Pannon gyík is Natura 2000 Annex II & IV",
+   "verdict": "WRONG",
+   "evidence": "AM Fajmegőrzési terv Pannongyík 2024: listed in Habitats Directive Annex IV 'de nem szerepel a II. mellékletben, tehát nem Natura 2000 jelölő faj'.",
+   "correct_value": "Annex IV only; not Annex II"
+  },
+  {
+   "line": 477,
+   "claim": "Strictly protected",
+   "verdict": "VERIFIED",
+   "evidence": "AM Fajmegőrzési terv 2024: 'fokozottan védett faj, pénzben kifejezett értéke 250 000 Ft' (13/2001 KöM rendelet).",
+   "correct_value": null
+  },
+  {
+   "line": 477,
+   "claim": "Sas-hegy HUDI20045",
+   "verdict": "WRONG",
+   "evidence": "HUDI20045 is Szigethalmi homokbuckák, not Sas-hegy (checked earlier in this audit, see progress file). Sas-hegy lies on the XI/XII district border.",
+   "correct_value": null
+  },
+  {
+   "line": 477,
+   "claim": "Ponto-Mediterranean relict skink",
+   "verdict": "WRONG",
+   "evidence": "AM Fajmegőrzési terv 2024: Ablepharus kitaibelii fitzingeri is the Carpathian Basin subspecies ('Kárpát-medence bennszülött alfaja').",
+   "correct_value": "Carpathian Basin endemic subspecies"
+  },
+  {
+   "line": 477,
+   "claim": "Lives on Sas-hegy",
+   "verdict": "VERIFIED",
+   "evidence": "AM Fajmegőrzési terv 2024 cites studies of the species on Sas-hegy, Budapest (e.g. Herczeg et al. 2007b habitat use on Sas-hegy).",
+   "correct_value": null
+  },
+  {
+   "line": 477,
+   "claim": "Lives on Kis-Sváb-hegy",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not mentioned in the species plan or other sources checked.",
+   "correct_value": null
+  },
+  {
+   "line": 477,
+   "claim": "Threatened by invasive Ailanthus altissima and Robinia pseudoacacia",
+   "verdict": "VERIFIED",
+   "evidence": "AM Fajmegőrzési terv 2024: invasive woody species typically threatening its habitats: 'fehér akác (Robinia pseudoacacia), mirigyes bálványfa (Ailanthus altissima), orgona (Syringa vulgaris)'.",
+   "correct_value": null
+  },
+  {
+   "line": 477,
+   "claim": "+10-15% under SSP1-2.6; -45% to -72% under invasive spread; +15-20% with clearing",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 484,
+   "claim": "Table 4.1: Wild boar population 340 (EP1) to 555 ind. by SSP/episode",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Model trajectories not stated by any source; derived from the unverified coefficients above.",
+   "correct_value": null
+  },
+  {
+   "line": 488,
+   "claim": "Table 4.1: Boar conflict index 100 -> 240 by SSP/episode",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Model trajectories not stated by any source; derived from the unverified coefficients above.",
+   "correct_value": null
+  },
+  {
+   "line": 492,
+   "claim": "Table 4.1: Roe deer 135 -> 62 ind. by SSP/episode",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Model trajectories not stated by any source; derived from the unverified coefficients above.",
+   "correct_value": null
+  },
+  {
+   "line": 496,
+   "claim": "Table 4.1: Hedgehog index 100 -> 42 by SSP/episode",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Model trajectories not stated by any source; derived from the unverified coefficients above.",
+   "correct_value": null
+  },
+  {
+   "line": 500,
+   "claim": "Table 4.1: Béka-tó amphibian recruitment index 100 -> 5; water feed restores to 95-100",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Model trajectories not stated by any source; derived from the unverified coefficients above.",
+   "correct_value": null
+  },
+  {
+   "line": 504,
+   "claim": "Table 4.1: Pannon gyík index 100 -> 32/108 by SSP/episode",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Model trajectories not stated by any source; derived from the unverified coefficients above.",
+   "correct_value": null
+  },
+  {
+   "line": 486,
+   "claim": "λ = 1.38 under SSP3-7.0",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 485,
+   "claim": "Frost mortality drops -59% (SSP2-4.5)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  }
+ ],
+ "totals": {
+  "items": 60,
+  "VERIFIED": 11,
+  "WRONG": 8,
+  "UNVERIFIABLE": 41,
+  "cards_written": 14
+ }
+}

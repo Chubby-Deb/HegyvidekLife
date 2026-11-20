@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dba412d8e72214085b62f631e7dad98d, type: 3}
+  m_Name: UiSkin
+  m_EditorClassIdentifier: HL.Game::HL.Game.UI.UiSkin
+  sprites:
+  - Key: grey/button_square_flat
+    Sprite: {fileID: 21300000, guid: 8cb5de6a1c78d468bb6499c0fc29e4c3, type: 3}
+  - Key: grey/button_square_border
+    Sprite: {fileID: 21300000, guid: e583ab06dd14e4c22bbf8e1ff20c8761, type: 3}
+  - Key: grey/button_rectangle_flat
+    Sprite: {fileID: 21300000, guid: d9134b818f2024a32a322c85a222f408, type: 3}
+  - Key: grey/button_rectangle_depth_flat
+    Sprite: {fileID: 21300000, guid: 634b27cc43557494caaf1449ac876a9c, type: 3}
+  - Key: blue/button_rectangle_flat
+    Sprite: {fileID: 21300000, guid: 95fc742ae80c74629a4edbb168507eaf, type: 3}
+  - Key: blue/button_rectangle_depth_flat
+    Sprite: {fileID: 21300000, guid: 07c83c515ac8c4787b3c1f536fde67d7, type: 3}
+  - Key: green/button_rectangle_flat
+    Sprite: {fileID: 21300000, guid: a4e03d8f6bc90426ebbb64b2a0b1eb1e, type: 3}
+  - Key: red/button_rectangle_flat
+    Sprite: {fileID: 21300000, guid: f0425c620a32d4eb5b453ef53a737331, type: 3}
+  - Key: yellow/button_rectangle_flat
+    Sprite: {fileID: 21300000, guid: 713634b8037f54536af97ff5fef8106f, type: 3}
+  - Key: grey/button_round_flat
+    Sprite: {fileID: 21300000, guid: 8bc075d80858d43bc99e36b6c7f68112, type: 3}
+  - Key: blue/button_round_flat
+    Sprite: {fileID: 21300000, guid: 693593e28c08a42abbcc0c0af30d8be4, type: 3}
+  - Key: blue/button_round_depth_flat
+    Sprite: {fileID: 21300000, guid: 037b7a83c451f4559be403030eafda5f, type: 3}
+  - Key: red/button_round_flat
+    Sprite: {fileID: 21300000, guid: 11d719ac8848c44e0bfeea5944da8091, type: 3}
+  - Key: grey/button_square_depth_flat
+    Sprite: {fileID: 21300000, guid: 22bbba53fc0fb46d8b38b6ab9065e09d, type: 3}
+  - Key: blue/button_square_flat
+    Sprite: {fileID: 21300000, guid: 22d844d3edc734b5882b77f1abf82eb3, type: 3}
+  - Key: grey/slide_horizontal_grey
+    Sprite: {fileID: 21300000, guid: a238f2bdfcaa3486a82779724ebbfee0, type: 3}
+  - Key: grey/slide_hangle
+    Sprite: {fileID: 21300000, guid: 35922098eb37e492cad052e0e46fe0bc, type: 3}
+  - Key: grey/check_square_grey
+    Sprite: {fileID: 21300000, guid: 84438792235c341a59cd653cedf3e17c, type: 3}
+  - Key: blue/check_square_color_checkmark
+    Sprite: {fileID: 21300000, guid: 6e325f7779e5949c1a69b4a881e20c96, type: 3}
+  - Key: grey/star
+    Sprite: {fileID: 21300000, guid: 2ac73334a69294a1ab69582aac757444, type: 3}
+  - Key: extra/divider
+    Sprite: {fileID: 21300000, guid: df30adc631d1c4a03b85909f21ac8e6b, type: 3}
+  - Key: icon/pause
+    Sprite: {fileID: 21300000, guid: 4bf67762b2c6a4ca988b0a239d626840, type: 3}
+  - Key: icon/right
+    Sprite: {fileID: 21300000, guid: 9167e2a9180f6485984ec1ce8c4b7810, type: 3}
+  - Key: icon/fastForward
+    Sprite: {fileID: 21300000, guid: c14656208673543f9b3f684b43872c88, type: 3}
+  - Key: icon/next
+    Sprite: {fileID: 21300000, guid: 08fb44b3884d14ec0b46080fbf2ebd3c, type: 3}
+  - Key: icon/gear
+    Sprite: {fileID: 21300000, guid: cd7616c6ac63b47e0bd0ce984ff39983, type: 3}
+  - Key: icon/home
+    Sprite: {fileID: 21300000, guid: 7dc91dcd417f84271af83643f3b7ee53, type: 3}
+  - Key: icon/save
+    Sprite: {fileID: 21300000, guid: 331551ce69117445586b56075a64f417, type: 3}
+  - Key: icon/import
+    Sprite: {fileID: 21300000, guid: f5a5896cbb9124e20bec2cba69fa7ba1, type: 3}
+  - Key: icon/trashcan
+    Sprite: {fileID: 21300000, guid: cf9b352065e1b48498b17c9f8a73041f, type: 3}
+  - Key: icon/checkmark
+    Sprite: {fileID: 21300000, guid: ffa491a066a0e4f7ba329973aec1bd53, type: 3}
+  - Key: icon/cross
+    Sprite: {fileID: 21300000, guid: 8b1eb7690c3b24afe96ed494383c9016, type: 3}
+  - Key: icon/wrench
+    Sprite: {fileID: 21300000, guid: 8061f6d668e054191803a6824afa1d2b, type: 3}
+  - Key: icon/shoppingCart
+    Sprite: {fileID: 21300000, guid: 06980d02bb54b4b43b5a5c83c1cf137f, type: 3}
+  - Key: icon/question
+    Sprite: {fileID: 21300000, guid: 825bb266a182d4ce3afb4b619c0411a5, type: 3}
+  - Key: icon/information
+    Sprite: {fileID: 21300000, guid: 4f0a38adbb68f4945845f118bf38ff89, type: 3}
+  - Key: icon/exit
+    Sprite: {fileID: 21300000, guid: 3b42def72897a423eb06ad4d28d630d5, type: 3}
+  - Key: icon/return
+    Sprite: {fileID: 21300000, guid: 32969cbd4387640949d46c238dbc0565, type: 3}
+  - Key: icon/target
+    Sprite: {fileID: 21300000, guid: d61250b33ac504516a8fe6d1ccb89e2d, type: 3}
+  - Key: icon/zoomIn
+    Sprite: {fileID: 21300000, guid: 9514d0560854545de9c5e0381e813a3d, type: 3}
+  - Key: icon/warning
+    Sprite: {fileID: 21300000, guid: 792de7df5a3f34d09abfdfa218cdb590, type: 3}
+  - Key: icon/arrowUp
+    Sprite: {fileID: 21300000, guid: b2b5db624609041699084f5c58b72078, type: 3}
+  - Key: icon/arrowDown
+    Sprite: {fileID: 21300000, guid: f38f1939315474f9e8ad45ef22fba8ea, type: 3}
+  - Key: icon/smaller
+    Sprite: {fileID: 21300000, guid: d794b50f76ba942ff96b8ccb97ed8eec, type: 3}
+  - Key: icon/star
+    Sprite: {fileID: 21300000, guid: 81543b9d00a3b4dd49ed34ffb06511ea, type: 3}
+  - Key: icon/menuGrid
+    Sprite: {fileID: 21300000, guid: a3504ec1a674c43eeabe40d77bab5069, type: 3}
+  - Key: icon/audioOn
+    Sprite: {fileID: 21300000, guid: d5f5b91f062a143cea545f7c4daad533, type: 3}
+  sounds:
+  - Sound: 0
+    Clips:
+    - {fileID: 8300000, guid: e4d4707320b18475e9bf5b3c55b382f9, type: 3}
+    - {fileID: 8300000, guid: 72df906879f15449eb9d227400b6f73c, type: 3}
+    Volume: 0.55
+  - Sound: 1
+    Clips:
+    - {fileID: 8300000, guid: e778dd7cda8e2462788bb4bfdfc70ebb, type: 3}
+    Volume: 0.5
+  - Sound: 2
+    Clips:
+    - {fileID: 8300000, guid: b96a6424ec8544405bbd8b64a9d0da6f, type: 3}
+    Volume: 0.5
+  - Sound: 3
+    Clips:
+    - {fileID: 8300000, guid: 897350f6bbe304beda8226bfda8ec77f, type: 3}
+    - {fileID: 8300000, guid: 88c4363e6bb5e447387ea9df1cd82caf, type: 3}
+    - {fileID: 8300000, guid: 2da093318a29647ffaaed94f7e55fe61, type: 3}
+    - {fileID: 8300000, guid: 946ddec711c934f8ea5ad56187e3467d, type: 3}
+    Volume: 0.8
+  - Sound: 4
+    Clips:
+    - {fileID: 8300000, guid: 539da203e7ac643f596f2cfc33225fa6, type: 3}
+    - {fileID: 8300000, guid: 043be6ff45bd0498199c1c207bc002d9, type: 3}
+    Volume: 0.6
+  - Sound: 5
+    Clips:
+    - {fileID: 8300000, guid: dfbc45a1b8bd84da09ce87615549ec3f, type: 3}
+    Volume: 0.8
+  - Sound: 6
+    Clips:
+    - {fileID: 8300000, guid: 0a719d790a1914fa0821b36e2c791806, type: 3}
+    Volume: 0.55
+  - Sound: 7
+    Clips:
+    - {fileID: 8300000, guid: 3acee3daa90734d54966b026b7ce627e, type: 3}
+    Volume: 0.45
+  - Sound: 8
+    Clips:
+    - {fileID: 8300000, guid: 24e875eff30594233814d9b43aa91099, type: 3}
+    Volume: 0.6
+  - Sound: 9
+    Clips:
+    - {fileID: 8300000, guid: a1f94d28771d348579dd900203a75fcb, type: 3}
+    - {fileID: 8300000, guid: 63b58ff51a18b43e4ad6f11bd954c05f, type: 3}
+    Volume: 0.55
+  ambience: {fileID: 8300000, guid: 6a74b93c94bbc438fb4f7c80c9c5f49c, type: 3}
+  font: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

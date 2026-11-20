@@ -1,0 +1,3 @@
+- read lines 1929-3468; header written
+- read all lines 1969-3936; notes written
+- DONE part2 file complete

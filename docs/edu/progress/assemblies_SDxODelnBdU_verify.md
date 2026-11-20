@@ -1,0 +1,8 @@
+- 2026-11-18 started verification; read notes file (342 lines)
+- 2026-11-18 checked all quotes by script (205 exact at stated time; rest are names/labels, re-checked by hand) and speaker attributions for sections 2.2-2.8, 2.6 table, section 3
+- 2026-11-18 spot-checks done (10 stretches); change list drafted (C1-C18, A1-A3); next: apply edits to notes file
+- 2026-11-18 (restart) previous change list not saved to disk; redoing checks by script
+- 2026-11-18 (restart) re-ran quote script (all quotes exact; 3 hedges dropped), speaker checks for all sections, 10 spot-checks; change list now in scratch script edits.py; next: apply edits
+- 2026-11-18 applied content edits C1-C32, A1-A3 to notes file (edits.py); next: add ✓/≈ marks
+- 2026-11-18 marks added (✓/≈), consistency edits C33-C36; quote re-check run
+- 2026-11-18 wrote SDxODelnBdU.verification.md with COMPLETE; notes file ends with COMPLETE; task done

@@ -1,0 +1,1043 @@
+{
+ "topic": "audit_ssp",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "AGSSP-001",
+   "claim": "District XII covers 26.67 km², 5.1% of Budapest's area.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 26.67,
+   "range": null,
+   "unit": "km²",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "A XII. kerület területe 26,67 km2, ezzel Budapest területének 5,1 százalékát foglalja el.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "26.67 km² = 2667 ha; the draft's 2667.48 ha decimals were not found.",
+   "audit_paths": [
+    "module_1_climaax_minerva_baseline.district_geography.area_km2",
+    "module_1_climaax_minerva_baseline.district_geography.area_ha",
+    "module_1_climaax_minerva_baseline.district_geography.share_of_budapest_pct"
+   ]
+  },
+  {
+   "id": "AGSSP-002",
+   "claim": "At the end of 2022, 55,395 people lived in District XII; the peak was 83,382 in 1980.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 55395,
+   "range": null,
+   "unit": "residents",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "A kerület lakosságszáma 1980-ban volt a legmagasabb (83.382 fő) ... 2022-ben 55.395 fő lakott a kerületben az év végi adatok szerint.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Year-end 2022 figure; the 2022 census-day count was 55,801.",
+   "audit_paths": [
+    "module_1_climaax_minerva_baseline.district_geography.population_2022",
+    "module_1_climaax_minerva_baseline.district_geography.population_1980_peak"
+   ]
+  },
+  {
+   "id": "AGSSP-003",
+   "claim": "District XII has 2,077 people per km², more than a thousand below the Budapest average of 3,204.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 2077,
+   "range": null,
+   "unit": "people per km²",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "2 077 fő/km2-es népsűrűsége több mint ezer fővel alacsonyabb a budapesti 3204 fő/km2-es átlagnál.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "",
+   "audit_paths": [
+    "module_1_climaax_minerva_baseline.district_geography.population_density_per_km2"
+   ]
+  },
+  {
+   "id": "AGSSP-004",
+   "claim": "In District XII children are 15.7%, elderly people 30.9% and working-age people 53.4% of residents.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 30.9,
+   "range": null,
+   "unit": "% of residents aged 65+",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "a gyermekek aránya 15,7%, az időseké 30,9%, az aktív korúaké 53,4%",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Age bands assumed 0-14 / 15-64 / 65+ as in the draft; the source sentence does not spell out the bands.",
+   "audit_paths": [
+    "module_1_climaax_minerva_baseline.district_geography.age_distribution_pct.under_15",
+    "module_1_climaax_minerva_baseline.district_geography.age_distribution_pct.active_15_64",
+    "module_1_climaax_minerva_baseline.district_geography.age_distribution_pct.elderly_65_plus"
+   ]
+  },
+  {
+   "id": "AGSSP-005",
+   "claim": "The CLIMAAX climate risk map of District XII is built on 1827 census-derived building blocks.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 1827,
+   "range": null,
+   "unit": "building blocks",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "CLIMAAX map 2402 (level 1).",
+   "programme": "Horizon",
+   "study_type": "official data",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) within CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (Horizon Europe GA 101093864)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "Hazards, exposure x vulnerability composites, individual indicators and risk maps on 1827 census-derived building blocks, all expressed on the CLIMAAX 1-10 scale.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX API map abstract read + WFS feature count",
+    "result": "value present in source"
+   },
+   "notes": "",
+   "audit_paths": [
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.total_census_blocks"
+   ]
+  },
+  {
+   "id": "AGSSP-006",
+   "claim": "In the CLIMAAX drought layers the WASP drought hazard for District XII is 0.663 historical, 0.628 under SSP1-2.6, 0.747 under SSP3-7.0, 0.707 under SSP5-8.5 and 0.788 under SSP5-8.5 far future, the same for every block.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 0.663,
+   "range": [
+    0.628,
+    0.788
+   ],
+   "unit": "WASP index (unitless)",
+   "place": "Budapest District XII (one value for the whole district)",
+   "evidence_level": 1,
+   "level_note": "CLIMAAX map 2402 (level 1).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) within CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (Horizon Europe GA 101093864)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "WFS value_raw: hazard_wasp_hist 0.663; ssp126 0.628; ssp370 0.747; ssp585 0.707; ssp585_ff 0.788 (all 1827 blocks identical).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX GeoServer WFS GetFeature, all 1827 features downloaded and summarised (local_data/climaax_2402.json)",
+    "result": "value present in source"
+   },
+   "notes": "CMIP6 5-model mean. Time periods are 'TODO' in the metadata; D2 calls SSP3-7.0 and SSP5-8.5 'near future'. No SSP2-4.5 layer exists. Quote is from the data, not prose.",
+   "audit_paths": [
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_hazard_wasp_raw.historical",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_hazard_wasp_raw.SSP1_26",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_hazard_wasp_raw.SSP3_70",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_hazard_wasp_raw.SSP5_85_mid",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_hazard_wasp_raw.SSP5_85_far"
+   ]
+  },
+  {
+   "id": "AGSSP-007",
+   "claim": "Mean raw CLIMAAX drought risk over District XII's blocks is 38.3 historical, 36.6 under SSP1-2.6, 42.5 under SSP3-7.0, 40.5 under SSP5-8.5 and 44.5 under SSP5-8.5 far future.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 38.333,
+   "range": [
+    36.573,
+    44.493
+   ],
+   "unit": "raw risk (WASP hazard x exposure class)",
+   "place": "Budapest District XII, 1827 blocks",
+   "evidence_level": 1,
+   "level_note": "CLIMAAX map 2402 (level 1).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) within CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (Horizon Europe GA 101093864)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "WFS risk_composite value_raw block means: hist 38.333; ssp126 36.573; ssp370 42.458; ssp585 40.478; ssp585_ff 44.493.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX GeoServer WFS GetFeature, all 1827 features downloaded and summarised (local_data/climaax_2402.json)",
+    "result": "value present in source"
+   },
+   "notes": "Raw risk = hazard value x exposure composite class; periods not stated.",
+   "audit_paths": [
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_composite_risk_raw_mean.historical",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_composite_risk_raw_mean.SSP1_26",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_composite_risk_raw_mean.SSP3_70",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_composite_risk_raw_mean.SSP5_85_mid",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.drought_composite_risk_raw_mean.SSP5_85_far"
+   ]
+  },
+  {
+   "id": "AGSSP-008",
+   "claim": "The CLIMAAX heatwave hazard index for District XII for 2031-2060 averages 20.7 under RCP4.5 (90th percentile 21.9) and 13.1 under RCP8.5, in one SURFEX model chain.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 20.746,
+   "range": null,
+   "unit": "raw heat hazard index (weighted heat-alert days + tropical nights)",
+   "place": "Budapest District XII, 1827 blocks",
+   "evidence_level": 1,
+   "level_note": "CLIMAAX map 2402 using HungaroMet SURFEX 1 km (level 1).",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) within CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX Data repository (Horizon Europe GA 101093864)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "WFS hazard_hwdi_tr_rcp45_2031_2060 value_raw mean 20.746, p90 21.883; hazard_hwdi_tr_rcp85_2031_2060 mean 13.080.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX GeoServer WFS GetFeature, all 1827 features downloaded and summarised (local_data/climaax_2402.json)",
+    "result": "value present in source"
+   },
+   "notes": "Index combines tier-1 and tier-2 heat-alert days and tropical nights (weights 0.7/1/1). RCP8.5 lower than RCP4.5 in this single chain.",
+   "audit_paths": [
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.heatwave_hazard_hwdi_tr_2031_2060.rcp45_raw_mean",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.heatwave_hazard_hwdi_tr_2031_2060.rcp45_raw_p90",
+    "module_1_climaax_minerva_baseline.climaax_map_2402_block_statistics.heatwave_hazard_hwdi_tr_2031_2060.rcp85_raw_mean"
+   ]
+  },
+  {
+   "id": "AGSSP-009",
+   "claim": "Führer et al. (2011) place Hungarian forest climate zones at FAI below 4.75 for beech, 4.75-6.00 for hornbeam-oak, 6.00-7.25 for sessile oak-Turkey oak, and above 7.25 for forest-steppe.",
+   "names": {
+    "hu": [
+     "bükk",
+     "gyertyán",
+     "kocsánytalan tölgy",
+     "csertölgy"
+    ],
+    "scientific": [
+     "Fagus sylvatica",
+     "Carpinus betulus",
+     "Quercus petraea",
+     "Quercus cerris"
+    ],
+    "en": [
+     "beech",
+     "hornbeam",
+     "sessile oak",
+     "Turkey oak"
+    ]
+   },
+   "value": 4.75,
+   "range": [
+    4.75,
+    7.25
+   ],
+   "unit": "Forestry Aridity Index (unitless)",
+   "place": "Hungary",
+   "evidence_level": 4,
+   "level_note": "Hungary-wide climate classes; no District XII or Budapest thresholds found.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Führer E., Horváth L., Jagodics A., Machon A., Szabados I.",
+    "year": 2011,
+    "title": "Application of a new aridity index in Hungarian forestry practice",
+    "journal_or_publisher": "Időjárás 115(3): 205-216",
+    "doi": null,
+    "url": "https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf"
+   },
+   "quote": "beech: <4.75; hornbeam-oak: 4.75-6.00; sessile oak and Turkey oak: 6.00-7.25; forest-steppe: >7.25",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full issue PDF fetched from epa.hu, table read (M2 audit)",
+    "result": "value present in source"
+   },
+   "notes": "Forest-steppe class is open-ended; the draft's 8.5 upper bound is not in the source.",
+   "audit_paths": [
+    "module_2_flora_native_vs_invasive.forestry_aridity_index_thresholds_fuhrer_2011.beech_zone_max_fai",
+    "module_2_flora_native_vs_invasive.forestry_aridity_index_thresholds_fuhrer_2011.hornbeam_oak_zone_max_fai",
+    "module_2_flora_native_vs_invasive.forestry_aridity_index_thresholds_fuhrer_2011.sessile_turkey_oak_zone_max_fai"
+   ]
+  },
+  {
+   "id": "AGSSP-010",
+   "claim": "In a 2024-2025 study in continental Croatia, márványos poloska development was counted in degree-days above a lower threshold of 12.2 °C.",
+   "names": {
+    "hu": [
+     "márványos poloska"
+    ],
+    "scientific": [
+     "Halyomorpha halys"
+    ],
+    "en": [
+     "brown marmorated stink bug"
+    ]
+   },
+   "value": 12.2,
+   "range": null,
+   "unit": "°C",
+   "place": "Continental Croatia",
+   "evidence_level": 5,
+   "level_note": "Croatian study (level 5); no Hungarian threshold study found.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Pajač Beus et al.",
+    "year": 2026,
+    "title": "Seasonal Phenology and Developmental Potential of Halyomorpha halys Under Temperate Continental Conditions",
+    "journal_or_publisher": "Biology 15(16): 1397",
+    "doi": "10.3390/biology15161397",
+    "url": "https://doi.org/10.3390/biology15161397"
+   },
+   "quote": "Degree-days were calculated above a lower developmental threshold of 12.2 °C.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex record for DOI resolves to title; abstract states value",
+    "result": "value present in source"
+   },
+   "notes": "This is the threshold the study used, not one it measured. Same study: 468.5-562.7 DD per immature development; indoor overwintering survival only 7.8-9.4%.",
+   "audit_paths": [
+    "module_3_insect_populations.invasive_pest_thermal_constants.halyomorpha_halys.lower_developmental_threshold_t0_c"
+   ]
+  },
+  {
+   "id": "AGSSP-011",
+   "claim": "The selyemfényű puszpángmoly appeared in Hungary in autumn 2011 at Sopron.",
+   "names": {
+    "hu": [
+     "selyemfényű puszpángmoly",
+     "Sopron"
+    ],
+    "scientific": [
+     "Cydalima perspectalis"
+    ],
+    "en": [
+     "box tree moth"
+    ]
+   },
+   "value": 2011,
+   "range": null,
+   "unit": "year",
+   "place": "Sopron, western Hungary",
+   "evidence_level": 4,
+   "level_note": "Hungary first record (level 4); no District XII arrival date found.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Csóka Gy., Hirka A., Somlyai M.",
+    "year": 2013,
+    "title": "A tölgy csipkéspoloska (Corythucha arcuata Say, 1832 - Hemiptera, Tingidae) első magyarországi előfordulása",
+    "journal_or_publisher": "Növényvédelem 49(7): 293-296",
+    "doi": null,
+    "url": "https://real-j.mtak.hu/23680/7/novenyvedelem_2013_7.pdf"
+   },
+   "quote": "a selyemfényű puszpángmoly (Cydalima perspectalis (Walker, 1895) 2011 őszén már meg is jelent Sopronban (Sáfián és Horváth 2011)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full issue PDF read, passage found",
+    "result": "value present in source"
+   },
+   "notes": "Secondary statement citing Sáfián & Horváth 2011.",
+   "audit_paths": [
+    "module_3_insect_populations.invasive_pest_thermal_constants.cydalima_perspectalis.first_hungary_record"
+   ]
+  },
+  {
+   "id": "AGSSP-012",
+   "claim": "The first tölgy csipkéspoloska specimens in Hungary were found on 8 May 2013 in the Szarvasi Arborétum.",
+   "names": {
+    "hu": [
+     "tölgy csipkéspoloska",
+     "Szarvasi Arborétum"
+    ],
+    "scientific": [
+     "Corythucha arcuata"
+    ],
+    "en": [
+     "oak lace bug"
+    ]
+   },
+   "value": 2013,
+   "range": null,
+   "unit": "year",
+   "place": "Szarvas, Békés county, Hungary",
+   "evidence_level": 4,
+   "level_note": "Hungary first record (level 4).",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Csóka Gy., Hirka A., Somlyai M.",
+    "year": 2013,
+    "title": "A tölgy csipkéspoloska (Corythucha arcuata Say, 1832 - Hemiptera, Tingidae) első magyarországi előfordulása",
+    "journal_or_publisher": "Növényvédelem 49(7): 293-296",
+    "doi": null,
+    "url": "https://real-j.mtak.hu/23680/7/novenyvedelem_2013_7.pdf"
+   },
+   "quote": "első példányai 2013. május 8-án a Békés megyei Szarvasi Arborétumból kerültek elő",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Full issue PDF read, passage found",
+    "result": "value present in source"
+   },
+   "notes": "Six days later it was also found in the Vácrátót Botanical Garden.",
+   "audit_paths": [
+    "module_3_insect_populations.invasive_pest_thermal_constants.corythucha_arcuata.first_hungary_record"
+   ]
+  },
+  {
+   "id": "AGSSP-013",
+   "claim": "One GPS-collared wild boar sow in Budapest (mainly District XII) had a 90% kernel home range of 37.20 ha overall and 29.22 ha in summer, and a 60% core area of 6.10 ha.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": 37.2,
+   "range": null,
+   "unit": "ha",
+   "place": "Budapest, mainly District XII",
+   "evidence_level": 1,
+   "level_note": "Telemetry mainly in District XII (level 1).",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Csókás A., Schally G., Szabó L., Csányi S., Kovács F., Heltai M.",
+    "year": 2020,
+    "title": "Space use of wild boar (Sus scrofa) in Budapest: are they resident or transient city dwellers?",
+    "journal_or_publisher": "Biologia Futura 71: 39-51",
+    "doi": "10.1007/s42977-020-00010-y",
+    "url": "https://link.springer.com/article/10.1007/s42977-020-00010-y"
+   },
+   "quote": "KHR90 (total): 37.20 ... summer: 29.22; KHR60 (total): 6.10 [Sow1]",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; Springer article page read (M4 audit, cards AGM4-002/003)",
+    "result": "value present in source"
+   },
+   "notes": "One animal only (Sow1); Sow2's ranges were smaller. Duplicates AGM4-002/003.",
+   "audit_paths": [
+    "module_4_large_mammals_and_vertebrates.sus_scrofa_district_xii_telemetry_baseline.khr_90_home_range_ha",
+    "module_4_large_mammals_and_vertebrates.sus_scrofa_district_xii_telemetry_baseline.khr_90_summer_ha",
+    "module_4_large_mammals_and_vertebrates.sus_scrofa_district_xii_telemetry_baseline.khr_60_core_area_ha"
+   ]
+  },
+  {
+   "id": "AGSSP-014",
+   "claim": "The same sow's minimum convex polygon ranged from 148 ha in summer 2015 to 729 ha in autumn 2014, and was 1040 ha over the whole 430-day tracking.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": 1040,
+   "range": [
+    148,
+    729
+   ],
+   "unit": "ha",
+   "place": "Budapest, mainly District XII",
+   "evidence_level": 1,
+   "level_note": "Telemetry mainly in District XII (level 1).",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Csókás A., Schally G., Szabó L., Csányi S., Kovács F., Heltai M.",
+    "year": 2020,
+    "title": "Space use of wild boar (Sus scrofa) in Budapest: are they resident or transient city dwellers?",
+    "journal_or_publisher": "Biologia Futura 71: 39-51",
+    "doi": "10.1007/s42977-020-00010-y",
+    "url": "https://link.springer.com/article/10.1007/s42977-020-00010-y"
+   },
+   "quote": "MCP (total): 1040 ... autumn 2014: 729; summer 2015: 148 [Sow1]",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; Springer article page read (M4 audit, card AGM4-004)",
+    "result": "value present in source"
+   },
+   "notes": "One animal; total covers 430 days, not a calendar year.",
+   "audit_paths": [
+    "module_4_large_mammals_and_vertebrates.sus_scrofa_district_xii_telemetry_baseline.mcp_summer_min_ha",
+    "module_4_large_mammals_and_vertebrates.sus_scrofa_district_xii_telemetry_baseline.mcp_autumn_max_ha",
+    "module_4_large_mammals_and_vertebrates.sus_scrofa_district_xii_telemetry_baseline.mcp_annual_total_ha"
+   ]
+  },
+  {
+   "id": "AGSSP-015",
+   "claim": "The 2018 District XII spring cadastre lists 15 springs and ponds, of which 6 had dried up, and puts the natural Béka-tó pond at 450 m.",
+   "names": {
+    "hu": [
+     "Béka-tó",
+     "Normafa",
+     "Budakeszi úti-forrás",
+     "Disznófő-forrás",
+     "Hangya-forrás",
+     "Ibolya-forrás",
+     "Szarvas-kút",
+     "Istenszeme-tó",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 15,
+   "range": null,
+   "unit": "springs and ponds listed",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Béka-tó 643080 241417 450 természetes tó ... 2. táblázat: A XII. kerület forrásai és azok állapota ... forráskatasztere (2018) szerint",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Count made from Table 2: 13 springs/wells + 2 ponds; 'elapadt' for 5 springs plus Istenszeme-tó 'kiszáradt'. Elevation is in mBf (Baltic datum).",
+   "audit_paths": [
+    "module_4_large_mammals_and_vertebrates.other_vertebrate_baselines.beka_to_normafa_elevation_m",
+    "module_4_large_mammals_and_vertebrates.other_vertebrate_baselines.district_xii_mapped_springs_2018",
+    "module_4_large_mammals_and_vertebrates.other_vertebrate_baselines.district_xii_already_dry_springs_2018"
+   ]
+  },
+  {
+   "id": "AGSSP-016",
+   "claim": "District XII's sewer network is 148.5 km long, of which about 124 km (83%) is combined sewer.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 148.5,
+   "range": null,
+   "unit": "km",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Egyesített ... 124 83 ... összesen 148.5 km 100% (Forrás: Fővárosi Csatornázási Művek)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Source rounds to whole km: separate sanitary 20 km (14%), separate stormwater 4 km (3%).",
+   "audit_paths": [
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.total_sewer_network_km",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.combined_sewer_km"
+   ]
+  },
+  {
+   "id": "AGSSP-017",
+   "claim": "The District XII stormwater model contains about 5000 manholes and nearly 3100 street inlets.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 5000,
+   "range": null,
+   "unit": "manholes",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII model report (level 1).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Trinity Enviro Kft.",
+    "year": 2024,
+    "title": "LIFE IN RUNOFF D.C.3.2 - 12. kerület - lefolyásmodell felépítése",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/"
+   },
+   "quote": "kb. 5000 db akna ... közel 3100 víznyelő az FCSM Zrt. nyilvántartása szerint különböző típusokba sorolva",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document fetched (varosieso.hu PDF), text extracted, values found",
+    "result": "value present in source"
+   },
+   "notes": "EPA SWMM model built by Trinity Enviro.",
+   "audit_paths": [
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.swmm_manholes_count",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.swmm_storm_inlets_count"
+   ]
+  },
+  {
+   "id": "AGSSP-018",
+   "claim": "The Nagy-Ördög-árok has a 7319 m Budapest section, a 42.17 km² catchment and a 1%-probability outflow of 25.63 m³/s; the Diós-árok 3351 m, 6.50 km² and 11.23 m³/s; the Irhás-árok 2219 m and 2.3 km².",
+   "names": {
+    "hu": [
+     "Nagy-Ördög-árok",
+     "Diós-árok",
+     "Irhás-árok",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 25.63,
+   "range": null,
+   "unit": "m³/s (Q1%)",
+   "place": "Budapest District XII streams",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Diós-árok 3351 11,23 6,50 5,53 / Irhás-árok 2219 - 2,3 2,74 / Nagy-Ördög-árok 7319 25,63 42,17 20,29",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Table 1 from Budapest Környezeti Állapotértékelése 2023. 'Heves lefolyás' (flash runoff) is 20.29, 5.53 and 2.74 m³/s. Q1% is stream discharge, not sewer capacity.",
+   "audit_paths": [
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.nagy_ordog_arok_length_m",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.nagy_ordog_arok_catchment_km2",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.nagy_ordog_arok_q1pct_m3s",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.nagy_ordog_arok_storm_runoff_m3s",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.dios_arok_length_m",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.dios_arok_catchment_km2",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.dios_arok_q1pct_m3s",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.dios_arok_storm_runoff_m3s",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.irhas_arok_length_m",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.irhas_arok_catchment_km2",
+    "module_5_hydrology_and_microclimate.catchment_and_sewer_baseline.irhas_arok_storm_runoff_m3s"
+   ]
+  },
+  {
+   "id": "AGSSP-019",
+   "claim": "The LIFE Városi Eső pilots built underground cisterns holding 30 m³ at Diana utca-Gyöngyvirág út and infiltration and storage elements holding 20 m³ in Öröm utca.",
+   "names": {
+    "hu": [
+     "Diana utca",
+     "Gyöngyvirág út",
+     "Öröm utca",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 30,
+   "range": [
+    20,
+    30
+   ],
+   "unit": "m³",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Diana utca-Gyöngyvirág út kereszteződésénél épített felszín alatti ciszternák – összesen 30 m3 ... Öröm utcában ... összesen 20 m 3",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "",
+   "audit_paths": [
+    "module_5_hydrology_and_microclimate.runoff_coefficients_and_infiltration.pilot_diana_gyongyvirag_cistern_m3",
+    "module_5_hydrology_and_microclimate.runoff_coefficients_and_infiltration.pilot_orom_utca_retention_infiltration_m3"
+   ]
+  },
+  {
+   "id": "AGSSP-020",
+   "claim": "A planned District XII measure at the Margaréta utca playground would use two underground 10 m³ tanks (20 m³ in total) to store rainwater for watering.",
+   "names": {
+    "hu": [
+     "Margaréta utca",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 10,
+   "range": null,
+   "unit": "m³ per tank",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan (level 1).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / LIFE Városi Eső project)",
+    "year": 2026,
+    "title": "Budapest XII. kerület csapadékvíz-gazdálkodási akcióterv (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Két darab felszín alatti 10 m3-es tartály (összesen 20 m3 kapacitás) elhelyezése a játszótér Margaréta utca felől területén",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "One planned measure, not a standard unit size.",
+   "audit_paths": [
+    "module_6_quantitative_simulation_parameters.player_intervention_modifiers.ACT_RAIN_GARDEN_CISTERN.cistern_unit_volume_m3"
+   ]
+  },
+  {
+   "id": "AGSSP-021",
+   "claim": "In HungaroMet's SURFEX model, District XII's suburban grid cells are 60% urban and 40% natural surface.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 40,
+   "range": null,
+   "unit": "% natural surface",
+   "place": "District XII suburban SURFEX 1 km grid cells",
+   "evidence_level": 1,
+   "level_note": "District XII model run (level 1).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Megyeri-Korotaj O. A., Allaga-Zsebeházi G., Szépszó G.; sensitivity reports Zempléni Zs., resp. Szépszó G.)",
+    "year": 2024,
+    "title": "C1 - Klímamodellezés és érzékenységi szimulációk (C1_BP12_klimamodellezes_erzekenysegi-szimulaciok)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "városi felszín aránya természetes felszín aránya referencia 60 % 40 %",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Natural surface includes vegetation and bare soil; reference vegetation 50% trees, 50% park.",
+   "audit_paths": [
+    "module_5_hydrology_and_microclimate.surfex_1km_microclimate_sensitivity_zempleni_szepszo_2023.baseline_grid_urban_pct",
+    "module_5_hydrology_and_microclimate.surfex_1km_microclimate_sensitivity_zempleni_szepszo_2023.baseline_grid_natural_pct"
+   ]
+  },
+  {
+   "id": "AGSSP-022",
+   "claim": "In one SURFEX model run, raising natural surface in District XII's suburban cells from 40% to 70% (all trees) cut tropical nights by 3.9 days on average over April-October 2045.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": -3.9,
+   "range": null,
+   "unit": "days (Apr-Oct 2045)",
+   "place": "District XII suburban SURFEX 1 km grid cells",
+   "evidence_level": 1,
+   "level_note": "District XII model run (level 1).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Megyeri-Korotaj O. A., Allaga-Zsebeházi G., Szépszó G.; sensitivity reports Zempléni Zs., resp. Szépszó G.)",
+    "year": 2024,
+    "title": "C1 - Klímamodellezés és érzékenységi szimulációk (C1_BP12_klimamodellezes_erzekenysegi-szimulaciok)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "A zöldterület növelésének hatására a csökkenés: 3,9 nap (8–11 %).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Area mean, RCP4.5 and RCP8.5 (no systematic difference). Grid-point maximum 8 days. A model sensitivity test, not a planting outcome.",
+   "audit_paths": [
+    "module_5_hydrology_and_microclimate.surfex_1km_microclimate_sensitivity_zempleni_szepszo_2023.NATURE_70pct_trees_delta_tropical_nights",
+    "module_6_quantitative_simulation_parameters.player_intervention_modifiers.ACT_CANOPY_PLANTING_NATIVE.delta_tropical_nights_days"
+   ]
+  },
+  {
+   "id": "AGSSP-023",
+   "claim": "In the same SURFEX tests, changing District XII's green share changed daily minimum temperature by at most about 1.4 °C at a single grid point, both for more and for less greenery.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 1.4,
+   "range": null,
+   "unit": "°C (grid-point maximum)",
+   "place": "District XII suburban SURFEX 1 km grid cells",
+   "evidence_level": 1,
+   "level_note": "District XII model run (level 1).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Megyeri-Korotaj O. A., Allaga-Zsebeházi G., Szépszó G.; sensitivity reports Zempléni Zs., resp. Szépszó G.)",
+    "year": 2024,
+    "title": "C1 - Klímamodellezés és érzékenységi szimulációk (C1_BP12_klimamodellezes_erzekenysegi-szimulaciok)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "Adott rácspontban a csökkenés és a növekedés maximuma is ≈1,4 °C.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Area means were smaller: -0.3 to -1.2 °C (more green) and +0.6 to +1.2 °C (less green).",
+   "audit_paths": [
+    "module_5_hydrology_and_microclimate.surfex_1km_microclimate_sensitivity_zempleni_szepszo_2023.NATURE_70pct_trees_delta_tmin_max_c",
+    "module_5_hydrology_and_microclimate.surfex_1km_microclimate_sensitivity_zempleni_szepszo_2023.URBAN_90pct_notrees_delta_tmin_max_c"
+   ]
+  },
+  {
+   "id": "AGSSP-024",
+   "claim": "In HungaroMet's Budapest albedo test, roof albedo was raised from 0.15 to 0.65 and road albedo from 0.08 to 0.58.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 0.65,
+   "range": null,
+   "unit": "albedo (unitless)",
+   "place": "Budapest, SURFEX 1 km, 2046-2055",
+   "evidence_level": 2,
+   "level_note": "Budapest-wide model run (level 2); no District XII-only albedo run.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "HungaroMet (Megyeri-Korotaj O. A., Allaga-Zsebeházi G., Szépszó G.; sensitivity reports Zempléni Zs., resp. Szépszó G.)",
+    "year": 2024,
+    "title": "C1 - Klímamodellezés és érzékenységi szimulációk (C1_BP12_klimamodellezes_erzekenysegi-szimulaciok)",
+    "journal_or_publisher": "LIFE Városi Eső project (LIFE20 CCA/HU/001774), varosieso.hu",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "az utak albedója 0,08 -ról 0,58 -ra, a tetőké 0,15 -ről 0,65 -re változott",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Document URL fetched (varosieso.hu PDF), text extracted, value found",
+    "result": "value present in source"
+   },
+   "notes": "Result: 2 m maximum temperature fell at most 0.16 °C area-wide (0.2-0.3 °C at some grid points in summer); surface maximum fell more than 10 °C in summer.",
+   "audit_paths": [
+    "module_6_quantitative_simulation_parameters.player_intervention_modifiers.ACT_COOL_ROOF_PAVEMENT.target_albedo"
+   ]
+  }
+ ]
+}

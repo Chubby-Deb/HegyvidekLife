@@ -1,0 +1,1017 @@
+{
+ "topic": "household_actions",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "HOME-001",
+   "claim": "Hegyvidék Municipality's Green Office, when handing out free composting frames to residents in 2019, stated that almost one third of household waste thrown away is potentially compostable organic material.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék",
+     "District XII"
+    ]
+   },
+   "value": 33,
+   "range": null,
+   "unit": "% of household waste disposed (stated as 'almost one third', potentially compostable)",
+   "place": "District XII (Hegyvidék), Budapest – municipal programme statement",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII municipal page. The share itself is a general statement without a cited waste-composition measurement; no District XII or Budapest household waste sorting analysis with an organic share was found (searched hegyvidek.hu, budapest.hu, FKF/BKM).",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidék Municipality, Green Office",
+    "year": 2019,
+    "title": "Application for composting frames",
+    "journal_or_publisher": "hegyvidek.hu",
+    "doi": null,
+    "url": "https://www.hegyvidek.hu/english/green-office/application-for"
+   },
+   "quote": "almost one third of all household waste disposed is potentially compostable organic material",
+   "verified": true,
+   "verification": {
+    "how": "Fetched municipal page (WebFetch)",
+    "result": "Phrase found; page dates the call 4 Sept–1 Oct 2019, one frame per plot/address, 60-minute talk required, stock now depleted."
+   },
+   "notes": "'Potentially compostable' is not a measured diversion. The district environmental programme 2025-2029 (hegyvidek.hu/7nr-kornyezetvedelmi, fetched) says the Green Office has run a home-composting programme since 2008, providing 200-250 composting devices a year free of charge after a talk; the district climate strategy lists the composting programme at 2 million HUF/yr (since 2008) and branch shredding at 7.5 million HUF/yr (since 2017). Value 33 is a rounding of 'almost one third'.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-002",
+   "claim": "A District XII decree bans putting out food for wild animals (except for authorised forestry staff), and breaking the ban can be fined up to 200,000 HUF.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "vaddisznó"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "Hegyvidék",
+     "District XII",
+     "wild boar"
+    ]
+   },
+   "value": 200000,
+   "range": [
+    0,
+    200000
+   ],
+   "unit": "HUF maximum administrative fine",
+   "place": "District XII (Hegyvidék), Budapest",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII municipal decree, consolidated text dated 2026-06-15.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat Képviselő-testülete",
+    "year": 2014,
+    "title": "13/2014. (III. 24.) önkormányzati rendelet a közösségi együttélés alapvető szabályairól és ezek elmulasztásának jogkövetkezményeiről",
+    "journal_or_publisher": "Nemzeti Jogszabálytár (njt.jog.gov.hu)",
+    "doi": null,
+    "url": "https://njt.jog.gov.hu/jogszabaly/2014-13-SP-5Y261"
+   },
+   "quote": "Tilos vadállatoknak - az erre jogosult erdészeti szakszemélyzet tagjain kívül – élelmet kihelyezni. ... kétszázezer forintig terjedő közigazgatási bírsággal sújtható.",
+   "verified": true,
+   "verification": {
+    "how": "Fetched consolidated decree text on njt.jog.gov.hu (current and 2020 versions)",
+    "result": "4. § (2) and (3) found. The 2020 version said 'vaddisznóknak' with a fine up to 50,000 HUF; the 2026-06-15 text says 'vadállatoknak' (all wild animals) and up to 200,000 HUF."
+   },
+   "notes": "This is a rule, not a measured effect. It applies to deliberately putting out food; the decree text fetched does not mention open bins or compost. Wild boar numbers in the district are covered by the large_animals topic (press: 106 boars trapped by March 2026).",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-003",
+   "claim": "In Budapest in 2023, household (residential) energy use caused 2,179,816 tonnes of CO2, the largest sector at 39.1% of the city's total of about 5.58 million tonnes.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 2179816,
+   "range": null,
+   "unit": "t CO2 per year (residential sector, 2023); 39.1% of city total",
+   "place": "Budapest (whole city), 2023 inventory",
+   "evidence_level": 2,
+   "level_note": "Level 2: Budapest SECAP monitoring, used for the recent 2023 figure. A District XII inventory exists only for 2015 (see HOME-025, residential 120,565 t CO2).",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Fővárosi Önkormányzat",
+    "year": 2025,
+    "title": "Budapest Fenntartható Energia- és Klíma Akcióterve – Monitoring 2024",
+    "journal_or_publisher": "Budapest Főváros Önkormányzata (budapest.hu)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/secap-2024-kla-maakcia-terv.pdf"
+   },
+   "quote": "lakossági energiafelhasználás mérséklődésének köszönhető, amely 2023 -ban a budapesti CO 2-kibocsátás legnagyobb részét, 39,1% -át tette ki",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded PDF, extracted text (p.17 table and paragraph)",
+    "result": "Lakossági 2,264,251 t (2015) -> 2,179,816 t (2023), -4%; total 6,109,183 -> 5,582,855 t (-9%)."
+   },
+   "notes": "Energy-use CO2 only (not food or consumption). The report says more than 80% of energy used still comes from fossil fuels. Residential emissions peaked at 3,377,928 t in 2021. Per-person figures are not given in the table.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-004",
+   "claim": "Transport caused 1,691,582 tonnes of CO2 in Budapest in 2023, only 1% less than in 2015, and the city plan says transport energy use accounts for about 30% of the city's greenhouse-gas emissions.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 1691582,
+   "range": null,
+   "unit": "t CO2 per year (transport sector, 2023)",
+   "place": "Budapest (whole city)",
+   "evidence_level": 2,
+   "level_note": "Level 2: Budapest SECAP monitoring (2023). District XII transport CO2 exists for 2015 only (see HOME-024).",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Fővárosi Önkormányzat",
+    "year": 2025,
+    "title": "Budapest Fenntartható Energia- és Klíma Akcióterve – Monitoring 2024",
+    "journal_or_publisher": "Budapest Főváros Önkormányzata (budapest.hu)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/secap-2024-kla-maakcia-terv.pdf"
+   },
+   "quote": "A közlekedés energiafelhasználása a fővárosban az üvegházhatású gáz kibocsátások körülbelül 30%-áért felel.",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded PDF, extracted text (p.17 table, p.27)",
+    "result": "Közlekedés 1,709,130 t (2015), 1,691,582 t (2023), -1%."
+   },
+   "notes": "1.69/5.58 = 30.3%, consistent with the 'about 30%' statement. A 2021 expert opinion criticised that public transport appeared as only 2% in the inventory and some vehicles were not counted (searched, not fetched).",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-005",
+   "claim": "By trip length, Budapest residents' travel in 2024 (preliminary BKK data) was 32% public transport, 6% walking and 5% cycling, against a 2030 target of 50%, 15% and 5%; in 2017 the shares were 43%, 12% and 2%.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 32,
+   "range": null,
+   "unit": "% of trip length by public transport (2024 preliminary)",
+   "place": "Budapest (whole city)",
+   "evidence_level": 2,
+   "level_note": "Level 2: Budapest SECAP monitoring indicator (BKK data). No District XII modal split found (district climate strategy gives car ownership, not modal split).",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Fővárosi Önkormányzat (data: BKK)",
+    "year": 2025,
+    "title": "Budapest Fenntartható Energia- és Klíma Akcióterve – Monitoring 2024",
+    "journal_or_publisher": "Budapest Főváros Önkormányzata (budapest.hu)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/secap-2024-kla-maakcia-terv.pdf"
+   },
+   "quote": "gyaloglás 12%, kerékpár 2%, közösségi közlekedés 43% 2017 ... gyaloglás 15%, kerékpár 5%, közösségi közlekedés 50% 2030 ... gyaloglás 6%, kerékpár 5%, közösségi közlekedés 32% 2024 előzetes adatok",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded PDF, extracted indicator table (p.28)",
+    "result": "Values found as quoted."
+   },
+   "notes": "Shares by trip length (utazások hossza szerint), not number of trips; the remainder is mostly car. 2024 figures are marked preliminary and the fall from 2017 may partly reflect method or post-COVID change; the report does not explain it. Same report: at schools in the BKK Sulizóna programme, 43% of respondents changed travel habits, of whom 3-4% switched to a 'környezetbarát' mode.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-006",
+   "claim": "Measured in 2022 diaries, Hungarian households threw away on average 59.9 kg of food per person per year, of which 40.2% (24.06 kg) was avoidable waste, and households guessed only 31.4 kg, underestimating by 47.6% on average.",
+   "names": {
+    "hu": [
+     "Magyarország"
+    ],
+    "scientific": [],
+    "en": [
+     "Hungary"
+    ]
+   },
+   "value": 59.9,
+   "range": null,
+   "unit": "kg food waste per person per year (households, 2022); avoidable part 24.06 kg",
+   "place": "Hungary, national household sample (Nébih Maradék nélkül)",
+   "evidence_level": 4,
+   "level_note": "Level 4: national measurement. No District XII or Budapest-specific household food waste measurement found.",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Nébih Maradék nélkül program",
+    "year": 2023,
+    "title": "Kutatási összefoglaló – Háztartási élelmiszerhulladék felmérés 2022",
+    "journal_or_publisher": "Nemzeti Élelmiszerlánc-biztonsági Hivatal (Nébih)",
+    "doi": null,
+    "url": "https://maradeknelkul.hu/wp-content/uploads/2023/09/Kutatasi-osszefoglalo-Haztartasi-elelmiszerhulladek-felmeres-2022.pdf"
+   },
+   "quote": "Fejenként átlagosan 59,9 kg élelmiszerhulladékot termelünk a háztartásunkban egy év során ... Az összes élelmiszerhulladék 40,2%-a (24,06 kg/fő/év) lenne elkerülhető",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded research summary PDF and extracted text",
+    "result": "59.9 kg, 575 thousand t nationally, 40.2% avoidable, estimate 31.4 kg (47.6% underestimate), avoidable waste down 27.4% 2016-2022 (33.14 -> 24.06 kg)."
+   },
+   "notes": "Annual per-person totals by survey round: 68.04, 65.49, 65.50, 59.85 kg (2016-2022). Same report: share of food waste composted rose about 18.5% since 2016. 11.4% of the waste is liquid. EU funding of the measurement not stated in the fetched text, so programme='other'.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-007",
+   "claim": "In Nébih's late-2023 survey of 501 households, average household food waste rose by 2 kg to 62 kg per person per year compared with 2022, almost all of it avoidable waste, and more than half of households composted in some way.",
+   "names": {
+    "hu": [
+     "Magyarország"
+    ],
+    "scientific": [],
+    "en": [
+     "Hungary"
+    ]
+   },
+   "value": 62,
+   "range": [
+    59.9,
+    62
+   ],
+   "unit": "kg food waste per person per year (households, Nov–Dec 2023)",
+   "place": "Hungary, 501 households, 1,388 people",
+   "evidence_level": 4,
+   "level_note": "Level 4: national measurement; no Budapest/District XII breakdown found.",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Nébih",
+    "year": 2024,
+    "title": "Pazarlóbban bánnak a készételekkel a háztartások (Nébih közlemény, Maradék nélkül hulladékfelmérés)",
+    "journal_or_publisher": "Nemzeti Élelmiszerlánc-biztonsági Hivatal (Nébih)",
+    "doi": null,
+    "url": "https://portal.nebih.gov.hu/documents/10182/21442/240926_Nebih+Kozlemeny_Maradek+nelkul_hulladekfelmeres.docx"
+   },
+   "quote": "2022 hasonló időszakához képest két kg-mal növekedve 62 kg-ra emelkedett az átlagos fejenkénti éves mennyiség",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded official press release (docx) and read text",
+    "result": "62 kg, +2 kg, 501 households, 1388 consumers, ready meals top category, >50% compost."
+   },
+   "notes": "Press release dated 2024-09-26. Ready meals, fresh fruit/vegetables, bakery and dairy make up 82.51% of avoidable waste. Range shows 2022-2023 values.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-008",
+   "claim": "In Budapest in 2022, park and verge grass mown only 1-2 times a year instead of 3-4 times had taller vegetation, more flowers and more pollinators in spring and early summer, but by August the two did not differ, and the authors call the effect positive but relatively minor in that drought year.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Veszprém"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest",
+     "Veszprém"
+    ]
+   },
+   "value": null,
+   "range": [
+    1,
+    2
+   ],
+   "unit": "mowings per year on treatment sites (controls 3-4 per year); effect reported as significance per month, no single effect size",
+   "place": "Budapest, 10 site pairs of public parks and road verges, 2022 (plus Veszprém case study)",
+   "evidence_level": 2,
+   "level_note": "Level 2: Budapest field experiment. No District XII mowing study found (hegyvidek.hu mentions rarely mowed sites but no measurement). Horizon 2020 (Safeguard) funded, preferred within level.",
+   "programme": "Horizon",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Süle G, Kovács-Hostyánszki A, Sárospataki M, Kelemen T-I, Halassy G, Horváth A, Demeter I, Báldi A, Szigeti V",
+    "year": 2023,
+    "title": "First steps of pollinator-promoting interventions in Eastern European urban areas – positive outcomes, challenges, and recommendations",
+    "journal_or_publisher": "Urban Ecosystems 26:1783-1797",
+    "doi": "10.1007/s11252-023-01420-1",
+    "url": "https://link.springer.com/article/10.1007/s11252-023-01420-1"
+   },
+   "quote": "We found positive, but due to the severe drought and management inaccuracies relatively minor effect of both interventions. The extensively mown sites presented higher and greener vegetation with more flowers and pollinators.",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves to title; open-access full text read on publisher page (browser)",
+    "result": "Abstract and Results confirm 1-2 vs 3-4 mowings/yr in Budapest, more flowers/pollinators in April-July, no difference in August except height; funding from EU Horizon 2020 stated."
+   },
+   "notes": "Public green space, not private gardens. Same paper: sown flower patches in Budapest fed pollinators only in the second half of the season; Veszprém reduced mowing to 3/yr from 4-7. Solitary bees were 64% of the 5,917 pollinators seen. The paper notes negative public attitudes and litter in tall grass as downsides. scite/Elicit not available, so no citation-context check.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-009",
+   "claim": "In Dresden, urban lawns mown at most three times a year with 10-30% always left uncut held a mean arthropod biomass of 1.26-4.51 g per 100-sweep sample, against 0.01-0.33 g on intensively mown lawns.",
+   "names": {
+    "hu": [
+     "Drezda",
+     "Szászország"
+    ],
+    "scientific": [],
+    "en": [
+     "Dresden",
+     "Saxony"
+    ]
+   },
+   "value": null,
+   "range": [
+    1.26,
+    4.51
+   ],
+   "unit": "g arthropod biomass, mean of five 100-sweep-net visits per meadow (partially mown); intensively mown lawns 0.01-0.33 g",
+   "place": "Dresden, Germany; 9 'butterfly meadows' vs 9 intensively mown lawns, May-August 2019",
+   "evidence_level": 5,
+   "level_note": "Level 5 (Central Europe). Budapest study (HOME-008) found but gives no biomass/species effect sizes; no Hungarian private-garden mowing measurement found.",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Wintergerst J, Kästner T, Bartel M, Schmidt C, Nuss M",
+    "year": 2021,
+    "title": "Partial mowing of urban lawns supports higher abundances and diversities of insects",
+    "journal_or_publisher": "Journal of Insect Conservation 25:797-808",
+    "doi": "10.1007/s10841-021-00331-w",
+    "url": "https://link.springer.com/article/10.1007/s10841-021-00331-w"
+   },
+   "quote": "The mean arthropod biomass of five visits per meadow ranges from 1.26–4.51 g on the BM as well as from 0.01–0.33 g on the IML",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves to title; open-access full text read on publisher page (browser)",
+    "result": "Value found in Results; Mann-Whitney p<0.01, N=9."
+   },
+   "notes": "Intensively mown lawns in the region can be cut up to 14 times a year (paper's introduction). Meadows were part of a citizen-science project; mown grass removed. Only 9 pairs, one season.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-010",
+   "claim": "In the same Dresden study, partially mown lawns averaged 13.6-24.8 adult insect species per visit against 0-3 on intensively mown lawns, and 86 of the 90 insect species found as larvae were recorded only on the partially mown lawns.",
+   "names": {
+    "hu": [
+     "Drezda"
+    ],
+    "scientific": [],
+    "en": [
+     "Dresden"
+    ]
+   },
+   "value": null,
+   "range": [
+    13.6,
+    24.8
+   ],
+   "unit": "mean adult insect species per 100-sweep visit (partially mown); intensively mown 0-3",
+   "place": "Dresden, Germany, 2019",
+   "evidence_level": 5,
+   "level_note": "Level 5 (Central Europe); see HOME-009.",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Wintergerst J, Kästner T, Bartel M, Schmidt C, Nuss M",
+    "year": 2021,
+    "title": "Partial mowing of urban lawns supports higher abundances and diversities of insects",
+    "journal_or_publisher": "Journal of Insect Conservation 25:797-808",
+    "doi": "10.1007/s10841-021-00331-w",
+    "url": "https://link.springer.com/article/10.1007/s10841-021-00331-w"
+   },
+   "quote": "The mean number of species per visit on the BM ranges from 13.6–24.8 species and is significantly higher than the mean number of species on the IML, which ranges from 0–3 species",
+   "verified": true,
+   "verification": {
+    "how": "Open-access full text read on publisher page (browser)",
+    "result": "Values found; larvae: 86 species BM only, 2 IML only, 2 both."
+   },
+   "notes": "Larvae show insects breeding there, not just visiting. 260 adult species in total; 136 flowering herb species on the butterfly meadows.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-011",
+   "claim": "MNB calculations for a typical 100 m² 'Kádár-kocka' family house (built 1945-1980) estimate cumulative energy-bill savings of about 8% after loft insulation, 19% after adding wall insulation, 52% after new windows, 83% after a new boiler and radiators and 90% after rooftop solar, at a cumulative cost of 0.6, 3.7, 6.5, 9.5 and 11.3 million HUF.",
+   "names": {
+    "hu": [
+     "Kádár-kocka",
+     "Magyarország"
+    ],
+    "scientific": [],
+    "en": [
+     "'Kádár cube' family house",
+     "Hungary"
+    ]
+   },
+   "value": 52,
+   "range": [
+    8,
+    90
+   ],
+   "unit": "% annual energy-bill saving, cumulative over staged renovation steps (8 → 19 → 52 → 83 → 90)",
+   "place": "Hungary, typical 1945-1980 detached family house, 2022 energy prices",
+   "evidence_level": 4,
+   "level_note": "Level 4: national model. No District XII or Budapest household retrofit measurement found (CLIMAAX/Minerva cover hazards only; district climate strategy has no per-house savings).",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Baji Gál Imréné, Szarvas Nóra (Magyar Nemzeti Bank)",
+    "year": 2022,
+    "title": "Megéri felújítani, ha emelkednek a rezsiköltségek",
+    "journal_or_publisher": "Magyar Nemzeti Bank (mnb.hu)",
+    "doi": null,
+    "url": "https://www.mnb.hu/letoltes/baji-gal-imrene-szarvas-nora-megeri-felujitani-ha-emelkednek-a-rezsikoltsegek.pdf"
+   },
+   "quote": "az első, különálló felújítási szakaszok alacsonyabb (10 -20 % körüli) energiamegtakarítást eredményeznek ... a további felújítások előrehaladtával jelentősen, 50-80 %-ra ugrik az energia- és rezsimegtakarítás mértéke.",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded MNB PDF (5 pages), extracted text including chart labels",
+    "result": "Chart values 8/19/52/83/90% and costs 0.6/3.7/6.5/9.5/11.3 M HUF found; payback 3-6 years per step with state grant + loan."
+   },
+   "notes": "Model, not measured. Inputs: 25 cm glass wool loft, 15 cm polystyrene walls, triple-glazed windows, boiler + radiator swap, net-metered PV; calculator from the EU Horizon 2020 Renopont project. Year inferred from text (new utility prices, net metering until 2022-10-31). Savings are in bills at new 2022 prices, so they depend on tariff design. Böszörményi út is mostly older brick apartment blocks, not detached Kádár-kocka houses.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-012",
+   "claim": "Unrenovated 'Kádár-kocka' family houses, the most common Hungarian building type, fall in energy classes GG to II, which means roughly four times the energy demand of AA-CC class homes, and these houses cause about a third of the CO2 of Hungary's residential building stock.",
+   "names": {
+    "hu": [
+     "Kádár-kocka",
+     "Magyarország"
+    ],
+    "scientific": [],
+    "en": [
+     "'Kádár cube' family house",
+     "Hungary"
+    ]
+   },
+   "value": 4,
+   "range": null,
+   "unit": "× energy demand vs AA-CC class (approximate); class GG = 251-310, II = 401-500 kWh/m²/year",
+   "place": "Hungary, family houses built 1945-1980",
+   "evidence_level": 4,
+   "level_note": "Level 4: national building typology (BME, based on KSH data) as summarised by MNB. No District XII stock analysis found.",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "Baji Gál Imréné, Szarvas Nóra (Magyar Nemzeti Bank), citing Csoknyai T. et al. Lakóépület Tipológia Magyarországon (2014)",
+    "year": 2022,
+    "title": "Megéri felújítani, ha emelkednek a rezsiköltségek",
+    "journal_or_publisher": "Magyar Nemzeti Bank (mnb.hu)",
+    "doi": null,
+    "url": "https://www.mnb.hu/letoltes/baji-gal-imrene-szarvas-nora-megeri-felujitani-ha-emelkednek-a-rezsikoltsegek.pdf"
+   },
+   "quote": "eredeti formájukban, felújítás nélkül energetikai besorolásuk GG-HH-II között szóródik. Ez körülbelül négyszeres energiaigényt jelent az átlag alatt fogyasztó AA-BB-CC besorolású ingatlanokhoz képest.",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded MNB PDF and extracted text (p.1-2)",
+    "result": "Statement and class table (kWh/m²/yr bands) found; 'hozzávetőleg harmadáért' of residential CO2 found on p.2."
+   },
+   "notes": "The 'about a third' is cited from BME studies (2014, 2020), not recalculated by MNB. MNB also estimates a 100 m² house stays under the subsidised 144 m³/month gas threshold only up to class EE; class II would use about 400 m³/month.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-013",
+   "claim": "A Berlin model study of the hot summer of 2018 found that waste heat from wall-mounted air-conditioner outdoor units (cooling indoors to 22 °C) raised near-surface air temperature in urban areas by up to 0.5 K by day and 0.6 K at night, with a smaller effect when the units were on rooftops.",
+   "names": {
+    "hu": [
+     "Berlin"
+    ],
+    "scientific": [],
+    "en": [
+     "Berlin"
+    ]
+   },
+   "value": 0.6,
+   "range": [
+    0.2,
+    0.9
+   ],
+   "unit": "K increase in 2.5 m air temperature (up to 0.6 K urban areas at night; 0.9 K night mean at Alexanderplatz; rooftop scenario max 0.2 °C at one site)",
+   "place": "Berlin, Germany, model of 23 July–4 August 2018 heat event",
+   "evidence_level": 5,
+   "level_note": "Level 5 (Central Europe). No Budapest or Hungarian study of AC waste heat on street temperature found; a Vienna (ZAMG) MUKLIMO_3 study was found only as a conference abstract without figures.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Jin L, Schubert S, Salim MH, Schneider C",
+    "year": 2020,
+    "title": "Impact of Air Conditioning Systems on the Outdoor Thermal Environment during Summer in Berlin, Germany",
+    "journal_or_publisher": "International Journal of Environmental Research and Public Health 17(13):4645",
+    "doi": "10.3390/ijerph17134645",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7369797"
+   },
+   "quote": "We find that T2.5m in the urban areas is increased in VerAC by up to 0.5 K during the day and 0.6 K during the night.",
+   "verified": true,
+   "verification": {
+    "how": "Open-access full text read on PubMed Central (WebFetch); DOI/title match on PMC page",
+    "result": "Values found in abstract and results; Discussion gives 0.9 K (VerAC22) and 0.7 K (HorAC22) night means at Alexanderplatz."
+   },
+   "notes": "Scenario appears to put AC in every building (one outdoor unit per floor for wall units); the paper does not state a share, so this is an upper-type case, not today's Berlin. Waste heat raised sensible heat flux by about 30 W/m² at the city-centre site. Effect is strongest at night, when heat already harms sleep.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-014",
+   "claim": "At the 2022 Hungarian census, 54% of people in the top earnings tenth lived in a dwelling with an air conditioner, against 20% in the bottom tenth, nearly three times as often.",
+   "names": {
+    "hu": [
+     "Magyarország"
+    ],
+    "scientific": [],
+    "en": [
+     "Hungary"
+    ]
+   },
+   "value": 54,
+   "range": [
+    20,
+    54
+   ],
+   "unit": "% of people living in a dwelling with an air conditioner (bottom vs top earnings tenth)",
+   "place": "Hungary, 2022 census linked with earnings data",
+   "evidence_level": 4,
+   "level_note": "Level 4: national official statistics. District/Budapest AC shares exist in the KSH census database but could not be extracted; a Telex map article (press) gives 27.6% nationally and about 40% in District XIII but no District XII value.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Központi Statisztikai Hivatal (KSH)",
+    "year": 2026,
+    "title": "A legalsó és a legfelső kereseti tized lakáskörülményei",
+    "journal_or_publisher": "KSH kísérleti statisztika",
+    "doi": null,
+    "url": "https://www.ksh.hu/s/kiserleti-statisztika/kiadvanyok/a-legalso-es-a-legfelso-kereseti-tized-lakaskorulmenyei/"
+   },
+   "quote": "a legfelső kereseti tizedbe tartozók közel háromszor nagyobb arányban éltek olyan lakásban a népszámlálás idején (54%-uk), amelyben volt légkondicionáló berendezés, mint a legalsó tizedben (20%-uk)",
+   "verified": true,
+   "verification": {
+    "how": "Fetched KSH experimental statistics page (WebFetch)",
+    "result": "54% vs 20% found; page dated 3 November 2026."
+   },
+   "notes": "Experimental statistics; sample limited to people at the same address in Oct 2022 and June 2026. National share of air-conditioned dwellings in 2022 reported as 27.6% (Telex, citing the census; not verified on KSH).",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-015",
+   "claim": "In a calculation for an uninsulated 1980s Hungarian family house (110 m² gross), replacing old windows with well-sealed new ones cut the net cooling energy demand by 55% and heating demand by 26%, and adding external roller shutters brought the calculated cooling demand down to zero.",
+   "names": {
+    "hu": [
+     "Magyarország",
+     "redőny"
+    ],
+    "scientific": [],
+    "en": [
+     "Hungary",
+     "roller shutter"
+    ]
+   },
+   "value": 100,
+   "range": [
+    55,
+    100
+   ],
+   "unit": "% reduction in net cooling energy demand (55% windows only; 100% windows + roller shutters); heating -26%",
+   "place": "Hungary, single case-study family house built in the 1980s (calculation to Hungarian energy rules)",
+   "evidence_level": 4,
+   "level_note": "Level 4: Hungarian building calculation. No Budapest or District XII measurement of shading on indoor temperature found (searched Hungarian press and BME/budapest.hu; only expert estimates of 5-7 °C cooler rooms in press).",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Szecskő H, Horváth T, Szathmáry Cs",
+    "year": 2025,
+    "title": "Analysis of the impact of door and window replacement and shading installation",
+    "journal_or_publisher": "Pollack Periodica 21(2):97-104",
+    "doi": "10.1556/606.2025.01317",
+    "url": "https://real.mtak.hu/243668/1/606-article-p97.pdf"
+   },
+   "quote": "The integration of roller shutter shading in conjunction with new, well-sealed windows completely eliminated the building's cooling energy demand, achieving a 100% reduction in QH;net.",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded open PDF from REAL (MTA repository); DOI printed in PDF and checked against Crossref",
+    "result": "55.17% cooling, 26.44% heating, 22.5% overall, 100% cooling with shutters found in Results and Conclusion."
+   },
+   "notes": "Monthly-method calculation for one house, not a measurement; 'zero cooling demand' is a calculated value under the standard method, not a promise of comfort in a heat wave. The house had no AC. Medium-quality sealing gave a heating cut of only 24.66%. Without shading the building did not meet summer heat-protection requirements.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-016",
+   "claim": "Budapest's public transport operator BKV states that each passenger who chose public transport instead of a car in 2024 cut emissions by approximately 148 g CO2 per km, and that its 2024 operation meant 618,306 tonnes less CO2.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "BKV"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest",
+     "BKV (Budapest Transport Company)"
+    ]
+   },
+   "value": 148,
+   "range": null,
+   "unit": "g CO2 saved per passenger-km when switching from car to public transport (operator estimate)",
+   "place": "Budapest, BKV network, 2024",
+   "evidence_level": 2,
+   "level_note": "Level 2: Budapest operator statement. No District XII figure; no peer-reviewed Budapest per-mode g CO2/pkm study with open figures found (an MDPI Energies scenario paper exists but per-mode values were not checked).",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "BKV Zrt.",
+    "year": 2025,
+    "title": "World Sustainable Transport Day – more than just an international day of remembrance this year (21.11.2025)",
+    "journal_or_publisher": "bkv.hu",
+    "doi": null,
+    "url": "https://bkv.hu/en/content/world-sustainable-transport-day-more-than-just-an-international-day-of-remembrance-this-year-21112025"
+   },
+   "quote": "a reduction in emissions of approximately 148 g CO2/km per passenger",
+   "verified": true,
+   "verification": {
+    "how": "Fetched BKV web page (WebFetch)",
+    "result": "Both figures found; the page gives no method, baseline car or ridership data."
+   },
+   "notes": "Operator's own claim without stated method; treat as an order of magnitude. Same page cites a UN figure of up to 2.2 t CO2 per person per year saved by switching from car to public transport (not Budapest-specific). An earlier BKV page says private cars cause 60% of transport air pollution in Budapest, trucks 34%, public transport 6% (search snippet, not fetched).",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-017",
+   "claim": "In stormwater design figures used by Budapest's sewer company, 80-90% of rain falling on asphalt or concrete runs off into the drains, against 10-15% from unpaved ground.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Fővárosi Csatornázási Művek"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest",
+     "Budapest Sewage Works (FCSM)"
+    ]
+   },
+   "value": null,
+   "range": [
+    0.1,
+    0.9
+   ],
+   "unit": "runoff coefficient α (share of rainfall that runs off): asphalt/concrete 0.80-0.90, unjointed stone paving 0.85-0.90, unpaved 0.10-0.15",
+   "place": "Budapest, garden-suburb district on the Pest side (FCSM model calculation, 2021)",
+   "evidence_level": 2,
+   "level_note": "Level 2: Budapest utility calculation (Interreg Central Europe project presentation). District XII LIFE in RUNOFF action plan was searched for coefficient tables; none found in previously extracted text (MIN-006..008).",
+   "programme": "other",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Fővárosi Csatornázási Művek (FCSM)",
+    "year": 2021,
+    "title": "Esővíz-hasznosítási modellszámítás családi házas övezetben",
+    "journal_or_publisher": "Interreg Central Europe programme (presentation, 2021-06-02, Budapest)",
+    "doi": null,
+    "url": "https://programme2014-20.interreg-central.eu/Content.Node/Esoviz-Csaladihazas-FCSMPrezi.pdf"
+   },
+   "quote": "Aszfalt vagy beton burkolat 0,90-0,80 ... Burkolatlan felületek 0,15-0,10",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded PDF (18 slides) and extracted text",
+    "result": "Coefficient table on slide 5 found as quoted."
+   },
+   "notes": "Standard engineering design coefficients, not a measurement of a specific yard; real runoff from unpaved ground rises when the soil is saturated or compacted and on slopes (the slide says slope matters). Useful for an 'unseal the yard' mechanic: paving a garden roughly multiplies runoff by 6-9 times.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-018",
+   "claim": "A Budapest sewer-company model for a garden-suburb area found that 310-490 m² of roof and paving would yield about 190-300 m³ of rainwater a year at the 2020 rainfall of 692 mm, needing a 10 m³ tank, with a payback time of about 10 years for an apartment-building example.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Fővárosi Csatornázási Művek"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest",
+     "Budapest Sewage Works (FCSM)"
+    ]
+   },
+   "value": 240,
+   "range": [
+    193.67,
+    302.64
+   ],
+   "unit": "m³ rainwater collectable per year per property (built area 0.031-0.049 ha, α=0.90, 691.92 mm in 2020); payback 9.84 years",
+   "place": "Budapest, garden-suburb district on the Pest side, two apartment buildings and one family house, 2020 rain gauge data",
+   "evidence_level": 2,
+   "level_note": "Level 2: Budapest utility model. No District XII household rain-tank programme or measured yield found on hegyvidek.hu or LIFE in RUNOFF pages.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Fővárosi Csatornázási Művek (FCSM)",
+    "year": 2021,
+    "title": "Esővíz-hasznosítási modellszámítás családi házas övezetben",
+    "journal_or_publisher": "Interreg Central Europe programme (presentation, 2021-06-02, Budapest)",
+    "doi": null,
+    "url": "https://programme2014-20.interreg-central.eu/Content.Node/Esoviz-Csaladihazas-FCSMPrezi.pdf"
+   },
+   "quote": "Az összegyűjthető vízmennyiség: 240 m3/ év. ... Beruházási költség (€) / egy évben megtakarítható összeg (€): 3970,62 / 403,2 = 9,84 év – a megtérülési idő.",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded PDF and extracted text",
+    "result": "Table (302.64, 290.50, 193.67 m³; 691.92 mm), 10 m³ tank, 240 m³/yr, 9.84-year payback found."
+   },
+   "notes": "Area in claim converted from ha (0.031-0.049 ha = 310-490 m²). Model, not measured tank use; 2020 rainfall (692 mm) was one year of three FCSM gauges. FCSM says closed tanks pay back slowly for households and need municipal grants. Savings based on water + sewage fee of 1.68 EUR/m³.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-019",
+   "claim": "In ten test plots in Darmstadt, native wild perennials received 67% of all visits by native flower-visiting insects, against 24% for related ornamental plants and 9% for unrelated exotic ornamentals, and their leaves showed the most insect feeding (mean 2.3% of leaf area vs 0.8% and 0.1%).",
+   "names": {
+    "hu": [
+     "Darmstadt",
+     "házi méh"
+    ],
+    "scientific": [
+     "Apis mellifera"
+    ],
+    "en": [
+     "Darmstadt",
+     "honey bee"
+    ]
+   },
+   "value": 67,
+   "range": [
+    9,
+    67
+   ],
+   "unit": "% of native insect flower visits (native wild 67%, related ornamental 24%, exotic ornamental 9%)",
+   "place": "Darmstadt, Germany; 18 plant species in 10 urban plots",
+   "evidence_level": 5,
+   "level_note": "Level 5 (Central Europe). No Hungarian or Budapest comparison of native vs ornamental garden plants for insects found (searched Hungarian and English).",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Lerch D, Blüthgen N, Mody K",
+    "year": 2024,
+    "title": "Home sweet home: Evaluation of native versus exotic plants as resources for insects in urban green spaces",
+    "journal_or_publisher": "Ecological Solutions and Evidence 5(3):e12380",
+    "doi": "10.1002/2688-8319.12380",
+    "url": "https://doi.org/10.1002/2688-8319.12380"
+   },
+   "quote": "Native insects (wild bees, flies, beetles, wasps) that feed on pollen and nectar visited wild perennials significantly more often (67% of all visits) than related ornamental (24%) and unrelated exotic plants (9%).",
+   "verified": true,
+   "verification": {
+    "how": "Crossref and OpenAlex DOI resolve to title; abstract states values",
+    "result": "67/24/9% visits and 2.3/0.8/0.1% leaf damage found in abstract."
+   },
+   "notes": "Honey bees showed no preference among the plant groups. Six species per group only. A 2024 systematic review of 165 papers (Tartaglia & Aronson, Urban Ecosystems, doi 10.1007/s11252-024-01610-5; mostly outside Central Europe) found 120 studies where native plants outperformed non-native ones and 26 where non-natives did better.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-020",
+   "claim": "In a German field test of heat pumps in existing (not new) homes, July 2018–June 2019, 29 air-to-water heat pumps delivered on average 3.1 units of heat per unit of electricity (range 2.5-3.8), and 12 ground-source heat pumps 4.1 (range 3.3-4.7).",
+   "names": {
+    "hu": [
+     "Németország"
+    ],
+    "scientific": [],
+    "en": [
+     "Germany"
+    ]
+   },
+   "value": 3.1,
+   "range": [
+    2.5,
+    3.8
+   ],
+   "unit": "seasonal performance factor (Jahresarbeitszahl, heat out / electricity in), air-to-water; ground-source mean 4.1 (3.3-4.7)",
+   "place": "Germany, existing single-family houses (Fraunhofer ISE 'WPsmart im Bestand')",
+   "evidence_level": 5,
+   "level_note": "Level 5 (Central Europe). No Hungarian or Budapest field measurement of heat pump performance found (OpenAlex and web searches in Hungarian and English).",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Fraunhofer ISE",
+    "year": 2020,
+    "title": "Auch in Bestandsgebäuden funktionieren Wärmepumpen zuverlässig und sind klimafreundlich (press release, 27.07.2020)",
+    "journal_or_publisher": "Fraunhofer ISE via idw – Informationsdienst Wissenschaft",
+    "doi": null,
+    "url": "https://idw-online.de/de/news751764"
+   },
+   "quote": "Die Anlagen erreichten Jahresarbeitszahlen (JAZ) von 2,5 bis 3,8. Der Mittelwert lag bei 3,1. ... JAZ zwischen 3,3 und 4,7 bei einem Mittelwert von 4,1",
+   "verified": true,
+   "verification": {
+    "how": "Fetched institutional press release (WebFetch); project page fetched for funding and period",
+    "result": "Values found; two good outliers (air) and one bad outlier (ground) excluded from means."
+   },
+   "notes": "German climate is somewhat milder in summer and similar in winter to Budapest; Hungarian performance may differ. Funded by German BMWi, not EU. Follow-up project 'WP-QS im Bestand' reported an air-to-water mean of 3.4 (secondary source, not verified). Whether a heat pump cuts CO2 depends on the electricity mix and the fuel it replaces (not quantified here).",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-021",
+   "claim": "Under the LIFE in RUNOFF project, Hegyvidék Municipality sold 217 rainwater barrels of 300 litres each to district residents at a discounted price in summer 2023, and placed 21 more at municipal institutions.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék",
+     "District XII"
+    ]
+   },
+   "value": 217,
+   "range": null,
+   "unit": "rain barrels of 300 L sold to residents (2023); 21 more at institutions",
+   "place": "District XII (Hegyvidék), Budapest, summer 2023",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE in RUNOFF action plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (commissioned; LIFE in RUNOFF, LIFE20 CCA/HU/001774)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat (hegyvidek.hu), December 2025",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A Hegyvidéki Önkormányzat a LIFE Városi Eső projekt keretében 217 db, 300 literes esővízgyűjtő edényt adott kedvezményes áron a kerületi lakosoknak 2023 nyarán.",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded action plan PDF (131 pages) from hegyvidek.hu and extracted text (p.18)",
+    "result": "Sentence found as quoted; 21 institutional tanks in next sentence."
+   },
+   "notes": "No measured water saved or runoff reduced is given. Own arithmetic for scale (not from the source): 300 L equals 3 mm of rain on a 100 m² roof, so one barrel fills early in a heavy storm; its value is mainly for watering between rains. 217 barrels hold about 65 m³ in total.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-022",
+   "claim": "The District XII rainwater action plan cites Fővárosi Vízművek data that drinking water used for watering in Budapest rose by 37% on average between 2018 and 2022, and notes 375 private swimming pools identified in the district on 2023 aerial photos, mostly filled with mains water.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest",
+     "Fővárosi Vízművek"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék",
+     "District XII",
+     "Budapest",
+     "Budapest Waterworks"
+    ]
+   },
+   "value": 37,
+   "range": null,
+   "unit": "% average increase in drinking water used for watering, Budapest 2018-2022; plus 375 pools in District XII (2023)",
+   "place": "Budapest (water-use trend) and District XII (pool count)",
+   "evidence_level": 1,
+   "level_note": "Level 1 document (District XII LIFE action plan); the 37% trend itself is Budapest-wide (level 2 data from the Budapest stormwater strategy / Fővárosi Vízművek). The pool count is District XII.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (commissioned; LIFE in RUNOFF, LIFE20 CCA/HU/001774)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat (hegyvidek.hu), December 2025",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "2018-2022 között átlagosan 37% -kal növekedett a locsolásra felhasznált ivóvíz. ... 2023-as légifelvétel alapján 375 db medence került azonosításra",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded action plan PDF and extracted text (p.18)",
+    "result": "Both values found; pool survey by Envirosense Kft. for the municipality (footnote 4)."
+   },
+   "notes": "Same page: Budapest household water use about 120-130 L per person per day, i.e. about 6,650-7,200 m³/day for District XII's 55,395 residents. The plan says much of the district is garden-suburb, so garden watering is a large part of mains use. How the 37% was calculated is not described.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-023",
+   "claim": "District XII building rules require a closed rainwater tank of 1 m³ for every 20-50 m² of new paved or built surface (thresholds differ between local plans), and the LIFE action plan proposes tightening this to a uniform 50 m² per 1 m³ in designated areas and estimates retrofit tray green roofs at about 58,000 HUF per m² gross.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék",
+     "District XII"
+    ]
+   },
+   "value": null,
+   "range": [
+    20,
+    50
+   ],
+   "unit": "m² of new paved/built surface per 1 m³ of required cistern volume (current thresholds); green roof 58,000 HUF/m² gross (2025 prices)",
+   "place": "District XII (Hegyvidék), Budapest",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE in RUNOFF action plan, citing district building regulations.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (commissioned; LIFE in RUNOFF, LIFE20 CCA/HU/001774)",
+    "year": 2025,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat (hegyvidek.hu), December 2025",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A jelenlegi ciszterna-szabályok több szabályzatban eltérő küszöbértékeket alkalmaznak (20–50 m² burkolt felületnövekedés / 1 m³).",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded action plan PDF and extracted text (p.66-67, p.92-93)",
+    "result": "Cistern thresholds and 'Ciszterna-kötelezettség (50 m² / 1 m³) szigorítása' heading found; 'bruttó 58.000 Ft/m2 a tálcás zöldtető' found under measure D2."
+   },
+   "notes": "The heading's '50 m² / 1 m³' is read here as the proposed uniform rule; the text says thresholds should be tightened in steep, overloaded catchments. The resident green-roof grant (D2) was at concept stage in 2026 Q1, with a call planned from 2027. The plan also proposes an incentive for owners of existing buildings to retrofit tanks.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-024",
+   "claim": "In 2015 private cars in District XII caused 48,028 tonnes of CO2 against 3,554 tonnes for public transport (buses and trams) in the district, and in 2020 the district's 57,713 residents had about 26,595 cars, 396 per 1,000 people, slightly above the Budapest (391) and national (390) averages.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület",
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék",
+     "District XII",
+     "Budapest"
+    ]
+   },
+   "value": 396,
+   "range": null,
+   "unit": "passenger cars per 1,000 residents (2020); transport CO2 2015: private 48,028 t vs public 3,554 t per year",
+   "place": "District XII (Hegyvidék), Budapest",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII climate strategy (data from the district SECAP and KSH).",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Budapest Főváros XII. kerület Hegyvidéki Önkormányzat",
+    "year": 2022,
+    "title": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat klímastratégiája 2030-ig, kitekintéssel 2050-re",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat (hegyvidek.hu), December 2022",
+    "doi": null,
+    "url": "https://hegyvidek.hu/1nr-klimastrategia"
+   },
+   "quote": "A kerület 57 713 fős lakossága összesen mintegy 26.595 db személygépjárművel rendelkezett 2020-ban. Az 1000 kerületi lakosra eső 396 db személygépjármű száma kis mértékben meghaladja mind a budapesti (391 db), mind az országos (390 db) átlagot (2019).",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded strategy PDF from hegyvidek.hu and extracted text (p.33-34, table 3)",
+    "result": "Car numbers and per-1000 rates found; table 3 gives Közösségi közlekedés 3,554 tCO2 and Magáncélú közlekedés 48,028 tCO2 (2015)."
+   },
+   "notes": "The same paragraph also mentions a rise to 460 cars per 1,000 compared with 2019, which conflicts with the 396 figure; treat the per-1000 trend as unclear. Public transport CO2 counts only diesel/electric use inside the district, not per passenger. The strategy says district public transport coverage is below the Budapest average. 63% of registered cars first entered traffic after 2010. Some pages of the PDF carry the footer 'Társadalmi egyeztetési változat – nem idézhető' (consultation draft, April 2022) although the title page is dated December 2022.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "HOME-025",
+   "claim": "District XII has no district heating, so home heating is almost entirely natural gas; in 2015 residential buildings caused 120,565 tonnes of CO2, 61% (73,408 t) from gas, and household electricity alone caused 15% of the district's total CO2.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "Hegyvidék",
+     "District XII"
+    ]
+   },
+   "value": 120565,
+   "range": null,
+   "unit": "t CO2 per year from residential building energy use (2015); gas share 61%",
+   "place": "District XII (Hegyvidék), Budapest, 2015 inventory",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII climate strategy, data from the district SECAP.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Budapest Főváros XII. kerület Hegyvidéki Önkormányzat",
+    "year": 2022,
+    "title": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat klímastratégiája 2030-ig, kitekintéssel 2050-re",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat (hegyvidek.hu), December 2022",
+    "doi": null,
+    "url": "https://hegyvidek.hu/1nr-klimastrategia"
+   },
+   "quote": "Hegyvidéken nincs távhő-ellátás, ezért szinte 100%-ban földgázon alapul a lakossági fűtés. ... 120 565 tonna CO2 kibocsátás keletkezett a lakóépületek energiafogyasztása által, melynek 61%-a, 73 408 tonna a földgázfogyasztásból ered.",
+   "verified": true,
+   "verification": {
+    "how": "Downloaded strategy PDF and extracted text (p.33 table 2; p.84 measure M12)",
+    "result": "Values found; households took 38,485,900 m³ gas = 59% of district gas use (2015); measure M12 states household electricity = 15% of district total emissions."
+   },
+   "notes": "2015 data, before recent price shocks and the 2022 drop in gas use. Residential energy 445,490 MWh in 2015 (363,478 MWh gas, 82,012 MWh electricity). Per-resident value would be about 2 t CO2 (own arithmetic with ~57,700 residents; not in source). The strategy lists AC units among the largest household electricity users.",
+   "access_date": "2026-11-17"
+  }
+ ]
+}

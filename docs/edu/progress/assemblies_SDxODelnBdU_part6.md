@@ -1,0 +1,5 @@
+- 2026-11-18 read lines 9800-10339 (HIV screening item debate)
+- read 10340-10839 (items 38 end, 39 men's health, 40 parking start)
+- read 10840-11339 (item 40 parking debate end, item 41 public art 50M Ft start)
+- read 11340-11809 (item 41 debate, full voting block items 1-41)
+- wrote research/assemblies/chunks/SDxODelnBdU_part6.md (COMPLETE)

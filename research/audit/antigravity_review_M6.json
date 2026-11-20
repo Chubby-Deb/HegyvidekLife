@@ -1,0 +1,520 @@
+{
+ "module": "M6",
+ "source_file": "/Users/csabadebreceni/.gemini/antigravity/Projects/HegyvidekSims/docs/literature/DISTRICT_XII_ECOLOGICAL_LITERATURE_REVIEW.md",
+ "lines": "604-716",
+ "audited": "2026-11-18",
+ "access_date": "2026-11-17",
+ "items": [
+  {
+   "line": 607,
+   "claim": "District XII has N = 1,827 census building blocks (CLIMAAX map 2402)",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX map 2402 abstract: '1827 census-derived building blocks' (verified in M1 audit via CLIMAAX API and WFS, polygon_0..polygon_1826).",
+   "correct_value": null
+  },
+  {
+   "line": 607,
+   "claim": "Elevation range of District XII lots z in [115, 527] m a.s.l.; slope 0-0.25",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No official source for 115 m minimum or slope range; CLIMAAX D2 says only 'up to 400 m difference' (M1 audit). 527 m János-hegy only from Wikipedia (not accepted).",
+   "correct_value": null
+  },
+  {
+   "line": 607,
+   "claim": "Downscaling equations are 'empirically calibrated'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives any of these equations or calibrations; they are the draft's construction.",
+   "correct_value": null
+  },
+  {
+   "line": 610,
+   "claim": "Tmax parcel equation with -0.40 canopy and -0.35 albedo coefficients, normalised at 0.20/0.50 and 0.18/0.47",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not in C1, CLIMAAX posters or any fetched source. C1 albedo run: 2 m Tmax fell at most 0.16 °C area-wide (0.2-0.3 °C at some grid points in summer).",
+   "correct_value": null
+  },
+  {
+   "line": 611,
+   "claim": "Tmin parcel equation with nocturnal lapse rate and UHI term",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives this equation.",
+   "correct_value": null
+  },
+  {
+   "line": 613,
+   "claim": "gamma_day = 0.78 °C/100 m and gamma_night = 0.62 °C/100 m",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source states these lapse rates; poster gives only a 3-5 °C station difference, no lapse rate.",
+   "correct_value": null
+  },
+  {
+   "line": 613,
+   "claim": "Measured -3.0 to -5.0 °C heatwave temperature difference between János-hegy and Széna tér (HungaroMet stations)",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX poster 'Hőhullámok a Hegyvidéken' (https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/hohullamok-hegyvideken, PDF fetched 2026-11-18): 'A HungaroMet mérőállomásainak adatai alapján a hőhullámos időszakokban is 3–5 °C-kal alacsonyabb hőmérséklet mérhető a János-hegyen, mint ... a Széna téren.' Station elevations 527 m / 115 m are not in the poster.",
+   "correct_value": null
+  },
+  {
+   "line": 614,
+   "claim": "beta_aspect = 1.35 °C for SW slopes at 202.5°; NNE Normafa ravines -1.2 °C",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found (also unverifiable in M2 audit, line 221).",
+   "correct_value": null
+  },
+  {
+   "line": 615,
+   "claim": "SURFEX greening sensitivity study by Zempléni & Szépszó (2023) with NATURE and URBAN experiments, showing an asymmetric effect (loss warms more than gain cools)",
+   "verdict": "VERIFIED",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet 2024; greening sub-report by Zempléni Zs. (resp. Szépszó G.), Sept 2023, pdf p.21-24; final sensitivity report Apr 2024 p.37-42: NATURE (natural surface 40->70 %, 100 % trees) and URBAN (10 %, 100 % park) runs; p.42: 'a csökkentés hatására kétszer akkora negatív hatás volt elérhető, mint a növeléssel'. Author is Zempléni Zsuzsanna (not 'N.').",
+   "correct_value": null
+  },
+  {
+   "line": 616,
+   "claim": "Delta T_UHI piecewise term: -1.15 °C per normalised canopy above C_tree 0.20; +0.90 and +0.50 penalties below 0.20",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "C1 gives no equation, no 0.20 threshold and no such coefficients. C1 results (area means): Tmin -0.3 to -1.2 °C (NATURE), +0.6 to +1.2 °C (URBAN); max at a grid point about 1.4 °C both ways. The experiments change natural-surface share (40 % reference), not tree canopy fraction.",
+   "correct_value": "Tmin -0.3 to -1.2 °C (greening) / +0.6 to +1.2 °C (loss), area means, Apr-Oct 2045, SURFEX 1 km"
+  },
+  {
+   "line": 620,
+   "claim": "Runoff coefficients 0.90 impervious, 0.55 turf, 0.28 meadow, 0.12 native forest, 0.45 invasive; slope factor 1.8",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found for this coefficient set or slope multiplier.",
+   "correct_value": null
+  },
+  {
+   "line": 621,
+   "claim": "Parcel runoff equation Q = max(0, 1e-3 P A psi - V_sponge)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Draft's own formula; no source states it.",
+   "correct_value": null
+  },
+  {
+   "line": 622,
+   "claim": "Collector capacity Q_cap = 25.63 m³/s in Nagy-Ördög-árok and 11.23 m³/s in Diós-árok",
+   "verdict": "WRONG",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) p.8 Table 1 (from Budapest Környezeti Állapotértékelése 2023): these are 'Kilépő vízhozam (Q1%)' of the streams (1 % probability outflow discharge), not sewer/collector capacity. Same table: catchment 42.17 km² / 6.50 km², 'Heves lefolyás' 20.29 / 5.53 m³/s.",
+   "correct_value": "Q1% outflow discharge: Nagy-Ördög-árok 25.63 m³/s, Diós-árok 11.23 m³/s"
+  },
+  {
+   "line": 624,
+   "claim": "SMI equation coefficients 0.185 meadow, 0.22 native tree, 0.15 sponge, -0.16 impervious",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 632,
+   "claim": "Native tree guild ODE with allelopathy, deer browsing and lace-bug mortality terms",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives this model.",
+   "correct_value": null
+  },
+  {
+   "line": 634,
+   "claim": "FAI vitality sigmoid with 'exact Führer (2011) thresholds' FAI_crit 5.35/6.30/7.45/8.10/9.80 and sigma values",
+   "verdict": "WRONG",
+   "evidence": "Führer et al. 2011, Időjárás 115(3):205-216 (EPA full text, checked in M2 audit) gives climate-zone class bounds only: beech <4.75, hornbeam-oak 4.75-6.00, sessile/Turkey oak 6.00-7.25, forest-steppe >7.25. No species critical values, no sigmoid, no sigma.",
+   "correct_value": "Führer class bounds 4.75 / 6.00 / 7.25"
+  },
+  {
+   "line": 642,
+   "claim": "Invasive growth r_inv,0 = 0.085/yr, r_gap = 0.14/yr; cutting penalty 4.0; injection removes 0.75/yr",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source states these coefficients (see also M2 audit line 276).",
+   "correct_value": null
+  },
+  {
+   "line": 646,
+   "claim": "Stag beetle carrying capacity equation with deadwood reference 25.3 m³/ha, SMI^1.4 and oak/beech share 0.68",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives this equation; 25.3 m³/ha deadwood not found on LIFE4OakForests or LIFE database pages (see line 703).",
+   "correct_value": null
+  },
+  {
+   "line": 648,
+   "claim": "Wild bee index: +0.475 reduced mowing, +0.25 bee hotel, -0.575 drought penalty above WASP 0.663, -0.525 Solidago",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Süle et al. 2023, Urban Ecosystems 26:1783-1797, doi 10.1007/s11252-023-01420-1 (CC BY full text read on link.springer.com): no percentage effect sizes are given; effects described as 'positive, but ... relatively minor'. WASP 0.663 is a real CLIMAAX value (M1) but no source links it to bees.",
+   "correct_value": null
+  },
+  {
+   "line": 650,
+   "claim": "Pest outbreak equation with exp(0.12*(4.3 - frost days)) and biocontrol term",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 654,
+   "claim": "Mast availability equation (0.75 oak / 0.25 beech, lace bug -0.35)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 656,
+   "claim": "Wild boar logistic model with frost/mast-dependent lambda and trapping",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Bieber & Ruf 2005 and Vetter et al. 2015 exist but give no such District XII model (M4 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 657,
+   "claim": "Conflict index normalised to 340 boars and 9 active springs; fence -0.45, brush -0.35, compost -0.25",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source. Nearest: 444.hu 2025-10-13 cites experts for 300-500 boars in/near the Buda Hills (M4 audit); no source for coefficients.",
+   "correct_value": null
+  },
+  {
+   "line": 664,
+   "claim": "'Every multiplier is directly traced to Tier 1-4 empirical measurements in Modules 1-5'",
+   "verdict": "WRONG",
+   "evidence": "Most multipliers in Table 6.1 have no source and several contradict the cited sources (see items below).",
+   "correct_value": null
+  },
+  {
+   "line": 668,
+   "claim": "Reduced mowing (2 cuts/yr) gives wild bees +47.5 %, plant richness +32.5 %, topsoil moisture +18.5 %, psi 0.55->0.28, surface temp -4.5 °C (Zöld Iroda + Süle et al. 2023)",
+   "verdict": "WRONG",
+   "evidence": "Süle et al. 2023, Urban Ecosystems 26:1783-1797, doi 10.1007/s11252-023-01420-1 (CC BY full text read on link.springer.com): no such percentages; soil moisture and temperature not measured; abstract: 'positive, but due to the severe drought and management inaccuracies relatively minor effect of both interventions.' No Zöld Iroda page with these numbers found (M2 audit line 269).",
+   "correct_value": "Positive but relatively minor effects on flowers/pollinators in drought year 2022; no numeric effect sizes"
+  },
+  {
+   "line": 668,
+   "claim": "Süle et al. studied District XII bee pastures (méhlegelő)",
+   "verdict": "VERIFIED",
+   "evidence": "Süle et al. 2023, Urban Ecosystems 26:1783-1797, doi 10.1007/s11252-023-01420-1 (CC BY full text read on link.springer.com): 'the 12th District of Budapest started the ‘Bee-friendly District’ program in 2018 ... annually sown bee pastures'; 12 sown site pairs sampled in 2022.",
+   "correct_value": null
+  },
+  {
+   "line": 668,
+   "claim": "Rare mowing regime of 2 cuts/yr in District XII",
+   "verdict": "WRONG",
+   "evidence": "Süle et al. 2023, Urban Ecosystems 26:1783-1797, doi 10.1007/s11252-023-01420-1 (CC BY full text read on link.springer.com): the 1-2 mowings/yr regime is the city-wide 'Wildflower Budapest' programme (Budapest public utilities, ~28 ha), not District XII; District XII's part was flower sowing.",
+   "correct_value": "1-2 mowings/yr in Wildflower Budapest (city programme)"
+  },
+  {
+   "line": 668,
+   "claim": "Mowing chore/cost -70 %",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 669,
+   "claim": "LIFE in RUNOFF pilots at Diana u. / Öröm u. with 10-30 m³ cistern storage",
+   "verdict": "VERIFIED",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) p.15: Diana utca-Gyöngyvirág út underground cisterns 'összesen 30 m3'; Öröm utca infiltration and storage elements 'összesen 20 m 3'. Szepesi utca: m01 mentions rain gardens 'most épülő' there, not tied to LIFE in the text.",
+   "correct_value": null
+  },
+  {
+   "line": 669,
+   "claim": "Rain garden retains 0.32 m³/m²; cuts peak parcel runoff by 57.5 %",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not in m01; no source found. m01: Pagony utca swale + rain garden system holds about 65 m³ (no per-m² value).",
+   "correct_value": null
+  },
+  {
+   "line": 670,
+   "claim": "Native canopy at maturity (70 % cover): Tmin -0.75 to -1.4 °C, tropical nights -3.9 to -8.0 d/yr",
+   "verdict": "WRONG",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet 2024; greening sub-report by Zempléni Zs. (resp. Szépszó G.), Sept 2023, pdf p.21-24; final sensitivity report Apr 2024 p.37-42: NATURE run (natural surface 70 %, not tree cover 70 %): Tmin area mean -0.3 to -1.2 °C (mostly <0.6), max ≈1.4 °C at one grid point; tropical nights -3.9 d (8-11 %) area mean, max 8 d at a grid point; period Apr-Oct 2045, not per year. Draft mixes area means with grid-point maxima.",
+   "correct_value": "Tmin -0.3 to -1.2 °C; tropical nights about -4 d (Apr-Oct 2045)"
+  },
+  {
+   "line": 670,
+   "claim": "Shade surface temperature -10.5 °C",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX poster 'Hőhullámok a Hegyvidéken' (https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/hohullamok-hegyvideken, PDF fetched 2026-11-18): thermal camera in tree shade shows 'több mint 10 °C-kal alacsonyabb' values than e.g. a car bonnet. -10.5 is over-precise.",
+   "correct_value": "more than 10 °C lower surface temperature in tree shade than a car bonnet"
+  },
+  {
+   "line": 671,
+   "claim": "Tree felling/paving: Tmin +0.9 to +1.4 °C, tropical nights +7.4 to +12.0 d/yr, psi -> 0.90",
+   "verdict": "WRONG",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet 2024; greening sub-report by Zempléni Zs. (resp. Szépszó G.), Sept 2023, pdf p.21-24; final sensitivity report Apr 2024 p.37-42: URBAN run: Tmin +0.6 to +1.2 °C area mean (max ≈1.4 °C at a grid point); tropical nights +6.8 to +7.9 d (16-19 %) area mean, max 12 d at a grid point; Apr-Oct 2045. psi 0.90 unsourced.",
+   "correct_value": "Tmin +0.6 to +1.2 °C; tropical nights +7 to +8 d (Apr-Oct 2045)"
+  },
+  {
+   "line": 671,
+   "claim": "Felling triggers Minerva Fakataszter fine / replacement obligation",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No document fetched stating a fine linked to the Minerva tree cadastre.",
+   "correct_value": null
+  },
+  {
+   "line": 672,
+   "claim": "Roof albedo raised to A = 0.65 in HungaroMet SURFEX ALBEDO run",
+   "verdict": "VERIFIED",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet 2024; greening sub-report by Zempléni Zs. (resp. Szépszó G.), Sept 2023, pdf p.21-24; final sensitivity report Apr 2024 p.37-42 p.37: 'az utak albedója 0,08 -ról 0,58 -ra, a tetőké 0,15 -ről 0,65 -re változott' (Budapest-wide, 2046-2055, RCP4.5/8.5).",
+   "correct_value": null
+  },
+  {
+   "line": 672,
+   "claim": "Cool roof: daytime Tmax -0.35 to -0.5 °C, heatwave days -2.35 d/yr",
+   "verdict": "WRONG",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet 2024; greening sub-report by Zempléni Zs. (resp. Szépszó G.), Sept 2023, pdf p.21-24; final sensitivity report Apr 2024 p.37-42 p.37: 2 m Tmax fell only 'néhány tized fokos' - in summer 0.2-0.3 °C at some grid points, at most 0.16 °C for the whole area; surface max fell >10 °C in summer. No heatwave-day figure for the albedo run in the text.",
+   "correct_value": "2 m Tmax -0.16 °C max area-wide (0.2-0.3 °C some grid points, summer); surface Tmax >10 °C lower"
+  },
+  {
+   "line": 672,
+   "claim": "Permeable paving cuts psi 0.90 -> 0.35; indoor -1.8 to -2.5 °C",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 673,
+   "claim": "Cutting Ailanthus without herbicide worsens the invasion (vigorous resprouting / root suckers)",
+   "verdict": "VERIFIED",
+   "evidence": "Szűts F. 2004, Természetvédelmi Közlemények 11:195-198 (https://ojs.mtak.hu/index.php/termvedkozlem/article/download/15616/12838): 'a bálványfa kivágásával vagy a háncs eltávolításával ellentétes hatást érünk el, mivel erőteljes sarjadzásra késztetjük a fát.' (Aggtelek NP, Hungary; cites Pannill 1995). Csiszár 2013 citation not found (M2 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 673,
+   "claim": "4.0x root-sucker explosion, 50-120 shoots/m²",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives these numbers.",
+   "correct_value": null
+  },
+  {
+   "line": 674,
+   "claim": "Trunk injection / bark painting removes 75 %/yr of Ailanthus/Robinia without root suckering (DINPI / LIFE4OakForests)",
+   "verdict": "WRONG",
+   "evidence": "Szűts F. 2004, Természetvédelmi Közlemények 11:195-198 (https://ojs.mtak.hu/index.php/termvedkozlem/article/download/15616/12838): cut-wound injection with 15 % herbicide gave 86 % success (5 %: 51 %), foliar 15 %: 100 %, in one trial; even chemical control may be followed by root suckers needing treatment next year. No DINPI/LIFE4OakForests figure found; LIFE database: invasive tree removal on 50 ha in Hungary, no rate.",
+   "correct_value": "One Hungarian trial: 86 % kill with 15 % cut-wound injection; suckers may still appear"
+  },
+  {
+   "line": 675,
+   "claim": "Deadwood sanctuary 40.4 m³/ha raises saproxylic beetle/woodpecker capacity by +59.7 % (LIFE4OakForests)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "EU LIFE project database LIFE16 NAT/IT/000245 (https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE16-NAT-IT-000245/...) gives no m³/ha deadwood values (expected outcome only: 'lying and standing dead wood'); +59.7 % is just 40.4/25.3 arithmetic.",
+   "correct_value": null
+  },
+  {
+   "line": 676,
+   "claim": "Boar defence package cuts intrusion by 78 %; KHR60 daytime cover 6.1 ha (Csókás & Heltai 2020)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "-78 % unsourced. Csókás et al. 2020 home-range values refer to collared individuals (M4 audit); 6.1 ha not re-checked.",
+   "correct_value": null
+  },
+  {
+   "line": 677,
+   "claim": "Hedgehog-friendly gardens +45 % Erinaceus roumanicus survival; Béka-tó 105-day hydroperiod, 95 % amphibian recruitment",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source. Zöld Iroda 2024 'Vízben rejlő értékeink' lists Lissotriton vulgaris and Rana dalmatina at Béka-tó (M4 audit) but no hydroperiod/recruitment numbers.",
+   "correct_value": null
+  },
+  {
+   "line": 685,
+   "claim": "Bachmann, Décsi et al. 2026, 'Managing Risks towards a Climate Adaptive Hegyvidék (MARCAdapt)', ERC, DOI 10.1088/2515-7620/ae9d06",
+   "verdict": "WRONG",
+   "evidence": "Crossref (M1 audit): DOI is Bachmann, Mechler, Higuera Roa et al. 2026, 'A harmonised and inclusive climate risk assessment framework...', Environ. Res. Commun. 8:085038; not MARCAdapt, Décsi not an author.",
+   "correct_value": "CLIMAAX general framework paper"
+  },
+  {
+   "line": 684,
+   "claim": "Grant No. 101093864",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX D2 MARCAdapt BP12 p.1: 'grant agreement No 101093864' (CLIMAAX consortium GA; M1 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 686,
+   "claim": "Map 2402 has 54 vector layers across 1,827 blocks",
+   "verdict": "WRONG",
+   "evidence": "Map config lists 52 data layers (M1 audit); 1,827 blocks correct.",
+   "correct_value": "52 layers"
+  },
+  {
+   "line": 687,
+   "claim": "Posters: Hőhullámok / Aszály / Heves esőzések Hegyvidéken (2025)",
+   "verdict": "WRONG",
+   "evidence": "Poster titles: 'Hőhullámok a Hegyvidéken', 'Aszály a Hegyvidéken', 'Villámárvíz a Hegyvidéken' (M1 audit).",
+   "correct_value": "third poster: 'Villámárvíz a Hegyvidéken'"
+  },
+  {
+   "line": 688,
+   "claim": "LIFE in RUNOFF / Városi Eső, LIFE20 CCA/HU/001774, led by District XII",
+   "verdict": "VERIFIED",
+   "evidence": "Code confirmed in CLIMAAX D2 footnote and varosieso.hu documents (M1 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 689,
+   "claim": "C1 by Zempléni, N. & Szépszó, G. (2023/2024), ALADIN-Climate, REMO and 1 km SURFEX",
+   "verdict": "WRONG",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet 2024; greening sub-report by Zempléni Zs. (resp. Szépszó G.), Sept 2023, pdf p.21-24; final sensitivity report Apr 2024 p.37-42: cover HungaroMet April 2024; climate part by Megyeri-Korotaj, Allaga-Zsebeházi & Szépszó (M1 audit); sensitivity parts by Zempléni Zsuzsanna (responsible Szépszó Gabriella). ALADIN-Climate, REMO and SURFEX are all used (p.2-3).",
+   "correct_value": "HungaroMet (2024); Zempléni Zs. for sensitivity reports"
+  },
+  {
+   "line": 690,
+   "claim": "BME (2023) C3.1 catchment delineation and infiltration measurements",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Document not fetched in this audit.",
+   "correct_value": null
+  },
+  {
+   "line": 691,
+   "claim": "Trinity Enviro (2024) DC3.2 runoff model, EPA SWMM 5.2 1D-2D",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not re-checked here (M5 audit used the DC3.2 runoff model file).",
+   "correct_value": null
+  },
+  {
+   "line": 692,
+   "claim": "Trinity & BME (2024) DC3.2 climate projections, 15 EURO-CORDEX RCM-GCM 10-minute series",
+   "verdict": "VERIFIED",
+   "evidence": "DC3.2 climate projections (varosieso.hu, Trinity Enviro 2023): 15 EURO-CORDEX RCMs, RCP4.5 only (M1 audit). Year is 2023, BME authorship not confirmed.",
+   "correct_value": "Trinity Enviro 2023; RCP4.5 only"
+  },
+  {
+   "line": 693,
+   "claim": "Action plan m01 (file FIN20260420) and vulnerability study (Feb 2026) files",
+   "verdict": "VERIFIED",
+   "evidence": "Both PDFs downloaded from varosieso.hu (M1 audit; m01 re-downloaded 2026-11-18). Action-plan date 'Dec 2025' not checked.",
+   "correct_value": null
+  },
+  {
+   "line": 695,
+   "claim": "Minerva GIS portal URL",
+   "verdict": "VERIFIED",
+   "evidence": "URL responds (M1 audit); layer contents not inspected.",
+   "correct_value": null
+  },
+  {
+   "line": 696,
+   "claim": "Normafa ~350 ha forestry/dendrology survey",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No such survey found (M2 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 697,
+   "claim": "URBACT BeePathNet Reloaded Hegyvidék: pollinator trail and reduced mowing programme",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not fetched in this audit.",
+   "correct_value": null
+  },
+  {
+   "line": 698,
+   "claim": "Interreg HU-SK #mountgreenfra (2024-2027), lead District XII",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not fetched in this audit.",
+   "correct_value": null
+  },
+  {
+   "line": 699,
+   "claim": "Csókás et al. 2020, Biologia Futura 71, 307-317",
+   "verdict": "WRONG",
+   "evidence": "Crossref 10.1007/s42977-020-00010-y: title and authors match; Biologia Futura 71(1-2):39-51.",
+   "correct_value": "71(1-2):39-51"
+  },
+  {
+   "line": 703,
+   "claim": "LIFE4OakForests, LIFE16 NAT/IT/000245, 2017-2026, with DINPI, ecological research centre and WWF Hungary",
+   "verdict": "VERIFIED",
+   "evidence": "EU LIFE project database LIFE16 NAT/IT/000245 (https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE16-NAT-IT-000245/...): 01/07/2017-31/12/2026; Hungarian partners include Duna-Ipoly NP Directorate, WWF Hungary, MTA Centre for Ecological Research (plus Balaton-felvidék and Bükk NPs, Érmellék assoc.); coordinator is an Italian park authority (Romagna).",
+   "correct_value": null
+  },
+  {
+   "line": 703,
+   "claim": "LIFE4OakForests deadwood increase from 25.3 to 40.4 m³/ha",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "EU LIFE project database LIFE16 NAT/IT/000245 (https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE16-NAT-IT-000245/...) and life4oakforests.eu search: no m³/ha values; DINPI page also lacks them (M3 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 704,
+   "claim": "Budai-hegyek planning district, Budakeszi Erdészet 9,153 ha",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found (M2 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 705,
+   "claim": "Führer et al. 2011, Időjárás 115(3):205-216",
+   "verdict": "VERIFIED",
+   "evidence": "Full issue PDF epa.hu (M2 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 706,
+   "claim": "Mátyás et al. (2010/2018), ASLH 6, 91-110",
+   "verdict": "WRONG",
+   "evidence": "Crossref 10.37045/aslh-2010-0007: authors and title match, 2010, 6(1):91-110; no 2018 version.",
+   "correct_value": "2010"
+  },
+  {
+   "line": 707,
+   "claim": "Czúcz, Gálhidy & Mátyás 2011, Ann. For. Sci. 68(1):99-108",
+   "verdict": "VERIFIED",
+   "evidence": "Crossref 10.1007/s13595-011-0011-4 matches.",
+   "correct_value": null
+  },
+  {
+   "line": 708,
+   "claim": "Rasztovits et al. 2014, title '...beech andighbor oak distribution', AFS 71, 201-210",
+   "verdict": "WRONG",
+   "evidence": "Crossref 10.1007/s13595-013-0346-0: title 'The incorporation of extreme drought events improves models for beech persistence at its distribution limit', AFS 71(2):201-210 (online 2013).",
+   "correct_value": "correct title as given"
+  },
+  {
+   "line": 709,
+   "claim": "Botta-Dukát & Balogh (eds.) The Most Important Invasive Plants in Hungary",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Book not fetched; no value from it is used here.",
+   "correct_value": null
+  },
+  {
+   "line": 710,
+   "claim": "Csiszár et al. 2013, Allelopathy Journal 31(2):309-318",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not found in Crossref or web search (M2 audit).",
+   "correct_value": null
+  },
+  {
+   "line": 712,
+   "claim": "Süle, Miholcsa, Molnár, Kovács-Hostyánszki, Báldi & Szigeti (2023/2024), 'First steps towards pollinator-friendly cities: evaluating rare mowing and flower sowing ... under severe drought'",
+   "verdict": "WRONG",
+   "evidence": "Crossref 10.1007/s11252-023-01420-1: Süle, Kovács-Hostyánszki, Sárospataki, Kelemen, Halassy, Horváth, Demeter, Báldi, Szigeti (2023) 'First steps of pollinator-promoting interventions in Eastern European urban areas – positive outcomes, challenges, and recommendations', Urban Ecosystems 26:1783-1797.",
+   "correct_value": "correct authors/title as given"
+  },
+  {
+   "line": 713,
+   "claim": "Vétek et al. 2014, Zootaxa 3780(1):194-200",
+   "verdict": "VERIFIED",
+   "evidence": "Crossref 10.11646/zootaxa.3780.1.8: title and authors match, Zootaxa 3780(1), 2014; page range not returned by Crossref.",
+   "correct_value": null
+  },
+  {
+   "line": 714,
+   "claim": "Csóka et al. 2019, Agric. For. Entomol. 22(1):61-74",
+   "verdict": "VERIFIED",
+   "evidence": "Crossref 10.1111/afe.12362 matches (online 2019, vol. 22(1) 2020); minor author-name spelling 'Mujejzinović' vs 'Muzejinović'.",
+   "correct_value": null
+  },
+  {
+   "line": 715,
+   "claim": "Bieber & Ruf 2005, J. Appl. Ecol. 42(6):1203-1213",
+   "verdict": "VERIFIED",
+   "evidence": "Crossref 10.1111/j.1365-2664.2005.01094.x matches.",
+   "correct_value": null
+  },
+  {
+   "line": 716,
+   "claim": "Vetter et al. 2015, Global Change Biology 21(8):2902-2911",
+   "verdict": "WRONG",
+   "evidence": "Crossref 10.1371/journal.pone.0132178: 'What Is a Mild Winter? Regional Differences in Within-Species Responses to Climate Change', PLOS ONE 10(7):e0132178.",
+   "correct_value": "PLOS ONE 10(7):e0132178"
+  }
+ ],
+ "totals": {
+  "items": 72,
+  "VERIFIED": 18,
+  "WRONG": 19,
+  "UNVERIFIABLE": 35,
+  "cards_written": 7
+ }
+}

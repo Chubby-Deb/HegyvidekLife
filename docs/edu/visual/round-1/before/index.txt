@@ -1,0 +1,6 @@
+01_topdown_whole_street.png  Top-down, whole Böszörményi út (orthographic, Alkotás u. end on the right)  [camera 0.8 908.2 -2.3, brightness 0.80]
+02_street_alkotas_end.png  Street level, Alkotás u. end  [camera -161.7 2.6 -372.2, brightness 0.52]
+03_street_house_ugocsa.png  Street level, the house at Ugocsa u. (s 556)  [camera -3.8 8.3 -30.7, brightness 0.46]
+04_street_upper_end.png  Street level, upper end (Apor Vilmos tér)  [camera 188.9 19.7 351.5, brightness 0.49]
+05_junction_kiralyhago_ter.png  Junction close-up, Királyhágó tér (s 612)  [camera -36.3 36.7 -97.3, brightness 0.43]
+06_junction_beethoven.png  Junction close-up, Beethoven u. (s 409)  [camera 91.4 38.4 57.8, brightness 0.42]

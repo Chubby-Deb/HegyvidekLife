@@ -1,0 +1,2 @@
+- [x] lines 5826-6865 read; sections A-C written (2026-11-17)
+- [x] lines 6866-7820 read; sections C-G written; file complete (2026-11-17)

@@ -1,0 +1,630 @@
+{
+ "module": "M1",
+ "source_draft": "/Users/csabadebreceni/.gemini/antigravity/Projects/HegyvidekSims/docs/literature/DISTRICT_XII_ECOLOGICAL_LITERATURE_REVIEW.md lines 9-171",
+ "audited": "2026-11-18",
+ "access_date": "2026-11-17",
+ "items": [
+  {
+   "line": 12,
+   "claim": "Provenance: LIFE in RUNOFF (Városi Eső, LIFE20 CCA/HU/001774) action plan m01 and vulnerability study exist",
+   "verdict": "VERIFIED",
+   "evidence": "Both PDFs listed and downloaded from varosieso.hu document repository; LIFE20 CCA/HU/001774 code confirmed in CLIMAAX D2 footnote 14.",
+   "correct_value": null
+  },
+  {
+   "line": 15,
+   "claim": "Area 26.67 km² (2,667.48 ha), 5.1% of Budapest",
+   "verdict": "VERIFIED",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) p.13: 'A XII. kerület területe 26,67 km2, ezzel Budapest területének 5,1 százalékát'; KSH Helységnévtár (p_id=24697) gives 2 667 ha (2010-2023). The decimals '.48 ha' not found.",
+   "correct_value": null
+  },
+  {
+   "line": 15,
+   "claim": "Budapest total area 525.14 km²",
+   "verdict": "WRONG",
+   "evidence": "KSH Helységnévtár Budapest (p_id=13578): 52 513 ha.",
+   "correct_value": "525.13 km² (52 513 ha)"
+  },
+  {
+   "line": 16,
+   "claim": "District XII is the only Budapest district entirely on the Buda Hills; elevation range 397 m",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source states 'only district entirely on the Buda Hills' or 397 m. CLIMAAX D2 p.9 and MARCAdapt project page say 'up to 400 m difference in level between the highest and the lowest points'.",
+   "correct_value": "Source wording: up to 400 m difference between highest and lowest points (CLIMAAX D2)"
+  },
+  {
+   "line": 17,
+   "claim": "Lowest point ~115-135 m a.s.l. at eastern boundary",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 18,
+   "claim": "Mid-slope belt 200-380 m; Kis-Sváb-hegy 258 m",
+   "verdict": "WRONG",
+   "evidence": "MTVSZ booklet 'Kis-Sváb-hegy' (mtvsz.hu): 'a 259 méter magas dombtetővel'. Belt elevations not sourced.",
+   "correct_value": "Kis-Sváb-hegy 259 m (MTVSZ); belt range unsourced"
+  },
+  {
+   "line": 19,
+   "claim": "Upper zone 420-527 m: Széchenyi-hegy 427 m, Normafa ~477 m, Csillebérc 464 m, János-hegy 527 m highest point of Budapest",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No official/peer-reviewed source fetched. Hungarian Wikipedia (not accepted evidence) gives János-hegy 527 m as Budapest's highest point; other heights not found.",
+   "correct_value": null
+  },
+  {
+   "line": 21,
+   "claim": "Geology of S/E slopes: Upper Triassic Main Dolomite, Dachstein Limestone, Eocene Nummulitic Limestone/Bryozoan Marl, rendzina soils",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found tying these formations to the named hills. m01 action plan only mentions Triassic karst carbonates and Eocene limestones generically (groundwater bodies).",
+   "correct_value": null
+  },
+  {
+   "line": 22,
+   "claim": "Normafa–János-hegy plateau: Oligocene Hárshegy Sandstone, loess, luvisols/cambisols, beech and oak-hornbeam",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 23,
+   "claim": "Valley floors: Kiscell Clay and Buda Marl, low-permeability aquitards",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 26,
+   "claim": "Population 55,395 (2022), 3.3% of Budapest's 1.68 million",
+   "verdict": "VERIFIED",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) p.13-14: '2022-ben 55.395 fő lakott a kerületben az év végi adatok szerint. Ez a főváros népességének 3,3%-át adja.' Caveat: this is end-of-2022 (KSH 1 Jan 2023) value, NOT the census: KSH census 2022-10-01 = 55 801. Budapest 1 Jan 2023 = 1 671 004 (≈1.67 M, not 1.68 M).",
+   "correct_value": "55,395 = year-end 2022; census (2022-10-01) = 55,801"
+  },
+  {
+   "line": 26,
+   "claim": "Historical peak 83,382 in 1980 (-33.6%)",
+   "verdict": "VERIFIED",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) p.13: 'A kerület lakosságszáma 1980-ban volt a legmagasabb (83.382 fő)'. -33.6% is the draft's arithmetic (55,395/83,382), correct.",
+   "correct_value": null
+  },
+  {
+   "line": 27,
+   "claim": "Density 2,077 persons/km² vs Budapest mean 3,204",
+   "verdict": "VERIFIED",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) p.13: '2 077 fő/km2-es népsűrűsége ... alacsonyabb a budapesti 3204 fő/km2-es átlagnál'.",
+   "correct_value": null
+  },
+  {
+   "line": 27,
+   "claim": "Up to >15,000 persons/km² in Krisztinaváros/Németvölgy blocks",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 29,
+   "claim": "Age structure: 0-14 15.7%, 15-64 53.4%, 65+ 30.9%",
+   "verdict": "VERIFIED",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) p.14: 'a gyermekek aránya 15,7%, az időseké 30,9%, az aktív korúaké 53,4%'. Caveat: source does not give the age bands (0-14/15-64/65+); those are the draft's. CLIMAAX D2 instead says 33% are above 60.",
+   "correct_value": null
+  },
+  {
+   "line": 31,
+   "claim": "65+ reaching ~33% to >40% in census blocks identified by CLIMAAX MARCAdapt",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "CLIMAAX map has a 'Population aged 65+' layer but only on the 1-10 scale (no raw shares); no source gives 33-40%.",
+   "correct_value": null
+  },
+  {
+   "line": 36,
+   "claim": "Sub-district populations 2022 (2,704; 5,728; 8,114; 9,534; 10,162; 7,612; 11,785; 667)",
+   "verdict": "VERIFIED",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) p.13 Table 4 (source: KSH Népszámlálás 2022) lists exactly these counts with shares 5/10/14/17/18/13/21/1%. Draft's one-decimal shares are recomputed. Note: counts sum to 56,306, and the source text calls Krisztinaváros the most populous although its own table shows Németvölgy larger.",
+   "correct_value": null
+  },
+  {
+   "line": 36,
+   "claim": "Sub-district elevation zones and urban/ecological fabric descriptions",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not in the source table; no source found.",
+   "correct_value": null
+  },
+  {
+   "line": 48,
+   "claim": "Minerva GIS layers: tree cadastre with DBH, crown projection, vitality score, etc.",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Minerva portal URL responds (HTTP 200) but layer content was not inspectable without the interactive client; no document lists these attributes.",
+   "correct_value": null
+  },
+  {
+   "line": 49,
+   "claim": "KÉSZ green-surface minimums 15-25% (Lk/Ln) to 65-80% (Lke) and 95-100% (Eg/Ev); footprint 10-25%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "KÉSZ decree not checked line by line; no source fetched stating these ranges. Heatwave poster only says the building code sets green-surface ratios.",
+   "correct_value": null
+  },
+  {
+   "line": 50,
+   "claim": "~1,000+ ha of forest and nature reserves in District XII",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 51,
+   "claim": "Budai Tájvédelmi Körzet established 1978",
+   "verdict": "VERIFIED",
+   "evidence": "5/1991 KTM rendelet (njt.jog.gov.hu/jogszabaly/1991-5-20-6D): 'a 9/1978. (TK. 55.) OKTH határozattal létesített Budai Tájvédelmi Körzethez'.",
+   "correct_value": null
+  },
+  {
+   "line": 51,
+   "claim": "Budai-hegység Special Area of Conservation HUDI20009",
+   "verdict": "VERIFIED",
+   "evidence": "Natura 2000 standard data form HUDI20009 (termeszetvedelem.hu): '1.3 Site name: Budai-hegység'.",
+   "correct_value": null
+  },
+  {
+   "line": 51,
+   "claim": "Sas-hegy National Nature Reserve HUDI20045",
+   "verdict": "WRONG",
+   "evidence": "Natura 2000 data form HUDI20045 (termeszetvedelem.hu): site name 'Szigethalmi homokbuckák'.",
+   "correct_value": "HUDI20045 = Szigethalmi homokbuckák, not Sas-hegy"
+  },
+  {
+   "line": 51,
+   "claim": "Managed by DINPI and Pilisi Parkerdő Zrt.",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not confirmed from a fetched document (1991 decree names the former Budapesti Természetvédelmi Igazgatóság).",
+   "correct_value": null
+  },
+  {
+   "line": 52,
+   "claim": "Normafa Park management zone ~350 ha run by Normafa Park institution",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "m01 mentions 'Normafa Park Intézmény' managing state land at Normafa, but no area figure found.",
+   "correct_value": null
+  },
+  {
+   "line": 53,
+   "claim": "Kis-Sváb-hegy municipal reserve 12.1 ha",
+   "verdict": "WRONG",
+   "evidence": "MTVSZ booklet: 'A 6,7 hektáros természetvédelmi terület'; protected by Fővárosi Közgyűlés 13/1991 decision.",
+   "correct_value": "6.7 ha (fővárosi védett, 1991)"
+  },
+  {
+   "line": 53,
+   "claim": "Ördög-orom 12 ha; Farkas-völgy/Tündér-szikla, Denevér úti gyep, Jegenye-völgy as municipal reserves",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source fetched with these areas/status.",
+   "correct_value": null
+  },
+  {
+   "line": 53,
+   "claim": "Béka-tó: natural forest pond at Normafa, 450 m a.s.l.",
+   "verdict": "VERIFIED",
+   "evidence": "m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf (https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf) spring cadastre table (from 'Budapest XII. kerületi forrásainak vizsgálata és forráskatasztere, 2018'): 'Béka-tó ... 450 [mBf] természetes tó, nem gondozott'. 'Temporary' and protected-reserve status not confirmed.",
+   "correct_value": null
+  },
+  {
+   "line": 59,
+   "claim": "MARCAdapt: Managing Risks towards a Climate Adaptive Hegyvidék; 1 Oct 2024 - 31 Jul 2026; €163,500",
+   "verdict": "VERIFIED",
+   "evidence": "zold.hegyvidek.hu project page: 'Duration: October 1, 2024 - July 31, 2026 Budget: € 163,500 (100% EU funded)'.",
+   "correct_value": null
+  },
+  {
+   "line": 59,
+   "claim": "Horizon Europe Grant Agreement No. 101093864",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX Deliverable Phase 2 MARCAdapt BP12, Jan 2026 (https://gebrada.upc.es/climaax-deliverables/media/deliverables/CLIMAAX_Deliverable_2_MARCAdapt_BP12_January2026.pdf) p.1: 'grant agreement No 101093864'. Note: this is the CLIMAAX consortium GA; MARCAdapt is a sub-grant.",
+   "correct_value": null
+  },
+  {
+   "line": 59,
+   "claim": "Lead: Hegyvidék Zöld Iroda, contact Emese Décsi",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX map 2402 owner account 'MARCAdapt' with municipal Décsi Emese address; D2 names the municipality's Green Office as lead.",
+   "correct_value": null
+  },
+  {
+   "line": 60,
+   "claim": "Catalogue map 2402, UUID 161a6b47-f7b0-46ff-b64d-bf2fc5ac80ee, GeoServer OWS endpoint",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX API /api/v2/maps/2402 returns that uuid and title 'MARCAdapt Hegyvidek - Budapest District XII'.",
+   "correct_value": null
+  },
+  {
+   "line": 60,
+   "claim": "54 vector datasets over N = 1,827 census-derived building blocks",
+   "verdict": "WRONG",
+   "evidence": "Map abstract: '1827 census-derived building blocks' (correct). Map config lists 52 hegyvidek data layers (plus OSM and Sentinel-2 basemaps), not 54.",
+   "correct_value": "52 data layers; 1827 blocks correct"
+  },
+  {
+   "line": 61,
+   "claim": "Bachmann et al. (2026) 'Managing Risks towards a Climate Adaptive Hegyvidék (MARCAdapt)', ERC, DOI 10.1088/2515-7620/ae9d06",
+   "verdict": "WRONG",
+   "evidence": "Crossref: DOI resolves to Bachmann, Mechler, Higuera Roa et al. (2026) 'A harmonised and inclusive climate risk assessment framework: standardising flexibility for regions and communities in Europe', Environ. Res. Commun. 8:085038. Not a MARCAdapt paper; Décsi is not an author.",
+   "correct_value": "Different paper: CLIMAAX general CRA framework paper"
+  },
+  {
+   "line": 62,
+   "claim": "Three posters: Hőhullámok Hegyvidéken, Aszály Hegyvidéken, Heves esőzések Hegyvidéken",
+   "verdict": "WRONG",
+   "evidence": "Posters fetched from zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/{hohullamok-hegyvideken, aszaly-hegyvideken, heves-esozesek}. Titles on the posters: 'Hőhullámok a Hegyvidéken', 'Aszály a Hegyvidéken', 'Villámárvíz a Hegyvidéken'.",
+   "correct_value": "Third poster is titled 'Villámárvíz a Hegyvidéken'"
+  },
+  {
+   "line": 65,
+   "claim": "polygon_id 1 to 1827; value is a 1-10 ordinal decile index",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): polygon_id runs 'polygon_0'...'polygon_1826'. Metadata: 'expressed on the CLIMAAX 1-10 scale'; drought hazard values (e.g. 6.97) are continuous, not deciles.",
+   "correct_value": "polygon_0-polygon_1826; CLIMAAX 1-10 scale (not always deciles)"
+  },
+  {
+   "line": 66,
+   "claim": "Risk = f(Hazard, Exposure, Vulnerability)",
+   "verdict": "VERIFIED",
+   "evidence": "Dataset metadata: risk 'computed by combining the hazard and exposure indices with the RISK_METHOD'; each hazard group has an 'Exposure x vulnerability (composite)' layer.",
+   "correct_value": null
+  },
+  {
+   "line": 74,
+   "claim": "Drought hazard WASP: historical value 6.97 / raw 0.663; SSP1-2.6 6.65/0.628; SSP3-7.0 7.72/0.747; SSP5-8.5 7.36/0.707; SSP5-8.5 far future 8.09/0.788; identical for all blocks",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): every block has exactly these values (SD 0). Caveats: metadata calls value_raw a 'WASP standardised precipitation anomaly index', not a 0-1 severity index; no 'mid-century' period is stated in the layer metadata (D2 says SSP3-7.0/5-8.5 'near future').",
+   "correct_value": null
+  },
+  {
+   "line": 80,
+   "claim": "Drought risk historical: mean 4.900 ± 2.470, [1,1,4,9,10]; raw 38.333 ± 20.033, [6.97,6.97,34.85,69.70,69.70]",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): value 4.900 ± 2.469, quantiles [1,2,4,8,9]; raw 38.333 ± 20.028, [6.97,13.94,34.85,62.73,69.70]. Means right, p10/p90/max wrong.",
+   "correct_value": "value mean 4.900, max 9; raw p90 62.73"
+  },
+  {
+   "line": 81,
+   "claim": "Drought risk SSP1-2.6: 4.599 ± 2.246 [1,1,4,8,9]; raw 36.573",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): 4.599 ± 2.246, [1,2,4,7,8]; raw 36.573 ± 19.108, max 66.5.",
+   "correct_value": "mean correct; p90 7, max 8"
+  },
+  {
+   "line": 82,
+   "claim": "Drought risk SSP3-7.0: 5.500 ± 2.874; raw 42.458",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): 5.500 ± 2.873 [1,2,5,9,10]; raw 42.458 ± 22.183 (draft p10/p90 slightly off: 1 vs 2, 10 vs 9).",
+   "correct_value": null
+  },
+  {
+   "line": 83,
+   "claim": "Drought risk SSP5-8.5: 5.100 ± 2.470 [1,1,5,9,10]; raw 40.478",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): 5.100 ± 2.469, [1,2,5,8,9]; raw 40.478 ± 21.148, max 73.6.",
+   "correct_value": "mean correct; max 9"
+  },
+  {
+   "line": 84,
+   "claim": "Drought risk SSP5-8.5 far future: 5.500 ± 2.874; raw 44.493 (+16.1% vs hist)",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): 5.500 ± 2.873; raw 44.493 ± 23.246. 44.493/38.333 = +16.1% (draft arithmetic).",
+   "correct_value": null
+  },
+  {
+   "line": 80,
+   "claim": "Drought risk = Hazard × Tree Exposure × Vulnerability; labels 'stabilized green-road', 'regional rivalry', 'fossil-intensive'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Raw risk = hazard value × exposure composite class (e.g. 6.97×1, 6.97×2), per WFS. Narrative labels are the draft's own.",
+   "correct_value": null
+  },
+  {
+   "line": 86,
+   "claim": "Heatwave hazard RCP4.5 2031-2060: value 9.354 ± 0.677; raw 20.746 ± 1.630 [15.49,19.73,21.12,21.88,22.74]",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): value 5.500 ± 2.873 [1,2,5,9,10]; raw 20.746 ± 1.629 [0,19.746,21.119,21.883,22.741]. Raw mean/p10-max right, min is 0, normalized wrong. Metadata: 'derived from heat wave duration index and tropical nights from OMSZ regional climate projections'; unit of raw not stated.",
+   "correct_value": "value 5.5 ± 2.873; raw min 0"
+  },
+  {
+   "line": 87,
+   "claim": "Heatwave hazard RCP8.5 2031-2060: value 5.915 ± 0.562; raw 13.080 ± 1.073",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): value 5.500 ± 2.873; raw 13.080 ± 1.072 [0,12.181,13.396,13.704,14.472].",
+   "correct_value": "value 5.5 ± 2.873; raw mean correct"
+  },
+  {
+   "line": 88,
+   "claim": "Heatwave risk RCP4.5: value 5.500 ± 2.290; raw 285.94 ± 145.65",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): value 5.500 ± 2.289 [1,2.5,5.5,8.5,10]; value_raw identical to value (5.500 ± 2.289). Raw 285.94 does not exist.",
+   "correct_value": "value correct; raw = 5.500 ± 2.289"
+  },
+  {
+   "line": 89,
+   "claim": "Heatwave risk RCP8.5: value 5.500 ± 2.365; raw 184.42 ± 94.06",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): value 5.500 ± 2.365; value_raw identical to value.",
+   "correct_value": "value correct; raw = 5.500 ± 2.365"
+  },
+  {
+   "line": 91,
+   "claim": "Heavy rain hazard layer hegyvidek_heavy_rain_hazard_r20mm_2041_2060: 4.651 ± 0.477; raw 0.870",
+   "verdict": "WRONG",
+   "evidence": "WFS: no such layer. Real layers: heavy_rain_hazard_rain_int_rcp45_2041_2070 (value 6.13, raw 22.062, uniform) and _rcp85_2041_2070 (4.69, raw 15.865, uniform); D2: EC-Earth/RACMO22E, 12 km.",
+   "correct_value": "RCP4.5 2041-2070: 6.13 (raw 22.062); RCP8.5: 4.69 (raw 15.865)"
+  },
+  {
+   "line": 92,
+   "claim": "Heavy rain risk 2041-2060: 4.922 ± 2.811; raw 115.65 ± 101.84",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): RCP4.5 2041-2070 risk 5.500 ± 2.873, raw 33.713 ± 17.614; RCP8.5 4.300 ± 2.194, raw 25.794 ± 13.476.",
+   "correct_value": "see evidence"
+  },
+  {
+   "line": 94,
+   "claim": "Tree density layer: 5.500 ± 2.873, [1,...,10]",
+   "verdict": "VERIFIED",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): hegyvidek_droughts_exposure_tree_density_vector value 5.500 ± 2.873, min 1, max 10 (no value_raw attribute). Layer title 'Tree density', not 'canopy density decile'.",
+   "correct_value": null
+  },
+  {
+   "line": 95,
+   "claim": "Layer hegyvidek_droughts_vulnerability_vector (soil moisture deficit & slope aspect)",
+   "verdict": "WRONG",
+   "evidence": "WFS DescribeFeatureType: 'Could not find type'. Drought group has hazard, exposure and risk layers only.",
+   "correct_value": "layer does not exist"
+  },
+  {
+   "line": 96,
+   "claim": "Layer hegyvidek_heatwaves_exposure_pop_density_vector",
+   "verdict": "WRONG",
+   "evidence": "WFS: 'Could not find type'.",
+   "correct_value": "layer does not exist"
+  },
+  {
+   "line": 97,
+   "claim": "Layer hegyvidek_heatwaves_vulnerability_vector (65+, <14, pre-1945 stock)",
+   "verdict": "WRONG",
+   "evidence": "WFS: 'Could not find type'. Separate layers exist: aged_65_plus, aged_under_15, building_age, air_conditioning, mobility_impair etc.",
+   "correct_value": "layer does not exist as named"
+  },
+  {
+   "line": 98,
+   "claim": "Layers hegyvidek_heavy_rain_exposure_vector / _vulnerability_vector",
+   "verdict": "WRONG",
+   "evidence": "WFS: 'Could not find type' for both.",
+   "correct_value": "layers do not exist"
+  },
+  {
+   "line": 102,
+   "claim": "Note 1 source: Zempléni & Szépszó 2023, C1 pp. 8-12",
+   "verdict": "WRONG",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet; text by Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó (2023-02-16): authors Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó; summary on pp. 1-3.",
+   "correct_value": "Megyeri-Korotaj, Allaga-Zsebeházi & Szépszó (2023)"
+  },
+  {
+   "line": 102,
+   "claim": "1 km SURFEX 2031-2060 driven by ALADIN-Climate nested in CNRM-CM5 (single chain)",
+   "verdict": "VERIFIED",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet; text by Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó (2023-02-16) Table 2: 'SURFEX Felszíni modell ALADIN-Climate 5.2 RCP4.5 és RCP8.5 0,01 fok'; ALADIN-Climate boundary 'CNRM-CM5'.",
+   "correct_value": null
+  },
+  {
+   "line": 102,
+   "claim": "First-level heat alert days +12 to +24 (RCP4.5) vs +7 to +14 (RCP8.5)",
+   "verdict": "VERIFIED",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet; text by Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó (2023-02-16) p.2: 'Az elsőfokú hőségriadós napok éves száma ... RCP4.5-ös szcenáriója alapján 12-24 nappal, míg az RCP8.5-ös ... 7-14 nappal növekedhet.' Budapest-wide, 2031-2060 vs 1971-2000. C1 itself gives no cause; internal variability explanation appears in CLIMAAX D2 p.24.",
+   "correct_value": null
+  },
+  {
+   "line": 102,
+   "claim": "RCP8.5/SSP5-8.5 diverges to +3.9 to +5.1 °C by 2100 across 15-model EURO-CORDEX/CMIP6",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not in C1 or DC3.2 (DC3.2 used RCP4.5 only).",
+   "correct_value": null
+  },
+  {
+   "line": 108,
+   "claim": "DC3.2: Trinity Enviro/BME 15 RCM-GCM EURO-CORDEX downscaled 10-minute precipitation ensemble",
+   "verdict": "VERIFIED",
+   "evidence": "DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf (https://varosieso.hu/wp-content/uploads/2024/05/...), Trinity Enviro 2023; RCP4.5 only, 15 EURO-CORDEX RCMs, 4 Budapest stations (figures for 44527 Pestszentlőrinc), periods ~2030-2050 and ~2050-2070: '15 különböző EURO-CORDEX regionális klímamodell szimulációból ... rcp4.5'; ~10 min (7.5 min) series. BME authorship not found; data are Budapest stations, not District XII.",
+   "correct_value": null
+  },
+  {
+   "line": 109,
+   "claim": "HungaroMet/ELTE/KlimAdat CMIP6 ensemble topographically downscaled to three District XII elevation zones",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found; the zones appear to be the draft's construction.",
+   "correct_value": null
+  },
+  {
+   "line": 113,
+   "claim": "Mean annual T: Zone C 11.8 °C (1971-2000: 10.6 °C, +1.2 °C by 2025); Zone B 10.7 °C; Zone A 9.2 °C (1971-2000: 8.0 °C)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 117,
+   "claim": "János-hegy 3.0-5.0 °C cooler than Széna tér during heatwaves (HungaroMet stations)",
+   "verdict": "VERIFIED",
+   "evidence": "Heatwave poster 'Hőhullámok a Hegyvidéken': 'A HungaroMet mérőállomásainak adatai alapján a hőhullámos időszakokban is 3–5 °C-kal alacsonyabb hőmérséklet mérhető a János-hegyen, mint ... a Széna téren.' 'Consistently', 'afternoons and nights' are not in the source.",
+   "correct_value": null
+  },
+  {
+   "line": 117,
+   "claim": "Decomposition: lapse rate -0.65 °C/100 m = -2.6 °C plus UHI -1.5 to -2.4 °C",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not in poster or any fetched source.",
+   "correct_value": null
+  },
+  {
+   "line": 118,
+   "claim": "Krisztinaváros nocturnal summer UHI +5.0 to +7.0 °C relative to surroundings",
+   "verdict": "WRONG",
+   "evidence": "Drought poster 'Aszály a Hegyvidéken': 'Budapesten nyáron az éjszakai hőmérséklet 5–7 °C-kal magasabb lehet, mint a környező agglomerációban.' Applies to Budapest generally and says 'can be', not Krisztinaváros 'reaches'.",
+   "correct_value": "Budapest summer nights can be 5-7 °C warmer than the surrounding agglomeration"
+  },
+  {
+   "line": 125,
+   "claim": "ΔT annual per SSP and episode (+1.2 present; SSP1-2.6 1.5/1.7/1.6 ... SSP5-8.5 2.3/3.6/4.8)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "C1 and DC3.2 give no annual mean temperature change values; no CMIP6 source cited.",
+   "correct_value": null
+  },
+  {
+   "line": 126,
+   "claim": "HungaroMet C1 '+1.8 to +2.7 °C'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Range not present in C1 text.",
+   "correct_value": null
+  },
+  {
+   "line": 128,
+   "claim": "HungaroMet C1 '+3.9 to +5.1 °C'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Range not present in C1 text.",
+   "correct_value": null
+  },
+  {
+   "line": 129,
+   "claim": "ΔT summer (JJA) per SSP/episode",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives these; C1 has no ALADIN/REMO temperature results (temperature indices only from SURFEX).",
+   "correct_value": null
+  },
+  {
+   "line": 133,
+   "claim": "Tropical nights Zone C/Zone A per SSP/episode (14/2 historical ... 89/40)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No absolute counts in C1; SSP values unsourced.",
+   "correct_value": null
+  },
+  {
+   "line": 134,
+   "claim": "SURFEX 1 km tropical nights '+25 to +36 d'",
+   "verdict": "WRONG",
+   "evidence": "C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf (https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf), HungaroMet; text by Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó (2023-02-16) p.3: 'A trópusi éjszakák éves száma esetén 12-26 napos növekedés várható' (2031-2060 vs 1971-2000, Budapest, RCP4.5 and RCP8.5).",
+   "correct_value": "+12 to +26 tropical nights"
+  },
+  {
+   "line": 137,
+   "claim": "Extreme hot days Tmax>35 °C counts per SSP/episode (2.5 ... 31.0 d)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "DC3.2 gives no day counts; no SSP runs.",
+   "correct_value": null
+  },
+  {
+   "line": 138,
+   "claim": "DC3.2 p.22: hot days +85% (2035-2050), +110% (2050-2075) under SSP2-4.5",
+   "verdict": "WRONG",
+   "evidence": "DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf (https://varosieso.hu/wp-content/uploads/2024/05/...), Trinity Enviro 2023; RCP4.5 only, 15 EURO-CORDEX RCMs, 4 Budapest stations (figures for 44527 Pestszentlőrinc), periods ~2030-2050 and ~2050-2070 p.19: 'Az igazán forró napok (TX35GE) száma májustól-szeptemberig 10-100%-os növekedést mutat' (RCP4.5, monthly changes).",
+   "correct_value": "TX35GE days +10-100% in May-Sept months (RCP4.5, ~2030-2050)"
+  },
+  {
+   "line": 145,
+   "claim": "Severe frost days Tmin<-10 °C counts per SSP/episode",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "DC3.2 says only that the number of 'zord napok' decreases; no counts.",
+   "correct_value": null
+  },
+  {
+   "line": 146,
+   "claim": "DC3.2 p.22: frost days -43% / -59% under SSP2-4.5",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No percentages in DC3.2; only a qualitative decrease.",
+   "correct_value": null
+  },
+  {
+   "line": 149,
+   "claim": "Annual precipitation 580 mm (Zone C) / ~640 mm (Zone A); SSP1-2.6 +1%/+3%/+3% from DC3.2",
+   "verdict": "WRONG",
+   "evidence": "DC3.2 contains no RCP2.6/SSP1-2.6 run and no 580/640 mm baseline.",
+   "correct_value": "DC3.2 has RCP4.5 only"
+  },
+  {
+   "line": 150,
+   "claim": "SSP2-4.5 annual precipitation +1% (2035-2050), +5% (2050-2075), +4% (2075-2100); DC3.2 p.20",
+   "verdict": "WRONG",
+   "evidence": "DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf (https://varosieso.hu/wp-content/uploads/2024/05/...), Trinity Enviro 2023; RCP4.5 only, 15 EURO-CORDEX RCMs, 4 Budapest stations (figures for 44527 Pestszentlőrinc), periods ~2030-2050 and ~2050-2070 p.8: 'Az átlagos éves csapadékmennyiségek várhatóan kismértékben növekednek ~2030-2050-re és ~2050-2070-re (átlagosan becsült érték 1% és 3-5%...)'. RCP4.5 (not SSP2-4.5); no value after 2070; no mm values.",
+   "correct_value": "+1% (~2030-2050) and +3-5% (~2050-2070), RCP4.5, Budapest stations"
+  },
+  {
+   "line": 151,
+   "claim": "SSP3-7.0/SSP5-8.5 annual precipitation from CLIMAAX WASP + CMIP6",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "CLIMAAX layers give a WASP index, not precipitation totals.",
+   "correct_value": null
+  },
+  {
+   "line": 153,
+   "claim": "Summer precipitation change per SSP/episode; DC3.2 '-8%'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "DC3.2 says summer precipitation decreases; no -8% figure found.",
+   "correct_value": null
+  },
+  {
+   "line": 157,
+   "claim": "Winter/autumn precipitation change; HungaroMet C1 '+10 to +22%'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No such range in C1 (C1 gives days >10 mm: +2-3 d RCP4.5, +2-4 d RCP8.5).",
+   "correct_value": null
+  },
+  {
+   "line": 161,
+   "claim": "10-yr 10-min cloudburst 16.5 mm historical, 19.0 present, up to 41.8 mm; DC3.2 p.25 '+72%'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "DC3.2 Tables 2-3 give intensities (station 44527) e.g. 10-yr 10-min median 150.10 (~2030-2050) and 154.83 (~2050-2070) in the report's units; text: changes 'pár százaléktól akár közel 100%-ig'. None of the draft's mm or % values appear.",
+   "correct_value": null
+  },
+  {
+   "line": 163,
+   "claim": "SSP3-7.0/5-8.5 cloudburst via Clausius-Clapeyron scaling",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source; draft's own extrapolation.",
+   "correct_value": null
+  },
+  {
+   "line": 165,
+   "claim": "WASP row: historical 0.610, present 0.663",
+   "verdict": "WRONG",
+   "evidence": "CLIMAAX GeoServer WFS GetFeature (https://climaax.kajoservices.com/geoserver/ows), all 1827 features pulled 2026-11-18 and summarised (population SD): historical layer value_raw = 0.663; no 0.610 layer.",
+   "correct_value": "historical = 0.663"
+  },
+  {
+   "line": 165,
+   "claim": "WASP SSP1-2.6 0.635/0.628/0.625 by episode",
+   "verdict": "WRONG",
+   "evidence": "Only one SSP1-2.6 layer exists: 0.628, no time periods.",
+   "correct_value": "0.628 (single layer)"
+  },
+  {
+   "line": 166,
+   "claim": "WASP SSP2-4.5 0.685/0.702/0.715 'interpolated'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No SSP2-4.5 layer; interpolation is the draft's.",
+   "correct_value": null
+  },
+  {
+   "line": 167,
+   "claim": "WASP SSP3-7.0 0.712/0.747/0.772",
+   "verdict": "WRONG",
+   "evidence": "Only one SSP3-7.0 layer: 0.747 (D2: 'near future').",
+   "correct_value": "0.747 (single layer)"
+  },
+  {
+   "line": 168,
+   "claim": "WASP SSP5-8.5 0.707/0.750/0.788",
+   "verdict": "WRONG",
+   "evidence": "Two layers: SSP5-8.5 0.707 and SSP5-8.5 far future 0.788; 0.750 does not exist.",
+   "correct_value": "0.707 and 0.788 (far future) only"
+  }
+ ],
+ "totals": {
+  "items": 88,
+  "VERIFIED": 23,
+  "WRONG": 31,
+  "UNVERIFIABLE": 34
+ }
+}

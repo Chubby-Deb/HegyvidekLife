@@ -1,0 +1,12 @@
+- 2026-11-18 started verification of wjGsVPMLGg4.md (no earlier progress)
+- 2026-11-18 unit 1 done: machine quote check (405 quotes, all verbatim except name-table variants; flags at lines 94,133,135,350)
+- 2026-11-18 unit 2 done: sections 2.1-2.3 checked (fixes needed: L92 drop name guess, L135 quote, L94 class ≈)
+- 2026-11-18 unit 3 done: 2.4 a-b checked (no errors found beyond ≈ marks)
+- 2026-11-18 unit 4 done: 2.4 c-e checked (fix L259 speaker+gloss, L249 speaker, L240 context, L224 ≈)
+- 2026-11-18 unit 5 done: 2.5-2.8 checked (fixes: 03:19-03:22 speaker unidentified, 03:42 line 4205 speaker, 06:07:54 TRSZ speaker, 05:58 ≈, L298/299 timestamp)
+- 2026-11-18 unit 6 done: section 1 votes + section 3 table speakers checked (fix row 423 '15/0/2', several ≈)
+- 2026-11-18 unit 7 done: 10 spot-checks (adds: 01:10:08, 01:14:41, 01:19:18, 01:21:42, 01:26:37, 01:49:26 verbatim; nothing new at 01:32:10, 01:42:56, 02:05:42, keyword greps)
+- 2026-11-18 unit 8 done: budget table figures checked; edit plan drafted
+- 2026-11-18 unit 9 done: notes file edited in place (marks + corrections + 6 additions)
+- 2026-11-18 unit 10 done: class consistency fixes (05:39:24, 06:46:11)
+- 2026-11-18 unit 11 done: verification log written; task COMPLETE

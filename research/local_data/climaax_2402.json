@@ -1,0 +1,2433 @@
+{
+ "source": {
+  "map_id": 2402,
+  "map_title": "MARCAdapt Hegyvidek - Budapest District XII",
+  "map_url": "https://climaax.kajoservices.com/catalogue/#/map/2402",
+  "map_api": "https://climaax.kajoservices.com/api/v2/maps/2402?include[]=data",
+  "owner": "MARCAdapt (Hegyvidék Municipality)",
+  "created": "2026-09-25",
+  "map_abstract_verbatim": "Climate risk assessment of Budapest District XII (Hegyvidek) within the CLIMAAX project MARCAdapt. Hazards, exposure x vulnerability composites, individual indicators and risk maps on 1827 census-derived building blocks, all expressed on the CLIMAAX 1-10 scale. Toggle layers in the panel; one risk map per hazard is shown by default.",
+  "access_date": "2026-11-17",
+  "programme": "Horizon (Horizon Europe CLIMAAX, GA 101093864; FSTP sub-grant MARCAdapt)"
+ },
+ "method_of_reading": "Map config via GeoNode API; every layer downloaded in full as GeoJSON via public GeoServer WFS (1827 features each); legend via WMS GetLegendGraphic; house value cross-checked via WMS GetFeatureInfo (returned polygon_757 value 9.5 and polygon_1707 value 8 for heat risk RCP4.5). Point-in-polygon and 20 m street buffer computed with shapely against OSM geometry.",
+ "location": {
+  "house": "Böszörményi út 16-16/a, 1126 Budapest (OSM way 250516315, centroid 47.49488 N, 19.01945 E)",
+  "house_block_polygon": "polygon_757 (area approx. 34,000 m2 - an urban block much larger than the house)",
+  "adjacent_street_section_polygons": {
+   "polygon_1705": "approx. 12 m from house, contains approx. 168 m of the Böszörményi út centreline",
+   "polygon_1707": "approx. 12 m from house, contains approx. 141 m of centreline"
+  },
+  "street": "OSM ways named Böszörményi út (26 tertiary + 1 service), extent 47.4907-47.4982 N, 19.0158-19.0215 E, approx. 1.4 km",
+  "along_street_set": "28 polygons within 20 m of the street centreline (blocks on both sides + 7 street-section polygons: polygon_1521, 1523, 1527, 1560, 1705, 1707, 1716)"
+ },
+ "legend": {
+  "classes": "11 equal-width classes of 0.9: 1.0-1.9, 1.9-2.8, ..., 9.1-10.0, 10.0-10.9 (highest); grey = no data. value_class 11 = value 10.",
+  "colours": "risk: green (#0B7D42) to red (#BB1526); hazard/exposure: light yellow to dark red/brown",
+  "scaling_observed": "For every spatially varying layer the 1-10 values split the 1827 polygons into ten near-equal groups (about 183 each), i.e. values are within-district decile ranks, not absolute levels. Census indicators put 950 polygons (no residents, incl. street sections) at 1."
+ },
+ "layers": [
+  {
+   "title": "Exposure x vulnerability (composite)",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_vulnerability_blocks_vector",
+   "dataset_pk": "2256",
+   "shown_by_default": false,
+   "variable": "Weighted composite of the exposure and vulnerability indicators of this workflow",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_vulnerability_blocks_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_vulnerability_blocks_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2256",
+   "values_read": {
+    "house_block_757": {
+     "value": 9,
+     "value_raw": 6.1667,
+     "value_class": 9
+    },
+    "street_seg_1705": 6,
+    "street_seg_1707": 7,
+    "street_segments_range": [
+     6,
+     7
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     3,
+     10
+    ],
+    "along_street_median": 7.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     4.2947,
+     7.7549
+    ],
+    "raw_1705": 5.1053,
+    "raw_1707": 5.3158
+   }
+  },
+  {
+   "title": "Hazard - RCP4.5 (2031-2060)",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_hazard_hwdi_tr_rcp45_2031_2060_vector",
+   "dataset_pk": "2258",
+   "shown_by_default": false,
+   "variable": "Heatwave hazard: combination of first-level heat alert days (HWDI1), second-level heat alert days (HWDI2) and tropical nights (TR) from SURFEX/TEB, weights 0.7/1/1 (feature list)",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "RCP4.5",
+   "time_period": "2031-01-01 – 2060-12-31",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: HungaroMet SURFEX land surface model, 1 x 1 km (D2 p.19-20); acquired via LIFE in RUNOFF",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: HungaroMet SURFEX land surface model, 1 x 1 km (D2 p.19-20); acquired via LIFE in RUNOFF",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves hazard for Budapest District XII (Hegyvidek), derived from heat wave duration index and tropical nights from OMSZ regional climate projections under the RCP4.5 scenario for 2031-2060. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_hazard_hwdi_tr_rcp45_2031_2060_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_hazard_hwdi_tr_rcp45_2031_2060_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2258",
+   "values_read": {
+    "house_block_757": {
+     "value": 10,
+     "value_raw": 22.4021459215714,
+     "value_class": 11
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 9,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     9,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     21.87,
+     22.4657
+    ],
+    "raw_1705": 22.0912165780856,
+    "raw_1707": 21.8832694763729
+   }
+  },
+  {
+   "title": "Hazard - RCP8.5 (2031-2060)",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_hazard_hwdi_tr_rcp85_2031_2060_vector",
+   "dataset_pk": "2259",
+   "shown_by_default": false,
+   "variable": "Heatwave hazard: combination of first-level heat alert days (HWDI1), second-level heat alert days (HWDI2) and tropical nights (TR) from SURFEX/TEB, weights 0.7/1/1 (feature list)",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "RCP8.5",
+   "time_period": "2031-01-01 – 2060-12-31",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: HungaroMet SURFEX land surface model, 1 x 1 km (D2 p.19-20); acquired via LIFE in RUNOFF",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: HungaroMet SURFEX land surface model, 1 x 1 km (D2 p.19-20); acquired via LIFE in RUNOFF",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves hazard for Budapest District XII (Hegyvidek), derived from heat wave duration index and tropical nights from OMSZ regional climate projections under the RCP8.5 scenario for 2031-2060. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_hazard_hwdi_tr_rcp85_2031_2060_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_hazard_hwdi_tr_rcp85_2031_2060_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2259",
+   "values_read": {
+    "house_block_757": {
+     "value": 10,
+     "value_raw": 14.4054196607624,
+     "value_class": 11
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     9,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     13.7043,
+     14.4719
+    ],
+    "raw_1705": 14.0504823013557,
+    "raw_1707": 13.7042571306939
+   }
+  },
+  {
+   "title": "Risk - RCP4.5 (2031-2060)",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_risk_composite_rcp45_2031_2060_vector",
+   "dataset_pk": "2273",
+   "shown_by_default": true,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "RCP4.5",
+   "time_period": "2031-01-01 – 2060-12-31",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek) under the RCP4.5 scenario for 2031-2060, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_risk_composite_rcp45_2031_2060_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_risk_composite_rcp45_2031_2060_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2273",
+   "values_read": {
+    "house_block_757": {
+     "value": 9.5,
+     "value_raw": 9.5,
+     "value_class": 10
+    },
+    "street_seg_1705": 8,
+    "street_seg_1707": 8,
+    "street_segments_range": [
+     8,
+     8.5
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     6.5,
+     10
+    ],
+    "along_street_median": 8.5,
+    "along_street_n": 28,
+    "district_median": 5.5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     6.5,
+     10
+    ],
+    "raw_1705": 8,
+    "raw_1707": 8
+   }
+  },
+  {
+   "title": "Risk - RCP8.5 (2031-2060)",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_risk_composite_rcp85_2031_2060_vector",
+   "dataset_pk": "2274",
+   "shown_by_default": false,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "RCP8.5",
+   "time_period": "2031-01-01 – 2060-12-31",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek) under the RCP8.5 scenario for 2031-2060, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_risk_composite_rcp85_2031_2060_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_risk_composite_rcp85_2031_2060_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2274",
+   "values_read": {
+    "house_block_757": {
+     "value": 9.5,
+     "value_raw": 9.5,
+     "value_class": 10
+    },
+    "street_seg_1705": 8,
+    "street_seg_1707": 8.5,
+    "street_segments_range": [
+     8,
+     8.5
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     6.5,
+     10
+    ],
+    "along_street_median": 8.5,
+    "along_street_n": 28,
+    "district_median": 5.5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     6.5,
+     10
+    ],
+    "raw_1705": 8,
+    "raw_1707": 8.5
+   }
+  },
+  {
+   "title": "Tree canopy area",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_canopy_area_vector",
+   "dataset_pk": "2275",
+   "shown_by_default": false,
+   "variable": "Total ground area covered by tree crowns per unit, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Envirosense Ltd., 5 cm orthophoto + LiDAR (feature list)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Envirosense Ltd., 5 cm orthophoto + LiDAR (feature list)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_canopy_area_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_canopy_area_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2275",
+   "values_read": {
+    "house_block_757": {
+     "value": 2,
+     "value_raw": null,
+     "value_class": 2
+    },
+    "street_seg_1705": 6,
+    "street_seg_1707": 6,
+    "street_segments_range": [
+     3,
+     7
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     10
+    ],
+    "along_street_median": 5.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Tree canopy ratio",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_canopy_ratio_vector",
+   "dataset_pk": "2276",
+   "shown_by_default": false,
+   "variable": "Canopy area ratio (canopy coverage density), scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Envirosense Ltd., 5 cm orthophoto + LiDAR",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Envirosense Ltd., 5 cm orthophoto + LiDAR",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_canopy_ratio_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_canopy_ratio_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2276",
+   "values_read": {
+    "house_block_757": {
+     "value": 6,
+     "value_raw": null,
+     "value_class": 6
+    },
+    "street_seg_1705": 7,
+    "street_seg_1707": 8,
+    "street_segments_range": [
+     7,
+     9
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     10
+    ],
+    "along_street_median": 7.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "GPS mobility traffic",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_gps_traffic_vector",
+   "dataset_pk": "2277",
+   "shown_by_default": false,
+   "variable": "Average number of detected GPS devices, summer 2022-2024, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: GeoX Ltd., 50 x 50 m (via LIFE in RUNOFF)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: GeoX Ltd., 50 x 50 m (via LIFE in RUNOFF)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_gps_traffic_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_gps_traffic_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2277",
+   "values_read": {
+    "house_block_757": {
+     "value": 8,
+     "value_raw": null,
+     "value_class": 8
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7,
+     10
+    ],
+    "along_street_median": 9.0,
+    "along_street_n": 28,
+    "district_median": 5.5,
+    "district_nodata": 15
+   }
+  },
+  {
+   "title": "Land cover",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_land_cover_vector",
+   "dataset_pk": "2278",
+   "shown_by_default": false,
+   "variable": "Land cover score (sealed vs vegetated surfaces), scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Envirosense Ltd., 5 cm orthophoto",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Envirosense Ltd., 5 cm orthophoto",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_land_cover_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_land_cover_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2278",
+   "values_read": {
+    "house_block_757": {
+     "value": 5,
+     "value_raw": null,
+     "value_class": 5
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     5,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 50
+   }
+  },
+  {
+   "title": "Land surface temperature (summer mean)",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_lst_mean_vector",
+   "dataset_pk": "2279",
+   "shown_by_default": false,
+   "variable": "Mean and median summer land surface temperature over last ten years, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Landsat (USGS)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Landsat (USGS)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_lst_mean_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_lst_mean_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2279",
+   "values_read": {
+    "house_block_757": {
+     "value": 9,
+     "value_raw": null,
+     "value_class": 9
+    },
+    "street_seg_1705": 9,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7,
+     10
+    ],
+    "along_street_median": 9.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Shaded share at noon",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_shade_1200_vector",
+   "dataset_pk": "2280",
+   "shown_by_default": false,
+   "variable": "Share of area shaded at 12:00 on 1 July 2024, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Envirosense Ltd., 1 m LiDAR-based shade map",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Envirosense Ltd., 1 m LiDAR-based shade map",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_shade_1200_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_shade_1200_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2280",
+   "values_read": {
+    "house_block_757": {
+     "value": 4,
+     "value_raw": null,
+     "value_class": 4
+    },
+    "street_seg_1705": 5,
+    "street_seg_1707": 3,
+    "street_segments_range": [
+     2,
+     7
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     8
+    ],
+    "along_street_median": 4.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Telco activity change during heatwaves",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_telco_hw_pctdiff_vector",
+   "dataset_pk": "2281",
+   "shown_by_default": false,
+   "variable": "Percentage difference in mobile network traffic, heatwave days vs reference days, 2022-2024, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Telecommunication company, 50 x 50 m",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Telecommunication company, 50 x 50 m",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_telco_hw_pctdiff_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_telco_hw_pctdiff_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2281",
+   "values_read": {
+    "house_block_757": {
+     "value": 5,
+     "value_raw": null,
+     "value_class": 5
+    },
+    "street_seg_1705": 9,
+    "street_seg_1707": 9,
+    "street_segments_range": [
+     7,
+     9
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     3,
+     9
+    ],
+    "along_street_median": 8.0,
+    "along_street_n": 28,
+    "district_median": 5.5,
+    "district_nodata": 1
+   }
+  },
+  {
+   "title": "Telco activity during heatwaves",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_exposure_telco_hw_vector",
+   "dataset_pk": "2282",
+   "shown_by_default": false,
+   "variable": "Mobile network traffic on ten heatwave days 2022-2024, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Telecommunication company, 50 x 50 m",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Telecommunication company, 50 x 50 m",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree canopy, building age, age structure, mobility impairment, air conditioning, traffic, land surface temperature, transit accessibility, shading and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, aged_65_plus, aged_under_15, building_age_weighted_norm1, bus_stop_quality_mean_50m, has_air_conditioning, total_POI_count_100m, with_mobility_impairment). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_exposure_telco_hw_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_exposure_telco_hw_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2282",
+   "values_read": {
+    "house_block_757": {
+     "value": 9,
+     "value_raw": null,
+     "value_class": 9
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     10,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     8,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Population aged 65+",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_vulnerability_aged_65_plus_vector",
+   "dataset_pk": "2283",
+   "shown_by_default": false,
+   "variable": "Number of residents aged 65+, census, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Hungarian Central Statistical Office (KSH)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Hungarian Central Statistical Office (KSH)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_vulnerability_aged_65_plus_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_vulnerability_aged_65_plus_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2283",
+   "values_read": {
+    "house_block_757": {
+     "value": 7,
+     "value_raw": null,
+     "value_class": 7
+    },
+    "street_seg_1705": 1,
+    "street_seg_1707": 1,
+    "street_segments_range": [
+     1,
+     1
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     9
+    ],
+    "along_street_median": 1.0,
+    "along_street_n": 28,
+    "district_median": 1,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Population aged under 15",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_vulnerability_aged_under_15_vector",
+   "dataset_pk": "2284",
+   "shown_by_default": false,
+   "variable": "Number of residents aged under 15, census, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: KSH",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: KSH",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_vulnerability_aged_under_15_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_vulnerability_aged_under_15_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2284",
+   "values_read": {
+    "house_block_757": {
+     "value": 6,
+     "value_raw": null,
+     "value_class": 6
+    },
+    "street_seg_1705": 1,
+    "street_seg_1707": 1,
+    "street_segments_range": [
+     1,
+     1
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     8
+    ],
+    "along_street_median": 1.0,
+    "along_street_n": 28,
+    "district_median": 1,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Air conditioning in dwellings",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_vulnerability_air_conditioning_vector",
+   "dataset_pk": "2285",
+   "shown_by_default": false,
+   "variable": "Presence of air conditioning in dwellings, census, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: KSH",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: KSH",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_vulnerability_air_conditioning_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_vulnerability_air_conditioning_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2285",
+   "values_read": {
+    "house_block_757": {
+     "value": 6,
+     "value_raw": null,
+     "value_class": 6
+    },
+    "street_seg_1705": null,
+    "street_seg_1707": null,
+    "street_segments_range": null,
+    "street_segments_n": 0,
+    "along_street_range": [
+     3,
+     6
+    ],
+    "along_street_median": 4,
+    "along_street_n": 11,
+    "district_median": 6,
+    "district_nodata": 950
+   }
+  },
+  {
+   "title": "Building age",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_vulnerability_building_age_vector",
+   "dataset_pk": "2286",
+   "shown_by_default": false,
+   "variable": "Time of construction of buildings (weighted), scored; older = more vulnerable",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: KSH",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: KSH",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_vulnerability_building_age_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_vulnerability_building_age_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2286",
+   "values_read": {
+    "house_block_757": {
+     "value": 10,
+     "value_raw": null,
+     "value_class": 11
+    },
+    "street_seg_1705": 2,
+    "street_seg_1707": 2,
+    "street_segments_range": [
+     2,
+     3
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     2,
+     10
+    ],
+    "along_street_median": 3.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Bus stop quality",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_vulnerability_bus_stop_quality_vector",
+   "dataset_pk": "2287",
+   "shown_by_default": false,
+   "variable": "Bus/tram stop equipment (seating, shading) within 50 m, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Centre for Budapest Transport (BKK), Hegyvidék Urban Development Office",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Centre for Budapest Transport (BKK), Hegyvidék Urban Development Office",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_vulnerability_bus_stop_quality_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_vulnerability_bus_stop_quality_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2287",
+   "values_read": {
+    "house_block_757": {
+     "value": 3,
+     "value_raw": null,
+     "value_class": 3
+    },
+    "street_seg_1705": 1,
+    "street_seg_1707": 3,
+    "street_segments_range": [
+     1,
+     4
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     5
+    ],
+    "along_street_median": 3.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Residents with mobility impairment",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_vulnerability_mobility_impair_vector",
+   "dataset_pk": "2288",
+   "shown_by_default": false,
+   "variable": "Number of residents with mobility impairment, census, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: KSH",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: KSH",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_vulnerability_mobility_impair_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_vulnerability_mobility_impair_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2288",
+   "values_read": {
+    "house_block_757": {
+     "value": 8,
+     "value_raw": null,
+     "value_class": 8
+    },
+    "street_seg_1705": 1,
+    "street_seg_1707": 1,
+    "street_segments_range": [
+     1,
+     1
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     10
+    ],
+    "along_street_median": 1.0,
+    "along_street_n": 28,
+    "district_median": 1,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Public service density",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_vulnerability_poi_density_vector",
+   "dataset_pk": "2289",
+   "shown_by_default": false,
+   "variable": "Count of public institutions and basic services within 100 m, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Municipality website, Google Maps",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Municipality website, Google Maps",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_vulnerability_poi_density_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_vulnerability_poi_density_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2289",
+   "values_read": {
+    "house_block_757": {
+     "value": 10,
+     "value_raw": null,
+     "value_class": 11
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     10,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     9,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Public transport accessibility",
+   "workflow": "Heatwaves",
+   "hazard_type": "heat",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heatwaves_vulnerability_transit_access_vector",
+   "dataset_pk": "2290",
+   "shown_by_default": false,
+   "variable": "Walking accessibility to public transport stops, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: Not applicable (HungaroMet SURFEX land surface model) | RCM: Not applicable (HungaroMet SURFEX land surface model)",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: BKK",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: BKK",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heatwaves risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heatwaves_vulnerability_transit_access_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heatwaves_vulnerability_transit_access_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2290",
+   "values_read": {
+    "house_block_757": {
+     "value": 2,
+     "value_raw": null,
+     "value_class": 2
+    },
+    "street_seg_1705": 1,
+    "street_seg_1707": 1,
+    "street_segments_range": [
+     1,
+     3
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     3
+    ],
+    "along_street_median": 2,
+    "along_street_n": 27,
+    "district_median": 5.5,
+    "district_nodata": 123
+   }
+  },
+  {
+   "title": "Exposure x vulnerability (composite)",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_exposure_vulnerability_blocks_vector",
+   "dataset_pk": "2349",
+   "shown_by_default": false,
+   "variable": "Weighted composite of the exposure and vulnerability indicators of this workflow",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, building age, flood points, sewer vulnerability, traffic, transit accessibility and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, building_age_weighted_norm1, bus_stop_quality_mean_50m, flood_score_sum_10m, ser2_median, total_POI_count_100m). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_exposure_vulnerability_blocks_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_exposure_vulnerability_blocks_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2349",
+   "values_read": {
+    "house_block_757": {
+     "value": 5,
+     "value_raw": 5.381,
+     "value_class": 5
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 9,
+    "street_segments_range": [
+     7,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     4,
+     10
+    ],
+    "along_street_median": 8.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     5.0635,
+     7.7778
+    ],
+    "raw_1705": 7.1587,
+    "raw_1707": 6.7937
+   }
+  },
+  {
+   "title": "Hazard - RCP4.5 (2041-2070)",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_hazard_rain_int_rcp45_2041_2070_vector",
+   "dataset_pk": "2350",
+   "shown_by_default": false,
+   "variable": "Heavy rainfall hazard: projected change in 3-h and 24-h maximum precipitation (IDF), mean of 3h and 24h change; one value for the whole district",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "RCP4.5",
+   "time_period": "2041-01-01 – 2070-12-31",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: EURO-CORDEX EC-Earth/RACMO22E, 12 km (D2 p.24-25)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: EURO-CORDEX EC-Earth/RACMO22E, 12 km (D2 p.24-25)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall hazard for Budapest District XII (Hegyvidek), derived from projected heavy rainfall intensity interpolated to the block level under the RCP4.5 scenario for 2041-2070. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_hazard_rain_int_rcp45_2041_2070_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_hazard_rain_int_rcp45_2041_2070_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2350",
+   "values_read": {
+    "house_block_757": {
+     "value": 6.13,
+     "value_raw": 22.062107961202,
+     "value_class": 6
+    },
+    "street_seg_1705": 6.13,
+    "street_seg_1707": 6.13,
+    "street_segments_range": [
+     6.13,
+     6.13
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     6.13,
+     6.13
+    ],
+    "along_street_median": 6.13,
+    "along_street_n": 28,
+    "district_median": 6.13,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     22.0621,
+     22.0621
+    ],
+    "raw_1705": 22.062107961202,
+    "raw_1707": 22.062107961202
+   }
+  },
+  {
+   "title": "Hazard - RCP8.5 (2041-2070)",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_hazard_rain_int_rcp85_2041_2070_vector",
+   "dataset_pk": "2351",
+   "shown_by_default": false,
+   "variable": "Heavy rainfall hazard: projected change in 3-h and 24-h maximum precipitation (IDF), mean of 3h and 24h change; one value for the whole district",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "RCP8.5",
+   "time_period": "2041-01-01 – 2070-12-31",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: EURO-CORDEX EC-Earth/RACMO22E, 12 km (D2 p.24-25)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: EURO-CORDEX EC-Earth/RACMO22E, 12 km (D2 p.24-25)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall hazard for Budapest District XII (Hegyvidek), derived from projected heavy rainfall intensity interpolated to the block level under the RCP8.5 scenario for 2041-2070. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_hazard_rain_int_rcp85_2041_2070_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_hazard_rain_int_rcp85_2041_2070_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2351",
+   "values_read": {
+    "house_block_757": {
+     "value": 4.69,
+     "value_raw": 15.8648206506997,
+     "value_class": 5
+    },
+    "street_seg_1705": 4.69,
+    "street_seg_1707": 4.69,
+    "street_segments_range": [
+     4.69,
+     4.69
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     4.69,
+     4.69
+    ],
+    "along_street_median": 4.69,
+    "along_street_n": 28,
+    "district_median": 4.69,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     15.8648,
+     15.8648
+    ],
+    "raw_1705": 15.8648206506997,
+    "raw_1707": 15.8648206506997
+   }
+  },
+  {
+   "title": "Risk - RCP4.5 (2041-2070)",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_risk_composite_rcp45_2041_2070_vector",
+   "dataset_pk": "2356",
+   "shown_by_default": true,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "RCP4.5",
+   "time_period": "2041-01-01 – 2070-12-31",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek) under the RCP4.5 scenario for 2041-2070, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_risk_composite_rcp45_2041_2070_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_risk_composite_rcp45_2041_2070_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2356",
+   "values_read": {
+    "house_block_757": {
+     "value": 5,
+     "value_raw": 30.65,
+     "value_class": 5
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 9,
+    "street_segments_range": [
+     7,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     4,
+     10
+    ],
+    "along_street_median": 8.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     24.52,
+     61.3
+    ],
+    "raw_1705": 61.3,
+    "raw_1707": 55.17
+   }
+  },
+  {
+   "title": "Risk - RCP8.5 (2041-2070)",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_risk_composite_rcp85_2041_2070_vector",
+   "dataset_pk": "2357",
+   "shown_by_default": false,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "RCP8.5",
+   "time_period": "2041-01-01 – 2070-12-31",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek) under the RCP8.5 scenario for 2041-2070, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_risk_composite_rcp85_2041_2070_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_risk_composite_rcp85_2041_2070_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2357",
+   "values_read": {
+    "house_block_757": {
+     "value": 4,
+     "value_raw": 23.45,
+     "value_class": 4
+    },
+    "street_seg_1705": 8,
+    "street_seg_1707": 7,
+    "street_segments_range": [
+     5,
+     8
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     3,
+     8
+    ],
+    "along_street_median": 6.0,
+    "along_street_n": 28,
+    "district_median": 4,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     18.76,
+     46.9
+    ],
+    "raw_1705": 46.9,
+    "raw_1707": 42.21
+   }
+  },
+  {
+   "title": "GPS mobility traffic",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_exposure_gps_traffic_vector",
+   "dataset_pk": "2358",
+   "shown_by_default": false,
+   "variable": "Average number of detected GPS devices, summer 2022-2024, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: GeoX Ltd., 50 x 50 m (via LIFE in RUNOFF)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: GeoX Ltd., 50 x 50 m (via LIFE in RUNOFF)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, building age, flood points, sewer vulnerability, traffic, transit accessibility and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, building_age_weighted_norm1, bus_stop_quality_mean_50m, flood_score_sum_10m, ser2_median, total_POI_count_100m). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_exposure_gps_traffic_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_exposure_gps_traffic_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2358",
+   "values_read": {
+    "house_block_757": {
+     "value": 8,
+     "value_raw": null,
+     "value_class": 8
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7,
+     10
+    ],
+    "along_street_median": 9.0,
+    "along_street_n": 28,
+    "district_median": 5.5,
+    "district_nodata": 15
+   }
+  },
+  {
+   "title": "Land cover",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_exposure_land_cover_vector",
+   "dataset_pk": "2359",
+   "shown_by_default": false,
+   "variable": "Land cover score (sealed vs vegetated surfaces), scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Envirosense Ltd., 5 cm orthophoto",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Envirosense Ltd., 5 cm orthophoto",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, building age, flood points, sewer vulnerability, traffic, transit accessibility and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, building_age_weighted_norm1, bus_stop_quality_mean_50m, flood_score_sum_10m, ser2_median, total_POI_count_100m). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_exposure_land_cover_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_exposure_land_cover_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2359",
+   "values_read": {
+    "house_block_757": {
+     "value": 5,
+     "value_raw": null,
+     "value_class": 5
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     5,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 50
+   }
+  },
+  {
+   "title": "Telco activity change during heavy rainfall",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_exposure_telco_rain_pctdiff_vector",
+   "dataset_pk": "2363",
+   "shown_by_default": false,
+   "variable": "Percentage difference in mobile network traffic, heavy-rain days vs reference, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Telecommunication company, 50 x 50 m",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Telecommunication company, 50 x 50 m",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, building age, flood points, sewer vulnerability, traffic, transit accessibility and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, building_age_weighted_norm1, bus_stop_quality_mean_50m, flood_score_sum_10m, ser2_median, total_POI_count_100m). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_exposure_telco_rain_pctdiff_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_exposure_telco_rain_pctdiff_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2363",
+   "values_read": {
+    "house_block_757": {
+     "value": 6,
+     "value_raw": null,
+     "value_class": 6
+    },
+    "street_seg_1705": 7,
+    "street_seg_1707": 8,
+    "street_segments_range": [
+     7,
+     8
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     5,
+     10
+    ],
+    "along_street_median": 7.0,
+    "along_street_n": 28,
+    "district_median": 5.5,
+    "district_nodata": 1
+   }
+  },
+  {
+   "title": "Telco activity during heavy rainfall",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_exposure_telco_rain_vector",
+   "dataset_pk": "2364",
+   "shown_by_default": false,
+   "variable": "Mobile network traffic on selected heavy-rain days 2022-2024, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Telecommunication company, 50 x 50 m",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Telecommunication company, 50 x 50 m",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, building age, flood points, sewer vulnerability, traffic, transit accessibility and public service density. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (accessibility_time, building_age_weighted_norm1, bus_stop_quality_mean_50m, flood_score_sum_10m, ser2_median, total_POI_count_100m). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_exposure_telco_rain_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_exposure_telco_rain_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2364",
+   "values_read": {
+    "house_block_757": {
+     "value": 9,
+     "value_raw": null,
+     "value_class": 9
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     10,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     8,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Building age",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_vulnerability_building_age_vector",
+   "dataset_pk": "2365",
+   "shown_by_default": false,
+   "variable": "Time of construction of buildings (weighted), scored; older = more vulnerable",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: KSH",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: KSH",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_vulnerability_building_age_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_vulnerability_building_age_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2365",
+   "values_read": {
+    "house_block_757": {
+     "value": 10,
+     "value_raw": null,
+     "value_class": 11
+    },
+    "street_seg_1705": 2,
+    "street_seg_1707": 2,
+    "street_segments_range": [
+     2,
+     3
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     2,
+     10
+    ],
+    "along_street_median": 3.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Bus stop quality",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_vulnerability_bus_stop_quality_vector",
+   "dataset_pk": "2366",
+   "shown_by_default": false,
+   "variable": "Bus/tram stop equipment (seating, shading) within 50 m, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Centre for Budapest Transport (BKK), Hegyvidék Urban Development Office",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Centre for Budapest Transport (BKK), Hegyvidék Urban Development Office",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_vulnerability_bus_stop_quality_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_vulnerability_bus_stop_quality_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2366",
+   "values_read": {
+    "house_block_757": {
+     "value": 3,
+     "value_raw": null,
+     "value_class": 3
+    },
+    "street_seg_1705": 1,
+    "street_seg_1707": 3,
+    "street_segments_range": [
+     1,
+     4
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     5
+    ],
+    "along_street_median": 3.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Flood points",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_vulnerability_flood_points_vector",
+   "dataset_pk": "2367",
+   "shown_by_default": false,
+   "variable": "Sewer surcharge flood points within 10 m from SWMM model, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: LIFE in RUNOFF / Technical University of Budapest (BME)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: LIFE in RUNOFF / Technical University of Budapest (BME)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_vulnerability_flood_points_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_vulnerability_flood_points_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2367",
+   "values_read": {
+    "house_block_757": {
+     "value": 5,
+     "value_raw": null,
+     "value_class": 5
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     2,
+     10
+    ],
+    "along_street_median": 9.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Public service density",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_vulnerability_poi_density_vector",
+   "dataset_pk": "2368",
+   "shown_by_default": false,
+   "variable": "Count of public institutions and basic services within 100 m, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Municipality website, Google Maps",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Municipality website, Google Maps",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_vulnerability_poi_density_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_vulnerability_poi_density_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2368",
+   "values_read": {
+    "house_block_757": {
+     "value": 10,
+     "value_raw": null,
+     "value_class": 11
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     10,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     9,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Sewer vulnerability",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_vulnerability_sewer_vuln_vector",
+   "dataset_pk": "2369",
+   "shown_by_default": false,
+   "variable": "Sewer section vulnerability (age, diameter, slope), median, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: LIFE in RUNOFF / BME",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: LIFE in RUNOFF / BME",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_vulnerability_sewer_vuln_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_vulnerability_sewer_vuln_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2369",
+   "values_read": {
+    "house_block_757": {
+     "value": 4,
+     "value_raw": null,
+     "value_class": 4
+    },
+    "street_seg_1705": 9,
+    "street_seg_1707": 5,
+    "street_segments_range": [
+     1,
+     9
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     10
+    ],
+    "along_street_median": 5.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Public transport accessibility",
+   "workflow": "Heavy rainfall",
+   "hazard_type": "flood (pluvial / heavy rainfall)",
+   "cra_category": "Vulnerability",
+   "geoserver_name": "geonode:hegyvidek_heavy_rain_vulnerability_transit_access_vector",
+   "dataset_pk": "2370",
+   "shown_by_default": false,
+   "variable": "Walking accessibility to public transport stops, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: ICHEC-EC-EARTH | RCM: KNMI-RACMO22E",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: BKK",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: BKK",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the heavy rainfall risk for Budapest District XII (Hegyvidek), computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_heavy_rain_vulnerability_transit_access_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_heavy_rain_vulnerability_transit_access_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2370",
+   "values_read": {
+    "house_block_757": {
+     "value": 2,
+     "value_raw": null,
+     "value_class": 2
+    },
+    "street_seg_1705": 1,
+    "street_seg_1707": 1,
+    "street_segments_range": [
+     1,
+     3
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     3
+    ],
+    "along_street_median": 2,
+    "along_street_n": 27,
+    "district_median": 5.5,
+    "district_nodata": 123
+   }
+  },
+  {
+   "title": "Exposure x vulnerability (composite)",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_droughts_exposure_vulnerability_blocks_vector",
+   "dataset_pk": "2371",
+   "shown_by_default": false,
+   "variable": "Weighted composite of the exposure and vulnerability indicators of this workflow",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree density, land surface temperature, traffic and the WASP-NDVI combined index. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (none). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_exposure_vulnerability_blocks_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_exposure_vulnerability_blocks_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2371",
+   "values_read": {
+    "house_block_757": {
+     "value": 8,
+     "value_raw": 7.0238,
+     "value_class": 8
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     10,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     8,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     6.8333,
+     9.7143
+    ],
+    "raw_1705": 8.7381,
+    "raw_1707": 8.5952
+   }
+  },
+  {
+   "title": "Hazard - historical",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_droughts_hazard_wasp_hist_vector",
+   "dataset_pk": "2372",
+   "shown_by_default": false,
+   "variable": "Drought hazard: WASP (Weighted Anomaly Standardized Precipitation) index, CMIP6 5-model mean; one value for the whole district",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Historical",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts hazard for Budapest District XII (Hegyvidek), derived from the WASP standardised precipitation anomaly index under the Historical scenario. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_hazard_wasp_hist_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_hazard_wasp_hist_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2372",
+   "values_read": {
+    "house_block_757": {
+     "value": 6.97,
+     "value_raw": 0.663,
+     "value_class": 7
+    },
+    "street_seg_1705": 6.97,
+    "street_seg_1707": 6.97,
+    "street_segments_range": [
+     6.97,
+     6.97
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     6.97,
+     6.97
+    ],
+    "along_street_median": 6.97,
+    "along_street_n": 28,
+    "district_median": 6.97,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     0.663,
+     0.663
+    ],
+    "raw_1705": 0.663,
+    "raw_1707": 0.663
+   }
+  },
+  {
+   "title": "WASP-NDVI combined index",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_droughts_hazard_wasp_ndvi_vector",
+   "dataset_pk": "2375",
+   "shown_by_default": false,
+   "variable": "Combined NDVI-WASP indicator: NDVI change in August 2022/2023/2024 vs 2014-2024, weighted by station WASP",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: HungaroMet station precipitation + satellite NDVI (D2 p.29)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: HungaroMet station precipitation + satellite NDVI (D2 p.29)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts hazard for Budapest District XII (Hegyvidek), derived from the WASP standardised precipitation anomaly index. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_hazard_wasp_ndvi_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_hazard_wasp_ndvi_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2375",
+   "values_read": {
+    "house_block_757": {
+     "value": 5,
+     "value_raw": null,
+     "value_class": 5
+    },
+    "street_seg_1705": 6,
+    "street_seg_1707": 3,
+    "street_segments_range": [
+     2,
+     8
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     8
+    ],
+    "along_street_median": 4,
+    "along_street_n": 27,
+    "district_median": 5,
+    "district_nodata": 96
+   }
+  },
+  {
+   "title": "Hazard - SSP1-2.6",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_droughts_hazard_wasp_ssp126_vector",
+   "dataset_pk": "2376",
+   "shown_by_default": false,
+   "variable": "Drought hazard: WASP (Weighted Anomaly Standardized Precipitation) index, CMIP6 5-model mean; one value for the whole district",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "SSP1-2.6",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts hazard for Budapest District XII (Hegyvidek), derived from the WASP standardised precipitation anomaly index under the SSP1-2.6 scenario. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_hazard_wasp_ssp126_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_hazard_wasp_ssp126_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2376",
+   "values_read": {
+    "house_block_757": {
+     "value": 6.65,
+     "value_raw": 0.628,
+     "value_class": 7
+    },
+    "street_seg_1705": 6.65,
+    "street_seg_1707": 6.65,
+    "street_segments_range": [
+     6.65,
+     6.65
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     6.65,
+     6.65
+    ],
+    "along_street_median": 6.65,
+    "along_street_n": 28,
+    "district_median": 6.65,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     0.628,
+     0.628
+    ],
+    "raw_1705": 0.628,
+    "raw_1707": 0.628
+   }
+  },
+  {
+   "title": "Hazard - SSP3-7.0",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_droughts_hazard_wasp_ssp370_vector",
+   "dataset_pk": "2377",
+   "shown_by_default": false,
+   "variable": "Drought hazard: WASP (Weighted Anomaly Standardized Precipitation) index, CMIP6 5-model mean; one value for the whole district",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "SSP3-7.0",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts hazard for Budapest District XII (Hegyvidek), derived from the WASP standardised precipitation anomaly index under the SSP3-7.0 scenario. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_hazard_wasp_ssp370_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_hazard_wasp_ssp370_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2377",
+   "values_read": {
+    "house_block_757": {
+     "value": 7.72,
+     "value_raw": 0.747,
+     "value_class": 8
+    },
+    "street_seg_1705": 7.72,
+    "street_seg_1707": 7.72,
+    "street_segments_range": [
+     7.72,
+     7.72
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7.72,
+     7.72
+    ],
+    "along_street_median": 7.72,
+    "along_street_n": 28,
+    "district_median": 7.72,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     0.747,
+     0.747
+    ],
+    "raw_1705": 0.747,
+    "raw_1707": 0.747
+   }
+  },
+  {
+   "title": "Hazard - SSP5-8.5 (far future)",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_droughts_hazard_wasp_ssp585_ff_vector",
+   "dataset_pk": "2381",
+   "shown_by_default": false,
+   "variable": "Drought hazard: WASP (Weighted Anomaly Standardized Precipitation) index, CMIP6 5-model mean; one value for the whole district",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "SSP5-8.5",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts hazard for Budapest District XII (Hegyvidek), derived from the WASP standardised precipitation anomaly index under the SSP5-8.5 scenario. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_hazard_wasp_ssp585_ff_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_hazard_wasp_ssp585_ff_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2381",
+   "values_read": {
+    "house_block_757": {
+     "value": 8.09,
+     "value_raw": 0.788,
+     "value_class": 8
+    },
+    "street_seg_1705": 8.09,
+    "street_seg_1707": 8.09,
+    "street_segments_range": [
+     8.09,
+     8.09
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     8.09,
+     8.09
+    ],
+    "along_street_median": 8.09,
+    "along_street_n": 28,
+    "district_median": 8.09,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     0.788,
+     0.788
+    ],
+    "raw_1705": 0.788,
+    "raw_1707": 0.788
+   }
+  },
+  {
+   "title": "Hazard - SSP5-8.5",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Hazard",
+   "geoserver_name": "geonode:hegyvidek_droughts_hazard_wasp_ssp585_vector",
+   "dataset_pk": "2382",
+   "shown_by_default": false,
+   "variable": "Drought hazard: WASP (Weighted Anomaly Standardized Precipitation) index, CMIP6 5-model mean; one value for the whole district",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "SSP5-8.5",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: CMIP6 GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL (D2 p.29)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts hazard for Budapest District XII (Hegyvidek), derived from the WASP standardised precipitation anomaly index under the SSP5-8.5 scenario. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_hazard_wasp_ssp585_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_hazard_wasp_ssp585_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2382",
+   "values_read": {
+    "house_block_757": {
+     "value": 7.36,
+     "value_raw": 0.707,
+     "value_class": 8
+    },
+    "street_seg_1705": 7.36,
+    "street_seg_1707": 7.36,
+    "street_segments_range": [
+     7.36,
+     7.36
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7.36,
+     7.36
+    ],
+    "along_street_median": 7.36,
+    "along_street_n": 28,
+    "district_median": 7.36,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     0.707,
+     0.707
+    ],
+    "raw_1705": 0.707,
+    "raw_1707": 0.707
+   }
+  },
+  {
+   "title": "Risk - historical",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_droughts_risk_composite_hist_vector",
+   "dataset_pk": "2383",
+   "shown_by_default": true,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Historical",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts risk for Budapest District XII (Hegyvidek) under the Historical scenario, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_risk_composite_hist_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_risk_composite_hist_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2383",
+   "values_read": {
+    "house_block_757": {
+     "value": 7,
+     "value_raw": 55.76,
+     "value_class": 7
+    },
+    "street_seg_1705": 9,
+    "street_seg_1707": 9,
+    "street_segments_range": [
+     9,
+     9
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7,
+     9
+    ],
+    "along_street_median": 9.0,
+    "along_street_n": 28,
+    "district_median": 4,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     55.76,
+     69.7
+    ],
+    "raw_1705": 69.7,
+    "raw_1707": 69.7
+   }
+  },
+  {
+   "title": "Risk - SSP1-2.6",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_droughts_risk_composite_ssp126_vector",
+   "dataset_pk": "2384",
+   "shown_by_default": false,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "SSP1-2.6",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts risk for Budapest District XII (Hegyvidek) under the SSP1-2.6 scenario, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_risk_composite_ssp126_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_risk_composite_ssp126_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2384",
+   "values_read": {
+    "house_block_757": {
+     "value": 7,
+     "value_raw": 53.2,
+     "value_class": 7
+    },
+    "street_seg_1705": 8,
+    "street_seg_1707": 8,
+    "street_segments_range": [
+     8,
+     8
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7,
+     8
+    ],
+    "along_street_median": 8.0,
+    "along_street_n": 28,
+    "district_median": 4,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     53.2,
+     66.5
+    ],
+    "raw_1705": 66.5,
+    "raw_1707": 66.5
+   }
+  },
+  {
+   "title": "Risk - SSP3-7.0",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_droughts_risk_composite_ssp370_vector",
+   "dataset_pk": "2393",
+   "shown_by_default": false,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "SSP3-7.0",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts risk for Budapest District XII (Hegyvidek) under the SSP3-7.0 scenario, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_risk_composite_ssp370_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_risk_composite_ssp370_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2393",
+   "values_read": {
+    "house_block_757": {
+     "value": 8,
+     "value_raw": 61.76,
+     "value_class": 8
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     10,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     8,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     61.76,
+     77.2
+    ],
+    "raw_1705": 77.2,
+    "raw_1707": 77.2
+   }
+  },
+  {
+   "title": "Risk - SSP5-8.5 (far future)",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_droughts_risk_composite_ssp585_ff_vector",
+   "dataset_pk": "2394",
+   "shown_by_default": false,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "SSP5-8.5",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts risk for Budapest District XII (Hegyvidek) under the SSP5-8.5 scenario, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_risk_composite_ssp585_ff_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_risk_composite_ssp585_ff_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2394",
+   "values_read": {
+    "house_block_757": {
+     "value": 8,
+     "value_raw": 64.72,
+     "value_class": 8
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     10,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     8,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     64.72,
+     80.9
+    ],
+    "raw_1705": 80.9,
+    "raw_1707": 80.9
+   }
+  },
+  {
+   "title": "Risk - SSP5-8.5",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Risk",
+   "geoserver_name": "geonode:hegyvidek_droughts_risk_composite_ssp585_vector",
+   "dataset_pk": "2395",
+   "shown_by_default": false,
+   "variable": "Risk score: hazard combined with exposure x vulnerability composite",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "SSP5-8.5",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: MARCAdapt notebook 03_WeightedIndexAssembly",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts risk for Budapest District XII (Hegyvidek) under the SSP5-8.5 scenario, computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_risk_composite_ssp585_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_risk_composite_ssp585_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2395",
+   "values_read": {
+    "house_block_757": {
+     "value": 7,
+     "value_raw": 58.88,
+     "value_class": 7
+    },
+    "street_seg_1705": 9,
+    "street_seg_1707": 9,
+    "street_segments_range": [
+     9,
+     9
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7,
+     9
+    ],
+    "along_street_median": 9.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0,
+    "along_street_raw_range": [
+     58.88,
+     73.6
+    ],
+    "raw_1705": 73.6,
+    "raw_1707": 73.6
+   }
+  },
+  {
+   "title": "GPS mobility traffic",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_droughts_exposure_gps_traffic_vector",
+   "dataset_pk": "2396",
+   "shown_by_default": false,
+   "variable": "Average number of detected GPS devices, summer 2022-2024, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: GeoX Ltd., 50 x 50 m (via LIFE in RUNOFF)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: GeoX Ltd., 50 x 50 m (via LIFE in RUNOFF)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree density, land surface temperature, traffic and the WASP-NDVI combined index. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (none). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_exposure_gps_traffic_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_exposure_gps_traffic_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2396",
+   "values_read": {
+    "house_block_757": {
+     "value": 8,
+     "value_raw": null,
+     "value_class": 8
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7,
+     10
+    ],
+    "along_street_median": 9.0,
+    "along_street_n": 28,
+    "district_median": 5.5,
+    "district_nodata": 15
+   }
+  },
+  {
+   "title": "Land cover",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_droughts_exposure_land_cover_vector",
+   "dataset_pk": "2397",
+   "shown_by_default": false,
+   "variable": "Land cover score (sealed vs vegetated surfaces), scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Envirosense Ltd., 5 cm orthophoto",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Envirosense Ltd., 5 cm orthophoto",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree density, land surface temperature, traffic and the WASP-NDVI combined index. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (none). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_exposure_land_cover_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_exposure_land_cover_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2397",
+   "values_read": {
+    "house_block_757": {
+     "value": 5,
+     "value_raw": null,
+     "value_class": 5
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     5,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 50
+   }
+  },
+  {
+   "title": "Land surface temperature (summer mean)",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_droughts_exposure_lst_mean_vector",
+   "dataset_pk": "2398",
+   "shown_by_default": false,
+   "variable": "Mean and median summer land surface temperature over last ten years, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Landsat (USGS)",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Landsat (USGS)",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree density, land surface temperature, traffic and the WASP-NDVI combined index. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (none). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_exposure_lst_mean_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_exposure_lst_mean_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2398",
+   "values_read": {
+    "house_block_757": {
+     "value": 9,
+     "value_raw": null,
+     "value_class": 9
+    },
+    "street_seg_1705": 9,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     9,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     7,
+     10
+    ],
+    "along_street_median": 9.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Telco activity (reference period)",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_droughts_exposure_telco_ref_vector",
+   "dataset_pk": "2399",
+   "shown_by_default": false,
+   "variable": "Mobile network traffic, reference period, scored",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Telecommunication company, 50 x 50 m",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Telecommunication company, 50 x 50 m",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree density, land surface temperature, traffic and the WASP-NDVI combined index. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (none). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_exposure_telco_ref_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_exposure_telco_ref_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2399",
+   "values_read": {
+    "house_block_757": {
+     "value": 9,
+     "value_raw": null,
+     "value_class": 9
+    },
+    "street_seg_1705": 10,
+    "street_seg_1707": 10,
+    "street_segments_range": [
+     10,
+     10
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     8,
+     10
+    ],
+    "along_street_median": 10.0,
+    "along_street_n": 28,
+    "district_median": 5,
+    "district_nodata": 0
+   }
+  },
+  {
+   "title": "Tree density",
+   "workflow": "Relative drought",
+   "hazard_type": "drought",
+   "cra_category": "Exposure",
+   "geoserver_name": "geonode:hegyvidek_droughts_exposure_tree_density_vector",
+   "dataset_pk": "2400",
+   "shown_by_default": false,
+   "variable": "Tree density, scored (higher density treated as more drought-vulnerable, D2 p.30)",
+   "unit": "CLIMAAX 1-10 score (value); value_raw unit not stated in metadata",
+   "scenario": "Not applicable",
+   "time_period": "TODO – TODO",
+   "gcm_rcm": "GCM: CMIP6 multi-model (WASP index) | RCM: Not applicable",
+   "spatial_resolution": "1827 census-derived urban blocks and street sections (polygons); input data: Envirosense Ltd., 5 cm orthophoto",
+   "data_provider": "MARCAdapt (Hegyvidék Municipality), attribution field \"MARCAdapt\"; input: Envirosense Ltd., 5 cm orthophoto",
+   "licence": "not stated on GeoNode (license identifier \"not_specified\"); the same project files on Zenodo 18303828 are CC-BY-4.0",
+   "abstract_verbatim": "This vector dataset presents the droughts exposure composite for Budapest District XII (Hegyvidek), built as a weighted composite of land cover, tree density, land surface temperature, traffic and the WASP-NDVI combined index. Note that the composite also includes demographic and building-stock indicators that are tagged Vulnerability in the project feature registry (none). Under the original CRA methodology these belong to a separate vulnerability category; they are combined here, which is why the dataset title reads exposure_vulnerability while the single-select CRA category field is set to Exposure. The individual indicators are published separately, each under its own CRA category. Values are attached to 1827 census-derived building blocks. The value is expressed on the CLIMAAX 1-10 scale (1 = low, 10 = high); the unrescaled quantity is kept in the value_raw attribute. Produced within the CLIMAAX climate risk assessment workflow to support risk assessment and adaptation planning.",
+   "wms_url": "https://climaax.kajoservices.com/geoserver/ows?service=WMS&layers=geonode:hegyvidek_droughts_exposure_tree_density_vector",
+   "wfs_url": "https://climaax.kajoservices.com/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:hegyvidek_droughts_exposure_tree_density_vector&outputFormat=application/json",
+   "dataset_page": "https://climaax.kajoservices.com/catalogue/#/dataset/2400",
+   "values_read": {
+    "house_block_757": {
+     "value": 7,
+     "value_raw": null,
+     "value_class": 7
+    },
+    "street_seg_1705": 7,
+    "street_seg_1707": 8,
+    "street_segments_range": [
+     7,
+     8
+    ],
+    "street_segments_n": 7,
+    "along_street_range": [
+     1,
+     10
+    ],
+    "along_street_median": 7.0,
+    "along_street_n": 28,
+    "district_median": 6,
+    "district_nodata": 0
+   }
+  }
+ ]
+}

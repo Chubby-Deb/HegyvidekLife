@@ -1,0 +1,2 @@
+- started; header written (2026-11-17)
+- read lines 7833-9840; wrote all notes; file COMPLETE (2026-11-17)

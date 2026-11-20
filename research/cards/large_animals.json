@@ -1,0 +1,1153 @@
+{
+  "topic": "Large-bodied animals in District XII",
+  "updated": "2026-11-17",
+  "cards": [
+    {
+      "id": "FAUNA-001",
+      "claim": "District XII's own summary says its trapping programme removed 120 wild boar from the built-up (inner) part of the district in half a year, from late October/early November 2025 to the end of March 2026, using 7 and later 9 cage traps.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "XII. kerület",
+          "Hegyvidék"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "District XII",
+          "Hegyvidék"
+        ]
+      },
+      "value": 120,
+      "range": null,
+      "unit": "wild boar removed (trapped, taken away and euthanised) from the built-up area, cumulative over 'half a year' (per source)",
+      "place": "Budapest District XII (Hegyvidék), built-up area (belterület)",
+      "evidence_level": 1,
+      "level_note": "Level 1: official District XII municipal page.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat (District XII municipality)",
+        "year": 2026,
+        "title": "A XII. kerület hibrid vaddisznógyérítési programjának féléves összefoglalója",
+        "journal_or_publisher": "hegyvidek.hu, 22 April 2026",
+        "doi": null,
+        "url": "https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid"
+      },
+      "quote": "az állatok csapdázása október második felében, november elején kezdődött; fél év alatt összesen 120 egyedet sikerült eltávolítani (március végi összesítés alapján)",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid (page dated 2026. 04. 22.) on 2026-11-18; text extracted and searched; also fetched Hegyvidék újság 2026-02-10 and 444.hu 2026-02-17 / 2026-03-03 for running totals.",
+        "result": "Confirmed: '120 egyedet' in half a year, 7 then 2 more traps, 48+72 split. Quote verbatim. Claim wording tightened from 'about six months' to the source's 'half a year'."
+      },
+      "notes": "Captured animals cannot be released or moved because of African swine fever rules; they are taken away and put down in two steps. The same page splits the total: 48 in October-December 2025, then 72 in 'barely three months' after cameras and remote-controlled locks were added at the end of 2025/start of 2026. Earlier running totals: 83 (Hegyvidék újság, 10 Feb 2026, 'Napról napra ritkul'; also 444.hu 17 Feb 2026 quoting the municipality, with 9 traps) and 106 (444.hu, 3 Mar 2026, quoting the municipality). Inconsistency: the page's own summary paragraph dates the first months as '2024. október - 2025. március', which contradicts the rest of the page (trapping began Oct/Nov 2025); treat as a typo. Later total: about 206-207 by Oct 2026 (FAUNA-010)."
+    },
+    {
+      "id": "FAUNA-002",
+      "claim": "Of the 120 boar removed from District XII's built-up area, 16 were adult sows and no small piglets were taken; the municipality counts 6-8 fewer piglets per removed sow per year.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "koca",
+          "malac",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "sow",
+          "piglet",
+          "District XII"
+        ]
+      },
+      "value": 16,
+      "range": [
+        6,
+        8
+      ],
+      "unit": "adult sows among 120 removed; piglets per sow per year not born (municipal rule of thumb)",
+      "place": "Budapest District XII, built-up area, Oct 2025-Mar 2026",
+      "evidence_level": 1,
+      "level_note": "Level 1: official District XII municipal page.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2026,
+        "title": "A XII. kerület hibrid vaddisznógyérítési programjának féléves összefoglalója",
+        "journal_or_publisher": "hegyvidek.hu, 22 April 2026",
+        "doi": null,
+        "url": "https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid"
+      },
+      "quote": "minden évben hozzá lehet számolni plusz 6-8 egyedet kocánként, melyek így nem születnek meg a jövőben. A XII. kerületben a 120, belterületen eltávolított egyedből 16 felnőtt koca volt",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid (page dated 2026. 04. 22.) on 2026-11-18; text extracted and searched.",
+        "result": "Confirmed: '16 felnőtt koca' of 120, 'plusz 6-8 egyedet kocánként', 'Kismalac eltávolítására ... nem került sor'. Notes corrected (draft pointed to FAUNA-013 for the 2017 litter size; it is FAUNA-012) and measured comparison added."
+      },
+      "notes": "The 6-8 piglets per sow per year is the municipality's own rule of thumb, not a measured litter size; the page gives no source for it. For comparison: a 2017 district page quotes a wildlife park manager saying sows have 4-6 piglets (FAUNA-012), and a Polish study summarised in a Hungarian textbook found 4.3 piglets per sow in urban boar vs 3.8 in forest boar (FAUNA-024). So 6-8 looks high against measured values. The page adds that female juveniles removed would have mattered by the end of the year, and that no small piglets were trapped or shot."
+    },
+    {
+      "id": "FAUNA-003",
+      "claim": "Pilisi Parkerdő, which holds the hunting rights in District XII's outer (forest) area, reported 143 wild boar removed there between 1 March 2025 and 28 February 2026.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "Pilisi Parkerdő",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "Pilis Park Forest company",
+          "District XII"
+        ]
+      },
+      "value": 143,
+      "range": null,
+      "unit": "wild boar removed (hunting) in outer area, 12 months",
+      "place": "Budapest District XII, outer area (külterület, mostly forest)",
+      "evidence_level": 1,
+      "level_note": "Level 1: figures sent by Pilisi Parkerdő, published on the official District XII page.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat (data from Pilisi Parkerdő Zrt.)",
+        "year": 2026,
+        "title": "A XII. kerület hibrid vaddisznógyérítési programjának féléves összefoglalója",
+        "journal_or_publisher": "hegyvidek.hu, 22 April 2026",
+        "doi": null,
+        "url": "https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid"
+      },
+      "quote": "Külterületen a Pilisi Parkerdő, mint a vadászatra jogosult végzi a gyérítést, 2025. 03. 01. és 2026. 02. 28. közötti időszakra vonatkozóan 143 eltávolított vaddisznóról küldtek adatokat.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid (page dated 2026. 04. 22.) on 2026-11-18; text extracted and searched.",
+        "result": "Confirmed verbatim: 143 boar removed in the outer area, 1 Mar 2025 - 28 Feb 2026, data sent by Pilisi Parkerdő."
+      },
+      "notes": "Game mechanic idea material: forest (outer) and built-up (inner) boar are managed by different bodies under different rules (hunting vs trapping)."
+    },
+    {
+      "id": "FAUNA-004",
+      "claim": "District XII's 2026 budget sets aside money for wildlife defence on several lines: 23 million Ft for a boar-proof fence grant, 4 million for a wildlife count, 4 million for deterrent devices, 9 million for a camera trap system and 5 million for other equipment and vehicles.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "District XII"
+        ]
+      },
+      "value": 45,
+      "range": null,
+      "unit": "million HUF, sum of the five 2026 budget lines (23+4+4+9+5)",
+      "place": "Budapest District XII municipal budget 2026",
+      "evidence_level": 1,
+      "level_note": "Level 1: official District XII municipal page.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2026,
+        "title": "A XII. kerület hibrid vaddisznógyérítési programjának féléves összefoglalója",
+        "journal_or_publisher": "hegyvidek.hu, 22 April 2026",
+        "doi": null,
+        "url": "https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid"
+      },
+      "quote": "23 M Ft – vaddisznóbiztos kerítés építésére pályázat ... 4 M Ft – vadszámlálás ... 4 M Ft – vadkárelhárítási feladatok, riasztók ... 9 M Ft – vadkamerás rendszer kiépítése ... 5 M Ft – egyéb eszközök beszerzése",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid (page dated 2026. 04. 22.) on 2026-11-18; text extracted and searched.",
+        "result": "Confirmed all five lines: 23, 4, 4, 9, 5 M Ft under 'Költségvetés és jövőbeni fejlesztések 2026-ra'. Removed an unchecked note about an njt.jog.gov.hu budget annex."
+      },
+      "notes": "Quote is joined from separate headings (ellipses mark omissions); the 4 M Ft line is 'vadkárelhárítási feladatok, riasztók' (light and/or sound devices for residents); the 5 M Ft line is 'egyéb eszközök beszerzése, szállító járművek fejlesztése'. The 45 M Ft total is our sum, not stated on the page. At the 22 Oct 2026 council session a councillor said the 23 M Ft fence line from the spring budget had to be spent in 2026 (stored auto-captions [01:50:22], [01:55:25]); see FAUNA-009 for the fence grant proposed that day."
+    },
+    {
+      "id": "FAUNA-005",
+      "claim": "In a November 2025 interview, a District XII councillor said specialists' estimates put the number of wild boar living in District XII at between 300 and 500; the district's own paper later called a 'at least 300 in the built-up area' figure poorly founded, and the municipality says it has only estimates based mostly on residents' reports.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "District XII"
+        ]
+      },
+      "value": null,
+      "range": [
+        300,
+        500
+      ],
+      "unit": "wild boar (estimated individuals) in District XII",
+      "place": "Budapest District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII newspaper (Hegyvidék újság, municipal) interviews.",
+      "programme": null,
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "Hegyvidék újság (interview with Fekete Orsolya, councillor)",
+        "year": 2025,
+        "title": "„Az önkormányzatnak nincs mérlegelési joga”",
+        "journal_or_publisher": "Hegyvidék újság, 4 Nov 2025 (2025. 11. 04.)",
+        "doi": null,
+        "url": "https://hegyvidekujsag.hu/archivum/archivum-2025-november-4/onkormanyzatnak-nincs"
+      },
+      "quote": "csak a XII. kerületben több száz vaddisznó él, számuk a szakemberek különböző becslései alapján háromszáz és ötszáz közé tehető.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidekujsag.hu/archivum/archivum-2025-november-4/onkormanyzatnak-nincs (dated 2025. 11. 04.), Hegyvidék újság 2026-02-10 'Napról napra ritkul', 444.hu 2025-10-13 and the hegyvidek.hu 2026-04-22 page; searched text for the quoted passages.",
+        "result": "Quote confirmed verbatim; interviewee is councillor Fekete Orsolya. Corrected the date (draft said September 2025; the article is 4 Nov 2025). Added the 444.hu scope conflict. The 'poorly founded' and 'only estimates' statements confirmed verbatim."
+      },
+      "notes": "Not a count: no method is given. Scope conflict: a 444.hu report (13 Oct 2025) gives the same 300-500 range for boar 'within the city boundary and directly outside it in the Buda Hills', i.e. a wider area than District XII. Hegyvidék újság 10 Feb 2026 ('Napról napra ritkul') says: 'Korábban egy kevéssé megalapozott becslés látott napvilágot, amely szerint legalább 300 vaddisznó élhet a kerület belterületén.' hegyvidek.hu (22 Apr 2026) says only estimates exist, mostly from resident reports and a resident-made sighting map; the 2026 budget has 4 M Ft for a count, and a drone count was discussed at the Oct 2026 council session. Use as a wide, uncertain range, not a fact."
+    },
+    {
+      "id": "FAUNA-006",
+      "claim": "The municipality lists what draws boar into District XII gardens: green waste, pet food left outside, fallen fruit, vegetable patches, garden ponds, pools, flower beds and irrigated lawns, plus large abandoned plots and poor fences, and notes there are no natural predators in the built-up area.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "XII. kerület",
+          "medve",
+          "farkas"
+        ],
+        "scientific": [
+          "Sus scrofa",
+          "Ursus arctos",
+          "Canis lupus"
+        ],
+        "en": [
+          "wild boar",
+          "District XII",
+          "brown bear",
+          "grey wolf"
+        ]
+      },
+      "value": null,
+      "range": null,
+      "unit": "qualitative list of attractants",
+      "place": "Budapest District XII, gardens in the built-up area",
+      "evidence_level": 1,
+      "level_note": "Level 1: official District XII municipal page.",
+      "programme": null,
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2026,
+        "title": "A XII. kerület hibrid vaddisznógyérítési programjának féléves összefoglalója",
+        "journal_or_publisher": "hegyvidek.hu, 22 April 2026",
+        "doi": null,
+        "url": "https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid"
+      },
+      "quote": "A rosszul kezelt zöldhulladék, öntözött udvarok, virágos kertek, elhagyatott nagy telkek, rossz kerítések és a gyérítés teljes hiánya együttesen remek lehetőséget adtak",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid (page dated 2026. 04. 22.) on 2026-11-18; text extracted and searched.",
+        "result": "Both passages confirmed verbatim, including 'sem természetes ellenség (hiszen a medvék, farkasok évszázadok óta eltűntek a környékről)'. Conflicting research evidence added to notes."
+      },
+      "notes": "Not a measured study; municipal reasoning. Second passage on the same page lists 'zöldhulladék, udvaron hagyott kutya- és macskaeledel, gyümölcsfákról lepotyogott termés, zöldséges kiskert, kerti tó, medence, virágágyás, öntözőrendszerrel ellátott kövér gyep'. Bears and wolves are said to have disappeared from the area 'centuries' ago. Other municipal view (Fekete Orsolya, Hegyvidék újság 4 Nov 2025): many overgrown plots were built on, so boar had fewer hiding places, and forest culling plus the ASF ban on feeding pushed them into built-up areas. Conflicting research view: stomach studies in Buda (FAUNA-017) and Berlin (FAUNA-025) found household waste only rarely; the Buda author thinks boar are presumably not drawn in by food abundance but arrive while spreading or by chance. So the garden list is a plausible municipal explanation, not a measured driver."
+    },
+    {
+      "id": "FAUNA-007",
+      "claim": "A June 2025 district page says boar groups (kondák) of 25-30 animals live in District XII, while Hungarian rules following EU guidance aim at a wild boar density of 0.5 per km² to control African swine fever, a target the district says it is 'very far' from.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "konda",
+          "afrikai sertéspestis",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "sounder",
+          "African swine fever",
+          "District XII"
+        ]
+      },
+      "value": 0.5,
+      "range": [
+        25,
+        30
+      ],
+      "unit": "target density boar/km² (value); animals per group (range)",
+      "place": "Budapest District XII (group size); Hungary (density target)",
+      "evidence_level": 1,
+      "level_note": "Level 1 for group size (district page). The 0.5/km² target is a national rule (level 4) reported by the district page; the national legal text was not fetched.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2025,
+        "title": "Jelentősen elszaporodtak a vaddisznók",
+        "journal_or_publisher": "hegyvidek.hu, 11 June 2025",
+        "doi": null,
+        "url": "https://hegyvidek.hu/aktualis/hirek/jelentosen-elszaporodtak"
+      },
+      "quote": "Magyarországon is el kell érni a 0,5 vaddisznó/km² állománysűrűséget. Ettől itt, a XII. kerületben, ahol tucatjával élnek gyakran 25–30 tagú kondák, jelenleg igen messze vagyunk.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/aktualis/hirek/jelentosen-elszaporodtak (dated 2025. 06. 11.) and searched the text.",
+        "result": "Confirmed verbatim: '0,5 vaddisznó/km² állománysűrűséget' and 'gyakran 25–30 tagú kondák'; Nébih statement on Buda being among the most infected areas also present. The density target is the page's own summary of EU-guided national rules; the legal text was not checked."
+      },
+      "notes": "Group size is an observation, not a survey. The same page says Buda and its surroundings are among the areas most infected with ASF (citing Nébih). A 2017 district page reported residents' accounts of 8-10 animal herds (FAUNA-012). The 0.5/km² target is as stated by the district page; the underlying regulation was not checked here."
+    },
+    {
+      "id": "FAUNA-008",
+      "claim": "After 2019 African swine fever rules required boar enclosures to be closed and banned releasing trapped boar alive, trapping in District XII's built-up area stopped; the municipality says that in the following 5-6 years without culling there the boar in the built-up area grew to a population of several hundred.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "afrikai sertéspestis",
+          "vaddisznós kert",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "African swine fever",
+          "boar enclosure",
+          "District XII"
+        ]
+      },
+      "value": null,
+      "range": [
+        5,
+        6
+      ],
+      "unit": "years without culling in built-up area",
+      "place": "Budapest District XII, built-up area, c. 2019-2025",
+      "evidence_level": 1,
+      "level_note": "Level 1: official District XII municipal page.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2026,
+        "title": "A XII. kerület hibrid vaddisznógyérítési programjának féléves összefoglalója",
+        "journal_or_publisher": "hegyvidek.hu, 22 April 2026",
+        "doi": null,
+        "url": "https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid"
+      },
+      "quote": "ez az 5-6 éves időszak elég volt arra, hogy a kerület belső területein a vaddisznóállomány több száz egyedet számláló populációvá duzzadjon.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid (page dated 2026. 04. 22.) on 2026-11-18; text extracted and searched; cross-checked with Hegyvidék újság 2025-11-04.",
+        "result": "Confirmed verbatim: 'megkövetelték a vaddisznós kertek felszámolását', ban on live release, '5-6 éves időszak', 'több száz egyedet számláló populációvá'. Claim reworded: the rules required closing boar enclosures (draft said they banned moving boar there). Removed unchecked notes (a 2026 interview quote, a specific act number)."
+      },
+      "notes": "Political framing: the page is written by the current leadership and blames the previous one ('a XII. kerület korábbi vezetése által hozott döntés'). A councillor interview (Hegyvidék újság, 4 Nov 2025) gives 2018 as the last year of trapping and relocation to a fenced forest enclosure outside the city. 'Several hundred' is not based on a count (see FAUNA-005). The same page says an end-2025 change in the law made culling wildlife in built-up areas a municipal task; the act itself was not checked here."
+    },
+    {
+      "id": "FAUNA-009",
+      "claim": "For its 22 October 2026 session, District XII's council agenda proposed a new grant for houses with gardens and condominiums covering up to 50% (at most 500,000 Ft) of the cost of building or strengthening fences that keep boar out of private gardens.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "vadkerítés",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "game fence",
+          "District XII"
+        ]
+      },
+      "value": 500000,
+      "range": null,
+      "unit": "HUF maximum grant per property ('akár 50%-os (max. 500 000 Ft-os) támogatás')",
+      "place": "Budapest District XII, private gardens and condominiums",
+      "evidence_level": 1,
+      "level_note": "Level 1: official District XII YouTube channel agenda text for the 22 Oct 2026 council session.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Budapest Főváros XII. kerület (official channel)",
+        "year": 2026,
+        "title": "A képviselő-testület 2026. október 22-én, csütörtökön 10 órai kezdettel ülést tart (video description, agenda item 2)",
+        "journal_or_publisher": "YouTube, Budapest Főváros XII. kerület",
+        "doi": null,
+        "url": "https://www.youtube.com/watch?v=OMtquTsbzFg"
+      },
+      "quote": "Új pályázat indul a kertes házak és társasházak számára! Akár 50%-os (max. 500 000 Ft-os) támogatást biztosítunk olyan kerítések építésére és megerősítésére, amelyek távol tartják a vaddisznókat a magánkertektől.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://www.youtube.com/watch?v=OMtquTsbzFg on 2026-11-18 and read the video description (agenda item 2, 'Támogatás vadkerítések építésére').",
+        "result": "Quote confirmed verbatim in the description. Claim reworded from 'announced' to 'proposed on the agenda'; range [0,50] removed (the source says 'up to 50%'). Unchecked notes on amendments removed."
+      },
+      "notes": "This is the agenda proposal in the official video description; the final call text was not found online, so the adopted conditions may differ. The spring 2026 budget line for a boar-proof fence grant was 23 M Ft (FAUNA-004), which a speaker said had to be spent in 2026 (stored auto-captions [01:55:25])."
+    },
+    {
+      "id": "FAUNA-010",
+      "claim": "At the 22 October 2026 District XII council session, officials said about 206-207 boar had been trapped and removed since November 2025 with nine traps in use.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "District XII"
+        ]
+      },
+      "value": 207,
+      "range": [
+        206,
+        207
+      ],
+      "unit": "wild boar removed from built-up area, cumulative Nov 2025-Oct 2026",
+      "place": "Budapest District XII, built-up area",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII council session recording.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Budapest Főváros XII. kerület Képviselő-testület (deputy office head; councillor Fekete Orsolya)",
+        "year": 2026,
+        "title": "Képviselő-testületi ülés, 2026. október 22. (video recording, auto-captions)",
+        "journal_or_publisher": "YouTube, Budapest Főváros XII. kerület",
+        "doi": null,
+        "url": "https://www.youtube.com/watch?v=OMtquTsbzFg"
+      },
+      "quote": "Tavaly november óta 206 vaddisznót sikerült befognunk és kivonnunk a az állományból. [01:43:17]; most már kilenc csapda van kint. A az illetékes munkatárs 207 eltávolított állatnál tart [06:19:08]",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Video URL fetched 2026-11-18 (official District XII channel; title and agenda confirmed). Captions could not be downloaded live (YouTube timedtext returned empty), so the numbers were checked in the stored auto-caption transcript of this video (Antigravity folder, read-only), lines [01:43:17] and [06:19:08]-[06:19:10].",
+        "result": "Weaker check than other cards: '206 vaddisznót sikerült befognunk' and '207 eltávolított állatnál tart', 'kilenc csapda van kint' found in the stored captions; consistent with independently fetched earlier totals. Treat the number as approximate."
+      },
+      "notes": "Auto-captions can garble numbers. Fits the trend 48 (Dec 2025) -> 83 (Feb 2026) -> 106 (early Mar 2026) -> 120 (end Mar 2026). The two figures come from two speakers at different times of the same session ([01:43:17] deputy office head; [06:19:10] councillor Fekete Orsolya). A drone wildlife count was mentioned as having its own budget line (stored captions [01:56:15]-[01:56:48])."
+    },
+    {
+      "id": "FAUNA-011",
+      "claim": "A freedom-of-information request by District XII found no boar culls in 2025 in neighbouring Budaörs or District II and only 1 boar shot in Újpest, against 120 removed from District XII's built-up area in half a year; the municipality says its survey was not exhaustive.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "Budaörs",
+          "II. kerület",
+          "Újpest",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "Budaörs",
+          "District II",
+          "Újpest",
+          "District XII"
+        ]
+      },
+      "value": 1,
+      "range": [
+        0,
+        1
+      ],
+      "unit": "wild boar removed in built-up areas in 2025 per municipality (Budaörs 0, District II 0, Újpest 1)",
+      "place": "Budaörs, Budapest District II, Budapest District IV (Újpest)",
+      "evidence_level": 1,
+      "level_note": "Level 1 source (District XII page) reporting on neighbouring municipalities (level 2).",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2026,
+        "title": "A XII. kerület hibrid vaddisznógyérítési programjának féléves összefoglalója",
+        "journal_or_publisher": "hegyvidek.hu, 22 April 2026",
+        "doi": null,
+        "url": "https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid"
+      },
+      "quote": "a szomszédos Budaörsön, vagy a II. kerületben nem került sor egyáltalán gyérítésre, illetve a Duna-parttal és erdővel is rendelkező Újpesten mindössze 1 állat kilövésére volt szükség 2025-ben.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid (page dated 2026. 04. 22.) on 2026-11-18; text extracted and searched.",
+        "result": "Confirmed verbatim: Budaörs and District II no culling, Újpest 1 animal shot in 2025; several municipalities did not answer. The 'not representative' point is the page's 'A teljesség igénye nélkül' (not exhaustive) framing."
+      },
+      "notes": "Several municipalities did not answer. A Hegyvidék újság interview (Feb 2026) says other Buda districts and suburbs cull by shooting; not quantified."
+    },
+    {
+      "id": "FAUNA-012",
+      "claim": "A 2017 District XII page reported residents' accounts of herds of eight to ten boar roaming streets near Irhás árok, quoted a wildlife park manager saying sows give birth to four to six striped piglets in early spring, linked more boar incursions to a long autumn drought, and named neglected, overgrown gardens as ideal hiding places.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "malac",
+          "koca",
+          "XII. kerület",
+          "Irhás árok",
+          "Normafa"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "piglet",
+          "sow",
+          "District XII",
+          "Irhás árok",
+          "Normafa"
+        ]
+      },
+      "value": null,
+      "range": [
+        4,
+        6
+      ],
+      "unit": "piglets per litter (range); herd size reported 8-10 animals",
+      "place": "Budapest District XII, 2017",
+      "evidence_level": 1,
+      "level_note": "Level 1: official District XII municipal page.",
+      "programme": null,
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat",
+        "year": 2017,
+        "title": "Urbanizált vaddisznók a Hegyvidéken",
+        "journal_or_publisher": "hegyvidek.hu, 9 Nov 2017",
+        "doi": null,
+        "url": "https://hegyvidek.hu/elet-a-hegyvideken/kozbiztonsag/urbanizalt-vaddisznok"
+      },
+      "quote": "négy-hat csíkos malacot hoz a világra",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Fetched https://hegyvidek.hu/elet-a-hegyvideken/kozbiztonsag/urbanizalt-vaddisznok (dated 2017. 11.09.) and read the full text.",
+        "result": "Values confirmed: 'nyolc-tíz állat csordába verődve', 'négy-hat csíkos malacot', drought and overgrown-garden passages. Claim now attributes each statement to its speaker."
+      },
+      "notes": "Old (2017) and general. The litter size is a quote from Bene Zsolt (Budakeszi Vadaspark), not a local measurement; the herd size comes from residents at a public hearing, reported by deputy mayor Váczi János. In 2017 Pilisi Parkerdő still trapped boar and released them in more distant forest; this stopped in 2018/2019 because of ASF. The page advised strong fences on strip foundations ('erős, sávalapba épített kerítés'), locked bins, not dumping kitchen and garden waste, and announced a planned local ban on feeding boar. (The draft's mention of an electric wire is not in the text and was removed.)"
+    },
+    {
+      "id": "FAUNA-013",
+      "claim": "Two GPS-collared wild boar sows tracked in District XII (Sept 2014-Jan 2016 and Jan-Sept 2018) stayed in Budapest by the authors' account and had total 90% kernel home ranges of 37.2 ha and 9.2 ha (core 60% areas 6.1 ha and 2.4 ha), far smaller than reported for boar in natural habitats.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "koca",
+          "XII. kerület",
+          "Normafa",
+          "János-hegy"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "sow",
+          "District XII",
+          "Normafa",
+          "János Hill"
+        ]
+      },
+      "value": null,
+      "range": [
+        9.2,
+        37.2
+      ],
+      "unit": "ha, total 90% kernel home range per sow (n = 2); total MCP 244-1040 ha",
+      "place": "Budapest District XII (study area incl. Normafa and János-hegy); 10 of c. 2200 fixes in Budaörs and District II",
+      "evidence_level": 1,
+      "level_note": "Level 1: telemetry inside District XII.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Csókás A, Schally G, Szabó L, Csányi S, Kovács F, Heltai M",
+        "year": 2020,
+        "title": "Space use of wild boar (Sus Scrofa) in Budapest: are they resident or transient city dwellers?",
+        "journal_or_publisher": "Biologia Futura 71(1-2):39-51",
+        "doi": "10.1007/s42977-020-00010-y",
+        "url": "http://real.mtak.hu/151572/1/s42977-020-00010-y.pdf"
+      },
+      "quote": "our results (KHR sow1 = 37.20 ha, KHR sow1sh = 26.93 ha, KHR sow2 = 9.2 ha) are remarkably smaller than the ones reported by Keuling et al. (2008b), which are 400 ha and 600 ha.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI 10.1007/s42977-020-00010-y resolves to the cited title, authors (Csókás, Schally, Szabó, Csányi, Kovács, Heltai), Biologia Futura 71(1-2):39-51, 2020; full-text PDF downloaded from real.mtak.hu and searched (scite unavailable: no subscription).",
+        "result": "Confirmed: 37.20 ha, 9.2 ha (90% KHR), 6.10 and 2.41 ha (60% KHR), MCP 1040 and 244 ha, comparison with 400-600 ha (Keuling et al. 2008b). Corrected 'never left Budapest' (9 fixes in Budaörs) and added tracking dates."
+      },
+      "notes": "Only two animals: treat as a case study. 'Stayed in Budapest' is the authors' wording ('the wild boars had not left the area of Budapest'), but 9 location fixes were in Budaörs (outside Budapest) and 1 in District II. Seasonal 90% KHR ranged from 7.5 to 70.7 ha; total MCP 1040 ha (sow1) and 244 ha (sow2), inflated by a few extreme points. Collars logged 4 fixes/day. Sows were collared with Pilisi Parkerdő and Szent István University. The authors suggest that clearing undergrowth could remove hiding places and food."
+    },
+    {
+      "id": "FAUNA-014",
+      "claim": "The two GPS-collared sows in District XII spent most of their time in the built-up part of the district: 85% and 93% of all location fixes were in inhabited areas, and in summer 98-100%, even though about 43% of the district is continuous forest.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "koca",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "sow",
+          "District XII"
+        ]
+      },
+      "value": null,
+      "range": [
+        84.6,
+        93.1
+      ],
+      "unit": "% of GPS fixes in inhabited ('downtown') parts of District XII, per sow, whole tracking period",
+      "place": "Budapest District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: telemetry inside District XII.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Csókás A, Schally G, Szabó L, Csányi S, Kovács F, Heltai M",
+        "year": 2020,
+        "title": "Space use of wild boar (Sus Scrofa) in Budapest: are they resident or transient city dwellers?",
+        "journal_or_publisher": "Biologia Futura 71(1-2):39-51",
+        "doi": "10.1007/s42977-020-00010-y",
+        "url": "http://real.mtak.hu/151572/1/s42977-020-00010-y.pdf"
+      },
+      "quote": "Although 42.74% of this district is continuous forest, the sows were only present in those parts in 23.20%, 21.33% and 13.19% of the cases, respectively.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI 10.1007/s42977-020-00010-y resolves to the cited title, authors (Csókás, Schally, Szabó, Csányi, Kovács, Heltai), Biologia Futura 71(1-2):39-51, 2020; full-text PDF downloaded from real.mtak.hu and searched (scite unavailable: no subscription).",
+        "result": "Confirmed in Table 1 and text: 84.64% (sow1) and 93.14% (sow2) of fixes downtown; summer 97.70% and 100%; quote on 42.74% forest verbatim."
+      },
+      "notes": "'Downtown' in the paper means the inhabited parts of District XII including forest patches inside them. In summer 97.7% (sow1) and 100% (sow2) of fixes were downtown; the lowest shares were 79% (sow1, autumn) and 72% (sow2, winter). Counted as forest vs urban, 23.2% and 13.2% of fixes were in forest. Paper also gives District XII area 2667 ha, 53.6% urban and 42.75% forest (KSH). Two animals only. (The paper's text says 84.46% but its Table 1 says 84.64% for sow1.)"
+    },
+    {
+      "id": "FAUNA-015",
+      "claim": "A study of 47 wild boar reports sent to the Budapest forestry company (Bogdán and Heltai 2014, as summarised in a later paper) found fence damage in 49% of reports, rooting in 45%, vegetable-garden damage in 21% and break-ins to gardens in 19%; the same authors found boar most often in forest (35.7%) and abandoned but fenced gardens (28.6%), and least often in well-kept gardens (3.6%).",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "Buda"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "Buda"
+        ]
+      },
+      "value": null,
+      "range": [
+        3.6,
+        49
+      ],
+      "unit": "% of 47 resident reports (damage types) / % of occurrences by habitat type",
+      "place": "Buda (study area partly overlapping District XII)",
+      "evidence_level": 2,
+      "level_note": "Level 2: the study area is Buda, which only partly overlaps District XII (the paper says so). Level 1 searched: no District XII-only damage survey found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Csókás A, Schally G, Szabó L, Csányi S, Kovács F, Heltai M (citing Bogdán & Heltai 2014)",
+        "year": 2020,
+        "title": "Space use of wild boar (Sus Scrofa) in Budapest: are they resident or transient city dwellers?",
+        "journal_or_publisher": "Biologia Futura 71(1-2):39-51",
+        "doi": "10.1007/s42977-020-00010-y",
+        "url": "http://real.mtak.hu/151572/1/s42977-020-00010-y.pdf"
+      },
+      "quote": "Damages are as follows: damage to the fence (49%), rooting damage (45%), burgling and breaking in the garden (19%), destruction of the vegetable garden and cultivated areas (21%).",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI 10.1007/s42977-020-00010-y resolves to the cited title, authors (Csókás, Schally, Szabó, Csányi, Kovács, Heltai), Biologia Futura 71(1-2):39-51, 2020; full-text PDF downloaded from real.mtak.hu and searched (scite unavailable: no subscription).",
+        "result": "Both passages confirmed verbatim. Claim adjusted so the habitat shares are not presented as coming from the 47 reports; evidence level corrected to 2."
+      },
+      "notes": "Secondary citation of a 2014 study not read here; small sample (47 reports). Habitat list: 'forest habitat (35.7%), abandoned but fenced gardens (28.6%), neglected plots and wooded area (10.7%), public space (7%) ... well-kept gardens (3.6%)'. Lawn damage 8.5%. The percentages are shares of reports or occurrences, not risk per garden. Level lowered from 1 to 2."
+    },
+    {
+      "id": "FAUNA-016",
+      "claim": "In a January-May 2018 survey along an urban gradient in Buda, wild boar rooting was found at 42% of sampling points at János-hegy/Normafa and 7.5% at Széchenyi-hegy, but none in Farkasréti Cemetery or on Gellért-hegy; the authors report less hiding shrub cover and fewer good food plants in the inner areas.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "János-hegy",
+          "Normafa",
+          "Széchenyi-hegy",
+          "Farkasréti temető",
+          "Gellért-hegy"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "János Hill",
+          "Normafa",
+          "Széchenyi Hill",
+          "Farkasrét Cemetery",
+          "Gellért Hill"
+        ]
+      },
+      "value": null,
+      "range": [
+        0,
+        42
+      ],
+      "unit": "% of sampling points with boar rooting (shrub-covered ground surface 34.5%, 39.3%, 13.5%, 20% respectively)",
+      "place": "Buda Hills along a NW-SE gradient: János-hegy/Normafa, Széchenyi-hegy, Farkasréti temető (all District XII), Gellért-hegy (District XI)",
+      "evidence_level": 1,
+      "level_note": "Level 1: three of four sites are in District XII.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Sütő D, Heltai M, Katona K",
+        "year": 2020,
+        "title": "Quality and use of habitat patches by wild boar (Sus scrofa) along an urban gradient",
+        "journal_or_publisher": "Biologia Futura 71(1-2):69-80",
+        "doi": "10.1007/s42977-020-00012-w",
+        "url": "http://real.mtak.hu/151575/1/s42977-020-00012-w.pdf"
+      },
+      "quote": "At János-hill wild boar rooting was revealed at 42% of the sampling points ... At Széchenyihegy rooting was found at only 7.5% of the sampling points. ... at Farkasrét Cemetery and Gellért-hill no rooting was found at all.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI 10.1007/s42977-020-00012-w resolves to the cited title, authors (Sütő, Heltai, Katona), Biologia Futura 71(1-2):69-80, 2020; full-text PDF downloaded from real.mtak.hu and searched.",
+        "result": "Confirmed verbatim: 42%, 7.5%, no rooting at Farkasrét and Gellért-hegy; shrub cover values. Claim reworded: the draft said rooting 'matched a drop in shrub cover', but Széchenyi-hegy had the highest shrub cover; the abstract compares outer vs inner areas."
+      },
+      "notes": "Single season (Jan-May 2018), before the 2019-2025 rise in boar in the built-up area reported by the district; the authors expected permanent presence at the periphery but not in inner green zones. Shrub cover was not a simple gradient: 34.5% János-hegy, 39.25% Széchenyi-hegy, 13.5% Farkasrét, 20% Gellért-hegy. Rooted ground surface: 14.5% János-hegy, 3.13% Széchenyi-hegy. Cemetery staff reported occasional boar damage in earlier years that stopped after the fence was rebuilt."
+    },
+    {
+      "id": "FAUNA-017",
+      "claim": "Stomach samples of wild boar from Buda (2012-2014 and 2016-2017) were dominated by plants: acorns made up on average 22% and 55.5% in the two periods and maize 19.5% and 31%, lawn grass 11% and 4.5%, while household waste appeared only rarely.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "Buda",
+          "Valkó",
+          "makk",
+          "kukorica"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "Buda",
+          "Valkó",
+          "acorn",
+          "maize"
+        ]
+      },
+      "value": null,
+      "range": [
+        22,
+        55.5
+      ],
+      "unit": "% acorn in stomach contents, mean of two sampling periods (high SD: ±32 and ±48.5)",
+      "place": "Budapest, Buda built-up area and adjacent fringe (compared with Valkó forest, Pest County)",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Buda, Budapest); not split by district. No District XII-only diet study found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Heltai M",
+        "year": 2022,
+        "title": "Városi vadgazdálkodás (chapter 6.7: A vaddisznó budapesti megjelenésének vizsgálata)",
+        "journal_or_publisher": "MATE Press, Gödöllő",
+        "doi": "10.54597/mate.0017",
+        "url": "https://press.mater.uni-mate.hu/83/1/V%C3%A1rosi%20vadgazd%C3%A1lkod%C3%A1s_szakk%C3%B6nyv2022.pdf"
+      },
+      "quote": "A makk aránya mindkét periódusban mindkét helyszínen meghatározó volt. Budapesten ez átlagosan 22±32%, ill. 55,5±48,5% ... A szemétként, hulladékként kidobott anyagok ritkán kerültek elő",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI 10.54597/mate.0017 resolves to Heltai M., Városi vadgazdálkodás, MATE Press, 2022; full PDF downloaded from press.mater.uni-mate.hu and searched (chapter 6.7, pp. 90-94).",
+        "result": "Confirmed verbatim: acorn 22±32% and 55.5±48.5%, maize 19.5±33% and 31±47.5%, lawn 11±30% and 4.5±16.5%, waste 'ritkán kerültek elő'."
+      },
+      "notes": "Sample sizes not given in this passage; very large SDs. Plants dominated the diet (76.5% and 92.5% in Budapest). The author says natural food mainly secures urban survival; maize probably came from hunters' bait sites ('vélhetően szórókról'); garbage is 'egy további még ki nem használt lehetőség'; boar are presumably not drawn in by food abundance but enter while spreading or by chance. Recommended measures in the chapter include removing illegal dumps, securing bins and fencing gardens. Same chapter: fresh boar signs found even in a ~3 ha patch between houses (Denevér-köz). Compare Berlin (FAUNA-025)."
+    },
+    {
+      "id": "FAUNA-018",
+      "claim": "A study of stone martens living in Budapest found fruits (plum, grape, rose hip, cherry) to be their most frequent food (37.3% relative frequency), followed by invertebrates (20.3%), birds (16.6%) and small mammals (8.8%), with paper, foil and salami skin showing they also raid kitchen waste.",
+      "names": {
+        "hu": [
+          "nyest",
+          "Budapest"
+        ],
+        "scientific": [
+          "Martes foina"
+        ],
+        "en": [
+          "stone marten (beech marten)",
+          "Budapest"
+        ]
+      },
+      "value": 37.3,
+      "range": null,
+      "unit": "% relative frequency of occurrence of fruit in diet",
+      "place": "Budapest (location within city not given)",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). District XII-specific marten data not found on hegyvidek.hu or in literature searches.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Heltai M (summarising Tóth Apáthy 1998)",
+        "year": 2022,
+        "title": "Városi vadgazdálkodás (chapter 6.8: Leggyakoribb városlakó vadászható fajunk: a nyest)",
+        "journal_or_publisher": "MATE Press, Gödöllő",
+        "doi": "10.54597/mate.0017",
+        "url": "https://press.mater.uni-mate.hu/83/1/V%C3%A1rosi%20vadgazd%C3%A1lkod%C3%A1s_szakk%C3%B6nyv2022.pdf"
+      },
+      "quote": "A Budapesten élő nyestek táplálékában a legnagyobb arányban a növényi részek szerepeltek, ezek között is a bogyótermések és a csonthéjasok (szilva, szőlő, csipkebogyó, cseresznye), ezek százalékos relatív előfordulási gyakorisága 37,3% volt.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI 10.54597/mate.0017 resolves to Heltai M., Városi vadgazdálkodás, MATE Press, 2022; full PDF downloaded from press.mater.uni-mate.hu and searched (chapter 6.8.1).",
+        "result": "Confirmed verbatim: fruit 37.3%, birds 16.6%, small mammals 8.8%, invertebrates 20.3%, paper/foil/plastic salami skin, cited to Tóth Apáthy (1998). Szőcs et al. 2006 '~10% human sources' also confirmed."
+      },
+      "notes": "Secondary summary of a 1998 study. The same chapter says a Budapest/Gödöllő study (Szőcs et al. 2006) found about 10% of marten food came from human sources (waste, domestic animals), and that the nyest is 'our most common huntable urban game species'. Martens den in attics and are known for car (cable) damage."
+    },
+    {
+      "id": "FAUNA-019",
+      "claim": "A Hungarian university textbook states that urban stone martens hold smaller territories than rural ones because food is plentiful, ranging from 11 up to 100-150 hectares, and that a marten can travel 4-5 km on a night's hunt.",
+      "names": {
+        "hu": [
+          "nyest"
+        ],
+        "scientific": [
+          "Martes foina"
+        ],
+        "en": [
+          "stone marten (beech marten)"
+        ]
+      },
+      "value": null,
+      "range": [
+        11,
+        150
+      ],
+      "unit": "ha territory size (urban martens); nightly travel up to 4-5 km",
+      "place": "Hungary / general (literature summary)",
+      "evidence_level": 4,
+      "level_note": "Level 4: Hungarian textbook summary (Szabó 1998, Lanszki 1996); no District XII or Budapest telemetry for martens found.",
+      "programme": null,
+      "study_type": "review",
+      "source": {
+        "authors": "Heltai M",
+        "year": 2022,
+        "title": "Városi vadgazdálkodás (chapter 6.8)",
+        "journal_or_publisher": "MATE Press, Gödöllő",
+        "doi": "10.54597/mate.0017",
+        "url": "https://press.mater.uni-mate.hu/83/1/V%C3%A1rosi%20vadgazd%C3%A1lkod%C3%A1s_szakk%C3%B6nyv2022.pdf"
+      },
+      "quote": "A városi nyestek, a táplálék bősége miatt lényegesen kisebb területet tartanak fenn. A territórium nagysága 11-től akár 100, 150 hektárig is terjedhet.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI 10.54597/mate.0017 resolves to Heltai M., Városi vadgazdálkodás, MATE Press, 2022; full PDF downloaded from press.mater.uni-mate.hu and searched (chapter 6.8.2).",
+        "result": "Confirmed verbatim: territory '11-től akár 100, 150 hektárig' (cited to Szabó 1998) and 'akár 4-5 kilométert' on a night's hunt; Dutch five-year telemetry passage present."
+      },
+      "notes": "Popular-science level sourcing (Szabó 1998). The book also cites a Dutch telemetry study: a marten has about 5 frequently used sites and 20-30 occasional ones, so neighbours may all be seeing the same animal. Car damage is most common in the mating season when martens try to hold larger areas."
+    },
+    {
+      "id": "FAUNA-020",
+      "claim": "A review table in a Hungarian urban wildlife textbook gives urban densities of 2-37 red foxes per km² against 0.2-2.5 per km² in natural habitats, and 0.8-33 badgers per km² in cities against 0.2-44 in natural habitats.",
+      "names": {
+        "hu": [
+          "vörös róka",
+          "borz"
+        ],
+        "scientific": [
+          "Vulpes vulpes",
+          "Meles meles"
+        ],
+        "en": [
+          "red fox",
+          "Eurasian badger"
+        ]
+      },
+      "value": null,
+      "range": [
+        2,
+        37
+      ],
+      "unit": "red foxes per km² in urban areas (literature range)",
+      "place": "Cities in the literature (mainly outside Hungary; not Budapest)",
+      "evidence_level": 5,
+      "level_note": "Level 5 is the lowest level available, and generous: the table compiles international literature (not necessarily Central Europe). No Budapest fox or badger density was found in this book or in a quick search.",
+      "programme": null,
+      "study_type": "review",
+      "source": {
+        "authors": "Heltai M",
+        "year": 2022,
+        "title": "Városi vadgazdálkodás (chapter 3.3, Table 9: Városi ragadozó fajok állománysűrűsége)",
+        "journal_or_publisher": "MATE Press, Gödöllő",
+        "doi": "10.54597/mate.0017",
+        "url": "https://press.mater.uni-mate.hu/83/1/V%C3%A1rosi%20vadgazd%C3%A1lkod%C3%A1s_szakk%C3%B6nyv2022.pdf"
+      },
+      "quote": "eurázsiai borz 0,8–33 0,2–44 eurázsia vörös róka 2–37 0,2–2,5",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI 10.54597/mate.0017 resolves to Heltai M., Városi vadgazdálkodás, MATE Press, 2022; full PDF downloaded from press.mater.uni-mate.hu and searched (chapter 3.3, Table 9, p. 50).",
+        "result": "Confirmed in Table 9: badger 0.8-33 vs 0.2-44, red fox 2-37 vs 0.2-2.5 per km²."
+      },
+      "notes": "Table source not named in the book (likely compiled from international reviews). The same Table 9 gives stone marten (nyest) 6-8 per km² in cities against 0.7-2 in natural habitats. Table 7 (same section): anthropogenic food 42-61% of urban red fox diet, 25-48% for badger, 4-12% for stone marten. Use only as a general 'cities can hold many more foxes' idea, not as a Budapest number."
+    },
+    {
+      "id": "FAUNA-021",
+      "claim": "Over two years in a central Budapest city park, researchers caught 247 northern white-breasted hedgehogs (including 46 recaptures) and removed 5063 ticks and 818 fleas, with a mean of 26.5 ticks per infested hedgehog (range 0-155).",
+      "names": {
+        "hu": [
+          "keleti sün",
+          "kullancs",
+          "közönséges kullancs",
+          "Budapest"
+        ],
+        "scientific": [
+          "Erinaceus roumanicus",
+          "Ixodes ricinus"
+        ],
+        "en": [
+          "northern white-breasted hedgehog",
+          "tick",
+          "castor bean tick",
+          "Budapest"
+        ]
+      },
+      "value": 26.5,
+      "range": [
+        0,
+        155
+      ],
+      "unit": "ticks per host, mean intensity (range)",
+      "place": "City park in central Budapest",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). No hedgehog count or density for District XII found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Földvári G, Rigó K, Jablonszky M, Biró N, Majoros G, Molnár V, Tóth M",
+        "year": 2011,
+        "title": "Ticks and the city: ectoparasites of the Northern white-breasted hedgehog (Erinaceus roumanicus) in an urban park",
+        "journal_or_publisher": "Ticks and Tick-borne Diseases 2(4):231-234",
+        "doi": "10.1016/j.ttbdis.2011.09.001",
+        "url": "https://doi.org/10.1016/j.ttbdis.2011.09.001"
+      },
+      "quote": "A total of 5063 ticks and 818 fleas were collected from 247 hedgehogs (including 46 recaptures). ... Mean intensity of tick infestation was 26.5 (range: 0-155 ticks/host)",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref and PubMed (PMID 22108019): DOI resolves to the cited title, authors and Ticks Tick Borne Dis 2(4):231-234; abstract read.",
+        "result": "Confirmed in abstract: 247 hedgehogs incl. 46 recaptures, 5063 ticks, 818 fleas, mean intensity 26.5 (range 0-155), I. ricinus 93.7%. Removed an unchecked note about Margaret Island."
+      },
+      "notes": "Park not named in the abstract. 93.7% of ticks were Ixodes ricinus, the main Lyme disease tick. Infestation differed between the two years because anaesthesia in year 2 allowed more ticks to be removed. Not a density estimate. Hungarian name of the species: keleti sün; protected in Hungary."
+    },
+    {
+      "id": "FAUNA-022",
+      "claim": "A genetic study of 81 hunted wild boar (77 after quality checks) found that the Buda (western, hilly Budapest) group was more inbred than boar in the surrounding area beyond Buda and around Valkó (inbreeding coefficient FIS 0.120 vs 0.020 and 0.017), and genetically only slightly different from the nearby surrounding group (FST 0.015).",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "Buda",
+          "Valkó",
+          "Budapest"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "Buda",
+          "Valkó",
+          "Budapest"
+        ]
+      },
+      "value": 0.12,
+      "range": null,
+      "unit": "inbreeding coefficient FIS of the Buda population (Buda Surroundings 0.020, Valkó 0.017; FST Buda vs Buda Surroundings 0.015)",
+      "place": "Budapest west of the Danube (Buda, incl. District XII hills), the forested area beyond Buda, and Valkó (~40 km east)",
+      "evidence_level": 2,
+      "level_note": "Level 2: Buda-wide sample (District XII lies within area B but is not reported separately). Level 1 (District XII alone) has no genetic study found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Zsolnai A., Csókás A., Szabó L., Patkó L., Csányi S., Márton M., Lakatos E.A., Anton I., Deutsch F., Heltai M.",
+        "year": 2022,
+        "title": "Genetic adaptation to urban living: molecular DNA analyses of wild boar populations in Budapest and surrounding area",
+        "journal_or_publisher": "Mammalian Biology",
+        "doi": "10.1007/s42991-021-00212-4",
+        "url": "https://doi.org/10.1007/s42991-021-00212-4"
+      },
+      "quote": "Looking at the genome of the animals sampled, the inbreeding coefficient was high (FIS = 0.120), indicating that individuals within group B were more closely related than would be expected.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI resolves to the cited title, 10 authors, Mammalian Biology 102(1):221-234, 2022 (CC-BY); OpenAlex abstract read; Springer full text read via WebFetch (tables not accessible).",
+        "result": "Confirmed: 81 samples (77 analysed), FIS 0.120/0.020/0.017, FST 0.015, >10% sampled, quote verbatim in Discussion. CI not confirmed and removed. Unchecked press-report note removed."
+      },
+      "notes": "Samples came from routine hunts (28 Buda, 26 Buda Surroundings, 27 Valkó; 25/25/27 after quality control); the authors say more than 10% of each population was sampled per Pilisi Parkerdő estimates. The authors link the most different genome region (chromosome 18, ADCY1 gene) to possible adaptation to human-induced stress; this is a candidate-gene finding, not a proven adaptation. The draft's 95% CI (0.089-0.15) is in Table 2, which could not be read, so it was removed."
+    },
+    {
+      "id": "FAUNA-023",
+      "claim": "In Kraków (southern Poland), roe deer were recorded on 37% of 60 randomly chosen plots inside the city; they were more likely where open habitat was larger and less likely where artificial night lighting was stronger.",
+      "names": {
+        "hu": [
+          "őz",
+          "Krakkó"
+        ],
+        "scientific": [
+          "Capreolus capreolus"
+        ],
+        "en": [
+          "roe deer",
+          "Kraków"
+        ]
+      },
+      "value": 37,
+      "range": null,
+      "unit": "% of sample plots (N = 60) with roe deer recorded",
+      "place": "City of Kraków, Poland",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Kraków, Poland, Central Europe). Higher levels searched (Budapest/Hungary roe deer in cities): nothing with numbers found in this pass.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Ciach M., Fröhlich A.",
+        "year": 2019,
+        "title": "Ungulates in the city: light pollution and open habitats predict the probability of roe deer occurring in an urban environment",
+        "journal_or_publisher": "Urban Ecosystems",
+        "doi": "10.1007/s11252-019-00840-2",
+        "url": "https://doi.org/10.1007/s11252-019-00840-2"
+      },
+      "quote": "Roe deer was recorded on 37% of randomly selected sample plots ( N = 60) located within the city of Kraków (S Poland).",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI resolves to Ciach & Fröhlich 2019, Urban Ecosystems 22(3):513-523; OpenAlex abstract read.",
+        "result": "Confirmed verbatim in abstract: 37% of 60 plots; positive effect of open habitat, negative effect of artificial light at night, mitigated by open habitat."
+      },
+      "notes": "Occurrence, not density. Authors say the negative effect of light was reduced where open habitat was larger. Transfer to Buda is an assumption."
+    },
+    {
+      "id": "FAUNA-024",
+      "claim": "A Hungarian urban wildlife textbook summarises a Polish study (Bobek et al. 2011) as finding a higher breeding rate in urban wild boar than in forest boar, 4.3 vs 3.8 piglets per sow, which the authors put down to easier access to protein-rich human food.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "koca",
+          "malac",
+          "Lengyelország"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "sow",
+          "piglet",
+          "Poland"
+        ]
+      },
+      "value": 4.3,
+      "range": [
+        3.8,
+        4.3
+      ],
+      "unit": "piglets per sow (urban 4.3, forest 3.8)",
+      "place": "Poland (city not named in the summary)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Poland). Searched for a Budapest or Hungarian measured litter size: only the 2017 district quote (4-6, FAUNA-012) and the municipal rule of thumb (6-8, FAUNA-002) were found.",
+      "programme": null,
+      "study_type": "review",
+      "source": {
+        "authors": "Heltai M (summarising Bobek et al. 2011)",
+        "year": 2022,
+        "title": "Városi vadgazdálkodás (chapter 6.7: A vaddisznó budapesti megjelenésének vizsgálata)",
+        "journal_or_publisher": "MATE Press, Gödöllő",
+        "doi": "10.54597/mate.0017",
+        "url": "https://press.mater.uni-mate.hu/83/1/V%C3%A1rosi%20vadgazd%C3%A1lkod%C3%A1s_szakk%C3%B6nyv2022.pdf"
+      },
+      "quote": "Egy lengyel vizsgálat (Bobek és mtsai. 2011) szerint a városi vaddisznók szaporodási rátája magasabb, mint erdőben élő fajtársaiké (4.3 vs. 3.8 malac/koca).",
+      "access_date": "2026-11-17",
+      "notes": "Secondary summary; the primary source (a 2011 symposium contribution) was not read. Added because it bears on FAUNA-002: the municipality's '6-8 piglets per sow per year' is higher than these measured averages. The same passage says halving the neighbouring forest source population was considered justified to reduce the urban population.",
+      "verified": true,
+      "verification": {
+        "how": "Found in the Heltai 2022 PDF (Crossref DOI 10.54597/mate.0017 resolves), chapter 6.7; text searched.",
+        "result": "Confirmed verbatim (hyphenation removed). Primary source not checked; claim attributed to the textbook summary."
+      }
+    },
+    {
+      "id": "FAUNA-025",
+      "claim": "In Berlin, only 16 of 247 wild boar stomachs from the city and the surrounding countryside contained possible human-origin food, and the authors infer that urban boar mainly forage on plentiful natural food, using garbage only if it is easier to get than natural food.",
+      "names": {
+        "hu": [
+          "vaddisznó",
+          "Berlin",
+          "makk"
+        ],
+        "scientific": [
+          "Sus scrofa"
+        ],
+        "en": [
+          "wild boar",
+          "Berlin",
+          "acorn"
+        ]
+      },
+      "value": 16,
+      "range": null,
+      "unit": "stomachs with potential anthropogenic food, out of 247 (urban and rural combined)",
+      "place": "Berlin (urban) and surrounding rural areas, Germany",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Berlin, Central Europe). Level 2 equivalent exists for Buda (FAUNA-017, stomach study summarised in a textbook) and agrees; this card adds a peer-reviewed primary study with a larger stated sample.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Stillfried M, Gras P, Busch M, Börner K, Kramer-Schadt S, Ortmann S",
+        "year": 2017,
+        "title": "Wild inside: Urban wild boar select natural, not anthropogenic food resources",
+        "journal_or_publisher": "PLOS ONE 12(4): e0175127",
+        "doi": "10.1371/journal.pone.0175127",
+        "url": "https://doi.org/10.1371/journal.pone.0175127"
+      },
+      "quote": "Sixteen out of 247 of the WB stomachs used for the macroscopic analysis contained potential anthropogenic food",
+      "access_date": "2026-11-17",
+      "notes": "Macroscopic analysis only, mostly late autumn-winter samples. Items: apples (5 stomachs, 3 rural, 2 urban), bread (4 urban), sausage or cheese (2), plastic (5). Energy content was higher in urban stomachs. Berlin bans feeding boar, which the Heltai textbook suggests may explain the low share. Added as higher-quality evidence that tempers the municipal food-waste explanation (FAUNA-006).",
+      "verified": true,
+      "verification": {
+        "how": "Crossref: DOI resolves to the cited title, six authors, PLOS ONE 2017; OpenAlex abstract and PLOS full text fetched and searched.",
+        "result": "Confirmed verbatim in Results ('Sixteen out of 247') and abstract ('We infer that urban WB forage abundant, natural resources in urban areas')."
+      }
+    }
+  ]
+}

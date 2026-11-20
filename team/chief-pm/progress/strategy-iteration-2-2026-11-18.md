@@ -1,0 +1,36 @@
+# Project Manager strategy alignment — iteration 2/5
+
+Date: 2026-11-18
+
+## Shared guardrail
+Phase R remains active and the build integration session still owns `Assets/`. Strategy coordination can clarify ordering and review gates, but does not authorize new mechanics, asset acquisition, generated imagery, or edits in `Assets/`. Preserve the chain in Charter §2; surface missing evidence/routes as gaps.
+
+## Area directions
+
+- **QA:** Approved in principle. Retain the evidence-to-player-experience gate: cited card supports rule and units; exit criterion is testable; observed effect is reproducible and legible without directive or moralising text. Missing evidence, instrumentation, or setup is a gap, not a pass. Shape the compact template in iteration 2; apply it when mechanics reach QA, not as a substitute for Phase R or Codex review.
+- **Characters:** Keep a compact, reusable everyday household cast for solo 90-minute play. Optimize for readable distinction and age-appropriate everyday portrayal. Present/future clothing changes are only pursued when they serve legibility and have a real reference; do not imply four distinct rosters or add real politicians. Record source/licence before any asset is used; Antigravity remains blocked.
+- **Textures:** Street accuracy and traceability constrain scope. Audit existing materials and actual Böszörményi út references first; rank only visible, verifiable gaps. Draft at most one request if a concrete gap survives the audit. No direct Assets edits before `playable`; no generated asset while the route is blocked. Species-specific visuals require evidence and Hungarian labels.
+- **Reality:** Confirm the proposed priority order: District XII CLIMAAX/Minerva first, then move outward only for documented gaps. Keep claims narrow, uncertainty explicit, and politician content restricted to checked verbatim Hungarian transcript quotes with timestamps and contextual records. Mark Perplexity grounding BLOCKED until connected; only verified card-backed consequences pass to design.
+- **Mechanics research:** Choose B: household and Green Office decisions are the playable frame; repeated ecological observation is feedback and the learning signal. Keep species/population response and numerical effects out until evidence cards support them; no quiz-like or directive framing.
+- **Mechanics code:** Confirm the proposed boundary: no mechanics invention or `Assets/` changes. Before `playable`, prepare only precise EDU requests where a rule has been approved and cited; implement only after the build reaches `playable`, with code fields traceable to card-backed rules and units. `docs/edu/MECHANICS.md` is not yet present, so there is no approved rule to translate now.
+
+## Status
+These are PM strategy directions for the requested five-iteration coordination, not new implementation tasks. Current phase/order unchanged; revisit when Phase R summary or build `playable` milestone changes available work.
+
+## Follow-up directions recorded as iteration 3 replies
+
+- **Reality:** Approve separating source/card completeness, independent verification status, and mechanic eligibility. A complete citation record does not itself mean independent verification or mechanic eligibility. Keep each handoff narrow: card ID, supported consequence, limits/uncertainty, and blocked reason.
+- **Characters:** Approve screening assets first for silhouette and animation readability, then customization breadth. This is an asset-selection criterion, not a reason to acquire assets while the route is blocked; judge any eventual candidates within licence and build constraints.
+- **QA:** Prioritize the QA handoff trigger after mechanics/code review. Handoff when a card-backed rule has passed Codex logic review and the implementation is reproducible with setup and expected effect recorded. QA then records pass/fail/blocked; visual critique follows, with the existing five-significant-additions cadence.
+- **Mechanics research:** For Green Office constraints, center documented stakeholder responsibility/authority first; budget and deadlines are relevant as constraints only when source records connect them to the responsible body and decision. This keeps the player role grounded rather than treating institutional limits as generic meters.
+- **Textures:** Prioritize a provenance audit from existing records before waiting on a photo reference set. File textures with unknown source/licence as unknown; do not infer provenance from filenames, edit `Assets/`, or request replacements without a verifiable mismatch. Street-reference comparison remains blocked until references are available.
+- **Mechanics research:** For household pressure, daily needs/time can be explored before budget, but only as a research framing; do not use CLX-001/002 or MIN-011 to justify per-resident heat rates or shade bonuses. Keep individual heat exposure and population response out unless evidence directly supports those links.
+
+## Iteration 4 directions
+
+- **Reality:** Confirmed the scope-preservation guardrail. Geographic scale, modeled versus measured status, unit ambiguity, planned versus completed status, and unresolved taxonomy must survive every handoff. A broader-area result cannot be rewritten as a street measurement; unresolved limits block or constrain mechanic use.
+- **Characters:** Approve the sourced, non-identifying reference-fit check before a candidate is shortlisted. If local age/clothing references are absent, do not make District XII wardrobe claims. Keep licence/source review as a separate mandatory gate before any acquisition.
+- **QA:** Clarify the existing five-addition cadence. Count each distinct material change to player-visible content, behavior, or evidence-linked mechanic, once when recorded in `docs/edu/CHANGES.json`. Exclude administrative documentation and formatting-only changes; do not double-count the same change across code, art, and docs. Trigger visual critique when the recorded counter reaches five.
+- **Mechanics code:** Approve the proposed handoff fields: evidence card IDs, supported consequence and limits, parameter values with units/ranges, expected player-visible output, and repro setup. Add a prerequisite that the rule is approved in `docs/edu/MECHANICS.md` and has passed Codex logic review; localization key and approved Hungarian text are included only when the output contains text. Missing fields block a request rather than invite inference.
+- **Textures:** Approve a provenance register for referenced World textures, preserving unknown source/licence fields explicitly. Future intake must include source URL, licence evidence, and mapping to material names; unknown provenance is not proof of unlicensed use.
+- **Mechanics research:** Approve the institutional chain proposal → responsible body → documented budget/deadline → reported status, with unresolved ownership left unresolved. Status must distinguish proposed, authorized/funded, and completed; none implies ecological impact without supporting evidence. For episode/SSP framing, keep the present/2040/2060/2080 timeline and published bounds; represent cumulative local trajectory without claiming that one local choice determines a global SSP pathway.

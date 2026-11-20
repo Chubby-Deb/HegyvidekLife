@@ -1,0 +1,5 @@
+- started 2026-11-17
+- part A (lines 5839-6366, MOM Sport votes) written
+- part B (lines 6367-6839, kallódó ügyek votes 1-8) written
+- part C (lines 6840-7339, items 11-15 + interpellations to 06:21) written
+- part D (lines 7340-7782, interpellations to close) written; file COMPLETE

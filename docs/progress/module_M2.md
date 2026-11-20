@@ -1,0 +1,8 @@
+- 14:49 started M2; read spec + architecture. Next: read contracts.
+- 15:03 runtime World scripts written (WorldDataAsset, SunPath, HeatService, ViewPoint, click targets, WorldRoot, StreetLamp(+Pool), DayNightCycle, HeatOverlay, ChunkCuller). Next: check.sh, then editor builder.
+- 15:06 editor: MiniJson, WorldImportSettings, WorldMaterials, CoordinateMapping, SourceMeshes written. Next: WorldDataConverter, colliders, prefab, WorldBuilder.
+- 10:09 resumed (attempt 2): WorldDataConverter.cs (582 lines) exists from previous attempt. Next: review it, then colliders/prefab/WorldBuilder.
+- 10:12 reviewed WorldDataConverter (complete, compiles). Parsed FBX material lists (street: paving/kerb/curb/tactile walkable; roads: paving/kerb/steps; ground: paving). Next: HeatService.Configure, ChunkCuller backdrop, WorldColliders.cs, WorldPrefab.cs, WorldBuilder.cs.
+- 10:14 WorldColliders.cs written (surface soups, readable fallback, selected-prism split, collider mesh assets); check OK. Next: WorldPrefab.cs + WorldBuilder.cs.
+- 10:15 WorldPrefab.cs + WorldBuilder.cs (Build + optional ApplySceneLighting) written; HeatService.Configure and ChunkCuller far chunks added; check OK. Next: review runtime files (DayNight, LampPool, Overlay) briefly, then docs (M2.md, requests, state).
+- 10:17 docs/modules/M2.md, docs/requests/M2.md, docs/state/module_M2.json written; final check OK. M2 done.

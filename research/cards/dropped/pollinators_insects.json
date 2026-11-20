@@ -1,0 +1,54 @@
+{
+  "topic": "Pollinators and other insects in Budapest green spaces",
+  "updated": "2026-11-17",
+  "cards": [
+    {
+      "id": "INSECT-020",
+      "claim": "On heavily infested horse-chestnut trees in Keszthely in 1995, leaf-miner damage was already 30-40 by early June and rose to 80-90 by early August (units as printed in the English summary; most likely % of leaf area).",
+      "names": {
+        "hu": [
+          "vadgesztenyelevél-aknázómoly",
+          "fehér vadgesztenye",
+          "Keszthely"
+        ],
+        "scientific": [
+          "Cameraria ohridella",
+          "Aesculus hippocastanum"
+        ],
+        "en": [
+          "horse-chestnut leaf miner",
+          "horse chestnut",
+          "Keszthely"
+        ]
+      },
+      "value": null,
+      "range": [
+        80,
+        90
+      ],
+      "unit": "damage level by early August on heavily infested trees (30-40 by early June); unit symbol missing in the AGRIS summary, presumably % leaf damage",
+      "place": "Keszthely, western Hungary, 1995",
+      "evidence_level": 4,
+      "level_note": "Level 4 (Hungary); Budapest damage paper (Kerényiné Nemestóthy 1998) not accessible online.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Czencz K, Bürgés Gy (AGRIS spelling: Burges, Gy.)",
+        "year": 1996,
+        "title": "The horse-chestnut leaf miner (Cameraria ohridella Deschka et Dimic 1986, Lep.: Lithocolletidae)",
+        "journal_or_publisher": "Növényvédelem 32(9): 437-444",
+        "doi": null,
+        "url": "https://agris.fao.org/search/en/records/6472260c77fd37171a72c0b9"
+      },
+      "quote": "The damage of C. ohridella was already 30-40 by early June on chestnut trees with heavy infestation; the damage then increased to 80.90 until early August of 1995",
+      "verified": false,
+      "verification": {
+        "how": "AGRIS record (English summary of Hungarian article, Növényvédelem 32(9):437-444, 1996) fetched 2026-11-18; no DOI, Hungarian full text not available online",
+        "result": "Numbers '30-40' and '80.90' appear in the English summary but without any unit; the unit (presumably % leaf damage) cannot be confirmed, so the value cannot be used as stated."
+      },
+      "notes": "Use only as 'most leaves damaged by August' until the unit is checked in the original (Növényvédelem 32(9)). This is why horse chestnuts in Budapest look brown in late summer.",
+      "access_date": "2026-11-17",
+      "drop_reason": "Unit missing in the only accessible version of the source (AGRIS English summary prints 'damage ... 30-40 by early June ... increased to 80.90'); original Hungarian article not available to confirm the unit. Card was already marked verified=false in the draft."
+    }
+  ]
+}

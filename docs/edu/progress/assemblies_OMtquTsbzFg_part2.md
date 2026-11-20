@@ -1,0 +1,5 @@
+- 2026-11-17 started; read lines 1907-2946
+- 2026-11-17 written: header + budget amendment (to 01:42:17)
+- 2026-11-17 written: items 2 (vadkerítés) and 3 (közösségi költségvetés), to 02:16:33 (line ~2934)
+- 2026-11-17 written: items 4-7 start, to 02:36:16 (line ~3421)
+- 2026-11-17 COMPLETE: items 7-8 + summary, to line 3892

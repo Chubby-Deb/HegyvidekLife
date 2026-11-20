@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4235501827013607909
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5004178742589393349}
+  - component: {fileID: 2227215733787011065}
+  - component: {fileID: 899907005284739276}
+  - component: {fileID: 2239880354077932964}
+  - component: {fileID: 7515470531192189676}
+  - component: {fileID: 1242288639785528497}
+  m_Layer: 16
+  m_Name: SocialRoot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5004178742589393349
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4235501827013607909}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2227215733787011065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4235501827013607909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82821f7996f1d4dc596e704f5796b015, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HL.Game::HL.Game.Social.SocialRoot
+  iconLibrary: {fileID: 11400000, guid: bd011b0352f7b4851b01651bd72abb08, type: 2}
+  speechPrefab: {fileID: 7911108296315116412, guid: 2466dd57c12444cffae6c12d7e54cda5, type: 3}
+  reactionPrefab: {fileID: 952379667826993253, guid: 3f629f672a50848b3a3d398af68ac2b9, type: 3}
+  thoughtPrefab: {fileID: 363911211061101612, guid: a56850e3178604dc49b0ec3f56c72065, type: 3}
+  blipClips:
+  - {fileID: 8300000, guid: 3a0207e30fd4344ad99a114db375efe6, type: 3}
+  - {fileID: 8300000, guid: 4f9c90fed03bc42648386c4518ed5074, type: 3}
+  - {fileID: 8300000, guid: 1866b52574092429abe0287384f463f5, type: 3}
+  - {fileID: 8300000, guid: 9d9e62fae74844a1e91a84f882b9c20a, type: 3}
+  - {fileID: 8300000, guid: 825c8b98efc79440eae0005abd002fdf, type: 3}
+  - {fileID: 8300000, guid: 20a88f60fe9464c12aac2e6790bf9335, type: 3}
+  - {fileID: 8300000, guid: edc1563fc1bb9433dae8a2538532c3b6, type: 3}
+  - {fileID: 8300000, guid: 4c76458281e1d4a77801143394dd35c5, type: 3}
+  - {fileID: 8300000, guid: c52b81cbfeecf45fb93c6343683b801a, type: 3}
+  bubbleFont: {fileID: 0}
+--- !u!114 &899907005284739276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4235501827013607909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bfbb38a2e42c4a95ae00c55df6cb911, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HL.Game::HL.Game.Social.BubbleManager
+  screenScale: 1
+  minWorldScale: 0.0035
+  maxWorldScale: 0.045
+  fadeStartDistance: 120
+  fadeEndDistance: 170
+  headClearanceWorld: 0.25
+  headClearanceUnits: 14
+  stackGapUnits: 6
+  groupGapPixels: 4
+  fadeInSeconds: 0.15
+  fadeOutSeconds: 0.25
+  goodbyeSeconds: 1.6
+  maxActive: 48
+  prewarmPerKind: 6
+  drawOnTop: 1
+--- !u!114 &2239880354077932964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4235501827013607909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb4f719eb5880488986c5f2d9ad2541f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HL.Game::HL.Game.Social.ConversationChoreographer
+  baseRadius: 0.6
+  minSpacing: 0.9
+  arriveDistance: 0.25
+  arriveTimeout: 4
+  missingTimeout: 2
+  waveSeconds: 1.4
+--- !u!114 &7515470531192189676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4235501827013607909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a24324760dab64966acd14e23ed07b77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HL.Game::HL.Game.Social.SpeechBlips
+  clips: []
+  volume: 0.35
+  voices: 4
+  minDistance: 6
+  maxDistance: 70
+  interval: 0.13
+--- !u!114 &1242288639785528497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4235501827013607909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16f408bf262a849809dfd6b30a9576eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HL.Game::HL.Game.Social.SocialEncounters
+  encountersEnabled: 1
+  scanIntervalMinutes: 1
+  startChance: 0.45
+  joinChance: 0.3
+  facingCos: 0.5
+  joinRadius: 3.5
+  pairCooldownMinutes: 45
+  residentCooldownMinutes: 30

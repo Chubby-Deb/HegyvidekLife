@@ -1,0 +1,960 @@
+{
+ "topic": "Soil sealing, drought and sponge-city water",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "WATER-001",
+   "claim": "The rain-garden and swale system built by LIFE Városi Eső at the Pagony utca dog park holds and lets soak into the ground about 65 m³ of rainwater from the next road and slope, and added about 4000 new plants.",
+   "names": {
+    "hu": [
+     "Pagony utca",
+     "Hegyvidék",
+     "esőkert",
+     "övárok"
+    ],
+    "scientific": [],
+    "en": [
+     "Pagony Street",
+     "rain garden",
+     "swale"
+    ]
+   },
+   "value": 65,
+   "range": null,
+   "unit": "m³ rainwater retention capacity (design, 'kb.')",
+   "place": "Pagony utca dog park, District XII",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE in RUNOFF action plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE Városi Eső, LIFE20 CCA/HU/001774)",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "egy övárkokból és esőkertből álló rendszer tartja meg és szivárogtatja a talajba a csapadékvizet a szomszédos útról és rézsűről – kb. 65 m3 csapadékvíz megtartására alkalmas",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (131 pp.), text extracted, value found on p.16",
+    "result": "value found verbatim"
+   },
+   "notes": "Design capacity, not a measured performance. The same plan (p.18) says the first one or two years need regular care and watering in drought. No measured rain-garden results found in the plan."
+  },
+  {
+   "id": "WATER-002",
+   "claim": "LIFE Városi Eső put modular extensive green roofs on two nurseries and a bus shelter, about 500 m² in total, able to hold back about 16 m³ of rainwater.",
+   "names": {
+    "hu": [
+     "zöldtető",
+     "Svábhegyi Bölcsőde",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "green roof"
+    ]
+   },
+   "value": 16,
+   "range": null,
+   "unit": "m³ retention for ~500 m² (≈32 L/m², derived)",
+   "place": "Two nurseries and one bus shelter, District XII",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE in RUNOFF action plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE Városi Eső, LIFE20 CCA/HU/001774)",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "Kettő bölcsőde és egy utasváró tetőjén extenzív moduláris zöldtető telepítése történt – kb. 500 m2, 16 m3 csapadékvíz visszatartására alkalmas",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, value found on p.16",
+    "result": "value found verbatim"
+   },
+   "notes": "Per-m² figure (16 m³ / 500 m² ≈ 32 L/m²) is my arithmetic, not stated in source. Design capacity, not measured."
+  },
+  {
+   "id": "WATER-003",
+   "claim": "LIFE Városi Eső built underground cisterns at the Diana utca – Gyöngyvirág út junction holding 30 m³ and underground infiltration and storage elements in Öröm utca holding 20 m³, meant for watering street plants.",
+   "names": {
+    "hu": [
+     "Diana utca",
+     "Gyöngyvirág út",
+     "Öröm utca",
+     "ciszterna"
+    ],
+    "scientific": [],
+    "en": [
+     "cistern"
+    ]
+   },
+   "value": 50,
+   "range": [
+    20,
+    30
+   ],
+   "unit": "m³ storage (30 m³ Diana utca + 20 m³ Öröm utca)",
+   "place": "Diana utca and Öröm utca, District XII",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE in RUNOFF action plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE Városi Eső, LIFE20 CCA/HU/001774)",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "Diana utca-Gyöngyvirág út kereszteződésénél épített felszín alatti ciszternák – összesen 30 m3 csapadékvíz megtartására alkalmasak; Öröm utcában létesült felszín alatti szikkasztó és tározó elemek – összesen 20 m3",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, values found on p.15",
+    "result": "values found verbatim"
+   },
+   "notes": "Plan says pumping equipment still has to be developed (p.16). p.71: full tanks can water 25 street trees or 100 m² of street beds (one tree gets 80 L, 1 m² bed 15-20 L per watering) - see WATER-011."
+  },
+  {
+   "id": "WATER-004",
+   "claim": "Two large buffer tanks in District XII delay rain runoff into the sewers: about 2000 m³ in the basement of the 'Normafa kapuja' building and about 4000 m³ under Új Eötvös út.",
+   "names": {
+    "hu": [
+     "Normafa",
+     "Normafa kapuja",
+     "Eötvös út",
+     "puffertározó"
+    ],
+    "scientific": [],
+    "en": [
+     "buffer tank"
+    ]
+   },
+   "value": 6000,
+   "range": [
+    2000,
+    4000
+   ],
+   "unit": "m³ retention capacity ('kb.')",
+   "place": "Normafa and Eötvös út, District XII",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE in RUNOFF action plan.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE Városi Eső, LIFE20 CCA/HU/001774)",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A „Normafa kapuja” épület alagsori puffertározója – kb. 2000 m3 csapadékvíz visszatartására alkalmas • Új Eötvös út alatti puffertározó – kb. 4000 m3",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, values found on p.16",
+    "result": "values found verbatim"
+   },
+   "notes": "Grey infrastructure, not LIFE-built. Useful scale contrast: one rain garden (65 m³) vs one buffer tank (4000 m³)."
+  },
+  {
+   "id": "WATER-005",
+   "claim": "In the calibrated District XII sewer model, the decisive storms of 15 and 18-19 August 2024 brought 10-25 mm of rain in 90-120 minutes at five rain gauges, equal to roughly a 2-4-year storm, and the drainage network could not take all of it.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": null,
+   "range": [
+    10,
+    25
+   ],
+   "unit": "mm rain in 90-120 min (return period ~2-4 years)",
+   "place": "District XII, 5 rain gauges, EPA SWMM 5.2 model calibrated June-Oct 2024",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE in RUNOFF runoff model.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE Városi Eső, LIFE20 CCA/HU/001774); modelling by Dr. Knolmár Marcell",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "5 csapadékmérő állomáson 10-25mm csapadékokat mértek 90-120 perc alatt ... statisztikailag mintegy 2-4 éves visszatérési idejű csapadéknak felel meg ... nem képes a 2-4 éves visszatérési idejű csapadékokat maradék nélkül elnyelni",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, pp.58 and 60",
+    "result": "values found verbatim"
+   },
+   "notes": "Rain values are measured; flooding is modelled (water leaving manholes or exceeding the 20 cm kerb). Smaller ~yearly storms flooded only the listed hot spots. Model also shows retention works best high in the catchment (p.65)."
+  },
+  {
+   "id": "WATER-006",
+   "claim": "About 83% of District XII's sewer network (by length) is combined rain-and-sewage pipe and only 3% is separate rainwater pipe, against 46% and 13% for Budapest as a whole.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Budapest",
+     "egyesített csatorna"
+    ],
+    "scientific": [],
+    "en": [
+     "combined sewer"
+    ]
+   },
+   "value": 83,
+   "range": null,
+   "unit": "% of sewer length that is combined (District XII; Budapest 46%)",
+   "place": "District XII and Budapest (FCSM data)",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII figure from FCSM via the LIFE action plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (data: Fővárosi Csatornázási Művek)",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A XII. kerületben ... a csatornahálózatnak mintegy 83%-a egyesített rendszerű, 14%-a elválasztott szennyvíz, 3% elválasztott csapadékvíz (hossz alapján).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, p.19 table 5",
+    "result": "values found verbatim (124 of 148 km combined)"
+   },
+   "notes": "Combined system means storm overflow carries sewage onto streets (p.19 mentions sewage-mixed surface flooding)."
+  },
+  {
+   "id": "WATER-007",
+   "claim": "In District XII, letting rainwater soak into the ground is banned in general, to protect groundwater and because of registered landslide-prone areas.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "csúszásveszélyes terület"
+    ],
+    "scientific": [],
+    "en": [
+     "landslide-prone area"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": "n/a (rule)",
+   "place": "District XII",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE action plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A kerületben a felszín alatti vizek védelme érdekében, valamint a kerületben nyilvántartott csúszás-veszélyes területekre tekintettel, a vizek talajba szikkasztása tilos.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, p.11",
+    "result": "text found verbatim"
+   },
+   "notes": "Conflict inside the same plan: the Pagony utca rain garden infiltrates (WATER-001), and an older rule (14/2005 §23(3), p.28) requires infiltration of clean runoff on karst areas not touched by public land. So the ban is not absolute in practice; treat as a design tension, not a hard game rule."
+  },
+  {
+   "id": "WATER-008",
+   "claim": "District XII building rules require at least 30% of newly built paved surfaces on residential plots to be water- and air-permeable, an extensive green roof on the part of new or rebuilt flat roofs above 40 m² not used by solar panels, and in some zones a 1 m³ closed rain tank for every started 50 m² of paved or built area.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "zöldtető",
+     "ciszterna",
+     "vízáteresztő burkolat"
+    ],
+    "scientific": [],
+    "en": [
+     "permeable paving",
+     "green roof",
+     "cistern"
+    ]
+   },
+   "value": 30,
+   "range": null,
+   "unit": "% of new paved surface that must be permeable (also: green roof above 40 m²; 1 m³ tank per 50 m²)",
+   "place": "District XII local building regulations (several zone plans 2018-2021)",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII regulations quoted in the LIFE action plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A lakóterületek telkein az újonnan létesített burkolt felületek legalább 30 %-át víz-és légáteresztő burkolatként kell kialakítani.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, pp.28-31 regulation table",
+    "result": "all three rules found verbatim"
+   },
+   "notes": "Tank rule varies by zone plan: 1 m³ per 500 m² (1/2018), per 50 m² (26/2020, 18/2021), per 20 m² paved increase (35-36/2021). Car parks with 20+ spaces must use solid paving. Plan notes compliance checking is weak (p.66-67)."
+  },
+  {
+   "id": "WATER-009",
+   "claim": "In summer 2023 the District XII council sold 217 rain barrels of 300 litres to residents at a discount under LIFE Városi Eső, and placed 21 more at council institutions.",
+   "names": {
+    "hu": [
+     "esővízgyűjtő edény",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "rain barrel"
+    ]
+   },
+   "value": 217,
+   "range": null,
+   "unit": "barrels of 300 L (≈65 m³ total, derived)",
+   "place": "District XII households, 2023",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE action plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "a LIFE Városi Eső projekt keretében 217 db, 300 literes esővízgyűjtő edényt adott kedvezményes áron a kerületi lakosoknak 2023 nyarán",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, p.18",
+    "result": "value found verbatim"
+   },
+   "notes": "217 × 0.3 m³ ≈ 65 m³ is my arithmetic. Same page: 375 private swimming pools identified on 2023 aerial photos."
+  },
+  {
+   "id": "WATER-010",
+   "claim": "The District XII council used about 6000 m³ of hydrant water in 2023 to water small green beds and 144 young trees, and Budapest's tap-water use for garden watering rose on average 37% between 2018 and 2022.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Budapest",
+     "Fővárosi Vízművek"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest Waterworks"
+    ]
+   },
+   "value": 6000,
+   "range": null,
+   "unit": "m³ hydrant water per year (2023); +37% Budapest irrigation tap water 2018-2022",
+   "place": "District XII council green space; Budapest",
+   "evidence_level": 1,
+   "level_note": "Level 1 for the 6000 m³; the 37% is Budapest-wide (level 2) from Fővárosi Vízművek data cited in the same plan.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A 2023-as év folyamán a kisebb zöldfelületek és fiatal facsemeték öntözésére összesen kb. 6000 m3 tűzi víz került felhasználásra.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, pp.15 and 18",
+    "result": "both values found verbatim"
+   },
+   "notes": "Covers 6675.5 m² of small beds and 144 trees under 5 years; parks with automatic irrigation not included. Household use 120-130 L/person/day (p.18)."
+  },
+  {
+   "id": "WATER-011",
+   "claim": "The District XII action plan uses watering norms of 80 litres per street tree and 15-20 litres per m² of street bed per watering, so a full 30 m³ cistern can water about 25 street trees or 100 m² of beds.",
+   "names": {
+    "hu": [
+     "Diana utca",
+     "utcai fasor"
+    ],
+    "scientific": [],
+    "en": [
+     "street tree"
+    ]
+   },
+   "value": 80,
+   "range": [
+    15,
+    20
+   ],
+   "unit": "L per tree per watering (beds: 15-20 L/m² per watering)",
+   "place": "District XII street watering plan",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE action plan.",
+   "programme": "LIFE",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "Öntözhető területek megtelt tartályok esetén: 25 db utcai fasor vagy 100 m2 utcai ágyás. (1 db fa 80 liter vizet kap 1 alkalommal, 1 m2 ágyás 15-20 liter vizet kap egy alkalommal)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, p.71",
+    "result": "values found verbatim"
+   },
+   "notes": "Source does not say it is for 'one watering round' explicitly beyond the parenthesis; 25 × 80 L = 2 m³, so the 25-tree figure is presumably per round, repeated over a season. Inconsistency not resolved."
+  },
+  {
+   "id": "WATER-012",
+   "claim": "Of about 960 resident flooding reports in all of Budapest in 2010-2015, 26 came from District XII, mainly along steep roads, in low points and at the lower ends of the sewer network.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Budapest",
+     "FCSM"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 26,
+   "range": null,
+   "unit": "resident flooding reports 2010-2015 (Budapest ~960)",
+   "place": "District XII and Budapest",
+   "evidence_level": 1,
+   "level_note": "Level 1: District XII LIFE action plan (data from Fővárosi Vízgazdálkodási Koncepció 2015).",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424"
+   },
+   "quote": "A 2010-2015 időszakban Budapest teljes területére mintegy 960 db lakossági bejelentés érkezett, XII. kerületből 26 db",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, p.46",
+    "result": "value found verbatim"
+   },
+   "notes": "Reports only, no size or type. Dated clusters: 9 reports on 2015-08-17; 2018-2023 only 5 reports in total, which reflects reporting, not necessarily fewer floods."
+  },
+  {
+   "id": "WATER-013",
+   "claim": "Budapest's sponge-city handbook gives approximate yearly water balances: on natural ground about 10% of rain runs off, 40% evaporates and 25% soaks deep to groundwater, while in dense city areas with 70-100% sealed surface about 55% runs off, 30% evaporates and only about 5% reaches deep infiltration.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "vízzáró felület",
+     "beszivárgás"
+    ],
+    "scientific": [],
+    "en": [
+     "sealed surface",
+     "infiltration"
+    ]
+   },
+   "value": 55,
+   "range": [
+    10,
+    55
+   ],
+   "unit": "% of yearly rainfall as surface runoff (natural 10% vs city 55%); deep infiltration 25% vs 5%",
+   "place": "Generic natural vs dense urban catchment, used for Budapest",
+   "evidence_level": 2,
+   "level_note": "Level 2 (Budapest handbook from LIFE in RUNOFF). Searched District XII action plan; it has no water-balance split.",
+   "programme": "LIFE",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Budapest Főváros Főpolgármesteri Hivatal, Klíma- és Környezetügyi Főosztály (LIFE Városi Eső partnership)",
+    "year": 2025,
+    "title": "Szivacsváros – Csapadékvíz visszatartása városi környezetben (Zöldinfrastruktúra füzetek 8.)",
+    "journal_or_publisher": "Budapest Főváros Főpolgármesteri Hivatal",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/szivacsvaros-2025-02-25.pdf"
+   },
+   "quote": "Sűrűn beépített városi környezetben – ahol a vízzáró felszínek aránya 70-100% között mozog – a mély beszivárgás mértéke mindösszesen 5% körüli",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, PDF p.7 (printed pp.12-13), text and figure 5 labels",
+    "result": "values found; source calls them approximate ('hozzávetőleges') and site-dependent"
+   },
+   "notes": "Textbook-style figure (generic, after US EPA-type diagrams), not measured in Budapest. Same page shows a 2018 Copernicus imperviousness map of Budapest but no number."
+  },
+  {
+   "id": "WATER-014",
+   "claim": "Budapest's sponge-city handbook lists runoff coefficients (share of rain that runs off) of 0.7 for paving stones on sand, 0.6 for pavers with over 15% joints, 0.3 for stabilised gravel, 0.1 for grass-grid pavers and 0.03-0.1 for green space.",
+   "names": {
+    "hu": [
+     "térkő",
+     "gyeprács",
+     "zöldfelület",
+     "lefolyási tényező"
+    ],
+    "scientific": [],
+    "en": [
+     "paving stone",
+     "grass grid paver",
+     "runoff coefficient"
+    ]
+   },
+   "value": null,
+   "range": [
+    0.03,
+    0.7
+   ],
+   "unit": "runoff coefficient (0-1, dimensionless)",
+   "place": "Design values for Budapest",
+   "evidence_level": 2,
+   "level_note": "Level 2 (Budapest handbook from LIFE in RUNOFF). District XII action plan has no coefficient table.",
+   "programme": "LIFE",
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Budapest Főváros Főpolgármesteri Hivatal, Klíma- és Környezetügyi Főosztály (LIFE Városi Eső partnership)",
+    "year": 2025,
+    "title": "Szivacsváros – Csapadékvíz visszatartása városi környezetben (Zöldinfrastruktúra füzetek 8.)",
+    "journal_or_publisher": "Budapest Főváros Főpolgármesteri Hivatal",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/szivacsvaros-2025-02-25.pdf"
+   },
+   "quote": "Térkő burkolat homokágyon 0,7; Térkő burkolat > 15% hézaggal 0,6; Stabilizált szórt burkolat 0,3; Gyeprács 0,1; Zöldfelület 0,03-0,1",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, PDF p.28 table",
+    "result": "values found verbatim"
+   },
+   "notes": "Table footnote says values depend on product type. Asphalt and roofs not in this table; standard practice uses ~0.9 for asphalt/roofs but I did not find that number in this document. Handbook stresses coefficients change with rain intensity and soil wetness."
+  },
+  {
+   "id": "WATER-015",
+   "claim": "The LIFE in RUNOFF climate work for Budapest recommends multiplying today's design rain intensities by 1.2-1.8 for 2030-2070, and says about half of the climate models give a 10-30% rise in short-rain intensity up to 2070, with some models up to 40-80%.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Pestszentlőrinc",
+     "klímaszorzó"
+    ],
+    "scientific": [],
+    "en": [
+     "climate factor"
+    ]
+   },
+   "value": null,
+   "range": [
+    1.2,
+    1.8
+   ],
+   "unit": "climate multiplier for design rain intensity (10-60 min, 1-10 yr return period)",
+   "place": "Budapest (Pestszentlőrinc station taken as governing)",
+   "evidence_level": 2,
+   "level_note": "Level 2 (Budapest). District XII-level values: see local card CLX-007 (CLIMAAX, 34.1 change value).",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Budapest Főváros Főpolgármesteri Hivatal, Klíma- és Környezetügyi Főosztály (LIFE Városi Eső partnership)",
+    "year": 2025,
+    "title": "Szivacsváros – Csapadékvíz visszatartása városi környezetben (Zöldinfrastruktúra füzetek 8.)",
+    "journal_or_publisher": "Budapest Főváros Főpolgármesteri Hivatal",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/szivacsvaros-2025-02-25.pdf"
+   },
+   "quote": "A klímamodellek közel fele 10-30%-os intenzitásnövekedést jósol a rövid időtartamú csapadékok körében a 2070-ig terjedő időszakban, míg bizonyos modellek szerint akár 40-80%-os növekmény is elképzelhető.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, PDF p.6 table 1",
+    "result": "values found verbatim"
+   },
+   "notes": "Medium-emission scenario; 1.2-1.3 = medium confidence, 1.4-1.8 = high confidence (safer design). Source notes higher increases are possible."
+  },
+  {
+   "id": "WATER-016",
+   "claim": "On two 1 m² extensive green-roof test beds with stonecrops in Prague, single-storm runoff coefficients ranged from 0.04 to 0.9 on local soil and from 0.31 to 1.00 on a commercial substrate, with maximum retention of about 7.7 mm and 5.35 mm of rain.",
+   "names": {
+    "hu": [
+     "zöldtető",
+     "varjúháj",
+     "Prága"
+    ],
+    "scientific": [
+     "Sedum"
+    ],
+    "en": [
+     "green roof",
+     "stonecrop",
+     "Prague"
+    ]
+   },
+   "value": null,
+   "range": [
+    5.35,
+    7.7
+   ],
+   "unit": "mm maximum retention capacity per event (runoff coefficient per event 0.04-1.00)",
+   "place": "Buštěhrad near Prague, Czech Republic, 2014-2015",
+   "evidence_level": 5,
+   "level_note": "Level 5 (Central Europe). No measured green-roof retention found for District XII (LIFE plan gives design capacity only, WATER-002), Budapest or Hungary in OpenAlex searches.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Skala V, Dohnal M, Votrubová J, Jelínková V",
+    "year": 2019,
+    "title": "The use of simple hydrological models to assess outflow of two green roofs systems",
+    "journal_or_publisher": "Soil and Water Research 14(2):94-103",
+    "doi": "10.17221/138/2018-SWR",
+    "url": "https://www.agriculturejournals.cz/publicFiles/138_2018-SWR.pdf"
+   },
+   "quote": "The event based runoff coefficients (Table 1) varied broadly from 0.04 to 0.9 for S1 and from 0.31 to 1.00 for S2 ... the maximum retention capacity is about 7.7 mm in S1 and about 5.35 mm in S2.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; open-access PDF full text read (p.6)",
+    "result": "values found verbatim"
+   },
+   "notes": "Tiny test beds; 'Hungarian name' varjúháj for Sedum is the standard genus name. Key mechanic: a thin green roof catches only the first ~5-8 mm of a storm; if the roof is still wet from the last rain, almost everything runs off (coefficient up to 1.00). Compare with the District XII design figure of ~32 L/m² (WATER-002), which is much higher and not measured."
+  },
+  {
+   "id": "WATER-017",
+   "claim": "A 2025 study of Nagykovácsi, next to the Buda Hills, reports that thunderstorms can bring up to 80-100 mm of rain causing flash floods, and that 46% of surveyed households collected rainwater in about 1258 m³ of storage, against an estimated potential of about 78 000 m³ per year.",
+   "names": {
+    "hu": [
+     "Nagykovácsi",
+     "Budai-hegység"
+    ],
+    "scientific": [],
+    "en": [
+     "Nagykovácsi",
+     "Buda Hills"
+    ]
+   },
+   "value": 1258,
+   "range": [
+    80,
+    100
+   ],
+   "unit": "m³ household rainwater storage (potential ~78 000 m³/yr); storm rain up to 80-100 mm",
+   "place": "Nagykovácsi, Pest County (Buda Hills edge)",
+   "evidence_level": 3,
+   "level_note": "Level 3 (Central Hungary, neighbouring Buda Hills village). District XII has the 217-barrel scheme (WATER-009) but no household storage survey found.",
+   "programme": null,
+   "study_type": "review",
+   "source": {
+    "authors": "Sebestyén JA, Halupka EG, Grósz J",
+    "year": 2025,
+    "title": "Urban stormwater management using nature-based solutions",
+    "journal_or_publisher": "Tájökológiai Lapok 25(2):87-102",
+    "doi": "10.56617/tl.6167",
+    "url": "https://journal.uni-mate.hu/index.php/tl/article/download/6167/7253"
+   },
+   "quote": "Thunderstorms can bring up to 80–100 mm of precipitation, which generates flash floods ... 46% of households collected rainwater at that time. In the village, 132 cisterns and 81 other simple storage facilities",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; open-access PDF full text read (p.9)",
+    "result": "values found verbatim"
+   },
+   "notes": "80-100 mm is cited from a municipal document (Nagykovácsi Nagyközség 2021), not measured by the authors; the household figures come from an earlier survey by Csapák (date not given). Same paper: yearly rain 600-650 mm, below 400 mm in drought years, over 900 mm in wet years (meteoblue model data)."
+  },
+  {
+   "id": "WATER-018",
+   "claim": "A 2025 Hungarian review, citing Búzás (2019), sorts rain by intensity: up to 20 mm/h can be held in the catchment with green infrastructure, 20-40 mm/h also needs reservoirs and runoff control, and 40 mm/h or more explicitly needs grey infrastructure.",
+   "names": {
+    "hu": [
+     "zöld infrastruktúra",
+     "szürke infrastruktúra"
+    ],
+    "scientific": [],
+    "en": [
+     "green infrastructure",
+     "grey infrastructure"
+    ]
+   },
+   "value": null,
+   "range": [
+    20,
+    40
+   ],
+   "unit": "mm/h rain intensity thresholds",
+   "place": "Hungary (general guidance)",
+   "evidence_level": 4,
+   "level_note": "Level 4 (Hungary-wide guidance). Not found at District XII or Budapest level with these thresholds.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Sebestyén JA, Halupka EG, Grósz J",
+    "year": 2025,
+    "title": "Urban stormwater management using nature-based solutions",
+    "journal_or_publisher": "Tájökológiai Lapok 25(2):87-102",
+    "doi": "10.56617/tl.6167",
+    "url": "https://journal.uni-mate.hu/index.php/tl/article/download/6167/7253"
+   },
+   "quote": "The small intensity of rainfall (up to 20 mm/h) should be kept within the catchment area ... For rainfall of medium intensity (20–40 mm/h), green infrastructure options are not sufficient ... For extreme rainfall events (40 mm/h or more), grey infrastructure elements are explicitly required.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; open-access PDF full text read (pp.3-4)",
+    "result": "thresholds found verbatim"
+   },
+   "notes": "Secondary citation of Búzás (2019), which I did not read. The first tier also requires well-draining soil and a low water table. Expert rule of thumb, not measured. Good fit with WATER-005 (August 2024: 10-25 mm in 90-120 min, i.e. average ~5-17 mm/h)."
+  },
+  {
+   "id": "WATER-019",
+   "claim": "A 2025 Hungarian review, citing Mrekva (2019), states that a green roof can reduce yearly stormwater runoff by 22-70% depending on the vegetation type.",
+   "names": {
+    "hu": [
+     "zöldtető",
+     "extenzív zöldtető",
+     "intenzív zöldtető"
+    ],
+    "scientific": [],
+    "en": [
+     "green roof"
+    ]
+   },
+   "value": null,
+   "range": [
+    22,
+    70
+   ],
+   "unit": "% reduction of yearly roof runoff",
+   "place": "Hungary (general guidance)",
+   "evidence_level": 4,
+   "level_note": "Level 4 (Hungarian source). No District XII or Budapest measured yearly value found.",
+   "programme": null,
+   "study_type": "review",
+   "source": {
+    "authors": "Sebestyén JA, Halupka EG, Grósz J",
+    "year": 2025,
+    "title": "Urban stormwater management using nature-based solutions",
+    "journal_or_publisher": "Tájökológiai Lapok 25(2):87-102",
+    "doi": "10.56617/tl.6167",
+    "url": "https://journal.uni-mate.hu/index.php/tl/article/download/6167/7253"
+   },
+   "quote": "According to Mrekva (2019), a green roof can reduce the amount of stormwater runoff by 22–70% per year, depending on the type of vegetation planted on the roof",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; open-access PDF full text read (p.4)",
+    "result": "value found verbatim"
+   },
+   "notes": "Secondary citation; original (Mrekva 2019) not checked. Yearly share is higher than single-storm share because roofs dry out between small rains (see WATER-016)."
+  },
+  {
+   "id": "WATER-020",
+   "claim": "Field infiltration tests at 18 sites in Budapest (2020-2021) on crumb-rubber and resin-bound gravel paving found that permeability roughly halves each year as the surface clogs, yet new surfaces (10³-10⁴ mm/h) can soak up even a 100-year 10-minute storm (typically 100-150 mm/h) until about 4-5 years of age.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "vízáteresztő burkolat",
+     "öntött gumi",
+     "szórt kavics"
+    ],
+    "scientific": [],
+    "en": [
+     "permeable pavement",
+     "crumb rubber",
+     "resin-bound gravel"
+    ]
+   },
+   "value": null,
+   "range": [
+    1000,
+    10000
+   ],
+   "unit": "mm/h surface infiltration rate of new permeable paving (halving ~yearly)",
+   "place": "18 sites in Budapest (mostly District XIII parks and playgrounds), 2020-2021",
+   "evidence_level": 2,
+   "level_note": "Level 2 (Budapest measurement). No permeable-paving measurement found for District XII; the district only requires 30% permeable paving (WATER-008).",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Strausz T, Ács T, Decsi B, Varga L",
+    "year": 2023,
+    "title": "Budapesten létesített vízáteresztő burkolatok vízáteresztő képesség változásának vizsgálata terepen végzett mérésekkel",
+    "journal_or_publisher": "Hidrológiai Közlöny 103(1):48-58",
+    "doi": "10.59258/HK.11087",
+    "url": "https://ojs.mtak.hu/index.php/hidrologiaikozlony/article/download/11087/8977"
+   },
+   "quote": "A burkolatok kora és az áteresztő képességük között erős, exponenciális kapcsolatot találtunk, mely szerint a burkolatok vízáteresztő képessége évenként nagyjából megfeleződik.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; open-access PDF full text read (abstract p.1, results p.6)",
+    "result": "halving per year, 10³-10⁴ mm/h and 4-5-year figures found"
+   },
+   "notes": "Authors call fitted curves approximate; sites receiving runoff from nearby sealed surfaces clog faster. Game use: permeable paving works well at first but needs cleaning (maintenance timer)."
+  },
+  {
+   "id": "WATER-021",
+   "claim": "Budapest's 2021 environmental assessment puts soil sealing at 44% of the city's administrative area (41% of the wider functional urban area), practically unchanged from 2006 to 2018, with sealing falling toward the Danube banks, the hills and the suburbs.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "talajlezárás",
+     "Budai-hegység"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest",
+     "soil sealing"
+    ]
+   },
+   "value": 44,
+   "range": [
+    41,
+    44
+   ],
+   "unit": "% of area sealed (administrative area 44%, FUA 41%)",
+   "place": "Budapest (Copernicus-based, 2018 map)",
+   "evidence_level": 2,
+   "level_note": "Level 2 (Budapest). Searched CLIMAAX, Minerva, LIFE action plan and web for a District XII sealing percentage: none found; the action plan only says sealing is increasing.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros Főpolgármesteri Hivatal",
+    "year": 2021,
+    "title": "Budapest Környezeti Állapotértékelése 2021 – II.1. Épített környezet",
+    "journal_or_publisher": "Budapest Főváros Főpolgármesteri Hivatal",
+    "doi": null,
+    "url": "https://service-einfoszab.budapest.hu/api/dvd/182800"
+   },
+   "quote": "Budapest talajlezárási mértéke, a nagyarányú erdő- és mezőgazdasági területeknek köszönhetően, közigazgatási területen belül 44%, a funkcionális urbánus környezet (FUA) határokat tekintve pedig 41%.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, p.1 and p.5",
+    "result": "44%/41% and 2006-2018 ~1% change found verbatim"
+   },
+   "notes": "Source says the ~1% rise is within error and maps had different resolutions. Same chapter: 52% of the 52,514 ha city is built-up; free (unbuilt) land 32%. The 2018 edition (dvd/155994) gives the same 44%."
+  },
+  {
+   "id": "WATER-022",
+   "claim": "Using Budapest station data for 1900-2000 and defining a drought as 25+ consecutive days with under 5 mm of daily rain, a statistical model gives design dry spells for Budapest of about 53 days (10-year return period) up to about 72 days (100-year return period).",
+   "names": {
+    "hu": [
+     "Budapest",
+     "aszály"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest",
+     "drought"
+    ]
+   },
+   "value": null,
+   "range": [
+    53,
+    71.6
+   ],
+   "unit": "days of dry spell (D_R) for return periods 10-100 years",
+   "place": "Budapest meteorological station, 1900-2000",
+   "evidence_level": 2,
+   "level_note": "Level 2 (Budapest). No District XII dry-spell or soil-moisture series found; CLIMAAX gives only a relative drought score (CLX-005).",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Gabrić O, Plavšić J",
+    "year": 2019,
+    "title": "Methodology for deriving synthetic meteorological droughts and its application for Budapest",
+    "journal_or_publisher": "Időjárás 123(4):501-519",
+    "doi": "10.28974/idojaras.2019.4.6",
+    "url": "https://www.met.hu/downloads.php?fn=/metadmin/newspaper/2019/12/20115679856e6fb363eb208f3ad55192-123-4-6-gabric.pdf"
+   },
+   "quote": "Table 6. Synthetic meteo-droughts for Budapest R (years) 10 20 50 100 DR (days) 53.0 59.0 66.3 71.6",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; open-access PDF full text read (Table 6, p.17)",
+    "result": "values found in table"
+   },
+   "notes": "Historical climate (20th century), no trend or future change. 'Dry day' here = under 5 mm, so a dry spell can include light showers. Design (combined with temperature) durations are a bit shorter: 50-63 days."
+  },
+  {
+   "id": "WATER-023",
+   "claim": "HungaroMet's 2026 summary of observed climate change reports that, as a national average since 1901, Hungary has lost 22 rainy days (1 mm or more) per year, while the longest dry spell appears to have lengthened by 4 days up to about 2000; yearly rain swung from about 980 mm in 2010 to under 420 mm in 2011.",
+   "names": {
+    "hu": [
+     "Magyarország",
+     "HungaroMet",
+     "aszály"
+    ],
+    "scientific": [],
+    "en": [
+     "Hungary",
+     "drought"
+    ]
+   },
+   "value": 22,
+   "range": null,
+   "unit": "fewer rainy days per year (national average, 1901-2025); longest dry spell +4 days to ~2000",
+   "place": "Hungary, national average",
+   "evidence_level": 4,
+   "level_note": "Level 4 (Hungary). Searched District XII sources (CLIMAAX, LIFE plan) and Budapest (sponge-city handbook, environmental assessment, OpenAlex) for an observed dry-day or soil-moisture trend: none found.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "HungaroMet (eds. Bihari Z, Zaveczki-Hoffmann L)",
+    "year": 2026,
+    "title": "Megfigyelt hazai éghajlati változások",
+    "journal_or_publisher": "HungaroMet Magyar Meteorológiai Szolgáltató Nonprofit Zrt.",
+    "doi": null,
+    "url": "https://eghajlat.met.hu/wp-content/uploads/2026/05/Megfigyelt-hazai-eghajlati-valtozasok_FINAL_TELJES.pdf"
+   },
+   "quote": "Míg a csapadékos napok száma országos átlagban csökkenést mutat (22 nappal) napjainkig (11. ábra), a leghosszabb száraz időszakok hosszabbodni látszanak (4 nappal) az ezredfordulóig",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted, pp.12-13",
+    "result": "values found verbatim"
+   },
+   "notes": "Source hedges the dry-spell trend ('látszanak', seem to). It also says yearly totals are marked more by variability than one-way change; spring and autumn rain decreasing, winter slightly increasing, summer slightly increasing; 1981-2025 rise in the North Hungarian Mountains. Fewer rainy days with similar totals implies heavier single rains, but the source does not state that."
+  }
+ ]
+}

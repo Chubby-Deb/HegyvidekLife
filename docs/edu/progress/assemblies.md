@@ -1,0 +1,1 @@
+- 2026-11-18 FINAL: stage assemblies done. 3 sessions verified (OMtquTsbzFg, wjGsVPMLGg4, SDxODelnBdU; notes + verification COMPLETE); Antigravity policy-notes audit complete (194 claims: 79 VERIFIED, 84 WRONG, 31 UNVERIFIABLE; 0/20 named verbatim quotes match). State: docs/edu/state/assemblies.json

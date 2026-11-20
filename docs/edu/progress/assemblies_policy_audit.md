@@ -1,0 +1,13 @@
+2026-11-18 started audit; no prior progress
+- video1 boar section (2.2) windows read 01:42-02:05
+- video1 2.3 PB section read; 2.5 post-agenda read
+- 2026-11-18 resumed; boar section 01:42-02:05 re-read (notes in scratchpad)
+- video1 sections 2.1-2.5 checked (Visi, ecetfa, kallódó, post-agenda)
+- video2 Böszörményi section windows read (00:40-02:08)
+- video2 puffersor windows read
+- video2 sections 3.4-3.5 checked; starting video3
+- video3 4.2 shading, Gulyás checked
+- video3 4.3-4.5 windows read
+- audit file written rows 1-95 (sections 1-2); next: rows for sections 3-5, totals
+- 2026-11-18 audit file complete: 194 claims (79 VERIFIED / 84 WRONG / 31 UNVERIFIABLE); marked <!-- COMPLETE -->
+- state file written; done

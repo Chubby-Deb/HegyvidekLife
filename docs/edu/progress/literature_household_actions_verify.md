@@ -1,0 +1,33 @@
+# Progress: literature_household_actions_verify (started 2026-11-18)
+- Sources downloaded to scratchpad and text-extracted (curl + pypdf); scratch notes are not durable, re-download on restart.
+- HOME-001 checked: verified (quote found on hegyvidek.hu page; add 'citing surveys').
+- HOME-002 checked: verified (njt 13/2014 4.§(2),(3)).
+- HOME-003 checked: verified (SECAP Monitoring 2024 p.17 table; total marked revised*).
+- HOME-004 checked: verified (p.17 table + p.27 '~30%').
+- HOME-005 checked: verified (BKK indicator table; 'travel in Budapest' not 'residents').
+- HOME-006 checked: verified; fix claim: 508 households, 1-week diary Nov 8-Dec 18 2022, extrapolated to a year.
+- HOME-007 checked: verified (Nébih press release docx 2024-09-26).
+- HOME-008..010,013,015,019: pending DOI/abstract checks.
+- HOME-011 checked: verified (MNB PDF p.4 chart; footer confirms Index.hu 2022-11-18; house size not stated for renovation chart -> drop '100 m2').
+- HOME-012 checked: verified (MNB p.1-2).
+- HOME-014 checked: verified; fix claim: full-time employees ranked by June 2026 earnings, linked to 2022 census, same address; KSH published 2026-11-03.
+- HOME-015 checked: verified (REAL PDF Tables 1-2; online 2025-10-10, print Pollack Periodica 21(2) 2026; note small absolute cooling 665 vs heating 15,734 kWh/yr).
+- Crossref: all 6 journal DOIs resolve to cited titles/authors (Szecsko, Sule, Wintergerst, Jin, Lerch, Tartaglia).
+- scite verify_papers/check_claim: unavailable (paid plan required) -> use Crossref + publisher/PMC full text via curl.
+- HOME-008 checked: verified via Crossref abstract + Springer full text (WebFetch); FIX: August only veg height still differed; programme=Horizon (H2020 SAFEGUARD 101003476).
+- HOME-009 checked: verified (OpenAlex abstract + Springer full text quote).
+- HOME-010 checked: verified (86 BM, 2 IML, 2 both).
+- HOME-013 checked: verified via PMC full text; FIX range: 0.9 K Alexanderplatz not found in text -> range [0.5,0.6]; rooftop max 0.2 °C vs wall 0.4 °C at Alexanderplatz lowest level. New card HOME-026 (AC energy -16% per 2 K setpoint) from same abstract.
+- HOME-019 checked: verified (OpenAlex/publisher abstract); Tartaglia 120 vs 26 of 165 verified; 'mostly outside Central Europe' not verified -> removed.
+- HOME-016 checked: verified (BKV page text).
+- HOME-017 checked: verified (FCSM slide 5); note study area is an east-Pest garden suburb, Interreg CE.
+- HOME-018 checked: verified (FCSM slides 7,9,13); 2 apartment buildings + 1 family house modelled; east Pest.
+- HOME-020 checked: verified (idw 27.07.2020; outliers excluded; add CO2 19-57% lower vs gas condensing, German mix).
+- HOME-021 checked: verified (LIFE plan p.18).
+- HOME-022 checked: verified (LIFE plan p.18).
+- HOME-023 checked: verified for 20-50 m2/1 m3 and 58,000 HUF/m2 (p.66, p.112-113); FIX: '50 m2/1 m3' is only in heading; target value of tightening not stated -> removed 'uniform 50' interpretation.
+- HOME-024 checked: verified (klima p.33 text, p.34 table 3); 'nem idézhető' footer not found in fetched PDF -> note removed; 460 vs 396 inconsistency kept.
+- HOME-025 checked: verified (klima table 2 + M(12) text '15%').
+- Added HOME-026 (Jin 2020: AC energy -16% per 2 K setpoint) and HOME-027 (Fraunhofer: heat pump CO2 19-47% / 39-57% lower than gas condensing, 2018).
+- Final file written: research/cards/household_actions.json (27 cards, all verified). Dropped file written with empty list + note (no card dropped).
+- DONE 2026-11-18.

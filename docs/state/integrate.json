@@ -1,0 +1,54 @@
+{
+  "status": "done",
+  "pass": "initial",
+  "attempt": 3,
+  "date": "2026-11-18",
+  "checks": {
+    "check_sh_tests": "OK",
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "buildall": "[HL] BUILDALL OK (0 problems)",
+    "editmode": {
+      "total": 101,
+      "passed": 101,
+      "failed": 0
+    },
+    "playmode": {
+      "total": 11,
+      "passed": 11,
+      "failed": 0
+    }
+  },
+  "screenshots": [
+    "Logs/screens/01_street_overview.png",
+    "Logs/screens/02_sidewalk_closeup.png",
+    "Logs/screens/03_conversation.png",
+    "Logs/screens/04_tram_stop.png",
+    "Logs/screens/05_home_shell.png",
+    "Logs/screens/06_home_cutaway.png",
+    "Logs/screens/07_build_mode.png",
+    "Logs/screens/08_hud_selected.png",
+    "Logs/screens/09_heat_overlay.png",
+    "Logs/screens/10_night.png"
+  ],
+  "playtest": {
+    "file": "Logs/playtest.json",
+    "game_minutes": 480,
+    "average_fps": 1593.6,
+    "worst_second_fps": 682.4,
+    "conversations": 15,
+    "errors": 0,
+    "warnings": 0
+  },
+  "files_changed_this_attempt": [
+    "Assets/Scripts/Game/Residents/ResidentAgent.cs",
+    "Assets/Scripts/Game/Residents/ResidentsRoot.cs",
+    "Assets/Scripts/Game/Residents/NeighbourRoutine.cs",
+    "Assets/Scripts/Tests/PlayMode/ScreenshotTests.cs"
+  ],
+  "known_minor": [
+    "night street lamps give weak light pools",
+    "household thought bubbles visible through the house shell when home view is off"
+  ],
+  "summary": "Integration green: compile clean, BUILDALL OK, EditMode 101/101, PlayMode 11/11, 10 screenshots reviewed, playtest 480 game min, 15 conversations, 0 errors, avg 1594 fps; fixed exact resident position restore on load (AC11), conversation screenshot bubble fade-in, neighbour heat relief (shade above 30 C, long walks home)."
+}

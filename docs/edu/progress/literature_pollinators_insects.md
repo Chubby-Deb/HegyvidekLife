@@ -1,0 +1,26 @@
+# Progress: literature pollinators_insects
+- 2026-11-18 started; no prior progress
+- INSECT-001 done (verified=True): In 2025 researchers recorded 101 bee species, 14 hoverfly species and 18 butterfly species
+- INSECT-002 done (verified=True): In the District XII monitoring, vegetation height and the amount and species number of flo
+- INSECT-003 done (verified=True): On District XII bee pastures mowing is done as mosaic mowing: about 30 % of a site is cut 
+- INSECT-004 done (verified=True): Across 28 European urban datasets (1051 sites in parks, grasslands, road verges and garden
+- INSECT-005 done (verified=True): In the same European urban synthesis, bumblebees and butterflies benefited most from polli
+- INSECT-006 done (verified=True): District XII subsidises trunk injection of private garden horse-chestnut, plane and oak tr
+- INSECT-007 done (verified=True): The box tree moth was first recorded in Hungary on 23 September 2011, when 7 moths came to
+- INSECT-008 done (verified=True): The old forests of Normafa provide habitat for more than 400 beetle species, of which 6 ar
+- INSECT-009 done (verified=True): Large dead-wood beetles of the Normafa forests need long larval development in old or dead
+- INSECT-010 done (verified=True): The strictly protected Damon blue butterfly has its only Hungarian and Carpathian Basin si
+- INSECT-011 done (verified=True): In Tübingen (Germany), urban grass areas mowed only twice a year had significantly more wi
+- INSECT-012 done (verified=True): In Dresden (Germany), urban 'butterfly meadows' mowed at most three times a year with 10-3
+- INSECT-013 done (verified=True): In the same Dresden study, mean arthropod biomass per 100 sweeps was 1.26-4.51 g on partia
+- INSECT-014 done (verified=True): Nine green roofs in Vienna hosted 90 wild bee species in one season (on average 29 ± 16.2 
+- INSECT-015 done (verified=True): In a 2022 study of 10 Budapest site pairs, grassland mowed only 1-2 times a year had consi
+- INSECT-016 done (verified=True): District XII's annually re-sown bee pastures (since 2018) were scarcely visited by pollina
+- INSECT-017 done (verified=True): Of 5,917 pollinators counted in 2022 on urban green spaces in Budapest and Veszprém, 64.0 
+- INSECT-018 done (verified=True): In the first year of the Wildflower Budapest programme (2021: 22 sites, more than 28 ha, m
+- INSECT-019 done (verified=True): In Keszthely in 1995, a somewhat cooler than average year, the horse-chestnut leaf miner c
+- INSECT-020 done (verified=False): On heavily infested horse-chestnut trees in Keszthely in 1995, leaf-miner damage was alrea
+- INSECT-021 done (verified=True): In Keszthely over the winter of 1994-95, about 59 % of horse-chestnut leaf miner pupae ove
+- INSECT-022 done (verified=True): In Sopron in 1997, more horse-chestnut leaf miners overwintered under street-row trees (av
+- INSECT-023 done (verified=True): Long-term faunistic surveys in the Carpathian Basin found that hoverflies, most butterfly 
+- 2026-11-18 finished: 23 cards (scite unavailable - no subscription; verification via OpenAlex/full text/AGRIS)

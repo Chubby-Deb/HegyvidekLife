@@ -1,0 +1,282 @@
+{
+ "topic": "audit_M6",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "AGM6-001",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "claim": "HungaroMet station data show temperatures 3-5 °C lower on János-hegy than at Széna tér, the station nearest District XII's densely built streets, even during heatwaves.",
+   "names": {
+    "hu": [
+     "János-hegy",
+     "Széna tér",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "János Hill",
+     "Széna Square"
+    ]
+   },
+   "value": null,
+   "range": [
+    3,
+    5
+   ],
+   "unit": "°C lower (János-hegy vs Széna tér, heatwave periods)",
+   "place": "Budapest District XII (János-hegy station vs Széna tér station)",
+   "evidence_level": 1,
+   "level_note": "District XII municipal CLIMAAX poster using HungaroMet station data.",
+   "programme": "Horizon",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat Zöld Iroda (MARCAdapt / CLIMAAX)",
+    "year": 2025,
+    "title": "Hőhullámok a Hegyvidéken (poster)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/hohullamok-hegyvideken"
+   },
+   "quote": "A HungaroMet mérőállomásainak adatai alapján a hőhullámos időszakokban is 3–5 °C-kal alacsonyabb hőmérséklet mérhető a János-hegyen, mint a XII. kerület sűrűn beépített utcái- hoz legközelebbi állomáson, a Széna téren.",
+   "verification": {
+    "how": "Poster PDF fetched 2026-11-18, text extracted; also checked in M1 audit",
+    "result": "value present"
+   },
+   "notes": "Poster gives no station elevations, no lapse rate and no averaging period. Year 2025 taken from draft; not printed in extracted text. Same poster: tree shade surface 'more than 10 °C' cooler than a car bonnet (thermal camera)."
+  },
+  {
+   "id": "AGM6-002",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "claim": "In HungaroMet SURFEX runs for the suburban part of District XII (April-October 2045), raising natural surface from 40 % to 70 % (all trees) cut daily minimum temperature by 0.3-1.2 °C and tropical nights by about 4 days, while cutting it to 10 % raised them by 0.6-1.2 °C and 7-8 days, so losing green space had about twice the effect of adding it.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": [
+    0.3,
+    1.2
+   ],
+   "unit": "°C change in daily minimum temperature (area mean); tropical nights -4 d / +7-8 d",
+   "place": "Part of Budapest District XII classed as 100 % urban (suburban) in SURFEX, 1 km grid",
+   "evidence_level": 1,
+   "level_note": "Model run specifically for District XII grid points.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Zempléni Zsuzsanna (felelős: Szépszó Gabriella), HungaroMet Zrt.",
+    "year": 2024,
+    "title": "Budapest XII. kerület Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1 - Helyi éghajlatváltozási modellek kidolgozása); includes 'Érzékenységvizsgálat a zöldterület arányának megváltoztatására' (2023. szeptember) and 'A városi hőtöbblet mérséklésének lehetőségeire vonatkozó érzékenységvizsgálatok eredményei' (2024. április)",
+    "journal_or_publisher": "HungaroMet / Városi Eső (LIFE in RUNOFF, LIFE20 CCA/HU/001774)",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "30 %-os zöldterület növeléssel a trópusi éjszakák száma 4 nappal csökkent, ugyanakkor 30 %-os zöldterület csökkentéssel 7–8 nappal növekedett ... kétszer akkora negatív hatás volt elérhető, mint a növeléssel",
+   "verification": {
+    "how": "C1 PDF downloaded from varosieso.hu, text extracted (pdf p.21-24, p.38-42)",
+    "result": "values present"
+   },
+   "notes": "Single model chain, one 7-month season (2045), RCP4.5 and RCP8.5 with no systematic difference. Grid-point maxima: Tmin about 1.4 °C both ways; tropical nights -8 / +12 d. Tmax barely changed (0-0.3 °C). 'Natural surface' includes bare soil. Authors warn SURFEX simplifies real processes and green areas cool only if watered."
+  },
+  {
+   "id": "AGM6-003",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "claim": "In HungaroMet SURFEX runs for all of Budapest (2046-2055), raising roof albedo from 0.15 to 0.65 and road albedo from 0.08 to 0.58 lowered 2 m daily maximum air temperature by at most 0.16 °C city-wide (0.2-0.3 °C at some grid points in summer), but cut summer surface maximum temperatures by more than 10 °C.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 0.16,
+   "range": null,
+   "unit": "°C maximum city-wide decrease of 2 m daily Tmax",
+   "place": "Budapest (whole city), SURFEX 1 km grid",
+   "evidence_level": 2,
+   "level_note": "Budapest-wide run; no District XII-only albedo result in the report.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Zempléni Zsuzsanna (felelős: Szépszó Gabriella), HungaroMet Zrt.",
+    "year": 2024,
+    "title": "Budapest XII. kerület Klímamodellezés és érzékenységi szimulációk alkalmazkodási lehetőségekről (C1 - Helyi éghajlatváltozási modellek kidolgozása); includes 'Érzékenységvizsgálat a zöldterület arányának megváltoztatására' (2023. szeptember) and 'A városi hőtöbblet mérséklésének lehetőségeire vonatkozó érzékenységvizsgálatok eredményei' (2024. április)",
+    "journal_or_publisher": "HungaroMet / Városi Eső (LIFE in RUNOFF, LIFE20 CCA/HU/001774)",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "a 2 m-es maximum-hőmérsékletben is mindössze néhány tized fokos volt a csökkenés (a nyári hónapokban, egyes rácspontokban 0,2–0,3 °C, míg teljes területre ez maximum 0,16 °C)",
+   "verification": {
+    "how": "C1 PDF downloaded, text extracted (pdf p.37 and summary p.41)",
+    "result": "values present"
+   },
+   "notes": "Albedo change equals swapping asphalt for granite/concrete and red concrete tiles for white PVDF-coated metal. Minimum temperature and tropical nights hardly changed. Apparent temperature fell only 0.01-0.05 °C yearly mean. RCP4.5 vs RCP8.5 no significant difference."
+  },
+  {
+   "id": "AGM6-004",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "claim": "District XII started a 'Bee-friendly District' programme in 2018 with annually sown bee pastures; in the extreme drought year 2022, these sown sites and rarely mown sites in Budapest and Veszprém had positive but relatively minor effects on flowers and pollinators.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "Budapest",
+     "Veszprém"
+    ],
+    "scientific": [],
+    "en": [
+     "wild bees",
+     "pollinators"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": "qualitative",
+   "place": "12 sown site pairs in Budapest District XII; rare-mowing sites in Budapest and Veszprém",
+   "evidence_level": 2,
+   "level_note": "Sowing case study is in District XII, but the 'relatively minor' finding is stated for all three case studies (Budapest and Veszprém).",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Süle G., Kovács-Hostyánszki A., Sárospataki M., Kelemen T.I., Halassy G., Horváth A., Demeter I., Báldi A., Szigeti V.",
+    "year": 2023,
+    "title": "First steps of pollinator-promoting interventions in Eastern European urban areas – positive outcomes, challenges, and recommendations",
+    "journal_or_publisher": "Urban Ecosystems 26:1783-1797",
+    "doi": "10.1007/s11252-023-01420-1",
+    "url": "https://link.springer.com/article/10.1007/s11252-023-01420-1"
+   },
+   "quote": "We found positive, but due to the severe drought and management inaccuracies relatively minor effect of both interventions.",
+   "verification": {
+    "how": "Crossref DOI resolves to this title; CC BY full text read on publisher page",
+    "result": "statement present; no numeric effect sizes in paper"
+   },
+   "notes": "One season (2022) only. Sown sites were watered and weeded, controls were not. Sown patches were scarcely visited in spring/early summer because of annual scarification and re-sowing. The 1-2 mowings/yr regime belongs to the city 'Wildflower Budapest' programme, not District XII. Hungarian programme name not given in the paper. Initials beyond surnames taken from Crossref where available."
+  },
+  {
+   "id": "AGM6-005",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "claim": "The LIFE Városi Eső project built underground cisterns at the Diana utca-Gyöngyvirág út junction that can hold 30 m³ of rainwater in total, and infiltration and storage elements in Öröm utca holding 20 m³ in total.",
+   "names": {
+    "hu": [
+     "Diana utca",
+     "Gyöngyvirág út",
+     "Öröm utca",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": [
+    20,
+    30
+   ],
+   "unit": "m³ storage (Öröm u. 20, Diana u. 30)",
+   "place": "Diana utca and Öröm utca, Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal action plan describing built LIFE pilot works.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat",
+    "year": 2026,
+    "title": "Hegyvidék Fenntartható Csapadékvíz-gazdálkodási Akcióterve (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "Városi Eső (LIFE20 CCA/HU/001774)",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Diana utca-Gyöngyvirág út kereszteződésénél épített felszín alatti ciszternák – összesen 30 m3 csapadékvíz megtartására alkalmasak; Öröm utcában létesült felszín alatti szikkasztó és tározó elemek – összesen 20 m 3",
+   "verification": {
+    "how": "m01 PDF downloaded from varosieso.hu, text extracted (p.15)",
+    "result": "values present"
+   },
+   "notes": "Capacity only; no measured runoff reduction given. Same page: pumping equipment for using the water still needs development. Pagony utca swale and rain garden about 65 m³; Normafa kapuja buffer tank about 2000 m³; Új Eötvös út buffer about 4000 m³."
+  },
+  {
+   "id": "AGM6-006",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "claim": "A Hungarian national park trial reports that cutting down tree-of-heaven or stripping its bark has the opposite of the intended effect because it makes the tree sprout vigorously; in the same trial, injecting 15 % herbicide into cuts near ground level killed 86 % of treated trees.",
+   "names": {
+    "hu": [
+     "bálványfa",
+     "Alsó-hegy",
+     "Tornanádaska",
+     "Aggteleki Nemzeti Park"
+    ],
+    "scientific": [
+     "Ailanthus altissima"
+    ],
+    "en": [
+     "tree of heaven"
+    ]
+   },
+   "value": 86,
+   "range": null,
+   "unit": "% success of cut-wound injection with 15 % herbicide (one trial)",
+   "place": "Alsó-hegy, Tornanádaska (Aggtelek National Park), Hungary",
+   "evidence_level": 4,
+   "level_note": "Searched for District XII/Budapest Ailanthus control results (Kis-Sváb-hegy, DINPI) and found no numeric source; this is a Hungarian field trial.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Szűts Fanni",
+    "year": 2004,
+    "title": "Bálványfa (Ailanthus altissima) elleni természetvédelmi kezelés a fokozottan védett tornai vértő élőhelyén",
+    "journal_or_publisher": "Természetvédelmi Közlemények 11:195-198",
+    "doi": null,
+    "url": "https://ojs.mtak.hu/index.php/termvedkozlem/article/download/15616/12838"
+   },
+   "quote": "a bálványfa kivágásával vagy a háncs eltávolításával ellentétes hatást érünk el, mivel erőteljes sarjadzásra késztetjük a fát",
+   "verification": {
+    "how": "PDF downloaded from ojs.mtak.hu, text extracted",
+    "result": "statement and 86 % value present"
+   },
+   "notes": "The sprouting statement cites Pannill 1995 (literature, not this trial's measurement). 400 trees treated in 2001, checked 2002. With 5 % herbicide the injection method reached only 51 %; foliar spraying at 15 % gave 100 % but damaged nearby plants. Even after chemical control, root suckers may need treatment the next year. No figure for sucker density."
+  },
+  {
+   "id": "AGM6-007",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "claim": "The EU LIFE project LIFE4OakForests (LIFE16 NAT/IT/000245, July 2017-December 2026) manages about 1,555 ha of Natura 2000 oak forest in Hungary, with partners including the Duna-Ipoly National Park Directorate, WWF Hungary and the Centre for Ecological Research.",
+   "names": {
+    "hu": [
+     "Duna-Ipoly Nemzeti Park Igazgatóság"
+    ],
+    "scientific": [],
+    "en": [
+     "oak forests"
+    ]
+   },
+   "value": 1555,
+   "range": null,
+   "unit": "ha managed in Hungary",
+   "place": "Natura 2000 oak forests in Hungary (19 project areas in Hungary)",
+   "evidence_level": 4,
+   "level_note": "Project-wide Hungarian figure; no Buda Hills / District XII site data or deadwood volumes found.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "European Commission LIFE programme",
+    "year": null,
+    "title": "Conservation management tools for increasing structural and compositional biodiversity in Natura2000 oak forests (LIFE16 NAT/IT/000245)",
+    "journal_or_publisher": "EU LIFE project database",
+    "doi": null,
+    "url": "https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE16-NAT-IT-000245/conservation-management-tools-for-increasing-structural-and-compositional-biodiversity-in-natura2000-oak-forests"
+   },
+   "quote": "Management of around 2 066 ha of oak forests (1 555 ha in Hungary and 511 ha in Italy) in 24 project areas (19 in Hungary and five in Italy)",
+   "verification": {
+    "how": "LIFE database page fetched (WebFetch + curl), text checked",
+    "result": "code, dates, partners and area present"
+   },
+   "notes": "Coordinating beneficiary is an Italian park authority (Romagna). Deadwood is only an expected outcome ('lying and standing dead wood'); the draft's 25.3 -> 40.4 m³/ha values were not found. Also: invasive tree removal on 50 ha in Hungary, fencing about 95 ha against game."
+  }
+ ]
+}

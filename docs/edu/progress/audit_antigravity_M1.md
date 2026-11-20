@@ -1,0 +1,14 @@
+# audit_antigravity_M1 progress
+- started 2026-11-18; draft lines 9-171 read; items to check: 1.1 (l.15-53), 1.2 (l.59-102), 1.3 (l.108-168)
+- [x] l.61 DOI checked via Crossref: resolves to different paper (Bachmann et al. 2026 harmonised CRA framework, ERC 8:085038) -> WRONG
+- [x] l.60,65-99 CLIMAAX WFS pulled 2026-11-18 (stats in /private/tmp/claude-501/m1, scratch); map has 52 hegyvidek data layers, 1827 blocks; drought hazard values VERIFIED; drought risk means OK but p90/max partly wrong; heatwave hazard normalized wrong, raw mostly OK; heatwave risk raw invented; heavy rain layers wrong names/values; exposure/vuln rows: layers don't exist as named
+- [x] downloaded C1, DC3.2 (eghajlati elorejelzesek), m01 akcioterv, Serulekenysegvizsgalat_Budapest, CLIMAAX D2 PDF to scratch /private/tmp/claude-501/m1
+- [x] C1 (Megyeri-Korotaj, Allaga-Zsebeházi, Szépszó 2023; Budapest-wide, RCP4.5/8.5, 2031-2060 vs 1971-2000) and DC3.2 (Trinity 2023, RCP4.5 only, 15 EURO-CORDEX, station 44527 Pestszentlőrinc) read; most table 1.2 numbers absent
+- [x] l.15 area KSH 2667 ha VERIFIED; l.26 55,395 is KSH 2023-01-01 value, census 2022-10-01=55,801 -> WRONG label; 1980 83,382 only via citypopulation
+- [x] l.51 HUDI20009=Budai-hegység VERIFIED (termeszetvedelem.hu SDF); HUDI20045=Szigethalmi homokbuckák -> WRONG
+- [x] l.53 Kis-Sváb-hegy: MTVSZ booklet says 6.7 ha, 259 m, fővárosi védett 1991 -> WRONG; l.51 BTK founded 1978 (9/1978 OKTH, per 5/1991 KTM rendelet) VERIFIED
+- [x] posters fetched (zold.hegyvidek.hu .../hohullamok-hegyvideken etc. are PDFs): János-hegy 3-5 °C cooler than Széna tér VERIFIED (core); Budapest summer nights 5-7 °C warmer than agglomeration (Budapest, not Krisztinaváros)
+- [x] m01 action plan p.13-14 verifies area 26.67 km2/5.1%, density 2077 vs 3204, sub-district pops, 1980 83,382, 55,395 (2022 year-end), age 15.7/30.9/53.4
+- [x] Table 1.2 reviewed vs C1/DC3.2/WFS; now final checks (tree density stats, nonexistent layers, polygon ids)
+- [x] audit JSON written (88 items: 23 VERIFIED, 31 WRONG, 34 UNVERIFIABLE); next: cards
+- [x] cards written research/cards/audit_M1.json; DONE

@@ -1,0 +1,33 @@
+{
+    "name": "HL.EditorTools",
+    "rootNamespace": "HL.EditorTools",
+    "references": [
+        "HL.Contracts",
+        "HL.Core",
+        "HL.Game",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Core.Editor",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.Editor",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "Unity.TextMeshPro.Editor",
+        "UnityEngine.UI",
+        "UnityEditor.UI",
+        "Unity.AI.Navigation",
+        "Unity.AI.Navigation.Editor",
+        "glTFast",
+        "glTFast.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

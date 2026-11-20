@@ -1,0 +1,5 @@
+- 2026-11-17 started; read context 1916-1955 and lines 1956-2455
+- section A (Böszörményi út, 01:47-02:18) written; read 2456-2955
+- (resume) read 2748-3147 (item 2 beszámoló I-VII)
+- section B (item 2, 02:43-03:13) written; next read 3546-3910
+- 2026-11-17 read 3546-3915; section B finished, section C agenda written; file COMPLETE

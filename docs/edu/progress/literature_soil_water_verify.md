@@ -1,0 +1,32 @@
+# literature_soil_water_verify progress (started 2026-11-18)
+- Source A (XII. ker. csapadékvíz-kezelési akcióterv PDF, hegyvidek.hu/m01-life-varosi-eso-260424) fetched: 131 pp, dated "Budapest, 2025. december" (draft said 2026 -> fix year to 2025).
+- WATER-001 checked: OK (p16; p18 care note OK)
+- WATER-002 checked: OK (p16)
+- WATER-003 checked: OK values p15; note about p71 WRONG (p71 is Margaréta playground planned 2x10 m3) -> fix note
+- WATER-004 checked: OK (p16)
+- WATER-005 checked: OK (p57 SWMM 5.2, p58, p60)
+- WATER-006 checked: OK (p19 table 5)
+- WATER-007 checked: OK (p11; p28-29 rules)
+- WATER-008 checked: OK (p28, p30-31)
+- WATER-009 checked: OK (p18)
+- WATER-010 checked: OK (p15, p18)
+- WATER-011 checked: WRONG site -> norms belong to planned Margaréta játszótér cisterns (2x10 m3=20 m3, p70-71), fix claim
+- WATER-012 checked: OK (p46)
+- Source B (Szivacsváros handbook PDF, budapest.hu) fetched: 82 PDF pages (spreads), authors Ács Tamás et al., publisher Budapesti Fővárosi Főpolgármesteri Hivatal / Városháza Kiadó, ISBN 978-963-9669-82-6
+- WATER-013 checked: OK (printed pp.12-13, fig.5)
+- WATER-014 checked: OK (printed p.~56 table); note: worked example uses roof coefficient 0.9
+- WATER-015 checked: OK (printed p.11, table 1)
+- WATER-016 checked: DOI OK; values OK (p5) but max retention is calculated (board + porosity), beds at Buštěhrad -> fix wording; add seasonal coefficients
+- WATER-017 checked: DOI OK (Crossref vol 23 vs PDF 25(2)); values OK p10; survey = Csapák 2009 (ELTE thesis)
+- WATER-018 checked: OK p3-4
+- WATER-019 checked: OK p4; ref list gives Mrekva 2023 not 2019 -> note
+- WATER-020 checked: DOI OK (Crossref 'Sztrausz', PDF 'Strausz'); values OK p1,p6; 'mostly District XIII' wrong (8 of 18) -> fix; add 6-8 yr ~100% loss
+- WATER-022 checked: DOI OK; Table 6 OK; growing season only, threshold arbitrary -> fix wording
+- WATER-021 checked: OK (KÁÉ 2021 pp1,5,6); 2018 edition gives 44% admin but FUA 38% (2006-2015) -> fix note
+- WATER-023 checked: OK (pp12-13); add conflict note: annual total decreased 1901-2025 (significant) but rose 1981-2025 in most of country (p9, p11)
+- scite verify_papers: NOT AVAILABLE (paid plan error); used Crossref + OpenAlex for all 4 DOIs (none retracted)
+- NEW WATER-024: Budapest Zöldtetők booklet (Dezsényi 2025) table 1 annual retention by build-up depth (level 2) - verified in PDF p15 (printed ~p.31)
+- Searched for LIFE in RUNOFF measured results: none found (web search 2026-11-18)
+- NEXT: write research/cards/soil_water.json + dropped/soil_water.json (none dropped)
+- DONE: research/cards/soil_water.json written (24 cards: 23 draft verified/corrected + WATER-024); dropped/soil_water.json written (empty)
+- DONE: research/cards/soil_water.json written (24 cards: 23 draft verified/corrected + WATER-024); dropped/soil_water.json written (empty)

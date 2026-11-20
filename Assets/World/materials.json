@@ -1,0 +1,542 @@
+{
+ "asphalt": {
+  "color": "gen_asphalt.jpg",
+  "normal": "Asphalt025C_NormalGL.jpg",
+  "roughnessMap": "Asphalt025C_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.5
+ },
+ "awning_cream": {
+  "color": "gen_awning_cream.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "awning_green": {
+  "color": "gen_awning_green.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "awning_red": {
+  "color": "gen_awning_red.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "bark": {
+  "color": "Bark014_Color.jpg",
+  "normal": "Bark014_NormalGL.jpg",
+  "roughnessMap": "Bark014_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "bed": {
+  "color": "gen_mulch.jpg",
+  "normal": "Ground037_NormalGL.jpg",
+  "roughnessMap": "Ground037_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 2.0
+ },
+ "bike_red": {
+  "color": "gen_bike_red.jpg",
+  "normal": "Asphalt025C_NormalGL.jpg",
+  "roughnessMap": "Asphalt025C_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.5
+ },
+ "bike_symbol": {
+  "color": "gen_bike_symbol.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "alphaClip": true,
+  "tileMetres": 1.0
+ },
+ "brick": {
+  "color": "Bricks085_Color.jpg",
+  "normal": "Bricks085_NormalGL.jpg",
+  "roughnessMap": "Bricks085_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.2
+ },
+ "clock": {
+  "color": "gen_clock.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "cornice": {
+  "color": "gen_cornice.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "crown": {
+  "color": "gen_crown.jpg",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.9,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.5
+ },
+ "curb": {
+  "color": "gen_curb.jpg",
+  "normal": "Concrete034_NormalGL.jpg",
+  "roughnessMap": null,
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "door": {
+  "color": "Wood066_Color.jpg",
+  "normal": "Wood066_NormalGL.jpg",
+  "roughnessMap": "Wood066_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.2
+ },
+ "flowers": {
+  "color": "gen_flowers.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alphaClip": true,
+  "tileMetres": 1.0
+ },
+ "forest": {
+  "color": "Ground037_Color.jpg",
+  "normal": "Ground037_NormalGL.jpg",
+  "roughnessMap": "Ground037_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "frame": {
+  "color": "gen_frame.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "glass": {
+  "color": "gen_glass_solid.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.04,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.6
+ },
+ "grass": {
+  "color": "gen_grass.jpg",
+  "normal": "Grass004_NormalGL.jpg",
+  "roughnessMap": null,
+  "roughness": 0.95,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "gravel": {
+  "color": "Gravel023_Color.jpg",
+  "normal": "Gravel023_NormalGL.jpg",
+  "roughnessMap": "Gravel023_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 2.0
+ },
+ "hedge": {
+  "color": "gen_hedge.jpg",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "joint": {
+  "color": "gen_joint.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "kerb": {
+  "color": "gen_curb.jpg",
+  "normal": "Concrete034_NormalGL.jpg",
+  "roughnessMap": null,
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.5
+ },
+ "leaves": {
+  "color": "gen_leaves.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.9,
+  "metallic": 0.0,
+  "alphaClip": true,
+  "tileMetres": 1.0
+ },
+ "lens": {
+  "color": "gen_lens.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.2,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "metal": {
+  "color": "gen_metal.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.45,
+  "metallic": 0.6,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "metal_grey": {
+  "color": "gen_metal_grey.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.4,
+  "metallic": 0.7,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "paint_white": {
+  "color": "gen_paint_white.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "paint_yellow": {
+  "color": "gen_paint_yellow.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "panel": {
+  "color": "gen_panel.jpg",
+  "normal": "Concrete034_NormalGL.jpg",
+  "roughnessMap": "Concrete034_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 2.0
+ },
+ "paving": {
+  "color": "gen_paving_Color.jpg",
+  "normal": "gen_paving_NormalGL.png",
+  "roughnessMap": "gen_paving_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.2
+ },
+ "plaster_beige": {
+  "color": "gen_plaster_beige.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_brown": {
+  "color": "gen_plaster_brown.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_cream": {
+  "color": "gen_plaster_cream.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_grey": {
+  "color": "gen_plaster_grey.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_lightyellow": {
+  "color": "gen_plaster_lightyellow.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_ochre": {
+  "color": "gen_plaster_ochre.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_orange": {
+  "color": "gen_plaster_orange.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_pink": {
+  "color": "gen_plaster_pink.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_redbrown": {
+  "color": "gen_plaster_redbrown.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_sage": {
+  "color": "gen_plaster_sage.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_salmon": {
+  "color": "gen_plaster_salmon.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_tan": {
+  "color": "gen_plaster_tan.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_tan2": {
+  "color": "gen_plaster_tan2.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_white": {
+  "color": "gen_plaster_white.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plaster_yellow": {
+  "color": "gen_plaster_yellow.jpg",
+  "normal": "Plaster001_NormalGL.jpg",
+  "roughnessMap": "Plaster001_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "plinth": {
+  "color": "gen_plinth.jpg",
+  "normal": "Concrete034_NormalGL.jpg",
+  "roughnessMap": "Concrete034_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 2.0
+ },
+ "rail": {
+  "color": "gen_rail.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.35,
+  "metallic": 0.4,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "roof_flat": {
+  "color": "gen_roof_flat.jpg",
+  "normal": "Asphalt025C_NormalGL.jpg",
+  "roughnessMap": "Asphalt025C_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "roof_slate": {
+  "color": "RoofingTiles013A_Color.jpg",
+  "normal": "RoofingTiles013A_NormalGL.jpg",
+  "roughnessMap": "RoofingTiles013A_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 2.0
+ },
+ "roof_tile": {
+  "color": "RoofingTiles014A_Color.jpg",
+  "normal": "RoofingTiles014A_NormalGL.jpg",
+  "roughnessMap": "RoofingTiles014A_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 2.0
+ },
+ "shopglass": {
+  "color": "gen_shopglass.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.08,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "sign_cross": {
+  "color": "gen_sign_cross.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "sign_tram": {
+  "color": "gen_sign_tram.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "sill": {
+  "color": "gen_sill.jpg",
+  "normal": "Concrete034_NormalGL.jpg",
+  "roughnessMap": "Concrete034_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "slab": {
+  "color": "gen_slab.jpg",
+  "normal": "Concrete034_NormalGL.jpg",
+  "roughnessMap": null,
+  "roughness": 0.88,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 3.0
+ },
+ "steps": {
+  "color": "gen_steps.jpg",
+  "normal": "Concrete034_NormalGL.jpg",
+  "roughnessMap": "Concrete034_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 1.0
+ },
+ "stone": {
+  "color": "Bricks075A_Color.jpg",
+  "normal": "Bricks075A_NormalGL.jpg",
+  "roughnessMap": "Bricks075A_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 2.0
+ },
+ "tactile": {
+  "color": "gen_tactile.png",
+  "normal": null,
+  "roughnessMap": null,
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 0.6
+ },
+ "wood": {
+  "color": "Wood066_Color.jpg",
+  "normal": "Wood066_NormalGL.jpg",
+  "roughnessMap": "Wood066_Roughness.jpg",
+  "roughness": null,
+  "metallic": 0.0,
+  "alphaClip": false,
+  "tileMetres": 0.8
+ }
+}

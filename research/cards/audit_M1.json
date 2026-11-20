@@ -1,0 +1,775 @@
+{
+ "topic": "audit_M1",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "AGM1-001",
+   "claim": "The area of District XII is 26.67 km², which is 5.1% of Budapest.",
+   "names": {
+    "hu": [
+     "Hegyvidék",
+     "Budapest XII. kerület"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 26.67,
+   "range": null,
+   "unit": "km²",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / Városi Eső)",
+    "year": 2026,
+    "title": "Hegyvidék csapadékvíz-gazdálkodási akcióterve (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "Budapest XII. kerület Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "A XII. kerület területe 26,67 km2, ezzel Budapest területének 5,1 százalékát foglalja el.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, text extracted (p.13); cross-checked KSH Helységnévtár p_id=24697 (2 667 ha)",
+    "result": "value present"
+   },
+   "notes": "Draft line 15. Budapest total per KSH is 52 513 ha."
+  },
+  {
+   "id": "AGM1-002",
+   "claim": "At the end of 2022, 55,395 people lived in District XII, 3.3% of Budapest's population.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 55395,
+   "range": null,
+   "unit": "people",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / Városi Eső)",
+    "year": 2026,
+    "title": "Hegyvidék csapadékvíz-gazdálkodási akcióterve (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "Budapest XII. kerület Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "202 2-ben 55.395 fő lakott a kerületben az év végi adatok szerint. Ez a főváros népességének 3,3%-át adja.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (p.13-14); KSH Helységnévtár 2023-01-01 = 55 395",
+    "result": "value present"
+   },
+   "notes": "Draft line 26. Not the census figure: KSH census 2022-10-01 = 55 801; KSH 2026-01-01 = 55 282."
+  },
+  {
+   "id": "AGM1-003",
+   "claim": "District XII's population peaked in 1980 at 83,382.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 83382,
+   "range": null,
+   "unit": "people",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / Városi Eső)",
+    "year": 2026,
+    "title": "Hegyvidék csapadékvíz-gazdálkodási akcióterve (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "Budapest XII. kerület Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "A kerület lakosságszáma 1980-ban volt a legmagasabb (83.382 fő), ekkor Budapest lakosságának 4%-a élt itt.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (p.13)",
+    "result": "value present"
+   },
+   "notes": "Draft line 26. Same figure in citypopulation.de census table."
+  },
+  {
+   "id": "AGM1-004",
+   "claim": "District XII has 2,077 people per km², more than a thousand below the Budapest average of 3,204.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 2077,
+   "range": null,
+   "unit": "people/km²",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / Városi Eső)",
+    "year": 2026,
+    "title": "Hegyvidék csapadékvíz-gazdálkodási akcióterve (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "Budapest XII. kerület Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "2 077 fő/km2-es népsűrűsége több mint ezer fővel alacsonyabb a budapesti 32 04 fő/km2-es átlagnál.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (p.13)",
+    "result": "value present"
+   },
+   "notes": "Draft line 27. Source says it is the fourth least densely populated district."
+  },
+  {
+   "id": "AGM1-005",
+   "claim": "In District XII, children are 15.7%, elderly people 30.9% and working-age people 53.4% of residents.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 30.9,
+   "range": null,
+   "unit": "% of residents (elderly)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / Városi Eső)",
+    "year": 2026,
+    "title": "Hegyvidék csapadékvíz-gazdálkodási akcióterve (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "Budapest XII. kerület Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "A XII. kerület lakossága egyszerre fiatal és idős, a gyermekek aránya 15,7%, az időseké 30,9%, az aktív korúaké 53,4%.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (p.14)",
+    "result": "values present"
+   },
+   "notes": "Draft line 29. Source gives no age bands. CLIMAAX D2 says 33% are above 60."
+  },
+  {
+   "id": "AGM1-006",
+   "claim": "By the 2022 census, Németvölgy (11,785) and Krisztinaváros (10,162) were the most populous of District XII's eight sub-districts, and Sashegy (667) the smallest.",
+   "names": {
+    "hu": [
+     "Németvölgy",
+     "Krisztinaváros",
+     "Sashegy",
+     "Csillebérc",
+     "Farkasvölgy",
+     "Farkasrét",
+     "Magasút",
+     "Jánoshegy",
+     "Zugliget",
+     "Széchenyihegy",
+     "Svábhegy",
+     "Istenhegy",
+     "Kissvábhegy",
+     "Orbánhegy",
+     "Mártonhegy",
+     "Kútvölgy",
+     "Virányos"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": null,
+   "unit": "people",
+   "place": "Budapest District XII sub-districts",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / Városi Eső)",
+    "year": 2026,
+    "title": "Hegyvidék csapadékvíz-gazdálkodási akcióterve (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "Budapest XII. kerület Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "7. Németvölgy: 11785 fő 21% ... 5. Krisztinaváros: 10162 fő 18% ... 8. Sashegy: 667 fő 1%",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (p.13 Table 4, source KSH Népszámlálás 2022)",
+    "result": "values present"
+   },
+   "notes": "Draft line 36. Table counts: 2704/5728/8114/9534/10162/7612/11785/667 (sum 56,306). Source text calls Krisztinaváros the most populous, contradicting its own table."
+  },
+  {
+   "id": "AGM1-007",
+   "claim": "The Budai Tájvédelmi Körzet was created in 1978 by OKTH decision 9/1978.",
+   "names": {
+    "hu": [
+     "Budai Tájvédelmi Körzet"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 1978,
+   "range": null,
+   "unit": "year",
+   "place": "Buda Hills",
+   "evidence_level": 3,
+   "level_note": "Protected area covering the Buda Hills, wider than District XII.",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "Környezetvédelmi és Területfejlesztési Minisztérium",
+    "year": 1991,
+    "title": "5/1991. KTM rendelet a Budai Tájvédelmi Körzet bővítéséről",
+    "journal_or_publisher": "Nemzeti Jogszabálytár",
+    "doi": null,
+    "url": "https://njt.jog.gov.hu/jogszabaly/1991-5-20-6D"
+   },
+   "quote": "a 9/1978. (TK. 55.) OKTH határozattal létesített Budai Tájvédelmi Körzethez",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Decree page fetched",
+    "result": "founding decision cited"
+   },
+   "notes": "Draft line 51. Area today ~10 500 ha (search summary, not fetched)."
+  },
+  {
+   "id": "AGM1-008",
+   "claim": "Natura 2000 site HUDI20009 is the Budai-hegység.",
+   "names": {
+    "hu": [
+     "Budai-hegység"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Buda Hills",
+   "evidence_level": 3,
+   "level_note": "Natura 2000 site spanning the Buda Hills.",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "Ministry / Duna-Ipoly NPI",
+    "year": 2015,
+    "title": "Natura 2000 Standard Data Form HUDI20009",
+    "journal_or_publisher": "termeszetvedelem.hu",
+    "doi": null,
+    "url": "https://termeszetvedelem.hu/_user/browser/File/Natura2000/Natura%202000%20teruletek%20adatlapjai_2015_okt/HUDI20009.pdf"
+   },
+   "quote": "1.3 Site name Budai-hegység",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Data form PDF fetched",
+    "result": "site name matches"
+   },
+   "notes": "Draft line 51. Form says 85% of the site belongs to the Budai Landscape Protection Area."
+  },
+  {
+   "id": "AGM1-009",
+   "claim": "Béka-tó near Normafa is a natural pond at 450 m above sea level.",
+   "names": {
+    "hu": [
+     "Béka-tó",
+     "Normafa"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 450,
+   "range": null,
+   "unit": "m a.s.l. (mBf)",
+   "place": "Normafa, District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "LIFE",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (LIFE in RUNOFF / Városi Eső)",
+    "year": 2026,
+    "title": "Hegyvidék csapadékvíz-gazdálkodási akcióterve (m01_LIFE-Varosi-eso-akcioterv_FIN20260420)",
+    "journal_or_publisher": "Budapest XII. kerület Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2026/06/m01_LIFE-Varosi-eso-akcioterv_FIN20260420.pdf"
+   },
+   "quote": "Béka-tó 643080 241417 450 természetes tó nem gondozott",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (spring cadastre table)",
+    "result": "value present"
+   },
+   "notes": "Draft line 53. Table cites the 2018 District XII spring cadastre. 'Temporary pond' and protected status not confirmed."
+  },
+  {
+   "id": "AGM1-010",
+   "claim": "The MARCAdapt pilot runs from 1 October 2024 to 31 July 2026 with a €163,500 budget, 100% EU funded.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 163500,
+   "range": null,
+   "unit": "EUR",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Zöld Iroda",
+    "year": 2025,
+    "title": "CLIMAAX MARCAdapt project - Barcelona workshop",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://zold.hegyvidek.hu/about-us/projects-materials/climaax-barcelona"
+   },
+   "quote": "Duration: October 1, 2024 - July 31, 2026 Budget: € 163,500 (100% EU funded)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Project page fetched",
+    "result": "values present"
+   },
+   "notes": "Draft line 59. Hungarian page gives the same data."
+  },
+  {
+   "id": "AGM1-011",
+   "claim": "MARCAdapt is funded under the Horizon Europe CLIMAAX grant agreement No 101093864.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "official data",
+   "source": {
+    "authors": "Hegyvidéki Önkormányzat (MARCAdapt)",
+    "year": 2026,
+    "title": "CLIMAAX Deliverable Phase 2 - MARCAdapt BP12",
+    "journal_or_publisher": "CLIMAAX",
+    "doi": null,
+    "url": "https://gebrada.upc.es/climaax-deliverables/media/deliverables/CLIMAAX_Deliverable_2_MARCAdapt_BP12_January2026.pdf"
+   },
+   "quote": "grant agreement No 101093864",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Deliverable PDF fetched",
+    "result": "number present"
+   },
+   "notes": "Draft line 59. 101093864 is the CLIMAAX consortium grant; MARCAdapt is a sub-grant."
+  },
+  {
+   "id": "AGM1-012",
+   "claim": "CLIMAAX map 2402 'MARCAdapt Hegyvidek - Budapest District XII' is published on the CLIMAAX GeoNode with UUID 161a6b47-f7b0-46ff-b64d-bf2fc5ac80ee.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "official data",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) / CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX GeoNode (kajoservices)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "\"uuid\":\"161a6b47-f7b0-46ff-b64d-bf2fc5ac80ee\" ... \"title\":\"MARCAdapt Hegyvidek - Budapest District XII\"",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX API /api/v2/maps/2402 fetched",
+    "result": "match"
+   },
+   "notes": "Draft line 60. 52 data layers (draft said 54)."
+  },
+  {
+   "id": "AGM1-013",
+   "claim": "The CLIMAAX risk maps for District XII combine hazard with an exposure-times-vulnerability composite on 1827 census-derived building blocks, on the CLIMAAX 1-10 scale.",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 1827,
+   "range": null,
+   "unit": "building blocks",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) / CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX GeoNode (kajoservices)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "Hazards, exposure x vulnerability composites, individual indicators and risk maps on 1827 census-derived building blocks, all expressed on the CLIMAAX 1-10 scale.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Map abstract via API + WFS feature count (1827)",
+    "result": "match"
+   },
+   "notes": "Draft line 66. "
+  },
+  {
+   "id": "AGM1-014",
+   "claim": "In the CLIMAAX drought layers the WASP hazard is the same for every block in District XII: 0.663 historical, 0.628 SSP1-2.6, 0.747 SSP3-7.0, 0.707 SSP5-8.5 and 0.788 SSP5-8.5 far future (1-10 scale: 6.97, 6.65, 7.72, 7.36, 8.09).",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 0.663,
+   "range": [
+    0.628,
+    0.788
+   ],
+   "unit": "WASP index (value_raw)",
+   "place": "Budapest District XII (uniform)",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) / CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX GeoNode (kajoservices)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "derived from the WASP standardised precipitation anomaly index under the Historical scenario ... the unrescaled quantity is kept in the value_raw attribute.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX GeoServer WFS GetFeature, all 1827 features downloaded and summarised (mean, population SD, min/max)",
+    "result": "all values present, SD 0"
+   },
+   "notes": "Draft line 74. Average of 5 CMIP6 GCMs (D2). Periods not given in layer metadata; D2 calls SSP3-7.0/SSP5-8.5 'near future'. Index is not a 0-1 severity index."
+  },
+  {
+   "id": "AGM1-015",
+   "claim": "Mean CLIMAAX drought risk for District XII blocks on the 1-10 scale is 5.50 under SSP3-7.0 (SD 2.87).",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 5.5,
+   "range": [
+    1,
+    10
+   ],
+   "unit": "CLIMAAX 1-10 scale (block mean)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) / CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX GeoNode (kajoservices)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "This vector dataset presents the droughts risk for Budapest District XII (Hegyvidek) under the SSP3-7.0 scenario",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX GeoServer WFS GetFeature, all 1827 features downloaded and summarised (mean, population SD, min/max)",
+    "result": "mean 5.500, SD 2.873, raw mean 42.458"
+   },
+   "notes": "Draft line 82. Historical mean 4.90; SSP1-2.6 4.60; SSP5-8.5 5.10."
+  },
+  {
+   "id": "AGM1-016",
+   "claim": "Mean CLIMAAX drought risk for District XII blocks under SSP5-8.5 far future is 5.50 on the 1-10 scale; the raw risk mean (44.49) is 16% above historical (38.33).",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 44.493,
+   "range": null,
+   "unit": "raw risk index (block mean)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) / CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX GeoNode (kajoservices)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "computed by combining the hazard and exposure indices with the RISK_METHOD configured in 03_WeightedIndexAssembly_revision.ipynb.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX GeoServer WFS GetFeature, all 1827 features downloaded and summarised (mean, population SD, min/max)",
+    "result": "raw mean 44.493 vs 38.333 historical"
+   },
+   "notes": "Draft line 84. +16.1% is arithmetic on the raw values."
+  },
+  {
+   "id": "AGM1-017",
+   "claim": "CLIMAAX tree density exposure for District XII spreads over the full 1-10 scale (mean 5.5).",
+   "names": {
+    "hu": [
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 5.5,
+   "range": [
+    1,
+    10
+   ],
+   "unit": "CLIMAAX 1-10 scale",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "model",
+   "source": {
+    "authors": "MARCAdapt (Hegyvidéki Önkormányzat) / CLIMAAX",
+    "year": 2026,
+    "title": "MARCAdapt Hegyvidek - Budapest District XII (CLIMAAX catalogue map 2402)",
+    "journal_or_publisher": "CLIMAAX GeoNode (kajoservices)",
+    "doi": null,
+    "url": "https://climaax.kajoservices.com/catalogue/#/map/2402"
+   },
+   "quote": "Layer title: 'Tree density' (hegyvidek_droughts_exposure_tree_density_vector)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "CLIMAAX GeoServer WFS GetFeature, all 1827 features downloaded and summarised (mean, population SD, min/max)",
+    "result": "mean 5.500, SD 2.873"
+   },
+   "notes": "Draft line 94. Based on 5 cm orthophoto (D2). No raw value attribute."
+  },
+  {
+   "id": "AGM1-018",
+   "claim": "In the HungaroMet SURFEX runs used for Budapest, the 1 km SURFEX model was driven by ALADIN-Climate 5.2, itself driven by the CNRM-CM5 global model, under RCP4.5 and RCP8.5.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Budapest",
+   "evidence_level": 2,
+   "level_note": "Budapest-wide study; no District XII-only run found.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Megyeri-Korotaj, O. A.; Allaga-Zsebeházi, G.; Szépszó, G.",
+    "year": 2023,
+    "title": "Budapest éghajlatváltozással szembeni kitettségének számszerűsítése (in LIFE in RUNOFF deliverable C1, C1_BP12_klimamodellezes_erzekenysegi-szimulaciok)",
+    "journal_or_publisher": "HungaroMet",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "SURFEX Felszíni modell ALADIN-Climate 5.2 RCP4.5 és RCP8.5 0,01 fok",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched, Table 2",
+    "result": "match"
+   },
+   "notes": "Draft line 102. "
+  },
+  {
+   "id": "AGM1-019",
+   "claim": "For 2031-2060 vs 1971-2000, first-level heat-alert days (daily mean ≥25 °C) in Budapest may rise by 12-24 per year under RCP4.5 and by 7-14 under RCP8.5 in one SURFEX model chain.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": [
+    7,
+    24
+   ],
+   "unit": "days/year increase",
+   "place": "Budapest",
+   "evidence_level": 2,
+   "level_note": "Budapest-wide; District XII lies in the Buda Hills where C1 reports the smallest increase.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Megyeri-Korotaj, O. A.; Allaga-Zsebeházi, G.; Szépszó, G.",
+    "year": 2023,
+    "title": "Budapest éghajlatváltozással szembeni kitettségének számszerűsítése (in LIFE in RUNOFF deliverable C1, C1_BP12_klimamodellezes_erzekenysegi-szimulaciok)",
+    "journal_or_publisher": "HungaroMet",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2025/02/C1_BP12_klimamodellezes_erzekenysegi-szimulaciok.pdf"
+   },
+   "quote": "Az elsőfokú hőségriadós napok éves száma a SURFEX modell RCP4.5-ös szcenáriója alapján 12-24 nappal, míg az RCP8.5-ös szcenárióval végzett szimulációval 7-14 nappal növekedhet.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (p.2)",
+    "result": "values present"
+   },
+   "notes": "Draft line 102. RCP4.5 > RCP8.5 is a feature of this single run; D2 attributes such cases to internal variability and thresholds."
+  },
+  {
+   "id": "AGM1-020",
+   "claim": "The Budapest climate projections for the LIFE in RUNOFF stormwater plan used 15 EURO-CORDEX regional climate model runs under RCP4.5, downscaled to ~10-minute rainfall series.",
+   "names": {
+    "hu": [
+     "Budapest"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": 15,
+   "range": null,
+   "unit": "model runs",
+   "place": "Budapest (4 stations)",
+   "evidence_level": 2,
+   "level_note": "Station-based for Budapest; no District XII station.",
+   "programme": "LIFE",
+   "study_type": "model",
+   "source": {
+    "authors": "Trinity Enviro Kft.",
+    "year": 2023,
+    "title": "Budapest csapadékvíz-gazdálkodás tervezését támogató éghajlati előrejelzések (D.C3.2)",
+    "journal_or_publisher": "LIFE in RUNOFF / Városi Eső",
+    "doi": null,
+    "url": "https://varosieso.hu/wp-content/uploads/2024/05/DC3.2_Bp_csapadekvizgazd_terv_eghajlati_elorejelzesek_wEngSummary.pdf"
+   },
+   "quote": "A számításokat 15 különböző EURO-CORDEX (1.táblázat) regionális klímamodell szimulációból kiindulva, közepes emisszió forgatókönyv (rcp4.5) figyelembevételével végeztük el.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF fetched (p.7)",
+    "result": "match"
+   },
+   "notes": "Draft line 108. Periods ~2030-2050 and ~2050-2070 only."
+  },
+  {
+   "id": "AGM1-021",
+   "claim": "HungaroMet station data show that even during heatwaves it is 3-5 °C cooler on János-hegy than at Széna tér, the station nearest District XII's dense streets.",
+   "names": {
+    "hu": [
+     "János-hegy",
+     "Széna tér"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": [
+    3,
+    5
+   ],
+   "unit": "°C",
+   "place": "János-hegy vs Széna tér, District XII",
+   "evidence_level": 1,
+   "level_note": "District XII document/data.",
+   "programme": "Horizon",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Hegyvidéki Zöld Iroda",
+    "year": 2025,
+    "title": "Hőhullámok a Hegyvidéken (CLIMAAX poster)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://zold.hegyvidek.hu/szakmai-munkank/horizon-europe-climaax/hohullamok-hegyvideken"
+   },
+   "quote": "A HungaroMet mérőállomásainak adatai alapján a hőhullámos időszakokban is 3–5 °C-kal alacsonyabb hőmérséklet mérhető a János-hegyen, mint a XII. kerület sűrűn beépített utcáihoz legközelebbi állomáson, a Széna téren.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Poster PDF fetched, text extracted",
+    "result": "value present"
+   },
+   "notes": "Draft line 117. Municipal poster; underlying station analysis not published with it."
+  }
+ ]
+}

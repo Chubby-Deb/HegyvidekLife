@@ -1,0 +1,300 @@
+{
+ "source": "District XII Minerva (MapGuide) public map",
+ "entry_url": "https://minerva.bp12ker.hu/minerva/bp12ker/internet.php",
+ "map_agent": "https://minerva.bp12ker.hu/minerva/mapagent/mapagent.fcgi",
+ "map_definition": "Library://XII/map/internet.MapDefinition",
+ "access_date": "2026-11-17",
+ "crs": "EOV HD72 (EPSG:23700), metres",
+ "access_method": "anonymous session from entry page; MapGuide GETRESOURCECONTENT / DESCRIBEFEATURESCHEMA / SELECTFEATURES via curl; no sign-in, no terms, no forms",
+ "public_layers_total": 596,
+ "public_groups_total": 42,
+ "layer_groups": [
+  {
+   "group": "Alaptérkép",
+   "layers": 40,
+   "content": "parcels (hrsz), buildings by type, walls, steps, street names, house numbers",
+   "date": "2026-07-01",
+   "units": "EOV m"
+  },
+  {
+   "group": "Ortofotók",
+   "layers": "2003-2023",
+   "content": "aerial photos (raster)",
+   "date": "2003, 2006, 2008, 2009, 2011, 2013, 2016/2017, 2020, 2023"
+  },
+  {
+   "group": "Szintvonalak",
+   "layers": 3,
+   "content": "1 m and 5 m contour lines; no height attribute",
+   "date": "2011-07-07 (feature class name)",
+   "units": "m"
+  },
+  {
+   "group": "Kerületi Építési Szabályzatok (KÉSZ)",
+   "layers": 437,
+   "content": "zoning: building zones, road categories, building lines, tree rows to keep (K-15, K-17), archaeological sites, heritage surroundings, cycle routes; symbol layers have no attributes",
+   "date": "KVSZ 14/2005 (2022-01-13), Alkotás 18/2021 (2021-06-12), Dél-Hegyvidék 36/2021 (2025-08-06), Kissvábhegy 35/2021 (2025-05-01), Észak-Hegyvidék 26/2020 (2025-08-06), TE 1/2018 (2018-02-28)"
+  },
+  {
+   "group": "Településképi rendelet (TKR) 25/2021",
+   "layers": 26,
+   "content": "local listed buildings, protected areas, character map (17 classes), view protection",
+   "date": "2021-10-01"
+  },
+  {
+   "group": "A fás szárú növények védelméről 7/2026 (V.8.)",
+   "layers": 1,
+   "content": "point layer 'Megtartandó fasor, fa' (trees/tree rows to keep); 2727 points; no attributes (no species, size, ID)",
+   "date": "in force 2026-05-10",
+   "units": "count of points"
+  },
+  {
+   "group": "Változtatási és építési tilalom",
+   "layers": 2,
+   "content": "change/building ban areas",
+   "date": "2019-11-07"
+  },
+  {
+   "group": "Kerületrészek - tradicionális felosztás",
+   "layers": 2,
+   "content": "traditional district parts",
+   "date": "2017-06 (source name)"
+  },
+  {
+   "group": "Intézmények; Szelektív hulladékgyűjtés; Választás; Ügyintézők",
+   "layers": "~50",
+   "content": "institutions, recycling points, electoral districts, case officers"
+  }
+ ],
+ "not_in_public_map": [
+  "tree cadastre with species (fakataszter)",
+  "green-space classes",
+  "heat",
+  "flood / heavy rain",
+  "drought",
+  "drainage / sewer",
+  "noise",
+  "nature protection"
+ ],
+ "held_on_server_not_published_not_opened": [
+  "Library://XII/Klimakockazat/20260803/data/20260803_Hohullam_kockazat_SQLite.FeatureSource",
+  "Library://XII/Klimakockazat/20260803/data/20260803_Heves_csapadek_kockazat_SQLite.FeatureSource",
+  "Library://XII/Klimakockazat/20260803/data/20260803_Aszaly_kockazat_SQLite.FeatureSource",
+  "Library://XII/fakataszter/202303 LIDAR felmeres/data/202303_Fakataszter_LIDAR_felmeres_SQLite.FeatureSource",
+  "Library://XII/fakataszter_old_mysql/data/fakataszter.FeatureSource",
+  "Library://XII/Zoldfeluletek es jatszoterek/data/20160824_Zoldfeluletek_es_jatszoterek.FeatureSource",
+  "Library://XII/KOZMU/Csatornazasi muvek/data/Csatornazasi_muvek_SQLite.FeatureSource"
+ ],
+ "held_note": "Names seen only in a repository listing (ENUMERATERESOURCES, 655 feature sources). Contents not read because they are not part of the published map. Ask the district (Zöld Iroda) or the user before using.",
+ "boszormenyi_ut": {
+  "street_parcel_hrsz": "7902/1",
+  "street_parcel_area_m2": 19415,
+  "area_note": "computed by Claude from the address-search polygon; all 5 'Böszörményi út' labels lie inside; LIFE in RUNOFF plan p.84 also names HRSZ 7902/1",
+  "bbox_eov": [
+   647615.28,
+   238534.8,
+   648012.81,
+   239290.23
+  ],
+  "no16_parcel_hrsz": "7739/1",
+  "no16_note": "parcel containing the '16a-b' house-number label near the Ugocsa utca label; house numbers carry no street name",
+  "values": [
+   {
+    "layer": "7/2026 Megtartandó fasor, fa",
+    "street_parcel": 0,
+    "no16_parcel": 0,
+    "note": "1 point within 5 m outside the parcel; 2727 district-wide"
+   },
+   {
+    "layer": "Dél-Hegyvidék KÉSZ K-24",
+    "street_parcel": "KÖu-4 Településszerkezeti jelentőségű gyűjtőút (south and middle label points)"
+   },
+   {
+    "layer": "Alkotás KÉSZ K-24",
+    "street_parcel": "KÖu-4 (north-east label point near Királyhágó tér)"
+   },
+   {
+    "layer": "Dél-Hegyvidék KÉSZ K-17 Szerkezeti jelentőségű megtartandó fasor",
+    "street_parcel_features": 62,
+    "note": "line drawing elements, not trees"
+   },
+   {
+    "layer": "Alkotás KÉSZ K-17 Szerkezeti jelentőségű megtartandó fasor (TSZT)",
+    "street_parcel_features": 28,
+    "note": "line drawing elements, not trees"
+   },
+   {
+    "layer": "KVSZ 14/2005 K-15 Megtartandó fasor, fa",
+    "street_parcel_features": 128,
+    "note": "symbol elements, not trees; older plan partly out of force"
+   },
+   {
+    "layer": "KVSZ 14/2005 T-209 Fővárosi jelentőségű védett fasor",
+    "street_parcel_features": 1
+   },
+   {
+    "layer": "Alkotás KÉSZ K-38 Fásított köztér 50% zöldfelületi mérték",
+    "street_parcel_features": 1,
+    "note": "touches parcel at Királyhágó tér end"
+   },
+   {
+    "layer": "KÉSZ O-04 Nyilvántartott régészeti lelőhely",
+    "street_parcel_features": {
+     "Dél-Hegyvidék": 37,
+     "Alkotás": 9
+    },
+    "no16_parcel_features": 27
+   },
+   {
+    "layer": "TKR 2. melléklet karaktertérkép",
+    "street_parcel": [
+     "Nagyvárosias karakter",
+     "Kisvárosias karakter",
+     "Történeti telepszerű beépítés"
+    ],
+    "no16_parcel": "Nagyvárosias karakter"
+   },
+   {
+    "layer": "TKR 3. melléklet Előkerti kerítés nem létesíthető",
+    "street_parcel_features": 38,
+    "no16_parcel_features": 2
+   },
+   {
+    "layer": "Kerületrészek tradicionális",
+    "street_parcel": [
+     "Krisztinaváros",
+     "Németvölgy"
+    ],
+    "no16_parcel": "Németvölgy"
+   }
+  ],
+  "caveat": "KÉSZ symbol layers carry no attributes; counts are drawing elements intersecting/touching the parcel, not trees. No published layer gives tree species or counts.",
+  "per_layer_raw": "minerva_layer_hits.json"
+ },
+ "district_documents": [
+  {
+   "id": "D1",
+   "title": "Budapest XII. kerületének csapadékvíz-kezelési akcióterve (LIFE in RUNOFF, LIFE20 CCA/HU/001774)",
+   "date": "2025-12",
+   "url": "https://hegyvidek.hu/m01-life-varosi-eso-260424",
+   "download": "https://hegyvidek.hu/download.php?docID=103113",
+   "numbers": [
+    {
+     "what": "measure A6 Böszörményi út rainwater retention, HRSZ 7902/1, status 2026 Q1 concept plan",
+     "page": "84-85"
+    },
+    {
+     "what": "construction cost c. 2 billion HUF gross (2024 estimate); detailed design c. 20-25 million HUF gross (2025 estimate)",
+     "page": "85"
+    },
+    {
+     "what": "Böszörményi út – Nagyenyed utca junction in list of flood spots (district experience)",
+     "page": "47"
+    },
+    {
+     "what": "flooding at main collectors incl. Nagyenyed utca-Böszörményi út",
+     "page": "60"
+    },
+    {
+     "what": "A7 Városháza tér (Böszörményi út 23-25): exposure to heat waves and sun",
+     "page": "88"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "title": "Budapest Főváros XII. kerület Hegyvidék Környezetvédelmi Programja 2025-2029",
+   "date": "2025",
+   "url": "https://hegyvidek.hu/7nr-kornyezetvedelmi",
+   "download": "https://hegyvidek.hu/download.php?docID=97005",
+   "numbers": [
+    {
+     "what": "Böszörményi út among roads with daytime noise above limit (2017 strategic noise map)",
+     "page": "PDF 18 / printed 14"
+    },
+    {
+     "what": "Böszörményi út sections among existing tree rows of townscape-protection importance",
+     "page": "PDF 31 / printed 27"
+    },
+    {
+     "what": "heat-island core 3-6 °C above surroundings in summer, Széll Kálmán tér – Alkotás utca",
+     "page": "PDF 16 / printed 12"
+    },
+    {
+     "what": "heat-island core includes area bounded by ... Böszörményi út ...",
+     "page": "PDF 56 / printed 52"
+    },
+    {
+     "what": "community garden on Böszörményi út building site handed over May 2023",
+     "page": "PDF 88 / printed 84"
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "title": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+   "date": "2022 (headers say both 2022. DECEMBER and 'TÁRSADALMI EGYEZTETÉSI VÁLTOZAT ... 2022. ÁPRILIS')",
+   "url": "https://hegyvidek.hu/1nr-klimastrategia",
+   "download": "https://hegyvidek.hu/download.php?docID=87949",
+   "numbers": [
+    {
+     "what": "typical street-tree species: kőrisek, japánakác, juhar, akác, ostorfa, hársak; tree stock surveyed 2012-2016; other public green space 7.8 ha",
+     "page": "PDF 28 / printed 24"
+    },
+    {
+     "what": "Böszörményi út town hall 180 solar panels",
+     "page": "PDF 92 / printed 88"
+    },
+    {
+     "what": "action area Böszörményi – Márvány utca és környezete",
+     "page": "PDF 149 / printed 145"
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "title": "Renewing rows of trees (hegyvidek.hu English news)",
+   "date": "2022-02-15",
+   "url": "https://hegyvidek.hu/english/news/renewing-rows-of-trees",
+   "numbers": [
+    {
+     "what": "about thirty acacia trees felled on Böszörményi Rd by FŐKERT; crowns pruned"
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "title": "Autumn tree planting (hegyvidek.hu English news)",
+   "date": "2022-11-16",
+   "url": "https://hegyvidek.hu/english/news/autumn-tree-planting",
+   "numbers": [
+    {
+     "what": "31 and 13 silver lindens on Böszörményi road and Kútvölgyi road (split not explicit)"
+    }
+   ]
+  },
+  {
+   "id": "D6",
+   "title": "Kitört a botrány a lakóparkokkal szétbombázott 12. kerületben ... (economx.hu, Farkas Tibor; press)",
+   "date": "2026-08-26",
+   "url": "https://www.economx.hu/ingatlan/botrany-lakoparkok-12-kerulet-kovacs-gergely/",
+   "numbers": [
+    {
+     "what": "c. 2.5 billion HUF for the Böszörményi út renewal; resident forum 25 August"
+    }
+   ]
+  }
+ ],
+ "unverified_leads": [
+  {
+   "claim": "tree count on Böszörményi út to rise from 88 to 109",
+   "status": "appeared only in a web-search summary attributed to economx; not in the fetched article; do not use"
+  }
+ ],
+ "not_found": [
+  "street-tree count or species list for Böszörményi út",
+  "S73 concept plan document",
+  "heat or flood values for the street",
+  "zold.hegyvidek.hu heat/heavy-rain/drought pages (HTTP 404)"
+ ]
+}

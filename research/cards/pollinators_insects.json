@@ -1,0 +1,1121 @@
+{
+  "topic": "Pollinators and other insects in Budapest green spaces",
+  "updated": "2026-11-17",
+  "cards": [
+    {
+      "id": "INSECT-001",
+      "claim": "In 2025 researchers recorded 101 bee species, 14 hoverfly species and 18 butterfly species on the sown bee pastures (méhlegelők) of District XII; most were generalist species.",
+      "names": {
+        "hu": [
+          "méhek",
+          "zengőlegyek",
+          "nappali lepkék",
+          "méhlegelő",
+          "Hegyvidék",
+          "XII. kerület",
+          "közönséges tűzlepke",
+          "ezüstös boglárka",
+          "nagy karcsúméh",
+          "változékony nárciszlégy",
+          "gyakori nagyhomlokúlégy"
+        ],
+        "scientific": [
+          "Apoidea",
+          "Syrphidae",
+          "Lycaena phlaeas",
+          "Plebejus argus",
+          "Halictus quadricinctus",
+          "Merodon equestris",
+          "Scaeva pyrastri"
+        ],
+        "en": [
+          "wild bees",
+          "hoverflies",
+          "butterflies",
+          "small copper",
+          "silver-studded blue"
+        ]
+      },
+      "value": 133,
+      "range": null,
+      "unit": "species in total (101 bee + 14 hoverfly + 18 butterfly) on sown bee pastures, one season (5 visits April-August 2025)",
+      "place": "11 sown bee pastures (40-200 m2 each) on public green spaces in District XII (Hegyvidék), Budapest",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII municipal report on monitoring by HUN-REN Centre for Ecological Research (Lendület Ecosystem Services group), running since 2022.",
+      "programme": "other",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat Zöld Iroda; research by HUN-REN Ökológiai Kutatóközpont, Lendület Ökoszisztéma-szolgáltatás Kutatócsoport",
+        "year": 2026,
+        "title": "Beporzó monitoring a kerületi méhlegelőkön - 2025",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat (zold.hegyvidek.hu)",
+        "doi": null,
+        "url": "https://zold.hegyvidek.hu/olvasnivalok-videok/beporzo-monitoring"
+      },
+      "quote": "2025-ben 101 méh-, 14 zengőlégy- és 18 nappali lepkefajt figyeltek meg a méhlegelőkön. A fajok többsége generalista",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: municipal page https://zold.hegyvidek.hu/olvasnivalok-videok/beporzo-monitoring re-fetched 2026-11-18 in a browser and read in full (dated 2026. 02. 12.)",
+        "result": "Confirmed verbatim: '2025-ben 101 méh-, 14 zengőlégy- és 18 nappali lepkefajt figyeltek meg a méhlegelőkön. A fajok többsége generalista'. Methods on page: 11 sown bee pastures (40-200 m2) plus the Istenhegyi út slope and controls; 5 monthly samplings April-August; 5 points of 2 m2 per site; 5-minute net catch. Hungarian species names (nagy karcsúméh, közönséges tűzlepke, ezüstös boglárka, változékony nárciszlégy, gyakori nagyhomlokúlégy) are the captions on the page."
+      },
+      "notes": "Total 133 is a sum of the three stated counts (not stated on the page). The page says 'generalista' means common in near-natural habitats and tolerant. Bee species numbers rise year on year while butterfly and hoverfly species numbers stagnate; some species rare in Central Europe (e.g. Andrena pandellei, Osmia bidentata, Merodon armipes). The page says the pastures were sown with native, perennial, locally typical seed; the 2022 peer-reviewed study (INSECT-016) found half the sampled sites then used a Dutch ornamental annual mix, so the seed mix has changed over time. Not peer-reviewed; per-site numbers not published.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-002",
+      "claim": "In the District XII monitoring, vegetation height and the amount and species number of flowering plants and pollinators were significantly higher on sown bee pastures than on conventionally mown control areas in almost every case, except in early spring (April) before the first mowing.",
+      "names": {
+        "hu": [
+          "méhlegelő",
+          "beporzó rovarok",
+          "Istenhegyi út",
+          "Hegyvidék",
+          "XII. kerület"
+        ],
+        "scientific": [],
+        "en": [
+          "bee pasture",
+          "pollinators"
+        ]
+      },
+      "value": null,
+      "range": null,
+      "unit": "qualitative (significant difference treatment vs control; no effect sizes published on the page)",
+      "place": "11 sown bee pastures and the less-often mown Istenhegyi út slope, with paired control parks and grass strips, District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII monitoring (HUN-REN Centre for Ecological Research), 2022-2025.",
+      "programme": "other",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat Zöld Iroda; research by HUN-REN Ökológiai Kutatóközpont",
+        "year": 2026,
+        "title": "Beporzó monitoring a kerületi méhlegelőkön - 2025",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat (zold.hegyvidek.hu)",
+        "doi": null,
+        "url": "https://zold.hegyvidek.hu/olvasnivalok-videok/beporzo-monitoring"
+      },
+      "quote": "A vegetáció magassága, a virágos növények és a beporzó rovarok mennyisége és fajszáma szinte minden esetben szignifikánsan nagyobb volt a méhlegelőkön, mint a hagyományosan kezelt (kontroll) területeken.",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: same municipal page re-fetched 2026-11-18 and read in full",
+        "result": "Confirmed verbatim (quote). Page also states the difference does not yet appear in early spring (April), before the first mowing, when control areas still serve early-spring pollinators. No effect sizes given."
+      },
+      "notes": "No numbers on size of difference. The page says May-June is the seasonal peak of pollinators, when frequent mowing in gardens and parks starts to cut flower supply. Use as direction of effect; take magnitude from INSECT-004/005.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-003",
+      "claim": "On District XII bee pastures mowing is done as mosaic mowing: about 30 % of a site is cut in the first half of June and, depending on weather, another 20-30 % in July, at a cutting height of about 10 cm.",
+      "names": {
+        "hu": [
+          "méhlegelő",
+          "mozaikos kaszálás",
+          "Városmajor",
+          "Hegyvidék",
+          "XII. kerület"
+        ],
+        "scientific": [],
+        "en": [
+          "bee pasture",
+          "mosaic mowing"
+        ]
+      },
+      "value": 30,
+      "range": [
+        20,
+        30
+      ],
+      "unit": "% of site area cut per mowing round (first round 30 %, second round 20-30 %); cut height ~10 cm",
+      "place": "Sown bee pastures, District XII, 2024",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII local newspaper report on the HUN-REN monitoring programme.",
+      "programme": "other",
+      "study_type": "official data",
+      "source": {
+        "authors": "Barta (Hegyvidék Újság), quoting Szigeti Viktor (HUN-REN Ökológiai Kutatóközpont)",
+        "year": 2024,
+        "title": "Folytatódik a beporzók felmérése a Hegyvidéken",
+        "journal_or_publisher": "Hegyvidék Újság (District XII municipal newspaper), 2024. 06. 18.",
+        "doi": null,
+        "url": "https://hegyvidekujsag.hu/archivum/archivum-2024-junius-18/folytatodik-beporzok"
+      },
+      "quote": "Egy-egy helyen június első felében történik egy 30 százalékos kikaszálás ... Júliusban a második mozaikos kaszálás időjárástól függően ismét 20-30 százalékot érint ... a nyírás mintegy 10 centiméter magasan történik",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: article URL fetched 2026-11-18 in a browser and read in full",
+        "result": "Values confirmed verbatim (30 % cut in first half of June; second mosaic cut in July 20-30 % depending on weather; cut height about 10 cm). Draft title was wrong ('Folytatódik a beporzók monitoringja'); corrected to the printed title 'Folytatódik a beporzók felmérése a Hegyvidéken' and author byline '(Barta)'."
+      },
+      "notes": "This is the management practice, not an outcome. Same article: the June cut targets grassy, weedy patches; cuttings are removed because urban bee-pasture soil is richer in nutrients than native meadows, which favours weeds and grasses; of about a dozen bee pastures only one was mown too early in 2024; two small bare-soil patches at the Városmajor bee pasture were left for ground-nesting insects (one enriched with sand), where bees were seen digging nests; butterflies build up more slowly than bees and hoverflies (several years). The 2025 municipal report says the switch to mosaic mowing 'egyelőre pozitív képet mutat' (no numbers).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-004",
+      "claim": "Across 28 European urban datasets (1051 sites in parks, grasslands, road verges and gardens), pollinator-friendly management (less mowing, abandonment, flower sowing) had significant positive pooled effects on total pollinator abundance and species richness and never a negative pooled effect.",
+      "names": {
+        "hu": [
+          "beporzók",
+          "park",
+          "útszegély",
+          "kert"
+        ],
+        "scientific": [],
+        "en": [
+          "pollinators",
+          "park",
+          "road verge",
+          "garden"
+        ]
+      },
+      "value": 0.438,
+      "range": [
+        0.34,
+        0.536
+      ],
+      "unit": "GLMM estimate (ordered beta family, data rescaled 0-1) for total pollinator abundance, treatment vs conventional control; range = estimate ± 1.96 SE (SE 0.050) computed by me. Exponentiated (the paper's 'odds ratio' axis) ≈ 1.55 [1.40-1.71]",
+      "place": "360 settlements in 12 European countries (including Hungary)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Europe-wide synthesis with Hungarian datasets, led by HUN-REN Centre for Ecological Research). No District XII or Budapest study with effect sizes found; District XII monitoring (INSECT-001/002) gives direction only.",
+      "programme": "Horizon",
+      "study_type": "review",
+      "source": {
+        "authors": "Süle G, Báldi A, Kleijn D, Steffan-Dewenter I, Venn S, Goulson D, et al., Szigeti V",
+        "year": 2025,
+        "title": "Pollinator-Promoting Interventions in European Urban Habitats—A Synthesis",
+        "journal_or_publisher": "Ecology Letters 28(8): e70189",
+        "doi": "10.1111/ele.70189",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12361876/"
+      },
+      "quote": "Pooled analyses on all datasets together presented significant positive effects of pollinator-promoting interventions on vegetation height, flower abundance and species richness",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI 10.1111/ele.70189 resolves to cited title/authors/2025, Ecology Letters 28(8) e70189; full text read via Europe PMC (PMC12361876); scite unavailable (no subscription)",
+        "result": "Confirmed: abstract and Results state 28 datasets, 1051 sites, 360 settlements in 12 countries; pooled effects 'mostly positive and never negative'; Table 1 total pollinator abundance estimate 0.438 (SE 0.050, p<0.001), species richness 0.309 (SE 0.044). Models are 'ordbet' GLMMs on 0-1 scaled values; figures label exp(estimate) as odds ratio. Claim strength matches."
+      },
+      "notes": "Because the model is ordered beta on rescaled values, the exponentiated estimate is an odds ratio, NOT 'x times more pollinators'; use for ranking and direction. Study-level: 37.3 % of tests significantly positive, 2.9 % negative. Effects stronger with flower sowing, on road verges, and in NW Europe. Funded by Horizon 2020 Safeguard (GA 101003476).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-005",
+      "claim": "In the same European urban synthesis, bumblebees and butterflies benefited most from pollinator-friendly management, while honey bee abundance showed no significant effect.",
+      "names": {
+        "hu": [
+          "poszméhek",
+          "nappali lepkék",
+          "házi méh",
+          "zengőlegyek"
+        ],
+        "scientific": [
+          "Bombus",
+          "Apis mellifera",
+          "Syrphidae"
+        ],
+        "en": [
+          "bumblebees",
+          "butterflies",
+          "honey bee",
+          "hoverflies"
+        ]
+      },
+      "value": 0.498,
+      "range": [
+        0.355,
+        0.641
+      ],
+      "unit": "GLMM estimate (ordered beta) for bumblebee abundance, treatment vs control; range = ± 1.96 SE computed by me. Other estimates (SE): butterfly abundance 0.471 (0.069), hoverfly 0.315 (0.073), other wild bees 0.271 (0.056), honey bee 0.117 (0.074, n.s.)",
+      "place": "28 datasets, 12 European countries",
+      "evidence_level": 5,
+      "level_note": "Level 5 Europe-wide synthesis; no Budapest/District XII taxon-specific effect sizes found.",
+      "programme": "Horizon",
+      "study_type": "review",
+      "source": {
+        "authors": "Süle G, Báldi A, Kleijn D, et al., Szigeti V",
+        "year": 2025,
+        "title": "Pollinator-Promoting Interventions in European Urban Habitats—A Synthesis",
+        "journal_or_publisher": "Ecology Letters 28(8): e70189",
+        "doi": "10.1111/ele.70189",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12361876/"
+      },
+      "quote": "Bumblebees and butterflies benefited most from the interventions.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves; Table 1 read in Europe PMC full text (PMC12361876)",
+        "result": "Confirmed: abstract sentence 'Bumblebees and butterflies benefited most from the interventions.'; Table 1 abundance estimates (SE): bumblebee 0.498 (0.073), butterfly 0.471 (0.069), hoverfly 0.315 (0.073), other wild bee 0.271 (0.056), honey bee 0.117 (0.074, p=0.115). Richness of other wild bees p=0.111 and hoverflies p=0.218 (not significant). CI arithmetic re-checked."
+      },
+      "notes": "Exponentiated values (my calculation): bumblebee 1.65, butterfly 1.60, hoverfly 1.37, other wild bees 1.31, honey bee 1.12 (CI crosses 1). These are odds ratios on rescaled data, not multipliers of counts. Species richness of other wild bees and hoverflies: no significant effect. Hungarian names: házi méh / poszméh standard; check 'házi méh' vs 'háziméh' spelling in the game text.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-006",
+      "claim": "District XII subsidises trunk injection of private garden horse-chestnut, plane and oak trees against the horse-chestnut leaf miner and lace bugs: one injection costs 45,000 HUF gross per tree, the municipality pays 50 %, and the municipality states protection lasts 3 years for horse-chestnut and 2 years for plane and oak, with at least 90 % efficacy in the first year and at least 70 % in the second.",
+      "names": {
+        "hu": [
+          "vadgesztenye-aknázómoly",
+          "csipkéspoloska",
+          "vadgesztenye",
+          "platán",
+          "tölgy",
+          "Hegyvidék",
+          "XII. kerület"
+        ],
+        "scientific": [
+          "Cameraria ohridella",
+          "Corythucha",
+          "Aesculus hippocastanum",
+          "Platanus",
+          "Quercus"
+        ],
+        "en": [
+          "horse-chestnut leaf miner",
+          "lace bug",
+          "horse chestnut",
+          "plane tree",
+          "oak"
+        ]
+      },
+      "value": 45000,
+      "range": [
+        22500,
+        45000
+      ],
+      "unit": "HUF gross per tree per injection (22,500 HUF paid by owner after 50 % subsidy); efficacy ≥90 % year 1, ≥70 % year 2",
+      "place": "Private gardens in District XII (Hegyvidék), Budapest, 2026 programme",
+      "evidence_level": 1,
+      "level_note": "Level 1: District XII municipal programme page.",
+      "programme": "other",
+      "study_type": "official data",
+      "source": {
+        "authors": "Hegyvidéki Önkormányzat Zöld Iroda",
+        "year": 2026,
+        "title": "Fák kártevő-mentesítésének támogatása 2026.",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat (zold.hegyvidek.hu)",
+        "doi": null,
+        "url": "https://zold.hegyvidek.hu/lakossagnak/fa-kartevo-mentesitesi"
+      },
+      "quote": "a vadgesztenyefák 3 év, a platán és tölgyfák 2 éves védettséget kapnak az első évben legalább 90%-os, a második évben legalább 70%-os eredményességgel",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: municipal page fetched 2026-11-18 in a browser and read in full (dated 2026. 04. 15.)",
+        "result": "Confirmed verbatim: 'bruttó 45.000 Ft/fa', municipality pays 50 %, owner pays 22.500 Ft per tree; 'a vadgesztenyefák 3 év, a platán és tölgyfák 2 éves védettséget kapnak az első évben legalább 90%-os, a második évben legalább 70%-os eredményességgel'; pests named 'vadgesztenye-aknázómoly és csipkéspoloska'; only private gardens in District XII."
+      },
+      "notes": "Efficacy figures are the municipality's/contractor's statement, not an independent study. The page says without treatment leaf damage weakens the tree and it may even die ('akár el is pusztulhat'). Page uses 'csipkéspoloska' without naming the species (likely platán-csipkéspoloska Corythucha ciliata and tölgy-csipkéspoloska Corythucha arcuata; not stated). Injected insecticide may also affect non-target insects; not discussed on the page.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-007",
+      "claim": "The first published Hungarian record of the box tree moth is from 23 September 2011, when at least 7 moths came to a light trap in the University of West Hungary Botanical Garden (a park) in Sopron, and the authors expected it to colonise parks and gardens wherever box shrubs grow and possibly become an invasive pest.",
+      "names": {
+        "hu": [
+          "selyemfényű puszpángmoly",
+          "puszpáng",
+          "Sopron"
+        ],
+        "scientific": [
+          "Cydalima perspectalis",
+          "Buxus sempervirens"
+        ],
+        "en": [
+          "box tree moth",
+          "box"
+        ]
+      },
+      "value": 2011,
+      "range": null,
+      "unit": "year of first Hungarian record (7 specimens in one night)",
+      "place": "Sopron botanical garden, western Hungary",
+      "evidence_level": 4,
+      "level_note": "Level 4 (Hungary): first national record. Searched District XII and Budapest sources (hegyvidek.hu, Budapest plant-protection literature) for first Budapest record or damage figures; none found with a fetchable primary source.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Sáfián Sz, Horváth B",
+        "year": 2011,
+        "title": "Box Tree Moth – Cydalima perspectalis (Walker, 1859), new member in the Lepidoptera fauna of Hungary (Lepidoptera: Crambidae)",
+        "journal_or_publisher": "Natura Somogyiensis 19: 245-246",
+        "doi": "10.24394/natsom.2011.19.245",
+        "url": "http://natura.smmi.hu/viewFile/6674762a2ab615b1c1468ca7a10721a8"
+      },
+      "quote": "Between 21.00 and 23.00 not less than 7 specimens of the species appeared at the 250W blended bulb",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI 10.24394/natsom.2011.19.245 resolves to the cited title, Sáfián & Horváth, 2011, Natura Somogyiensis 19:245-246; doi.org redirects to the cited PDF, which was downloaded and read in full",
+        "result": "Confirmed: moth trapping on 23 September 2011 in the Sopron botanical garden; 'Between 21.00 and 23.00 not less than 7 specimens of the species appeared at the 250W blended bulb'; species 'not previously recorded from Hungary'; 'the moth is expected to colonise parks and gardens in Hungary, wherever Buxus plants occur and might become an invasive pest'. Claim reworded to 'first published record' because another source gives 2010 (see notes)."
+      },
+      "notes": "Hungarian name 'selyemfényű puszpángmoly' as used in Hungarian plant-protection literature. A CSALOMON trap leaflet gives 2010 as first Hungarian detection (conflict, not verified); a 2016 Hungarian paper (found by web search, not read in full) cites Sáfián & Horváth 2011 as the first find near Sopron. News reports say it has since reached every county; not verified from a primary source.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-008",
+      "claim": "The old forests of Normafa provide habitat for more than 400 beetle species, of which 6 are Natura 2000 species of EU importance and 24 more are protected in Hungary; all the Natura 2000 species are wood-eating beetles tied to dead wood.",
+      "names": {
+        "hu": [
+          "Normafa",
+          "Harang-völgy",
+          "bogarak",
+          "havasi cincér",
+          "nagy hőscincér",
+          "gyászcincér",
+          "szarvasbogár"
+        ],
+        "scientific": [
+          "Coleoptera",
+          "Rosalia alpina",
+          "Cerambyx cerdo",
+          "Morimus funereus",
+          "Lucanus cervus"
+        ],
+        "en": [
+          "beetles",
+          "Rosalia longicorn",
+          "great capricorn beetle",
+          "Morimus longhorn",
+          "stag beetle"
+        ]
+      },
+      "value": 400,
+      "range": null,
+      "unit": "beetle species (more than 400); 6 Natura 2000 species; 24 nationally protected species",
+      "place": "Old forests around Normafa (esp. along Harang-völgy and north of the Sport Hotel), District XII, Buda Hills",
+      "evidence_level": 1,
+      "level_note": "Level 1: Normafa is in District XII. Statement from WWF Hungary publication; no primary beetle survey with method found for District XII.",
+      "programme": "other",
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "Gálhidy L, Bombay B (WWF Magyarország)",
+        "year": 2016,
+        "title": "Faóriások a Normafán. A WWF Magyarország felmérése a budapesti Normafa környékén található jelentős méretű fákról, 2014-2015",
+        "journal_or_publisher": "WWF Magyarország, Budapest",
+        "doi": null,
+        "url": "https://wwf.hu/wp-content/uploads/2023/05/1462534234_WWF_Normafa_kiadvany.pdf"
+      },
+      "quote": "A Normafa öreg erdei több mint 400 bogárfajnak nyújtanak élőhelyet, amelyek között 6 az Európai Unió szempontjából is kiemelt jelentőségű ún. Natura 2000-es faj, további 24 pedig hazai védettség alatt áll.",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: WWF PDF downloaded from the cited URL 2026-11-18 and text extracted (23 pages; imprint 'Szerzők: Gálhidy László és Bombay Bálint ... WWF Magyarország, 2016')",
+        "result": "Confirmed verbatim (quote). Same paragraph: valuable species occur mainly in old forests bordering the Harang-völgy and north of the Sport Hotel; 'a Natura 2000-es fajok is mind ide tartoznak, ezek az ún. xilofág (faanyag fogyasztó) bogarak'. Tree survey: more than 750 old trees over 70 cm diameter, mainly on a 45 ha area."
+      },
+      "notes": "Not a peer-reviewed survey; the publication does not give the method or data source for the beetle count (the tree survey itself was WWF's: 750+ trees over 70 cm diameter on ~45 ha). Use as a local headline number.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-009",
+      "claim": "Large dead-wood beetles of the Normafa forests need long larval development in old or dead trees: Morimus longhorn larvae develop for 3 years in stumps, thick roots or fallen trunks, stag beetle larvae for 4-5 years in large dead roots, and great capricorn larvae bore galleries up to 1 m long in living oak wood.",
+      "names": {
+        "hu": [
+          "gyászcincér",
+          "szarvasbogár",
+          "nagy hőscincér",
+          "havasi cincér",
+          "tölgy",
+          "bükk",
+          "Normafa"
+        ],
+        "scientific": [
+          "Morimus funereus",
+          "Lucanus cervus",
+          "Cerambyx cerdo",
+          "Rosalia alpina",
+          "Quercus",
+          "Fagus sylvatica"
+        ],
+        "en": [
+          "Morimus longhorn beetle",
+          "stag beetle",
+          "great capricorn beetle",
+          "Rosalia longicorn",
+          "oak",
+          "beech"
+        ]
+      },
+      "value": null,
+      "range": [
+        3,
+        5
+      ],
+      "unit": "years of larval development (Morimus 3, stag beetle 4-5); gallery length up to 1 m (great capricorn)",
+      "place": "Old oak and beech forests, Normafa, District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1 statement in a WWF publication about Normafa; the life-history values are general species biology, not measured locally.",
+      "programme": "other",
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "Gálhidy L, Bombay B (WWF Magyarország)",
+        "year": 2016,
+        "title": "Faóriások a Normafán. A WWF Magyarország felmérése a budapesti Normafa környékén található jelentős méretű fákról, 2014-2015",
+        "journal_or_publisher": "WWF Magyarország, Budapest",
+        "doi": null,
+        "url": "https://wwf.hu/wp-content/uploads/2023/05/1462534234_WWF_Normafa_kiadvany.pdf"
+      },
+      "quote": "A gyászcincér (Morimus funereus) lárvái 3 évig fejlődnek a tuskókban ... a szarvasbogár (Lucanus cervus) is, melynek lárvái (pajorjai) a nagy, elhalt gyökerekben fejlődnek 4-5 éven át.",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: same WWF PDF text extracted and read",
+        "result": "Confirmed verbatim: gyászcincér larvae 3 years in stumps, thick roots or fallen trunks; havasi cincér larvae in sun-exposed standing dead beech trunks; nagy hőscincér larva in living oak wood, gallery 'akár 1 méter hosszú'; szarvasbogár larvae in large dead roots for 4-5 years."
+      },
+      "notes": "Rosalia alpina larvae live in sun-exposed standing dead beech trunks (no duration given). Game use: removing stumps/dead wood removes several years of larvae at once. Life-history values vary in the wider literature; not cross-checked here.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-010",
+      "claim": "The strictly protected Damon blue butterfly has its only Hungarian and Carpathian Basin site in the middle and lower Harang-völgy at Normafa; the population of 15-45 individuals found in the 2000s had shrunk to only a few individuals by about 2016, with badly timed mowing named among the threats.",
+      "names": {
+        "hu": [
+          "csíkos boglárka",
+          "homoki baltacím",
+          "Harang-völgy",
+          "Normafa"
+        ],
+        "scientific": [
+          "Polyommatus damon",
+          "Onobrychis arenaria"
+        ],
+        "en": [
+          "Damon blue",
+          "sainfoin"
+        ]
+      },
+      "value": null,
+      "range": [
+        15,
+        45
+      ],
+      "unit": "individuals in the population found in the 2000s (now 'only a few individuals')",
+      "place": "Harang-völgy meadows, Normafa, District XII",
+      "evidence_level": 1,
+      "level_note": "Level 1: Normafa (District XII).",
+      "programme": "other",
+      "study_type": "expert estimate",
+      "source": {
+        "authors": "Gálhidy L, Bombay B (WWF Magyarország)",
+        "year": 2016,
+        "title": "Faóriások a Normafán. A WWF Magyarország felmérése a budapesti Normafa környékén található jelentős méretű fákról, 2014-2015",
+        "journal_or_publisher": "WWF Magyarország, Budapest",
+        "doi": null,
+        "url": "https://wwf.hu/wp-content/uploads/2023/05/1462534234_WWF_Normafa_kiadvany.pdf"
+      },
+      "quote": "A 2000-es években talált 15-45 példányos populáció mára mindössze néhány egyedre zsugorodott.",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: same WWF PDF text extracted and read; web search for newer status",
+        "result": "Confirmed verbatim: strictly protected csíkos boglárka, 'egyetlen hazai és egyben Kárpát-medencei élőhelye a Harangvölgy középső és alsó szakasza'; 15-45 individuals in the 2000s now 'mindössze néhány egyedre zsugorodott'. Threats listed: advanced scrub encroachment on some grasslands, and elsewhere changed microclimate, drought or loss of the food plant following mowing at the wrong time ('nem megfelelő időben végzett kaszálás'). Newer population figures were searched (web) but none after 2016 were found."
+      },
+      "notes": "Same page: Normafa grasslands host 49 protected butterfly species in total. Caterpillars feed at night and are tended by ants, so ant habitat must also be kept. Adults mainly take nectar from homoki baltacím (Onobrychis arenaria; the source gives only the Hungarian name). Scrub encroachment is named as a threat alongside badly timed mowing. A Hungarian species-conservation plan for the csíkos boglárka exists on termeszetvedelem.hu (not read here); current numbers would need Duna-Ipoly National Park data.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-011",
+      "claim": "In Tübingen (Germany), urban grass areas mowed only twice a year had significantly more wild bee species than paired lawns mowed 12 times a year, and all 6 endangered bee species found occurred only on the twice-mowed areas.",
+      "names": {
+        "hu": [
+          "vadméhek",
+          "kaszálás",
+          "gyep"
+        ],
+        "scientific": [
+          "Apoidea"
+        ],
+        "en": [
+          "wild bees",
+          "mowing",
+          "lawn"
+        ]
+      },
+      "value": 6,
+      "range": null,
+      "unit": "endangered wild bee species found only on twice-a-year mowed plots (vs 12 mowings/year on lawns); 5 plot pairs, 177 individuals, 43 species in total",
+      "place": "Tübingen, Baden-Württemberg, Germany (5 paired urban plots of 200-500 m2)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Central Europe). No District XII, Budapest or Hungarian paired mowing-frequency experiment with wild-bee counts found in OpenAlex/web searches; District XII mosaic mowing (INSECT-003) has no control comparison with numbers.",
+      "programme": "other",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Wastian L, Unterweger PA, Betz O",
+        "year": 2016,
+        "title": "Influence of the reduction of urban lawn mowing on wild bee diversity (Hymenoptera, Apoidea)",
+        "journal_or_publisher": "Journal of Hymenoptera Research 49: 51-63",
+        "doi": "10.3897/jhr.49.7929",
+        "url": "https://doi.org/10.3897/jhr.49.7929"
+      },
+      "quote": "Six endangered species were found on the research areas and exclusively occurred on study plots with reduced maintenance.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI 10.3897/jhr.49.7929 resolves to cited title, 2016, J Hymenoptera Res 49:51-63 (Crossref lists Unterweger first, but the article PDF and publisher citation give Wastian L, Unterweger PA, Betz O - card order kept); open-access PDF from jhr.pensoft.net read (scite unavailable)",
+        "result": "Confirmed. Abstract: lawns mowed 12 times per year vs meadows mowed only twice per year in Tübingen; 177 individuals, 43 species; reduced maintenance had significantly higher species numbers. Methods: 5 sampling areas each split into two plots of 200-500 m2; fieldwork 2010. Results: species paired t-test p < 0.05 (n = 5); individuals p = 0.08 (trend). Discussion: 'Six endangered species were found on the research areas and exclusively occurred on study plots with reduced maintenance.'"
+      },
+      "notes": "Small study (n = 5 pairs, one season, 2010). Twice-mown plots cut end of May and end of September. Honey bees not collected. Difference in individuals only a trend (p = 0.08). Discussion cites older work that a single mowing event can cut wild bee individuals 'by up to 50%' (Hemmann et al. 1987; Oppermann and Claßen 1998) - secondary citation, not measured here.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-012",
+      "claim": "In Dresden (Germany), on urban 'butterfly meadows' mowed at most three times a year with 10-30 % left uncut each time, the per-meadow mean number of insect species (adults of seven identified groups) per visit ranged from 13.6 to 24.8, against 0-3 species on intensively mowed lawns.",
+      "names": {
+        "hu": [
+          "rovarok",
+          "nappali lepkék",
+          "zengőlegyek",
+          "egyenesszárnyúak",
+          "kaszálás",
+          "gyep"
+        ],
+        "scientific": [],
+        "en": [
+          "insects",
+          "butterflies",
+          "hoverflies",
+          "grasshoppers",
+          "mowing",
+          "lawn"
+        ]
+      },
+      "value": null,
+      "range": [
+        13.6,
+        24.8
+      ],
+      "unit": "mean number of adult insect species per visit (100 sweeps), range of the 9 meadow means; groups: bees, beetles, true bugs, grasshoppers, butterflies, robber flies, hoverflies",
+      "place": "Dresden and surroundings, Saxony, Germany (9 meadows vs 9 lawns, 2019)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Central Europe). Budapest/Hungary searched for a comparable partial-mowing study with species-per-visit numbers; none found.",
+      "programme": "other",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Wintergerst J, Kästner T, Bartel M, Schmidt C, Nuss M",
+        "year": 2021,
+        "title": "Partial mowing of urban lawns supports higher abundances and diversities of insects",
+        "journal_or_publisher": "Journal of Insect Conservation 25: 797-808",
+        "doi": "10.1007/s10841-021-00331-w",
+        "url": "https://link.springer.com/content/pdf/10.1007/s10841-021-00331-w.pdf"
+      },
+      "quote": "The mean number of species per visit on the BM ranges from 13.6–24.8 species and is significantly higher than the mean number of species on the IML, which ranges from 0–3 species",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI 10.1007/s10841-021-00331-w resolves to cited title, 5 authors, 2021, J Insect Conserv 25(5-6):797-808; open-access full text read on the Springer article page (scite unavailable)",
+        "result": "Confirmed verbatim in Results (quote). Methods: 9 butterfly meadows and 9 intensively managed lawns 'in or near the city of Dresden', 5 visits end of May to early August 2019, 100 sweeps per visit; species counts cover adult Apidae, Coleoptera, Heteroptera, Orthoptera, Papilionoidea, Asilidae and Syrphidae only. Claim reworded so the range is clearly the spread of per-meadow means, not all insects."
+      },
+      "notes": "Citizen-science project 'Flowering meadows for Saxonian butterflies'; abstract says more than 640 such meadows. Discussion: 'some mowing is required in order to prevent a meadow from becoming fallow ground'; the uncut part rotates to prevent fallow. 260 species in total across all sites. Small sample (n = 9 per group, Mann-Whitney U test p < 0.01).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-013",
+      "claim": "In the same Dresden study, mean arthropod biomass per 100 sweeps was 1.26-4.51 g on partially mowed butterfly meadows against 0.01-0.33 g on intensively mowed lawns.",
+      "names": {
+        "hu": [
+          "ízeltlábúak",
+          "kaszálás",
+          "gyep"
+        ],
+        "scientific": [],
+        "en": [
+          "arthropods",
+          "mowing",
+          "lawn"
+        ]
+      },
+      "value": null,
+      "range": [
+        1.26,
+        4.51
+      ],
+      "unit": "g arthropod biomass per 100 sweep-net strokes (mean of 5 visits per site), partially mowed meadows; intensively mowed lawns 0.01-0.33 g",
+      "place": "Dresden and surroundings, Saxony, Germany",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Central Europe); no Hungarian urban insect-biomass comparison found.",
+      "programme": "other",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Wintergerst J, Kästner T, Bartel M, Schmidt C, Nuss M",
+        "year": 2021,
+        "title": "Partial mowing of urban lawns supports higher abundances and diversities of insects",
+        "journal_or_publisher": "Journal of Insect Conservation 25: 797-808",
+        "doi": "10.1007/s10841-021-00331-w",
+        "url": "https://link.springer.com/content/pdf/10.1007/s10841-021-00331-w.pdf"
+      },
+      "quote": "The mean arthropod biomass of five visits per meadow ranges from 1.26–4.51 g on the BM as well as from 0.01–0.33 g on the IML",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves; open-access full text read on the Springer article page",
+        "result": "Confirmed verbatim in Results ('The mean arthropod biomass of five visits per meadow ranges from 1.26-4.51 g on the BM as well as from 0.01-0.33 g on the IML'); biomass is fresh weight per 100 sweeps; Mann-Whitney U, N = 9, p < 0.01."
+      },
+      "notes": "Biomass is fresh weight per 100 sweep-net strokes, not per m2. Discussion: highest biomass (mean 4.5 g) and species number (83 spp.) on BM 1708, 'which is also used as a pasture'; authors suggest low-intensity grazing can favour even higher insect diversity. Outliers driven by many grasshoppers on some meadows.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-014",
+      "claim": "Nine green roofs in Vienna hosted 90 wild bee species in one season (on average 29 ± 16.2 species per roof, from 6 to 65), and wild bee diversity and abundance were strongly positively affected by more forage (flowers) and by fine substrates.",
+      "names": {
+        "hu": [
+          "vadméhek",
+          "zöldtető",
+          "varjúháj",
+          "Bécs"
+        ],
+        "scientific": [
+          "Apoidea",
+          "Sedum"
+        ],
+        "en": [
+          "wild bees",
+          "green roof",
+          "stonecrop",
+          "Vienna"
+        ]
+      },
+      "value": 29,
+      "range": [
+        6,
+        65
+      ],
+      "unit": "wild bee species per green roof (mean ± SD 29 ± 16.2; range of the 9 roofs); 90 species and 992 individuals across all roofs, March-September 2014",
+      "place": "Vienna, Austria (9 green roofs)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Central Europe). Searched for Budapest/Hungarian green-roof pollinator studies (OpenAlex, web, Hungarian terms 'zöldtető beporzó'); none with species counts found.",
+      "programme": "other",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Kratschmer S, Kriechbaum M, Pachinger B",
+        "year": 2018,
+        "title": "Buzzing on top: Linking wild bee diversity, abundance and traits with green roof qualities",
+        "journal_or_publisher": "Urban Ecosystems 21: 429-446",
+        "doi": "10.1007/s11252-017-0726-6",
+        "url": "https://link.springer.com/content/pdf/10.1007/s11252-017-0726-6.pdf"
+      },
+      "quote": "On average (± SD), green roofs hosted 29 (± 16.2) wild bee species and 110 (± 95.3) individuals. The most diverse roof with 65 wild bee species (337 individuals) contrasted with a roof that had only six species",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI 10.1007/s11252-017-0726-6 resolves to cited title, Kratschmer/Kriechbaum/Pachinger, 2018, Urban Ecosystems 21(3):429-446; full text read on the Springer article page (scite unavailable)",
+        "result": "Confirmed and slightly corrected. Results: 'On average (± SD), green roofs hosted 29 (± 16.2) wild bee species and 110 (± 95.3) individuals. The most diverse roof with 65 wild bee species ... contrasted with a roof that had only six species'; 90 species, 992 individuals, March-September 2014; honey bees (1470) excluded. Abstract: diversity and abundance 'strongly positively affected by increasing forage availability and fine substrates' - draft named flowers only, fine substrate added."
+      },
+      "notes": "Honey bees (1470 individuals) excluded from counts. Ground-nesting bees were favoured by fine substrates. In June, when wildflower cover on roofs was low (5-15 %), flowering Sedum was an important food source. Volume/issue/pages confirmed via Crossref. Observational, 9 roofs only.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-015",
+      "claim": "In a 2022 study of 10 Budapest site pairs, grassland mown only 1-2 times a year had consistently taller vegetation than conventionally mown parks and road verges (3-4 mowings a year), and pollinator numbers tended to be higher there in spring and early summer, but by August only vegetation height still differed, and the authors judged the overall effect relatively minor because of severe drought and management mistakes.",
+      "names": {
+        "hu": [
+          "beporzók",
+          "kaszálás",
+          "Vadvirágos Budapest",
+          "Budapest",
+          "útszegély",
+          "park"
+        ],
+        "scientific": [],
+        "en": [
+          "pollinators",
+          "mowing",
+          "Wildflower Budapest",
+          "Budapest",
+          "road verge",
+          "park"
+        ]
+      },
+      "value": null,
+      "range": [
+        1,
+        2
+      ],
+      "unit": "mowings per year on treatment sites (controls 3-4 mowings/year); 1,816 pollinators and 12,134 flower units counted in 42 h of sampling across 10 site pairs, 5 occasions April-August 2022",
+      "place": "Budapest, Wildflower Budapest project sites (parks and road verges)",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). District XII data in this paper concern sown bee pastures (INSECT-016), not rare mowing; District XII monitoring (INSECT-002) gives direction only without effect sizes.",
+      "programme": "Horizon",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Süle G, Kovács-Hostyánszki A, Sárospataki M, Kelemen TI, Halassy G, Horváth A, Demeter I, Báldi A, Szigeti V",
+        "year": 2023,
+        "title": "First steps of pollinator-promoting interventions in Eastern European urban areas – positive outcomes, challenges, and recommendations",
+        "journal_or_publisher": "Urban Ecosystems 26(6): 1783-1797",
+        "doi": "10.1007/s11252-023-01420-1",
+        "url": "https://link.springer.com/content/pdf/10.1007/s11252-023-01420-1.pdf"
+      },
+      "quote": "We found positive, but due to the severe drought and management inaccuracies relatively minor effect of both interventions. ... We did not find any significant difference between the treatment and control sites in August except the vegetation height",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI 10.1007/s11252-023-01420-1 resolves to cited title, 9 authors, 2023, Urban Ecosystems 26(6):1783-1797; open-access full text read on the Springer article page (scite unavailable)",
+        "result": "Corrected and confirmed. Methods: '10 site pairs of treatment (1-2 mowings) and control (3-4 mowings/year; conventionally mown parks and road verges)'; five sampling occasions end of April to end of August 2022; 42 h, 12,134 flowers and 1,816 pollinators for this case study. Draft attributed the 'relatively minor' effect to drought only; source says drought AND management inaccuracies, and the abstract statement covers both interventions. Draft's 'more pollinators from April to July' was looser than the source (tended to be higher April and June; in May only abundance, in July only morphogroup richness)."
+      },
+      "notes": "Results text: 'Pollinator abundance, morphogroup richness, and diversity tended to be higher in the treatment sites in the beginning and middle of the season (April and June)'. Indicator analysis: hoverflies and solitary bees (April) and bumblebees (June) were linked to the rarely mown sites; pollinator guild composition did not differ significantly between treatment and control (p = 0.051). Conflict: the municipal Wildflower Budapest text (INSECT-018) says mowing went from 8-10 to 1-2 per year, while this paper's controls had 3-4 mowings/year and its Introduction says 'instead of more than two'. Funded by Horizon 2020 Safeguard (GA 101003476).",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-016",
+      "claim": "District XII's annually re-sown bee pastures (programme started in 2018) were scarcely visited by pollinators in spring and early summer because the soil was scarified and re-sown every spring, but in July and August all measured variables were significantly higher than on mown control sites, except green vegetation cover and flower abundance in August.",
+      "names": {
+        "hu": [
+          "méhlegelő",
+          "beporzók",
+          "méhbarát kerület program",
+          "Hegyvidék",
+          "XII. kerület"
+        ],
+        "scientific": [],
+        "en": [
+          "bee pasture",
+          "pollinators",
+          "Bee-friendly District",
+          "District XII"
+        ]
+      },
+      "value": 44,
+      "range": null,
+      "unit": "plant species in the Hungarian native+adventive seed mix (Mix1, 6 sites); the other 6 sites used a Dutch ornamental mix of 40 varieties; 12 site pairs; 3,197 pollinators and 19,703 flower units counted in 50 h, 2022",
+      "place": "District XII (Hegyvidék), Budapest: sown bee pastures in parks and road verges",
+      "evidence_level": 1,
+      "level_note": "Level 1 (District XII programme measured by HUN-REN Centre for Ecological Research).",
+      "programme": "Horizon",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Süle G, Kovács-Hostyánszki A, Sárospataki M, Kelemen TI, Halassy G, Horváth A, Demeter I, Báldi A, Szigeti V",
+        "year": 2023,
+        "title": "First steps of pollinator-promoting interventions in Eastern European urban areas – positive outcomes, challenges, and recommendations",
+        "journal_or_publisher": "Urban Ecosystems 26(6): 1783-1797",
+        "doi": "10.1007/s11252-023-01420-1",
+        "url": "https://link.springer.com/content/pdf/10.1007/s11252-023-01420-1.pdf"
+      },
+      "quote": "The sown flower patches provided floral resources and supported the pollinators in the second half of the season, while they were scarcely visited in spring and early summer due to the annual soil scarification and re-sowing.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves; open-access full text read on the Springer article page",
+        "result": "Corrected and confirmed. Abstract sentence (quote) verbatim. Results: 'In the second half of the season (July and August), all variables were significantly higher in the treatment sites, except the vegetation green cover and the flower abundance in August'. The draft said 'all measured flower and pollinator variables' without the exception (overstated). Methods confirm 12 site pairs, 50 h, 19,703 flowers and 3,197 pollinators; Mix1 = 44 native and adventive species (Hungarian distributor), Mix2 = 40 flower varieties from a Dutch distributor with at least 10 North American annual species; sites watered and weeded."
+      },
+      "notes": "Controls were not watered or weeded, unlike the sown sites, so the comparison is not like-for-like (authors say so). Mix2 had at least 10 North American annual species. Authors recommend native, mostly perennial seed. Hungarian programme name 'méhbarát kerület program' as used on zold.hegyvidek.hu (the paper's 'Bee-friendly District').",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-017",
+      "claim": "Of 5,917 pollinators counted in 2022 on urban green spaces in Budapest and Veszprém, 64.0 % were solitary bees, 10.5 % hoverflies, 9.9 % butterflies, 7.6 % honey bees, 6.7 % bumblebees and 1.3 % moths.",
+      "names": {
+        "hu": [
+          "magányos méhek",
+          "zengőlegyek",
+          "nappali lepkék",
+          "házi méh",
+          "poszméhek",
+          "éjszakai lepkék",
+          "Budapest",
+          "Veszprém"
+        ],
+        "scientific": [
+          "Apis mellifera",
+          "Bombus",
+          "Syrphidae"
+        ],
+        "en": [
+          "solitary bees",
+          "hoverflies",
+          "butterflies",
+          "honey bee",
+          "bumblebees",
+          "moths",
+          "Budapest",
+          "Veszprém"
+        ]
+      },
+      "value": 64.0,
+      "range": null,
+      "unit": "% of all pollinator individuals that were solitary bees (other shares in claim)",
+      "place": "Budapest (rare-mowing sites and District XII sown sites) and Veszprém, Hungary, 2022; shares pooled over both cities",
+      "evidence_level": 4,
+      "level_note": "Level 4 (corrected from 2): the shares are pooled over Budapest and Veszprém and not reported per city. 5,013 of the 5,917 pollinators (85 %) come from Budapest sites (1,816 rare-mowing + 3,197 District XII sown sites); the draft said 4,013, an arithmetic error.",
+      "programme": "Horizon",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Süle G, Kovács-Hostyánszki A, Sárospataki M, Kelemen TI, Halassy G, Horváth A, Demeter I, Báldi A, Szigeti V",
+        "year": 2023,
+        "title": "First steps of pollinator-promoting interventions in Eastern European urban areas – positive outcomes, challenges, and recommendations",
+        "journal_or_publisher": "Urban Ecosystems 26(6): 1783-1797",
+        "doi": "10.1007/s11252-023-01420-1",
+        "url": "https://link.springer.com/content/pdf/10.1007/s11252-023-01420-1.pdf"
+      },
+      "quote": "Pollinators belonged to 7.6% honey bees, 6.7% bumblebees, 64.0% solitary bees, 10.5% hoverflies, 9.9% butterflies, and 1.3% moths.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI resolves; open-access full text read on the Springer article page",
+        "result": "Confirmed verbatim in Results: 5,917 pollinators in total (904 Veszprém rare mowing, 1,816 Budapest rare mowing, 3,197 Budapest sowing) and the six group percentages as stated."
+      },
+      "notes": "Observation counts (visual, per plot), not species. Useful for a 'who visits the flowers' mechanic: honey bees were a small minority. Shares are pooled; per-city shares are not reported in the text.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-018",
+      "claim": "In the first year of the Wildflower Budapest programme (2021: 22 sites, more than 28 ha, mowing cut from 8-10 to 1-2 times a year), the number of plant species on the bee pastures at least doubled, and in some cases quadrupled, compared with control areas.",
+      "names": {
+        "hu": [
+          "méhlegelő",
+          "Vadvirágos Budapest",
+          "FŐKERT",
+          "egérárpa",
+          "Budapest"
+        ],
+        "scientific": [
+          "Hordeum murinum"
+        ],
+        "en": [
+          "bee pasture",
+          "Wildflower Budapest",
+          "wall barley",
+          "Budapest"
+        ]
+      },
+      "value": null,
+      "range": [
+        2,
+        4
+      ],
+      "unit": "times more plant species on bee pastures than on mowed control areas (first year)",
+      "place": "Budapest, 22 municipal sites in parks, roadsides and central reservations",
+      "evidence_level": 2,
+      "level_note": "Level 2 (Budapest). Grey literature: municipal article republished by the Horizon 2020 Safeguard project.",
+      "programme": "Horizon",
+      "study_type": "official data",
+      "source": {
+        "authors": "Municipality of Budapest (original Hungarian article on budapest.hu); English version posted by G. Karaboycheva (Safeguard)",
+        "year": 2022,
+        "title": "Wildflower Budapest 2021 programme: results and experiences of the first year (parts 1 and 2)",
+        "journal_or_publisher": "Safeguard project news, University of Würzburg (EU Horizon 2020, GA 101003476)",
+        "doi": null,
+        "url": "https://www.safeguard.biozentrum.uni-wuerzburg.de/News/ViewNews.aspx?NewsId=51 (part 1: https://www.safeguard.biozentrum.uni-wuerzburg.de/News/ViewNews.aspx?NewsId=50; Hungarian original: https://budapest.hu/Lapok/2022/vadviragos-budapest-eredmenyek.aspx)"
+      },
+      "quote": "The number of plant species found in bee pastures has at least doubled, and in some cases quadrupled, compared to the control areas.",
+      "verified": true,
+      "verification": {
+        "how": "Grey literature: both Safeguard news pages (NewsId=50 and 51, posted 03/06/2022) fetched 2026-11-18 in a browser and read in full",
+        "result": "Confirmed verbatim. Part 1: '22 \"insect-friendly\" green spaces ... covering a total area of more than 28 hectares'; 'instead of 8-10 mowing per year, only 1-2 mowing are done'; 10 control plots. Part 2: plant species 'at least doubled, and in some cases quadrupled, compared to the control areas'; 'More and more pollinator species have appeared'; Hordeum murinum not growing in bee pastures. Part 1 says the English text is a version of an article published on the Municipality of Budapest website."
+      },
+      "notes": "Plant species, not insects; the text gives no insect numbers. Part 2 also says shaded sites did not work and heavy public use and trampling were bad; the programme still covers only 4.5 % of the 6 million m2 of mown green space in Budapest. Conflict with INSECT-015 on control mowing frequency: this municipal text says 8-10 mowings a year before, the peer-reviewed study's controls had 3-4 mowings a year. A Telex news article (2022) reports '2-5 times' more wildlife after year one; not used.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-019",
+      "claim": "In Keszthely in 1995, a somewhat cooler than average year, the horse-chestnut leaf miner completed 3 generations, each taking about 35-50 days, with flight peaks in early May, July and early August; in Hungary it overwinters only as pupae in fallen leaves.",
+      "names": {
+        "hu": [
+          "vadgesztenyelevél-aknázómoly",
+          "fehér vadgesztenye",
+          "Keszthely"
+        ],
+        "scientific": [
+          "Cameraria ohridella",
+          "Aesculus hippocastanum"
+        ],
+        "en": [
+          "horse-chestnut leaf miner",
+          "horse chestnut",
+          "Keszthely"
+        ]
+      },
+      "value": 3,
+      "range": [
+        35,
+        50
+      ],
+      "unit": "generations per year (value); days per generation (range)",
+      "place": "Keszthely, western Hungary, 1995",
+      "evidence_level": 4,
+      "level_note": "Level 4 (Hungary). District XII: only the municipal injection subsidy (INSECT-006), no biology data. Budapest: Kerényiné Nemestóthy (1998, Növényvédelem 33(1):19-21) on Budapest damage found in AGRIS, but its summary is not online, so not used.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Czencz K, Bürgés Gy (AGRIS spelling: Burges, Gy.)",
+        "year": 1996,
+        "title": "The horse-chestnut leaf miner (Cameraria ohridella Deschka et Dimic 1986, Lep.: Lithocolletidae) [Hungarian: A vadgesztenyelevél-aknázómoly]",
+        "journal_or_publisher": "Növényvédelem 32(9): 437-444",
+        "doi": null,
+        "url": "https://agris.fao.org/search/en/records/6472260c77fd37171a72c0b9"
+      },
+      "quote": "In the year 1995, when the vegetation period was somewhat cooler than the average, 3 generations developed; the development of each generation took about 35-50 days.",
+      "verified": true,
+      "verification": {
+        "how": "AGRIS record (English summary of the Hungarian article) fetched 2026-11-18 and read; no DOI exists; Hungarian full text not available online",
+        "result": "Confirmed verbatim in the English summary: 'In the year 1995, when the vegetation period was somewhat cooler than the average, 3 generations developed; the development of each generation took about 35-50 days'; swarming peaks at the beginning of May, July and early August; overwinters 'under Hungarian conditions exclusively in pupal form in fallen leaves'. Bibliographic data match (Növényvédelem 32(9):437-444, 1996)."
+      },
+      "notes": "Verified from the English summary only; full Hungarian text not read. One year, one town. Warmer years may allow more generations; a later Hungarian plant-protection review is reported to give 3-4 generations per year, but that was not verified here. Removing fallen leaves in autumn follows logically from pupae overwintering in litter, but no Hungarian figure for its effect was found. Hungarian species name 'vadgesztenyelevél-aknázómoly' is from the AGRIS translated title of the companion Hungarian paper (Kovács & Lakatos); the District XII page uses the variant 'vadgesztenye-aknázómoly'.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-021",
+      "claim": "In Keszthely over the winter of 1994-95, about 59 % of horse-chestnut leaf miner pupae overwintered successfully, and parasitoids killed 2.8 %, mostly the wasp Pnigalio pectinicornis (55 % of parasitoids).",
+      "names": {
+        "hu": [
+          "vadgesztenyelevél-aknázómoly",
+          "fürkészdarazsak",
+          "Keszthely"
+        ],
+        "scientific": [
+          "Cameraria ohridella",
+          "Pnigalio pectinicornis"
+        ],
+        "en": [
+          "horse-chestnut leaf miner",
+          "parasitoid wasps",
+          "Keszthely"
+        ]
+      },
+      "value": 59,
+      "range": null,
+      "unit": "% successful overwintering (parasitoid mortality 2.8 %)",
+      "place": "Keszthely, western Hungary, winter 1994-95",
+      "evidence_level": 4,
+      "level_note": "Level 4 (Hungary); no Budapest or District XII overwintering data found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Czencz K, Bürgés Gy (AGRIS spelling: Burges, Gy.)",
+        "year": 1996,
+        "title": "The horse-chestnut leaf miner (Cameraria ohridella Deschka et Dimic 1986, Lep.: Lithocolletidae)",
+        "journal_or_publisher": "Növényvédelem 32(9): 437-444",
+        "doi": null,
+        "url": "https://agris.fao.org/search/en/records/6472260c77fd37171a72c0b9"
+      },
+      "quote": "the overwintering has bean \"successful\" to 59 percent, with a mortality 2,8 percent caused by parasitoids.",
+      "verified": true,
+      "verification": {
+        "how": "AGRIS record (English summary) fetched 2026-11-18 and read",
+        "result": "Confirmed verbatim: 'the overwintering has bean \"successful\" to 59 percent, with a mortality 2,8 percent caused by parasitoids'; Pnigalio pectinicornis 'found dominant (55 percent)'. Overwintering success was estimated by comparing pupal chambers in autumn 1994 with adults emerging in spring 1995."
+      },
+      "notes": "Early in the invasion (pest reached Hungary in 1993); native parasitoids may have adapted since (see Horváth & Benedek 2009, Acta Phytopathol. Entomol. Hung. 44(2), DOI 10.1556/APhyt.44.2009.2.6, which reports parasitism changing over 1999-2004 but no numbers in the abstract). 'Fürkészdarazsak' is a general Hungarian group name, not a species name; Pnigalio pectinicornis has no common Hungarian name I could find.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-022",
+      "claim": "In Sopron in 1997, more horse-chestnut leaf miners overwintered under street-row trees (average 24 adults per 100 g of fallen leaves) than in closed or mixed horse-chestnut stands (average 9 adults per 100 g).",
+      "names": {
+        "hu": [
+          "vadgesztenyelevél-aknázómoly",
+          "fehér vadgesztenye",
+          "fasor",
+          "Sopron"
+        ],
+        "scientific": [
+          "Cameraria ohridella",
+          "Aesculus hippocastanum"
+        ],
+        "en": [
+          "horse-chestnut leaf miner",
+          "horse chestnut",
+          "tree row",
+          "Sopron"
+        ]
+      },
+      "value": 24,
+      "range": [
+        9,
+        24
+      ],
+      "unit": "adults emerging per 100 g of leaf litter (row trees 24; homogeneous or mixed stands 9)",
+      "place": "Sopron, north-western Hungary, 1997",
+      "evidence_level": 4,
+      "level_note": "Level 4 (Hungary); no Budapest litter data found.",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Kovács Z, Lakatos F",
+        "year": null,
+        "title": "Observations on the overwintering and ontogenesis of Cameraria ohridella (Deschka et Dimic 1986, Lep. Lithocolletidae) [Hungarian: Megfigyelések a vadgesztenyelevél-aknázómoly ... áttelelésével és egyedfejlődésével kapcsolatban]",
+        "journal_or_publisher": "Növényvédelem (volume/pages not given in AGRIS)",
+        "doi": null,
+        "url": "https://agris.fao.org/search/en/records/64722f7f2c1d629bc978a3f2"
+      },
+      "quote": "Higher overwintering rate of C. ohridella was observed in the row trees (average of 24 adults/100 g of litter), than in either the homogeneous or the mixed stand (average of 9 adults/100 g of litter).",
+      "verified": true,
+      "verification": {
+        "how": "AGRIS record (English summary) fetched 2026-11-18 and read; publication year and volume not given in the record ('Date not provided'); web search did not find them",
+        "result": "Confirmed verbatim: row trees 'average of 24 adults/100 g of litter' vs homogeneous or mixed stand 'average of 9 adults/100 g of litter', fieldwork 1997, Sopron University authors; record says published in Növényvédelem (Hungary) with a Hungarian translated title. Pupae tolerated -23 and -19.5 degrees, so winter frost is not taken as a main population factor."
+      },
+      "notes": "Publication year missing in AGRIS (fieldwork 1997, record added 1999, so probably 1998-1999; not confirmed). Street trees in towns are the worst-hit setting, relevant to Böszörményi út row trees. Frost does not kill the pupae.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-023",
+      "claim": "Long-term faunistic surveys in the Carpathian Basin found that hoverflies, tachinid flies, most butterfly families and bumblebees declined strongly in the last two decades, with more than 90 % decline in certain butterfly species, while most stinging wasps and bees (Aculeata), horseflies and bee flies increased; the authors call the regional pollinator crisis present but moderate.",
+      "names": {
+        "hu": [
+          "zengőlegyek",
+          "nappali lepkék",
+          "poszméhek",
+          "Kárpát-medence"
+        ],
+        "scientific": [
+          "Syrphidae",
+          "Bombus"
+        ],
+        "en": [
+          "hoverflies",
+          "butterflies",
+          "bumblebees",
+          "Carpathian Basin"
+        ]
+      },
+      "value": 90,
+      "range": null,
+      "unit": "% decline (lower bound, 'more than') in certain butterfly species",
+      "place": "Carpathian Basin (Hungary, Slovakia and neighbouring regions)",
+      "evidence_level": 5,
+      "level_note": "Level 5 (Central Europe, includes Hungary). No Budapest/District XII long-term pollinator trend data found; District XII monitoring started in 2024-2025 (INSECT-001).",
+      "programme": "other",
+      "study_type": "measurement",
+      "source": {
+        "authors": "Haris A, Józan Z, Roller L, Šima P, Tóth S",
+        "year": 2024,
+        "title": "Changes in Population Densities and Species Richness of Pollinators in the Carpathian Basin during the Last 50 Years (Hymenoptera, Diptera, Lepidoptera)",
+        "journal_or_publisher": "Diversity 16(6): 328",
+        "doi": "10.3390/d16060328",
+        "url": "https://www.mdpi.com/1424-2818/16/6/328"
+      },
+      "quote": "In numerous cases, this decrease was dramatic: more than 90% decline of certain butterfly species were detected.",
+      "verified": true,
+      "verification": {
+        "how": "Crossref DOI 10.3390/d16060328 resolves to cited title, Haris/Józan/Roller/Šima/Tóth, 2024, Diversity 16(6):328; open-access abstract and full text page read at mdpi.com (scite unavailable)",
+        "result": "Confirmed verbatim in abstract: 'more than 90% decline of certain butterfly species were detected'; 'Syrphidae, Tachinidae, most of the butterfly families and bumblebees suffered a strong decline in the last two decades; other warm-loving groups like most of Aculeata and horseflies and bee flies showed a significant increase'; 'the pollinator crisis is present but moderate'. Claim extended with the authors' own hedge and the full list of increasing groups."
+      },
+      "notes": "Based on the authors' own three to four decades of faunistic surveys compared with historical data from the last 50 years, not a standardised monitoring scheme; the paper gives no Budapest-specific values. Authors see a gradual shift towards a Mediterranean-type pollinator fauna. Level 5 because the surveys span several countries of the Carpathian Basin, not Hungary alone; no Budapest or Hungary-only trend study with numbers was found in this check.",
+      "access_date": "2026-11-17"
+    },
+    {
+      "id": "INSECT-024",
+      "claim": "In the National Botanical Garden at Vácrátót near Budapest (about 27 ha, more than 3000 plant species), the species richness and abundance of flower-visiting wild bees did not differ between plants of different origin, flower colour or type, while honey bees preferred North American plants over European ones.",
+      "names": {
+        "hu": [
+          "vadméhek",
+          "házi méh",
+          "Vácrátót",
+          "Nemzeti Botanikus Kert"
+        ],
+        "scientific": [
+          "Apoidea",
+          "Apis mellifera"
+        ],
+        "en": [
+          "wild bees",
+          "honey bee",
+          "Vácrátót",
+          "National Botanical Garden"
+        ]
+      },
+      "value": 163,
+      "range": null,
+      "unit": "bee species in the plant-pollinator network (including the honey bee), on 130 observed plant species",
+      "place": "National Botanical Garden, Vácrátót (Pest county, near Budapest), Hungary",
+      "evidence_level": 3,
+      "level_note": "Level 3: Vácrátót is in Pest county (Central Hungary), outside Budapest; no comparable Budapest or District XII study on native vs non-native plants and wild bees was found in this check (OpenAlex search 'Budapest urban pollinators bees').",
+      "programme": null,
+      "study_type": "measurement",
+      "source": {
+        "authors": "Kovács-Hostyánszki A, Piross IS, Shebl MA",
+        "year": 2022,
+        "title": "Non-native plant species integrate well into plant-pollinator networks in a diverse man-made flowering plant community",
+        "journal_or_publisher": "Urban Ecosystems 25(5): 1491-1502",
+        "doi": "10.1007/s11252-022-01242-7",
+        "url": "https://link.springer.com/article/10.1007/s11252-022-01242-7"
+      },
+      "quote": "The species richness and abundance of flower-visiting wild bees did not differ among the plants of different origins and flower color and type.",
+      "access_date": "2026-11-17",
+      "verified": true,
+      "verification": {
+        "how": "Found while checking for conflicting evidence on native plants (OpenAlex search); Crossref/OpenAlex DOI resolves to the cited title, authors, 2022, Urban Ecosystems 25(5):1491-1502; open-access full text read on the Springer article page",
+        "result": "Confirmed: abstract sentence (quote) and 'Honey bee preferred North American plants over Europeans'; Methods: National Botanical Garden in Vácrátót, near Budapest, about 27 ha, more than 3000 plant species, plants observed 19 April-25 July at peak flowering; Results: network of 130 plant and 163 bee species (including honey bees); honey bee visit probability significantly higher for North American (N = 24) than European plants (N = 69), p = 0.0414."
+      },
+      "notes": "Added as nuance to the 'plant native species' advice in INSECT-016 (authors there recommend native, mostly perennial seed for bee pastures). This study is a single, very species-rich botanical garden; the authors limit their conclusion to 'diverse botanical gardens' and it does not test lawn-to-meadow conversion or seed mixes. It does not show that non-native plants are as good as native ones in ordinary parks or gardens. Not a conflict with the bee-pasture results, but it means 'only natives feed wild bees' would overstate the evidence. Honey bees had the most links in the network."
+    }
+  ]
+}

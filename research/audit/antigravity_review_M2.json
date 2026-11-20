@@ -1,0 +1,458 @@
+{
+ "module": "M2",
+ "source_draft": "/Users/csabadebreceni/.gemini/antigravity/Projects/HegyvidekSims/docs/literature/DISTRICT_XII_ECOLOGICAL_LITERATURE_REVIEW.md",
+ "lines": "172-315",
+ "access_date": "2026-11-17",
+ "audited": "2026-11-18",
+ "method_note": "scite MCP unavailable (no plan); verification via Crossref/OpenAlex, full-text PDFs (EPA, HAL, uni-sopron), PubMed Central, MTVSZ/MME/WWF grey literature, WebSearch.",
+ "items": [
+  {
+   "line": 176,
+   "claim": "Municipal 'Normafa és környéke erdészeti, dendrológiai és tájrendezési vizsgálat' covers a ~350 ha municipal management zone",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No such survey found by web search. The only Normafa tree survey found (WWF 2014-15) worked mainly on 45 ha that passed to the municipality under the Normafa law and walked ~100 ha. WWF Magyarország 'Faóriások a Normafán' survey 2014-2015 (https://wwf.hu/wp-content/uploads/2023/05/1462534234_WWF_Normafa_kiadvany.pdf)",
+   "correct_value": null
+  },
+  {
+   "line": 176,
+   "claim": "Kis-Sváb-hegy protected area is 12.1 ha",
+   "verdict": "WRONG",
+   "evidence": "MTVSZ brochure 'Természetismereti séta a Kis-Sváb-hegyen' (https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf) p.4 '6,7 hektáros természetvédelmi terület'; protected-area list p.21: Kis-Sváb-hegy (20/32/TT/91) 6,6898 ha.",
+   "correct_value": "6.69 ha (6.7 ha)"
+  },
+  {
+   "line": 176,
+   "claim": "Ördög-orom protected area is 12.0 ha",
+   "verdict": "WRONG",
+   "evidence": "MTVSZ brochure 'Természetismereti séta a Kis-Sváb-hegyen' (https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf) list p.21: Ördög-orom (20/27/TT/82) 9,4368 ha; MME 2018 'Természetismereti tanösvények Budapesten' ISBN 978-615-80925-1-7 (https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf) p.82: protection grew from a few ha and 'jelenleg már megközelíti a 20 hektárt'. Neither gives 12.0.",
+   "correct_value": "9.44 ha (older capital list) or ~20 ha (2018 book); sources differ"
+  },
+  {
+   "line": 176,
+   "claim": "Denevér úti gyep is a municipal protected area",
+   "verdict": "VERIFIED",
+   "evidence": "MTVSZ brochure 'Természetismereti séta a Kis-Sváb-hegyen' (https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf) list p.21: 'Denevér úti védett gyepfolt (20/40/TT/94) - 0,8686 ha'.",
+   "correct_value": "0.87 ha"
+  },
+  {
+   "line": 177,
+   "claim": "Budai-hegyek erdőtervezési körzet / Budakeszi Forestry Unit covers 9,153 ha",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found; a 2011 draft decree names a 'Budapesti erdőtervezési körzet', not 'Budai-hegyek'.",
+   "correct_value": null
+  },
+  {
+   "line": 177,
+   "claim": "LIFE4OakForests (LIFE16 NAT/IT/000245) and 'LIFE Biodiverz Város' provide Buda Hills baseline",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not checked in a fetched document; no data from these projects is actually used in lines 172-315. 'LIFE Biodiverz Város' not found.",
+   "correct_value": null
+  },
+  {
+   "line": 178,
+   "claim": "Cited Tier-4 literature exists: Führer 2011, Mátyás 2010, Czúcz 2011, Rasztovits 2014",
+   "verdict": "VERIFIED",
+   "evidence": "Crossref: Czúcz 10.1007/s13595-011-0011-4; Rasztovits 10.1007/s13595-013-0346-0 (true title 'The incorporation of extreme drought events improves models for beech persistence at its distribution limit' - bibliography title is garbled); Mátyás 10.37045/aslh-2010-0007 (2010, not '2010/2018'); Führer 2011 found in EPA issue PDF.",
+   "correct_value": "Correct Rasztovits title; Mátyás is 2010 only"
+  },
+  {
+   "line": 178,
+   "claim": "Csiszár et al. 2013, Allelopathy Journal 31(2):309-318",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not found in Crossref or web search. A related paper exists: Csiszár Á. 2009, 'Allelopathic effects of invasive woody plant species in Hungary', Acta Silv. Lign. Hung. 5:9-17, doi 10.37045/aslh-2009-0001.",
+   "correct_value": null
+  },
+  {
+   "line": 182,
+   "claim": "Turkey oak–sessile oak stands = 32.7% of Buda Hills forest area",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No NÉBIH/Pilisi Parkerdő document with this value found.",
+   "correct_value": null
+  },
+  {
+   "line": 183,
+   "claim": "Sessile & downy oak stands = 24.9%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 184,
+   "claim": "Hornbeam–oak = 2.0% of Buda Hills",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 185,
+   "claim": "Beech = 1.3% of Buda Hills; beech 15–22% of upper-elevation stand volume at Normafa/János-hegy/Széchenyi-hegy",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found. WWF 2014-15 found beech is more than half of trees >70 cm diameter near Normafa (419 of 777), which is a count of large trees, not stand volume.",
+   "correct_value": null
+  },
+  {
+   "line": 186,
+   "claim": "Other stands ~39.1%; Pinus nigra planted 1890s–1950s on barren dolomite, now in widespread dieback",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "39.1% and dieback not found. Partial: MTVSZ brochure 'Természetismereti séta a Kis-Sváb-hegyen' (https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf) says black pine planting in Hungary began in the late 1800s on limestone and dolomite barrens ('1800-as évek végén ... mészkő- és dolomitkopárokra'); it lists feketefenyő among the commonest aliens on Kis-Sváb-hegy.",
+   "correct_value": null
+  },
+  {
+   "line": 188,
+   "claim": "Normafa: sessile oak ~38% basal area",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No basal-area survey found. WWF 2014-15 counted 253 oaks vs 419 beeches among trees >70 cm diameter (beech > half, sessile oak ~one third).",
+   "correct_value": null
+  },
+  {
+   "line": 189,
+   "claim": "Normafa co-dominants: beech ~18%, hornbeam ~14%, Turkey oak ~12%, ash ~5%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found; WWF large-tree count contradicts beech being only 18% among big trees.",
+   "correct_value": null
+  },
+  {
+   "line": 190,
+   "claim": "Admixture ~13%: Fraxinus ornus, Q. pubescens, Tilia cordata, Acer platanoides, A. campestre, Sorbus torminalis",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Percentage not found. WWF mentions kislevelű hárs, magas kőris, hegyi juhar, gyertyán, vadgesztenye, barkócaberkenye among big trees; no %.",
+   "correct_value": null
+  },
+  {
+   "line": 192,
+   "claim": "Only ~25% of Normafa forest area is good-vitality closed canopy",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 193,
+   "claim": "~50% of Normafa forest area has incomplete canopy closure",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found.",
+   "correct_value": null
+  },
+  {
+   "line": 194,
+   "claim": "~30% of Normafa forest area is over-mature (140–200+ yr)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found (a national figure, 12.2% of growing stock over-mature, appears in Erdészettudományi Közlemények 2025, not checked).",
+   "correct_value": null
+  },
+  {
+   "line": 197,
+   "claim": "Sas-hegy (HUDI20045) is a District XII dolomite site",
+   "verdict": "WRONG",
+   "evidence": "MME 2018 'Természetismereti tanösvények Budapesten' ISBN 978-615-80925-1-7 (https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf): Sas-hegy lies ~2 km east of Ördög-orom and is a nationally protected area managed by DINPI; it is in District XI (Újbuda), not XII.",
+   "correct_value": "Sas-hegy is in District XI"
+  },
+  {
+   "line": 197,
+   "claim": "Ördög-orom is a dolomite block with dry south slopes and shady hornbeam-oak on north slopes",
+   "verdict": "VERIFIED",
+   "evidence": "MME 2018 'Természetismereti tanösvények Budapesten' ISBN 978-615-80925-1-7 (https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf) p.82-83: 'markáns dolomittömbje'; south slopes open woods with dense shrub layer, north slopes 'árnyékos gyertyános-tölgyesek'.",
+   "correct_value": null
+  },
+  {
+   "line": 198,
+   "claim": "Seseli leucospermum occurs (District XII), strict Pannonic endemic",
+   "verdict": "VERIFIED",
+   "evidence": "MME 2018 'Természetismereti tanösvények Budapesten' ISBN 978-615-80925-1-7 (https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf) p.83 (Ördög-orom): 'a fokozottan védett magyar gurgolyával (Seseli leucospermum)' on north scarps. Endemic status not stated in fetched sources.",
+   "correct_value": "Presence and strict protection verified; 'endemic' not verified here"
+  },
+  {
+   "line": 198,
+   "claim": "Pulsatilla grandis and Stipa pennata present",
+   "verdict": "VERIFIED",
+   "evidence": "MTVSZ brochure 'Természetismereti séta a Kis-Sváb-hegyen' (https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf): leánykökörcsin and hegyi árvalányhaj on Kis-Sváb-hegy; MME 2018 'Természetismereti tanösvények Budapesten' ISBN 978-615-80925-1-7 (https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf): leánykökörcsin across Ördög-orom.",
+   "correct_value": null
+  },
+  {
+   "line": 198,
+   "claim": "Ferula sadleriana, Paronychia cephalotes, Pulsatilla nigricans, Stipa pulcherrima, Erythronium dens-canis in District XII",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not found in the District XII sections of the MME 2018 book or the Kis-Sváb-hegy brochure.",
+   "correct_value": null
+  },
+  {
+   "line": 199,
+   "claim": "Grasslands threatened by lack of grazing/mowing (shrub encroachment) and by Ailanthus, Robinia, Syringa from gardens with 'allelopathic nitrogen-enrichment'",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Partial support: MTVSZ brochure 'Természetismereti séta a Kis-Sváb-hegyen' (https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf) lists Syringa vulgaris, Pinus nigra, Laburnum, Ailanthus, Acer negundo, Solidago canadensis as commonest aliens on Kis-Sváb-hegy, most probably brought in by the 1978 park-forest planting (not escaped from gardens); WWF names bálványfa and fehér akác as the biggest conservation problem in Normafa forests. 'Allelopathic nitrogen-enrichment' is not a source term; Vítková et al. 2017, For. Ecol. Manage. 384:287-302, doi 10.1016/j.foreco.2016.10.057 (PMC6143167 full text) says allelopathy is only recorded in lab experiments.",
+   "correct_value": null
+  },
+  {
+   "line": 199,
+   "claim": "Sub-claim: Ailanthus altissima and Syringa vulgaris are invasive aliens present on Kis-Sváb-hegy",
+   "verdict": "VERIFIED",
+   "evidence": "MTVSZ Kis-Sváb-hegy brochure pp.8-9 lists közönséges orgona, feketefenyő, aranyeső, bálványfa, zöld juhar, kanadai aranyvessző as the commonest aliens, woody ones 'feltehetően' introduced by the 1978 park-forest planting (not garden escapes). Card AGM2-005.",
+   "correct_value": null
+  },
+  {
+   "line": 208,
+   "claim": "FAI = 100·T(VII–VIII)/(P(V–VII)+P(VII–VIII))",
+   "verdict": "VERIFIED",
+   "evidence": "Führer et al. 2011, Időjárás 115(3):205-216, full issue PDF https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf p.205 abstract and Eq.(1) p.208.",
+   "correct_value": null
+  },
+  {
+   "line": 209,
+   "claim": "Variable definitions; July precipitation counted twice because July is peak water-demand month",
+   "verdict": "VERIFIED",
+   "evidence": "Führer et al. 2011, Időjárás 115(3):205-216, full issue PDF https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf: T = mean Jul–Aug temperature, P(V–VII) = May–Jul precipitation, P(VII–VIII) = Jul–Aug precipitation. July appears in both sums by construction; the paper calls July and August 'critical months' (not July alone).",
+   "correct_value": "Rationale: July AND August are the critical months"
+  },
+  {
+   "line": 211,
+   "claim": "FAI < 4.75 beech climate",
+   "verdict": "VERIFIED",
+   "evidence": "Führer et al. 2011, Időjárás 115(3):205-216, full issue PDF https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf: 'beech: <4.75'.",
+   "correct_value": null
+  },
+  {
+   "line": 212,
+   "claim": "4.75–6.00 hornbeam–oak",
+   "verdict": "VERIFIED",
+   "evidence": "Führer et al. 2011, Időjárás 115(3):205-216, full issue PDF https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf: 'hornbeam-oak: 4.75-6.00'.",
+   "correct_value": null
+  },
+  {
+   "line": 213,
+   "claim": "6.00–7.25 sessile oak–Turkey oak",
+   "verdict": "VERIFIED",
+   "evidence": "Führer et al. 2011, Időjárás 115(3):205-216, full issue PDF https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf: 'sessile oak and Turkey oak: 6.00-7.25'.",
+   "correct_value": null
+  },
+  {
+   "line": 214,
+   "claim": "7.25–8.50 forest-steppe (upper bound 8.50)",
+   "verdict": "WRONG",
+   "evidence": "Führer et al. 2011, Időjárás 115(3):205-216, full issue PDF https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf: forest-steppe is simply '>7.25'; no upper bound of 8.50.",
+   "correct_value": "forest-steppe: FAI > 7.25 (open-ended)"
+  },
+  {
+   "line": 215,
+   "claim": "FAI ≥ 8.50 arid non-forest steppe / semi-desert scrub",
+   "verdict": "WRONG",
+   "evidence": "Führer et al. 2011, Időjárás 115(3):205-216, full issue PDF https://epa.hu/05000/05024/00636/pdf/EPA05024_idojaras_2011_03.pdf defines no such class; highest station value in the paper is 8.3 (Csongrád).",
+   "correct_value": "No such class in Führer 2011"
+  },
+  {
+   "line": 217,
+   "claim": "EQ = 1000·T(July)/P(annual)",
+   "verdict": "VERIFIED",
+   "evidence": "Czúcz et al. 2011, Ann. For. Sci. 68:99-108, doi 10.1007/s13595-011-0011-4 (HAL hal-00930678 full text): 'mean temperature of the warmest month (July, T07) divided by annual precipitation', EQ = 1000·T07·Pann^-1.",
+   "correct_value": null
+  },
+  {
+   "line": 218,
+   "claim": "EQ 28–30 = transition where beech loses dominance to sessile oak and hornbeam",
+   "verdict": "WRONG",
+   "evidence": "Czúcz et al. 2011, Ann. For. Sci. 68:99-108, doi 10.1007/s13595-011-0011-4 (HAL hal-00930678 full text) Table 4: modelled xeric limit of (zonal) beech occurrence EQ 28.9 (Fang & Lechowicz 2006: 29.0). It is a distribution limit, not a dominance shift to oak/hornbeam.",
+   "correct_value": "EQ ≈ 28.9 = modelled xeric limit of beech distribution in Hungary"
+  },
+  {
+   "line": 218,
+   "claim": "EQ > 32 triggers acute hydraulic failure and pathogen dieback",
+   "verdict": "WRONG",
+   "evidence": "Mátyás et al. 2010, Acta Silv. Lign. Hung. 6:91-110, doi 10.37045/aslh-2010-0007 (full text): 'Recurrent summer droughts of 3 to 4 consecutive years, above mean EQ value 40-42 resulted in pest and disease attacks and mass mortality.'",
+   "correct_value": "EQ 40–42 over 3–4 consecutive drought summers"
+  },
+  {
+   "line": 221,
+   "claim": "Aspect cooling −1.2 °C and +10% valley soil moisture",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source gives these modifiers.",
+   "correct_value": null
+  },
+  {
+   "line": 225,
+   "claim": "Table 2.1 FAI/EQ values for Zones A1, A2, B, C (historical, 2025, SSP1-2.6…SSP5-8.5, EP2–EP4)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Draft's own calculation; no source, no stated climate input. Führer 2011 gives Hungarian station means only.",
+   "correct_value": null
+  },
+  {
+   "line": 248,
+   "claim": "Beech 18.0% of stand basal area in Zone A",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source (see line 189).",
+   "correct_value": null
+  },
+  {
+   "line": 249,
+   "claim": "Beech Ψ50 ≈ −3.0 to −3.4 MPa; beech failure once FAI>5.5–6.0 and 10–15 heatwave days",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No cited source gives these values; thresholds not in Führer 2011 or Czúcz 2011.",
+   "correct_value": null
+  },
+  {
+   "line": 249,
+   "claim": "Beech decline involves Biscogniauxia nummularia and Agrilus viridis after canopy opening",
+   "verdict": "VERIFIED",
+   "evidence": "Mátyás et al. 2010, Acta Silv. Lign. Hung. 6:91-110, doi 10.37045/aslh-2010-0007 (full text): in Zala county (SW Hungary) after the 2000–2004 droughts, mass mortality followed regeneration cuts that opened the canopy, with outbreak of Agrilus viridis plus Biscogniauxia nummularia and Taphrorychus bicolor. Observed in SW Hungary, not Normafa.",
+   "correct_value": "Hungary (Zala) evidence, not Normafa"
+  },
+  {
+   "line": 251,
+   "claim": "~30% of mature beech stems show crown thinning >25%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 252,
+   "claim": "Beech share trajectories under SSPs (14.2→0.1%; −82%, −97%)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Invented model output; no source.",
+   "correct_value": null
+  },
+  {
+   "line": 257,
+   "claim": "Hornbeam 14.0% + mesic 8.0% in Zone A",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 258,
+   "claim": "Hornbeam tolerates FAI up to 6.00–6.50, declines sharply >7.0",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Führer 2011 gives hornbeam–oak climate 4.75–6.00 only; no tolerance limit 6.5/7.0.",
+   "correct_value": null
+  },
+  {
+   "line": 260,
+   "claim": "Sessile oak 38% Zone A, 28% Zone B",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 261,
+   "claim": "Sessile oak Ψ50 ≈ −4.2 MPa; survives to FAI ≈ 7.25; lace bug cuts photosynthesis 30–60%; 1.5–4.5% annual stem mortality in drought years",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "None of these values found in a fetched source. Csóka et al. (doi 10.1111/afe.12362, published 2019/2020) is real but its text was not checked for a photosynthesis value.",
+   "correct_value": null
+  },
+  {
+   "line": 263,
+   "claim": "Turkey oak 12.0% Zone A, 32.7% Buda Hills",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 264,
+   "claim": "Turkey oak drought resilience up to FAI ≈ 7.8–8.0 (Rasztovits et al. 2014)",
+   "verdict": "WRONG",
+   "evidence": "Rasztovits et al. 2014 (doi 10.1007/s13595-013-0346-0, full text) models beech only; Turkey oak / FAI are not analysed.",
+   "correct_value": "Not in cited source"
+  },
+  {
+   "line": 266,
+   "claim": "Downy oak/manna ash 10.0% Zone A, 22.0% Zone B",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 267,
+   "claim": "Xeric guild Ψ50 < −5.0 MPa, tolerates FAI > 8.5–10",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 267,
+   "claim": "Fraxinus ornus stands replaced felled oak–beech forest on Kis-Sváb-hegy (context for manna ash spread)",
+   "verdict": "VERIFIED",
+   "evidence": "MME 2018 'Természetismereti tanösvények Budapesten' ISBN 978-615-80925-1-7 (https://budapest.hu/api/file/doc/termeszetismereti_tanosvenyek_budapesten_konyv_2018_web.pdf) pp.80-81: 'A II. világháborút követően a terület idős tölgy- és bükkerdeit letermelték, helyükre virágos kőrises (Fraxinus ornus) állományok települtek' (Kis-Sváb-hegy). Added context, not a draft number.",
+   "correct_value": null
+  },
+  {
+   "line": 269,
+   "claim": "Dolomite grasslands lose 1.2–3.5% open area/yr unmanaged",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source.",
+   "correct_value": null
+  },
+  {
+   "line": 269,
+   "claim": "District XII reduced mowing (2 vs 6–8 cuts) raises species richness +28–45%, soil moisture +15–22%, cools surface −3.5 to −6.0 °C (zold.hegyvidek.hu)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No zold.hegyvidek.hu page with these numbers found by search.",
+   "correct_value": null
+  },
+  {
+   "line": 272,
+   "claim": "Botta-Dukát & Balogh 2004/2008 book; Mihály & Botta-Dukát 2004",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Book titles plausible but not fetched; no value from them is quoted in the draft.",
+   "correct_value": null
+  },
+  {
+   "line": 274,
+   "claim": "Ailanthus: juvenile growth 1.5–2.5 m/yr; 300,000–350,000 samaras/tree/yr; dispersal 100–300 m; suckering 15–25 m/yr; cutting gives 3–5× shoots (50–120/m²)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No fetched source states these. Kowarik & Säumel 2007 review (doi 10.1016/j.ppees.2007.03.002) is closed access, not checked.",
+   "correct_value": null
+  },
+  {
+   "line": 275,
+   "claim": "Csiszár 2013: ailanthone reduces native germination/radicle growth by 55–85%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Citation not confirmed (see line 178). Csiszár 2009 (doi 10.37045/aslh-2009-0001) found Ailanthus among the three highest juglone-index species in a white-mustard bioassay, but gives no 55–85% figure and does not mention ailanthone.",
+   "correct_value": null
+  },
+  {
+   "line": 276,
+   "claim": "Ailanthus: zero winter dieback once Tmin<−10 °C days <2/yr; r = 0.085 yr⁻¹ rising to 0.14–0.22 in gaps >40% openness",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Invented coefficients; no source.",
+   "correct_value": null
+  },
+  {
+   "line": 278,
+   "claim": "Robinia fixes 50–150 kg N/ha/yr; robinetin flavonoids (Csiszár 2009)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Vítková et al. 2017, For. Ecol. Manage. 384:287-302, doi 10.1016/j.foreco.2016.10.057 (PMC6143167 full text) confirms N fixation is the main N source in stands but gives no kg/ha value in the text; says allelopathy is 'only recorded in laboratory experiments'. Csiszár 2009 abstract does not mention robinetin.",
+   "correct_value": null
+  },
+  {
+   "line": 278,
+   "claim": "Robinia root suckering 1.5–4.0 m/yr radially",
+   "verdict": "WRONG",
+   "evidence": "Vítková et al. 2017, For. Ecol. Manage. 384:287-302, doi 10.1016/j.foreco.2016.10.057 (PMC6143167 full text): root suckers 'grow faster (annually up to 4 m)' - this is height growth, not radial spread.",
+   "correct_value": "Suckers grow up to 4 m per year in height"
+  },
+  {
+   "line": 280,
+   "claim": "Solidago: 150–350 shoots/m², reduces native richness 60–80%, >90% PAR reduction; sites Diós-árok, Farkas-völgy, Denevér út",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source. MTVSZ brochure 'Természetismereti séta a Kis-Sváb-hegyen' (https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf) only confirms kanadai aranyvessző among commonest aliens on Kis-Sváb-hegy.",
+   "correct_value": null
+  },
+  {
+   "line": 282,
+   "claim": "Asclepias spread 1.0–3.0 m/yr; Acer negundo along Nagy-Ördög-árok and Zugliget",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source. MTVSZ brochure 'Természetismereti séta a Kis-Sváb-hegyen' (https://mtvsz.hu/uploads/files/kiadvany-termvedbp-term-ert-5-kis-svabhegy-w2.pdf) confirms zöld juhar (Acer negundo) on Kis-Sváb-hegy.",
+   "correct_value": null
+  },
+  {
+   "line": 289,
+   "claim": "Table 2.2 projected guild cover (%) under SSPs incl. invasives 4.5%→38.4% and management cut 65–80%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Invented model output; no source.",
+   "correct_value": null
+  }
+ ],
+ "totals": {
+  "items": 63,
+  "VERIFIED": 14,
+  "WRONG": 9,
+  "UNVERIFIABLE": 40,
+  "cards_written": 10
+ }
+}

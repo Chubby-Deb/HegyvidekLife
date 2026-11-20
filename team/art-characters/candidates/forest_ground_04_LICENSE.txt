@@ -1,0 +1,7 @@
+Asset: Forest Ground 04, diffuse 2K JPG
+Direct source: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_diff_2k.jpg
+Source asset page: https://polyhaven.com/a/forest_ground_04
+Licence evidence: https://polyhaven.com/license states all Poly Haven assets are licensed CC0 and links to https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded: 2026-11-18
+SHA-256: 24b8aaf4c8547305d80b0e029ec365219ab1b90748d4ca5651bdc9e75bfde5e6
+Stored in team/art-characters/candidates/, not project Assets.

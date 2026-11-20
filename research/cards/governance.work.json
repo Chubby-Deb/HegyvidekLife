@@ -1,0 +1,881 @@
+{
+ "topic": "Municipal climate governance and short-termism",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "GOV-001",
+   "claim": "District XII's climate strategy sets a target of cutting energy-related greenhouse-gas emissions by 40% by 2030 compared with 2015, from 305,621 to 183,345 tonnes CO2 per year (a saving of 122,276 t), and gives a target value of 0 for 2050.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII",
+     "Hegyvidék"
+    ]
+   },
+   "value": 40,
+   "range": [
+    183345,
+    305621
+   ],
+   "unit": "% reduction by 2030 vs 2015 (range = target and baseline in t CO2/year)",
+   "place": "Budapest District XII (Hegyvidék)",
+   "evidence_level": 1,
+   "level_note": "District XII official strategy document; highest level available.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Budapest Főváros XII. kerület Hegyvidéki Önkormányzat",
+    "year": 2022,
+    "title": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/1nr-klimastrategia"
+   },
+   "quote": "A XII. kerületben 2030-ra a 2015-ös kibocsátási értékhez képest – a SECAP-ban foglaltakkal összhangban – 40%-os kibocsátás-csökkentési cél került meghatározásra. E cél teljesülése esetén 2030-ban a kerület kibocsátása 183 345 tonna CO2 lesz",
+   "verified": true,
+   "verification": {
+    "how": "Re-fetched PDF (https://hegyvidek.hu/1nr-klimastrategia redirects to the PDF, 150 pages), extracted text with pypdf; checked table 10 (p. 74) and section 6.1 text",
+    "result": "Confirmed: 305 621 / 183 345 / 0 in table 10; 40% and 122 276 t in text. Claim softened to match 'approaches carbon neutrality' wording in vision."
+   },
+   "notes": "A target, not an achieved reduction: no monitoring report on actual district progress was found. The vision text is softer than the table: by 2050 the district 'megközelíti a karbonsemlegességet' (approaches carbon neutrality). The 40% figure is taken over from the 2019 district SECAP. Some inner pages of the PDF carry the header 'Társadalmi egyeztetési változat – nem idézhető, hivatkozható! 2022. április' while the cover says December 2022; flag mixed draft headers.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-002",
+   "claim": "In District XII's 2015 emission inventory, buildings (homes, public and service buildings) caused nearly 83% of greenhouse-gas emissions; by sector, service buildings caused about 42%, homes 40%, transport 17% and municipal buildings 1%, and the strategy says a large share of transport emissions is due to through-traffic.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 83,
+   "range": null,
+   "unit": "% of district GHG emissions from buildings (2015)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII official strategy.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+    "year": 2022,
+    "title": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/1nr-klimastrategia"
+   },
+   "quote": "A XII. kerület üvegházhatású gáz kibocsátásának közel 83%-áért a lakó- és középületek, valamint a szolgáltató épületek kibocsátása felel.",
+   "verified": true,
+   "verification": {
+    "how": "Re-fetched PDF, pypdf text; pp. 35-36 (inventory), p. 46 (83%), section 6.1 goals Dá-1 to Dá-3",
+    "result": "Confirmed 83%, 42% (service buildings and, separately, electricity), 40%, 17%, 1%, through-traffic wording. Claim corrected to state the sector split."
+   },
+   "notes": "The draft card read the 42% as electricity use. The strategy actually gives 42% twice: service buildings' share of CO2 (p. 35) and electricity's share of energy-related CO2 (p. 36 and goal Dá-2). Both are true in the source; the sector split is used here. The 83% figure is quoted from the district SECAP. Inventory totals: transport 51,643 t, total 305,621 t CO2 (table 4); forest sink estimated at 13,700 t/year.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-003",
+   "claim": "District XII's 2018 draft SECAP estimated that the municipality itself would pay on average about 83 million HUF a year for the plan's emission-cutting measures, only 3% of their total cost; the rest was expected from national and EU grants, businesses and residents.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 3,
+   "range": null,
+   "unit": "% of total mitigation cost borne by the municipality (≈83 million HUF/year, 2018-2030)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII SECAP.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Buzási A. et al. (Env-in-Cent Kft.) for Hegyvidéki Önkormányzat",
+    "year": 2018,
+    "title": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat Fenntartható Energia- és Klíma Akcióterve (SECAP)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/aktualis/hirek/secap-hegyvidek"
+   },
+   "quote": "a Hegyvidék Önkormányzata részéről évente átlagosan kb. 83 millió Ft költségráfordítást igényel a SECAP-ban meghatározott mitigációs feladatok megvalósítása, mely a mitigációs összköltség 3%-át jelenti.",
+   "verified": true,
+   "verification": {
+    "how": "Re-fetched SECAP PDF (https://hegyvidek.hu/aktualis/hirek/secap-hegyvidek redirects to the 112-page PDF, AES-encrypted with empty password; decrypted with pypdf+cryptography); section 4.3.1 p. 107 and table 19",
+    "result": "Confirmed: 'kb. 83 millió Ft' per year, 3% of mitigation total; table 19 totals 122 275 t CO2 and 331 611 million HUF, municipal column 1085 million HUF over 13 years. Every page is headed 'EGYEZTETÉSI MUNKAVÁLTOZAT' (consultation draft, 15 June 2018)."
+   },
+   "notes": "Document is marked 'Egyeztetési munkaváltozat – 2018. június 15.' (consultation draft); the adopted 2019 version may differ. Table 19 total for mitigation 2018-2030: 331,611 million HUF for 122,275 t CO2/year saving. The SECAP itself says the municipality's influence over many measures (private building retrofits, public transport) is 'meglehetősen korlátozott' (rather limited) and timing depends on available grants.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-004",
+   "claim": "The same 2018 District XII SECAP draft estimated the municipality would pay about 31 million HUF a year for adaptation measures, about 50% of their total cost, and about 1.5 million HUF a year for its 8 awareness-raising measures.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 31,
+   "range": null,
+   "unit": "million HUF per year municipal share of adaptation measures (2018-2030)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII SECAP.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Buzási A. et al. (Env-in-Cent Kft.) for Hegyvidéki Önkormányzat",
+    "year": 2018,
+    "title": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat Fenntartható Energia- és Klíma Akcióterve (SECAP)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/aktualis/hirek/secap-hegyvidek"
+   },
+   "quote": "a Hegyvidéki Önkormányzat részéről évente átlagosan kb. 31 millió Ft költségráfordítást igényel a SECAP-ban meghatározott alkalmazkodási feladatok megvalósítása, mely az adaptációs összköltség kb. 50%-át jelenti.",
+   "verified": true,
+   "verification": {
+    "how": "Same decrypted SECAP PDF, section 4.3.2 and table 20",
+    "result": "Confirmed: 'kb. 31 millió Ft' per year, 'kb. 50%' of adaptation total; 8 awareness measures 'kb. 1,5 millió Ft' per year; table 20 AH-1 6,0 million HUF 100% municipal."
+   },
+   "notes": "Examples from table 20 (13-year totals): district heat-alert plan (AH-1) 6.0 million HUF, 100% municipal; improving forest species and age structure (AZ-1) 65 million HUF. Draft version, see GOV-003.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-005",
+   "claim": "The 2018 District XII SECAP draft warned that the 40% target obliges the municipality to monitor continuously, without which reporting to the Covenant of Mayors 'will run into difficulties', and recommended creating a dedicated climate (SECAP) officer post.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Hegyvidék",
+     "Polgármesterek Klíma- és Energiaügyi Szövetsége"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII",
+     "Covenant of Mayors for Climate & Energy"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII SECAP.",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "Buzási A. et al. (Env-in-Cent Kft.) for Hegyvidéki Önkormányzat",
+    "year": 2018,
+    "title": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat Fenntartható Energia- és Klíma Akcióterve (SECAP)",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/aktualis/hirek/secap-hegyvidek"
+   },
+   "quote": "a 40%-os kibocsátás-csökkentési cél vállalása folyamatos monitoring feladatot ró az Önkormányzatra, mely híján a Polgármesterek Klíma- és Energiaügyi Szövetsége felé történő monitoring jelentések összeállítása nehézségekbe ütközik majd.",
+   "verified": true,
+   "verification": {
+    "how": "Same decrypted SECAP PDF, p. 79 and the recommendation on a SECAP officer post (p. 100)",
+    "result": "Confirmed: monitoring sentence verbatim; 'klímavédelmi (SECAP) referens pozíció létrehozását' recommended. Introduction confirms joining by 201/2016. (IX.22.) decision and 'több, mint 6600 város – Magyarországról 26 település'."
+   },
+   "notes": "Qualitative; no number. Context: District XII joined the Covenant in 2016 (decision 201/2016. (IX.22.)); SECAP in force from 2019 (per 2022 climate strategy). SECAP p. 6 says the Covenant had 'more than 6600' cities worldwide and 26 Hungarian settlements at the time.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-006",
+   "claim": "In a 2021 online survey of 1,017 District XII residents for the climate strategy, 55% reported no building-energy investment in the past five years and 60% said they plan none at all; 86% thought their plans could be done for under 2.5 million HUF.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII"
+    ]
+   },
+   "value": 60,
+   "range": [
+    55,
+    60
+   ],
+   "unit": "% of respondents (no plans / no past investment)",
+   "place": "Budapest District XII, respondents to online survey June-Oct 2021",
+   "evidence_level": 1,
+   "level_note": "District XII survey.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Env-in-Cent Kft. for Hegyvidéki Önkormányzat",
+    "year": 2022,
+    "title": "Budapest Főváros XII. kerület Hegyvidéki Önkormányzat Klímastratégiája 2030-ig, kitekintéssel 2050-re",
+    "journal_or_publisher": "Hegyvidéki Önkormányzat",
+    "doi": null,
+    "url": "https://hegyvidek.hu/1nr-klimastrategia"
+   },
+   "quote": "Megállapítható, hogy a válaszadók igen jelentős része (60%) egyáltalán nem tervez épületenergetikai beruházásokat.",
+   "verified": true,
+   "verification": {
+    "how": "Re-fetched PDF, pypdf text, section 2.3.1 (pp. 41-50)",
+    "result": "Confirmed n=1017, 55% ('az elmúlt öt évben'), 60%, 86%, 87% blocks of flats, 7% family houses, sample 'nem tekinthető reprezentatívnak'. Claim corrected: draft said 'so far', source says 'in the past five years'."
+   },
+   "notes": "Self-selected, non-representative sample: 87% live in blocks of flats, only 7% in family houses, 61% pensioner households; the strategy itself says this skews results. 1003 of 1017 had no solar panels.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-007",
+   "claim": "By ministerial decree, District XII (Hegyvidék) must pay a 'solidarity contribution' to the central budget of 2,098,326,577 HUF for 2025 and 2,392,383,984 HUF for 2026.",
+   "names": {
+    "hu": [
+     "XII. kerület",
+     "Hegyvidék",
+     "szolidaritási hozzájárulás"
+    ],
+    "scientific": [],
+    "en": [
+     "District XII",
+     "solidarity contribution"
+    ]
+   },
+   "value": 2392383984,
+   "range": [
+    2098326577,
+    2392383984
+   ],
+   "unit": "HUF per year (2025 and 2026)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "Official national legal text with a District XII row.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Nemzetgazdasági Minisztérium (NGM)",
+    "year": 2025,
+    "title": "1/2025. (II. 11.) NGM rendelet a települési önkormányzatok által 2025. évben teljesítendő önkormányzati szolidaritási hozzájárulás összegéről; 49/2025. (XII. 23.) NGM rendelet ... 2026. évben teljesítendő ...",
+    "journal_or_publisher": "Hatályos Jogszabályok Gyűjteménye (net.jogtar.hu)",
+    "doi": null,
+    "url": "https://net.jogtar.hu/jogszabaly?docid=a2500049.ngm"
+   },
+   "quote": "Budapest Budapest XII. Kerület 287 086 078 909 105 914 287 086 078 909 105 914 2 392 383 984",
+   "verified": true,
+   "verification": {
+    "how": "Re-fetched both consolidated decree pages on net.jogtar.hu (2025: in-force version 2026.X.3-; 2026: in-force version 2026.VI.19-) and parsed the annex tables",
+    "result": "Confirmed 2025: 2 098 326 577 HUF; 2026: 2 392 383 984 HUF (instalments 287 086 078 + 909 105 914 + 287 086 078 + 909 105 914). Removed unverified press items from notes."
+   },
+   "notes": "2025 URL: https://net.jogtar.hu/jogszabaly?docid=a2500001.ngm (row: 'XII. kerület 2 098 326 577'). The 2026 amount is paid in four instalments (due 26 Jan, 15 Apr, 15 Jul, 15 Oct 2026); the four parts in the decree sum exactly to 2,392,383,984. The 2026 decree was amended by 2/2026. (VI. 18.) PM rendelet; in the consolidated text in force from 19 June 2026 the District XII row is unchanged (only the Budapest city row is marked as amended). Own calculation, not from a source: the 2026 levy is roughly 20 times the ~114 million HUF/year the 2018 SECAP draft expected the district to spend on climate measures (GOV-003 + GOV-004). Press reports on later changes were not verified and are not used.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-008",
+   "claim": "The City of Budapest's solidarity contribution was set at 89,114,500,995 HUF for 2025 and 97,741,886,702 HUF for 2026, on top of separate amounts levied on each of the 23 districts (from about 1.02 to 5.32 billion HUF each in 2025, and about 1.16 to 6.00 billion HUF in 2026).",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Fővárosi Önkormányzat",
+     "szolidaritási hozzájárulás"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest",
+     "solidarity contribution"
+    ]
+   },
+   "value": 97741886702,
+   "range": [
+    89114500995,
+    97741886702
+   ],
+   "unit": "HUF per year (2025, 2026)",
+   "place": "Budapest (city level)",
+   "evidence_level": 2,
+   "level_note": "Budapest-level official data; District XII row is in GOV-007.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Nemzetgazdasági Minisztérium (NGM)",
+    "year": 2025,
+    "title": "1/2025. (II. 11.) NGM rendelet; 49/2025. (XII. 23.) NGM rendelet az önkormányzati szolidaritási hozzájárulás összegéről",
+    "journal_or_publisher": "Magyar Közlöny / net.jogtar.hu",
+    "doi": null,
+    "url": "https://net.jogtar.hu/jogszabaly?docid=a2500001.ngm"
+   },
+   "quote": "Budapest Budapest 89 114 500 995 3 Budapest Budapest I. kerület 1 139 516 082",
+   "verified": true,
+   "verification": {
+    "how": "Re-fetched both consolidated decree pages on net.jogtar.hu; parsed all 23 district rows plus the Budapest row; checked that the four 2026 instalments sum to each annual total",
+    "result": "City totals confirmed; district range corrected (2025: 1.02-5.32 bn; 2026: 1.16-6.00 bn); 2026 instalment amendment added."
+   },
+   "notes": "District extremes, read from the decree annexes: 2025 lowest V. kerület 1 019 375 904, highest XIV. kerület 5 315 097 884; 2026 lowest V. kerület 1 159 952 422, highest III. kerület 5 997 376 272. The draft card's '1.07-6.0 billion in 2025' was wrong (it mixed years). The 2026 decree was amended by 2/2026. (VI. 18.) PM rendelet: the city's annual total stayed 97 741 886 702 HUF but its schedule became 11 729 026 404 / 0 / 0 / 86 012 860 298 (2nd and 3rd instalments set to zero, the bulk moved to the 4th). Press figures on the national total and on court rulings were not verified and are not used.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-009",
+   "claim": "Across EU Covenant of Mayors signatories, only about 33% of the 'light' monitoring reports and 24% of the 'complete' monitoring reports (with an emission inventory) that were due had been submitted by the cut-off date.",
+   "names": {
+    "hu": [
+     "Polgármesterek Klíma- és Energiaügyi Szövetsége"
+    ],
+    "scientific": [],
+    "en": [
+     "Covenant of Mayors for Climate & Energy"
+    ]
+   },
+   "value": 24,
+   "range": [
+    24,
+    33
+   ],
+   "unit": "% of due monitoring reports actually submitted",
+   "place": "EU-27 and EFTA Covenant of Mayors signatories",
+   "evidence_level": 5,
+   "level_note": "EU-wide JRC assessment (wider than Central Europe; includes Hungary). Searched for a District XII or Budapest monitoring report: none found online.",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "Palermo V., Kuster C., Bezerra P., Hernandez Moral G., Treville A., Pittalis M. et al.",
+    "year": 2026,
+    "title": "Covenant of Mayors 2025 Assessment",
+    "journal_or_publisher": "Joint Research Centre, European Commission",
+    "doi": "10.2760/9171628",
+    "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC146551/JRC146551_01.pdf"
+   },
+   "quote": "approximately 33 % of ‘light’ monitoring reports and 24 % of ‘complete’ monitoring reports that were due, were actually submitted by the cut-off date of the analysis.",
+   "verified": true,
+   "verification": {
+    "how": "Crossref unavailable; OpenAlex DOI 10.2760/9171628 resolves to 'Covenant of Mayors 2025 Assessment' (2026; Palermo, Kuster, Bezerra, Hernandez Moral, Treville, Pittalis ...). Fetched JRC146551_01.pdf (140 pp.) and extracted text (section 2.4, p. 31). scite not available (no subscription).",
+    "result": "Confirmed verbatim: 33% light, 24% complete; 43% / 22% context."
+   },
+   "notes": "Report also says signatories with at least one monitoring report are 43% of those with an action plan (22% with a complete inventory). 'Due' was estimated by the JRC from years since plan approval (2 years for light, 4 for complete reports). The JRC says the low numbers 'might reflect difficulties in complying with the reporting requirements or a lack of implementation' and that results do not consider how many signatories actually reached their deadline — it does not say which explanation holds.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-010",
+   "claim": "For EU Covenant of Mayors signatories with a 2030 target and at least one monitoring inventory, the JRC forecasts a 48.5% emission cut by 2030 against a targeted mean of 57%, a delivery gap of 9 percentage points.",
+   "names": {
+    "hu": [
+     "Polgármesterek Klíma- és Energiaügyi Szövetsége"
+    ],
+    "scientific": [],
+    "en": [
+     "Covenant of Mayors"
+    ]
+   },
+   "value": 9,
+   "range": null,
+   "unit": "percentage points shortfall vs targeted 57% reduction by 2030",
+   "place": "EU-27 Covenant of Mayors signatories with monitoring inventories (forecast based on 1,134 signatories)",
+   "evidence_level": 5,
+   "level_note": "EU-wide; no Hungary-specific achievement figure found in the report.",
+   "programme": "other",
+   "study_type": "model",
+   "source": {
+    "authors": "Palermo V. et al.",
+    "year": 2026,
+    "title": "Covenant of Mayors 2025 Assessment",
+    "journal_or_publisher": "Joint Research Centre, European Commission",
+    "doi": "10.2760/9171628",
+    "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC146551/JRC146551_01.pdf"
+   },
+   "quote": "indicate a delivery gap of 9 percentage points in comparison to their targeted mean reduction of 57 %.",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves; fetched JRC PDF; executive summary (p. 7), key findings (p. 8) and conclusions",
+    "result": "Confirmed: 9 pp gap, 57% targeted mean, 48.5% forecast, n = 1 134. Claim reworded to include the 48.5% forecast."
+   },
+   "notes": "A forecast from interim inventories of 1,134 EU-27 signatories, not a measured 2030 outcome. Only cities that report are counted; non-reporting cities (most, see GOV-009) may be doing worse or better. The report concludes this suggests 'municipalities are lagging behind in the implementation of their mitigation actions'.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-011",
+   "claim": "Of the reported adaptation actions of EU Covenant of Mayors signatories, 40% are 'ongoing', 38% 'not started' and only 12% 'completed'.",
+   "names": {
+    "hu": [
+     "Polgármesterek Klíma- és Energiaügyi Szövetsége"
+    ],
+    "scientific": [],
+    "en": [
+     "Covenant of Mayors"
+    ]
+   },
+   "value": 12,
+   "range": [
+    12,
+    40
+   ],
+   "unit": "% of reported adaptation actions (completed 12, not started 38, ongoing 40)",
+   "place": "EU-27 and EFTA Covenant of Mayors signatories",
+   "evidence_level": 5,
+   "level_note": "EU-wide JRC data; no Hungarian breakdown of action status given.",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "Palermo V. et al.",
+    "year": 2026,
+    "title": "Covenant of Mayors 2025 Assessment",
+    "journal_or_publisher": "Joint Research Centre, European Commission",
+    "doi": "10.2760/9171628",
+    "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC146551/JRC146551_01.pdf"
+   },
+   "quote": "40 % of adaptation actions are reported as ‘ongoing’ while 38 % are ‘not started’. Only 12 % of the reported actions are reported as ‘completed’.",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves; fetched JRC PDF, p. 91 incl. footnote 56",
+    "result": "Confirmed verbatim: 40% ongoing, 38% not started, 12% completed; statuses homogenised into 4 categories."
+   },
+   "notes": "Self-reported status, homogenised by JRC into ongoing / completed / cancelled / not started.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-012",
+   "claim": "Hungary had 346 Covenant of Mayors signatories (covering about 8.1 million people); the 60 Hungarian action plans with a 2030 target together commit to cutting their combined base-year emissions by 52%, but only 65 municipalities (19%) reported a climate risk assessment and 58 (17%) reported adaptation actions.",
+   "names": {
+    "hu": [
+     "Magyarország",
+     "Polgármesterek Klíma- és Energiaügyi Szövetsége"
+    ],
+    "scientific": [],
+    "en": [
+     "Hungary",
+     "Covenant of Mayors"
+    ]
+   },
+   "value": 346,
+   "range": [
+    17,
+    52
+   ],
+   "unit": "signatories (range: % with adaptation actions to % committed 2030 cut)",
+   "place": "Hungary",
+   "evidence_level": 4,
+   "level_note": "Hungary-level figures from EU assessment. District XII is a signatory (since 2016, see GOV-005) but no district-level progress data found.",
+   "programme": "other",
+   "study_type": "official data",
+   "source": {
+    "authors": "Palermo V. et al.",
+    "year": 2026,
+    "title": "Covenant of Mayors 2025 Assessment",
+    "journal_or_publisher": "Joint Research Centre, European Commission",
+    "doi": "10.2760/9171628",
+    "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC146551/JRC146551_01.pdf"
+   },
+   "quote": "Hungary 60 15 744 419.0 7 547 399.6 52 %",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves; Hungary rows read in Table 14 (p. 57), Table 25 (annex, p. 117) and Table 29 (p. 121) of fetched JRC PDF",
+    "result": "Confirmed 346 / 8 105 229; 65 (19%) RVA, 58 (17%) adaptation actions; 60 plans, 15 744 419 -> 7 547 399.6, 52%. 'On average' corrected to aggregate."
+   },
+   "notes": "The 52% is an aggregate (targeted 7,547,400 t vs base 15,744,419 t CO2-eq in Table 29, column labelled 'Base year emissions in 2005'), not a mean of plan targets. Percentages in Table 14 are shares of Hungarian signatories. Commitments and plans, not achievements.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-013",
+   "claim": "In Global Covenant of Mayors data on 19,954 adaptation actions from 1,596 European signatories, cancelled or not-started actions (2,466) outnumbered started actions (1,803) in the cleaned timeline subset, the share of completed and ongoing actions 'dropped substantially' after 2020, and among social factors social inequity was the most negative predictor of completed or ongoing actions.",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": [
+     "Global Covenant of Mayors"
+    ]
+   },
+   "value": 2466,
+   "range": null,
+   "unit": "adaptation actions cancelled or not started (vs 1,705 not delayed, 69 short delay, 29 delayed)",
+   "place": "1,596 signatories in 32 European countries (Hungary included)",
+   "evidence_level": 5,
+   "level_note": "Europe-wide peer-reviewed analysis; Hungary is in the dataset but not reported separately.",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Martínez Görbig G., Flacke J., Treville A., Sliuzas R., Reckien D.",
+    "year": 2026,
+    "title": "Empirical insights on the adaptation planning-implementation gap from the Global Covenant of Mayors European signatories",
+    "journal_or_publisher": "npj Urban Sustainability",
+    "doi": "10.1038/s42949-026-00365-6",
+    "url": "https://www.nature.com/articles/s42949-026-00365-6"
+   },
+   "quote": "2466 actions were Cancelled and Not started , 1705 were classified as Not delayed , only 69 actions had Short delays , and 29 were Delayed , excluding missing data.",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves to exact title, authors (Martínez Görbig, Flacke, Treville, Sliuzas, Reckien), 2026, npj Urban Sustainability; full text fetched from nature.com and searched (Abstract, Methods, Results)",
+    "result": "Confirmed 19,954 / 1,596 / 32 countries; 2466 / 1705 / 69 / 29; 'dropped substantially'. Inequity statement narrowed to the social dimension; village exception added."
+   },
+   "notes": "Counts are from the cleaned timeline subset (missing data excluded), not all 19,954 actions: 2,466 cancelled/not started vs 1,705 not delayed + 69 short delay + 29 delayed. Delay classes are time between plan approval and start. Self-reported data cleaned by the JRC. Educational level was the strongest positive predictor; climate awareness and NGO/business involvement were also negative; private financing increased the odds of completed/ongoing actions; regional and local administrations as responsible bodies were associated with lower odds. In villages social inequity was positively associated with implementation, so the inequity finding does not hold for every settlement type. The draft said inequity was the strongest factor overall; the paper says it was the most negative within the social dimension.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-014",
+   "claim": "In a sample of EU and UK Covenant of Mayors cities that reported a monitoring inventory by 2019, emissions fell from 476 to 363 Mt CO2-eq (24%) between their baseline and monitoring years, and the regression results imply that cities in Southern, Central-Eastern and Western Europe were less effective at cutting emissions than Northern European cities.",
+   "names": {
+    "hu": [
+     "Polgármesterek Klíma- és Energiaügyi Szövetsége"
+    ],
+    "scientific": [],
+    "en": [
+     "Covenant of Mayors"
+    ]
+   },
+   "value": 24,
+   "range": null,
+   "unit": "% emission reduction, baseline inventory to monitoring inventory (sample total)",
+   "place": "EU-27 + UK Covenant of Mayors signatories with monitoring inventories (mostly Spain and Italy)",
+   "evidence_level": 5,
+   "level_note": "European sample with a Central-Eastern Europe regional dummy; no Hungary-only result. Higher levels searched (District XII, Budapest monitoring reports): none found.",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Lucchitta B., Palermo V., Melica G., Molteni T., Burro A., Bertoldi P.",
+    "year": 2023,
+    "title": "Are European cities achieving emission reduction commitments? A comparative analysis under the Covenant of Mayors initiative",
+    "journal_or_publisher": "Heliyon",
+    "doi": "10.1016/j.heliyon.2023.e23423",
+    "url": "https://europepmc.org/article/PMC/PMC10772572"
+   },
+   "quote": "the signatories in the sample have reported 476 MtCO 2 eq in their BEIs and 363 MtCO 2 eq in their MEIs, corresponding to a reduction of 113 MtCO 2 eq (24 %).",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves to exact title, authors and 2023 Heliyon; full text read from PMC (PMC10772572), Results and Discussion",
+    "result": "Confirmed 476 -> 363 MtCO2eq (24%); sample = MEIs reported via MyCovenant by 2019; 'less effective' applies to Southern, Central-Eastern and Western Europe vs Northern. Claim corrected to name all three regions."
+   },
+   "notes": "Self-reported inventories; sample dominated by Spain and Italy (authors flag this limitation). The regional result comes from dummy coefficients with Northern Europe as the omitted category; the paper does not give the size of the Central-Eastern gap in the text (shown in Fig. 2), and whether each coefficient is statistically significant was not checked from the figure. The authors say the 24% is in line with a 28% reduction by 2020 reported elsewhere (their ref. 20) for all cities with a monitoring inventory by August 2019.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-015",
+   "claim": "Interviews with officials and experts from 14 larger Hungarian cities found that the grants for writing local climate strategies were very low; in one case a county seat produced its strategy for 3-3.2 million HUF, which the authors say would pay for at most about one month of work by a few experts, and a planner said such conditions led to template-like strategies.",
+   "names": {
+    "hu": [
+     "vármegyeszékhely",
+     "KEHOP"
+    ],
+    "scientific": [],
+    "en": [
+     "county seat"
+    ]
+   },
+   "value": 3.2,
+   "range": [
+    3,
+    3.2
+   ],
+   "unit": "million HUF grant for one city climate strategy",
+   "place": "14 larger Hungarian cities incl. Budapest (city level) and county seats; 21 interviews 2020-2023",
+   "evidence_level": 4,
+   "level_note": "Hungary-wide; Budapest districts not in sample. District XII strategy (GOV-001) was drafted by a consultancy (Env-in-Cent) but its cost was not found.",
+   "programme": "other",
+   "study_type": "measurement",
+   "source": {
+    "authors": "Óvári Á., Farkas J. Zs., Kovács A. D.",
+    "year": 2024,
+    "title": "A klímavédelem realitásai a hazai városokban (Climate planning and governance in Hungarian cities)",
+    "journal_or_publisher": "Tér és Társadalom 38(1): 110-128",
+    "doi": "10.17649/TET.38.1.3512",
+    "url": "https://real.mtak.hu/192318/1/6_3512.pdf"
+   },
+   "quote": "Előfordult, hogy egy vármegyeszékhely 3-3,2 millió Ft-ból készített dokumentumot, ami irreális nagyságrend, hiszen ez a pénzügyi keret mérnökórában számolva maximum egy hónapos munkát tenne lehetővé",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI resolves to 'A klímavédelem realitásai a hazai városokban' (Óvári, Farkas, Kovács 2024, Tér és Társadalom); downloaded PDF from real.mtak.hu (DOI printed on p. 1), extracted text; companion paper abstract read via OpenAlex",
+    "result": "Confirmed quote, 14 cities / 21 interviews, half-of-interviews statement, centralisation conclusion. Claim narrowed from 'some county seats' to the single case the source reports."
+   },
+   "notes": "Interview evidence, one case ('Előfordult'), not an average. Half of interviews named external (little central money, short grant deadlines) and internal (tight local budget, untested planning routines) limits. Strategies were funded via KEHOP-1.2.1. The authors conclude that centralisation since 2008 has 'szinte teljesen' (almost completely) removed local planning and action autonomy and expect no change before 2030. The companion English paper (Óvári, Kovács, Farkas 2023, Urban Climate, 10.1016/j.uclim.2023.101465; 14 cities, 16 interviews) says the strategies show a 'high degree of uniformity' and 'create the possibility of drawing financial resources from the EU'. The 14 cities include Budapest (city level) and county seats; districts were not studied, and the 3-3.2 million HUF case is a county seat, not Budapest.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-016",
+   "claim": "Budapest's city-wide participatory budget (közösségi költségvetés) is 1 billion HUF a year and anyone over 14 who lives, works or studies in Budapest may submit ideas and vote; about 13,000 people voted in 2020-21, 22,000 in 2021-22 and 25,000 in 2022-23, with 15, 18 and 18 winning ideas.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "közösségi költségvetés"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest",
+     "participatory budgeting"
+    ]
+   },
+   "value": 1000000000,
+   "range": [
+    13000,
+    25000
+   ],
+   "unit": "HUF per year (range: voters per cycle, 2020-21 to 2022-23)",
+   "place": "Budapest (city-wide, eligible from age 14)",
+   "evidence_level": 2,
+   "level_note": "Budapest level. District XII has its own participatory schemes (reszvetel.hegyvidek.hu) but no outcome figures were found.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Fővárosi Önkormányzat (Municipality of Budapest)",
+    "year": 2024,
+    "title": "Participatory Budgeting in Budapest 2020/21 - 2023/24",
+    "journal_or_publisher": "otlet.budapest.hu",
+    "doi": null,
+    "url": "https://otlet.budapest.hu/files/participatory-budgeting-in-budapest.pdf"
+   },
+   "quote": "BUDGET PER YEAR 1 billion HUF (2 500 000 Euros) ... Any person above the age of 14 who lives, works or studies in Budapest is eligible to submit ideas and/or vote.",
+   "verified": true,
+   "verification": {
+    "how": "Fetched official PDF https://otlet.budapest.hu/files/participatory-budgeting-in-budapest.pdf (41 pp.) and extracted text; fetched welovebudapest.com article and otlet.budapest.hu home page",
+    "result": "1 bn HUF, age 14+, voters 13.000/22.000/25.000, winners 15/18/18 confirmed in PDF (pp. 3-4, 27-29). 2024 voter figure moved from claim to notes because it is press-only."
+   },
+   "notes": "There is no budget split by district. Eligibility is self-declared at registration. Later cycles: a We Love Budapest article (2024-10-17) reports 'több mint 29 ezren' voted in 2024 with 13 winners from 175 ideas on the ballot (press, not official); the city's own tracker lists 13 winners for 2023/2024 and 16 for 2024/2025 (see GOV-017). From the 2025 cycle ideas first had to gather supporters; the 300 best-supported went to expert review (otlet.budapest.hu home page). Eligibility from age 14 matters for the game audience (14-18). Own calculation: 1 bn HUF is about 1.1% of the city's 2025 solidarity contribution (GOV-008).",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-017",
+   "claim": "On the Budapest participatory budget's own project tracker, of the 80 winning ideas from five cycles (2020/21-2024/25), 36 are marked completed, 42 as under way and 2 as 'could not be implemented'; completion falls with age: 13 of 15 winners from 2020/21 and 15 of 18 from 2021/22 are completed, 8 of 18 from 2022/23, and none of the 13 from 2023/24 or the 16 from 2024/25.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "közösségi költségvetés"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest participatory budget"
+    ]
+   },
+   "value": 36,
+   "range": [
+    0,
+    80
+   ],
+   "unit": "winning ideas marked completed (of 80)",
+   "place": "Budapest (city-wide participatory budget)",
+   "evidence_level": 2,
+   "level_note": "Official city data for Budapest; no district-level participatory budget data for District XII was searched in this card.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros Önkormányzata",
+    "year": 2026,
+    "title": "Megvalósuló ötletek (Közösségi költségvetés project tracker)",
+    "journal_or_publisher": "otlet.budapest.hu",
+    "doi": null,
+    "url": "https://otlet.budapest.hu/projektek"
+   },
+   "quote": "Itt láthatod a nyertes ötleteket ... amelyeket a Főpolgármesteri Hivatal megvalósít. A megvalósulás állapotáról a projektek adatlapján tájékoztatást adunk. ... összesen: 80",
+   "verified": true,
+   "verification": {
+    "how": "Fetched https://otlet.budapest.hu/projektek with query filters campaign=1..5 and status=ready / under_construction, read the result counts and statusCode fields; also fetched the press article",
+    "result": "Total 80; completed 36, under way 42, not possible 2; per cycle completed 13/15, 15/18, 8/18, 0/13, 0/16. Card rebuilt from the official tracker (pages fetched 2026-11-18 system date). Press figures confirmed present in the article but demoted to notes."
+   },
+   "notes": "Counts read from the tracker's status filter (Megvalósult = completed, Megvalósítás alatt = under way, Nem tudott megvalósulni = could not be implemented) per cycle; a live page, so numbers will change. The 2020/21 'could not be implemented' item is 'Átjárási lehetőség a Duna-parti sétányra a Haller utcánál'. 'Under way' covers everything from preparation to construction. The draft card used a press snapshot (We Love Budapest, 2024-10-17: 17 fully done, 11 partly, 12 in planning/construction, 11 in preparation, of 51); that article was fetched and the figures are present, but it is secondary and older, so it is kept here only as context. The 2024/25 cycle is recent, so zero completions there is expected and is not evidence of failure on its own.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-018",
+   "claim": "Across 29 democracies in 1990-2016, climate policy production tended to increase as elections approached, driven by 'soft' measures (subsidies, research grants, information), while production of 'hard' measures such as taxes and regulations stayed relatively stable over the electoral term.",
+   "names": {
+    "hu": [],
+    "scientific": [],
+    "en": []
+   },
+   "value": 29,
+   "range": null,
+   "unit": "democracies studied (1990-2016)",
+   "place": "29 democracies (national level)",
+   "evidence_level": 5,
+   "level_note": "Cross-national study broader than Central Europe; whether Hungary is among the 29 was not confirmed (full text not accessible). No Hungary- or Budapest-specific study on electoral cycles and climate or adaptation spending was found.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Schulze K.",
+    "year": 2021,
+    "title": "Policy Characteristics, Electoral Cycles, and the Partisan Politics of Climate Change",
+    "journal_or_publisher": "Global Environmental Politics 21(2): 44-72",
+    "doi": "10.1162/glep_a_00593",
+    "url": "https://doi.org/10.1162/glep_a_00593"
+   },
+   "quote": "climate policy production overall tends to increase as the election approaches due to increases in “soft” policies, such as subsidies, research grants, and information instruments, and relatively stable production rates of “hard” policies",
+   "verified": true,
+   "verification": {
+    "how": "OpenAlex DOI 10.1162/glep_a_00593 resolves to exact title, Schulze K., 2021, Global Environmental Politics; abstract read via OpenAlex",
+    "result": "Confirmed in abstract; claim hedged to 'tended to increase'. Effect sizes not checked (full text paywalled)."
+   },
+   "notes": "National, not municipal. Counts policy outputs, not spending or outcomes.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-019",
+   "claim": "Budapest's first SECAP monitoring report found that the city's CO2 emissions fell by 8.7% between 2015 and 2023 ('close to 9%'), which it says falls short of the 20% that would be on schedule by 2023 for its 40%-by-2030 target.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Fővárosi Önkormányzat"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 8.7,
+   "range": [
+    8.7,
+    20
+   ],
+   "unit": "% CO2 reduction 2015-2023 (achieved 8.7; pro-rata expectation for 2023: 20)",
+   "place": "Budapest (whole city)",
+   "evidence_level": 2,
+   "level_note": "Budapest level. District XII: no monitoring report on its own 40% target was found online (searched hegyvidek.hu).",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros Önkormányzata, Klíma- és Környezetügyi Főosztály; Budapest Főváros Városépítési Tervező Kft.",
+    "year": 2025,
+    "title": "Budapest Fenntartható Energia- és Klíma Akcióterve – Monitoring 2024",
+    "journal_or_publisher": "Fővárosi Önkormányzat (budapest.hu)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/secap-2024-kla-maakcia-terv.pdf"
+   },
+   "quote": "Bár a budapesti kibocsátás közel 9%-kal csökkent 2015 óta, ez továbbra is elmarad a 2030-ra vállalt 40%-os kibocsátáscsökkenési cél időarányos, 2023-ra feltételezett 20%-os értékétől.",
+   "verified": true,
+   "verification": {
+    "how": "URL fetched 2026-11-18 (HTTP 200, 82-page PDF; PDF metadata created 2025-03-14, modified 2025-04-10); full text extracted with pypdf and searched; scite unavailable (no subscription), grey literature so DOI tools not applicable",
+    "result": "Confirmed p. 17: '2023-ra 8,7%-kal csökkent'; table total 6 109 183 t (2015) -> 5 582 855 t (2023, revised value), -9%. Confirmed p. 18: quote verbatim with 20% pro-rata value. Draft 'well short of' softened to the source's 'falls short of' (elmarad); exact 8.7% used as value."
+   },
+   "notes": "By sector 2015-2023 (p. 17 table): municipal -38%, industry -46%, transport -1%, residential -4%, services 0%. The report credits the 2023 drop in energy use per person to the mild winter and energy-saving after the energy crisis, and says the weather-corrected improvement is partly due to residents saving energy and partly to growing household energy poverty. It says the shortfall is mainly in transport, services and industry, where municipalities have only limited influence. The 2023 total is a revised value (2025 review of institutional data). Publication year 2025 taken from the PDF metadata.",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-020",
+   "claim": "Budapest's city government says it has direct influence on only 5% of the city's CO2 emissions and indirect influence on a further 27%; cutting the remaining roughly 70% depends on residents' and companies' investments and habits, which it can influence only with difficulty.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Fővárosi Önkormányzat"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 5,
+   "range": [
+    5,
+    70
+   ],
+   "unit": "% of city CO2 emissions (direct influence 5, indirect 27, remaining ≈70)",
+   "place": "Budapest",
+   "evidence_level": 2,
+   "level_note": "Budapest level; no equivalent split found for District XII (its SECAP only says influence is 'rather limited', see GOV-003).",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros Önkormányzata, Klíma- és Környezetügyi Főosztály",
+    "year": 2025,
+    "title": "Budapest Fenntartható Energia- és Klíma Akcióterve – Monitoring 2024",
+    "journal_or_publisher": "Fővárosi Önkormányzat (budapest.hu)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/secap-2024-kla-maakcia-terv.pdf"
+   },
+   "quote": "A Fővárosi Önkormányzat közvetlenül csak a kibocsátások 5%-ára van hatással ... további 27%-ra közvetett hatást gyakorol. A fennmaradó nagyjából 70% csökkentése a lakosság és a vállalatok beruházásain, használati szokásain múlik",
+   "verified": true,
+   "verification": {
+    "how": "URL fetched 2026-11-18 (HTTP 200, 82-page PDF; PDF metadata created 2025-03-14, modified 2025-04-10); full text extracted with pypdf and searched; scite unavailable (no subscription), grey literature so DOI tools not applicable",
+    "result": "Confirmed p. 18 verbatim (5%, 27%, 'nagyjából 70%'); 5% repeated p. 76. Draft 'directly controls about 5%' corrected to 'has direct influence on 5%' (source gives 5%, not 'about', and says 'hatással van', not control). Draft note's '2023 sector split 36/27/23' corrected: p. 19 gives that split without a year, while p. 17 says homes were 39.1% of CO2 in 2023."
+   },
+   "notes": "Direct influence comes through city buildings, street lighting, other public services and public transport; indirect influence through transport management (p. 18). Elsewhere (p. 76) the same report says roughly 61% of emissions are linked to the private sector, a different split; treat the 5/27/70 figures as the city's own rough estimate. Sector shares: p. 19 gives homes 36%, private and commercial transport 27%, services 23% (year not stated); p. 17 gives homes 39.1% in 2023. No equivalent split was found for District XII (its SECAP only says its influence is limited, see GOV-003).",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-021",
+   "claim": "Budapest's 2018 climate strategy committed to cutting CO2 by 15% by 2030 against 2015; the SECAP adopted in March 2021, after the city assembly elected in 2019 declared a climate emergency, set a target of at least 40% by 2030 against the same base year.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "Fővárosi Közgyűlés"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest"
+    ]
+   },
+   "value": 40,
+   "range": [
+    15,
+    40
+   ],
+   "unit": "% CO2 reduction target by 2030 vs 2015 (2018 strategy 15 -> 2021 SECAP at least 40)",
+   "place": "Budapest",
+   "evidence_level": 2,
+   "level_note": "Budapest level.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros Önkormányzata, Klíma- és Környezetügyi Főosztály",
+    "year": 2025,
+    "title": "Budapest Fenntartható Energia- és Klíma Akcióterve – Monitoring 2024",
+    "journal_or_publisher": "Fővárosi Önkormányzat (budapest.hu)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/secap-2024-kla-maakcia-terv.pdf"
+   },
+   "quote": "A Klímastratégia megalkotásával a Főváros 15%-os CO2 kibocsátás-csökkentést vállalt 2030-ig, a 2015. évi szinthez képest.",
+   "verified": true,
+   "verification": {
+    "how": "URL fetched 2026-11-18 (HTTP 200, 82-page PDF; PDF metadata created 2025-03-14, modified 2025-04-10); full text extracted with pypdf and searched; scite unavailable (no subscription), grey literature so DOI tools not applicable",
+    "result": "Confirmed p. 4: 2018 strategy 15% by 2030 vs 2015; SECAP 638/2021. (III.31.) 'legalább 40%' and '2030-ra 40%-kal ... a 2015-ös bázisévhez képest'; climate emergency 943/2019.(11.05.) by the 'újonnan megválasztott Fővárosi Közgyűlés'; 112 Mission cities. Claim adds 'at least' (source wording) and replaces the draft's 'change of city leadership' with what the source says (newly elected assembly)."
+   },
+   "notes": "Achieved so far: 8.7% by 2023 (GOV-019). The SECAP was submitted to the Covenant of Mayors in 2022. Budapest applied on 31 Jan 2022 to the EU Mission for 100 climate-neutral and smart cities and joined as one of 112 selected cities. Earlier, in 2015, the city joined the Under2 coalition (at least 80% GHG cut by 2050 vs 1990).",
+   "access_date": "2026-11-17"
+  },
+  {
+   "id": "GOV-022",
+   "claim": "According to Budapest's SECAP monitoring report, 40 of the 64 winning participatory-budget projects of the four cycles 2020/21-2023/24 served climate protection directly or indirectly; of these 40, the report's table marks 12 as completed, 5 as partly completed, 7 in planning or construction and 16 in preparation, with costs of 3-133 million HUF each.",
+   "names": {
+    "hu": [
+     "Budapest",
+     "közösségi költségvetés"
+    ],
+    "scientific": [],
+    "en": [
+     "Budapest participatory budget"
+    ]
+   },
+   "value": 40,
+   "range": [
+    3,
+    133
+   ],
+   "unit": "climate-related winning projects out of 64 (range: cost per project, million HUF)",
+   "place": "Budapest",
+   "evidence_level": 2,
+   "level_note": "Budapest level; District XII participatory outcomes not found.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Budapest Főváros Önkormányzata, Klíma- és Környezetügyi Főosztály",
+    "year": 2025,
+    "title": "Budapest Fenntartható Energia- és Klíma Akcióterve – Monitoring 2024",
+    "journal_or_publisher": "Fővárosi Önkormányzat (budapest.hu)",
+    "doi": null,
+    "url": "https://budapest.hu/api/file/doc/secap-2024-kla-maakcia-terv.pdf"
+   },
+   "quote": "Az elmúlt négy ciklus során a 64 nyertes projekt közül 40 közvetlenül vagy közvetetten szolgálta a klímavédelmet",
+   "verified": true,
+   "verification": {
+    "how": "URL fetched 2026-11-18 (HTTP 200, 82-page PDF; PDF metadata created 2025-03-14, modified 2025-04-10); full text extracted with pypdf and searched; scite unavailable (no subscription), grey literature so DOI tools not applicable",
+    "result": "Confirmed p. 74 verbatim. Table pp. 74-75 has 40 rows (5 from 2020/21, 12 from 2021/22, 16 from 2022/23, 7 from 2023/24); status symbols counted: 12 completed, 5 partly, 7 planning/construction, 16 in preparation; costs 3 to 133 million HUF (one entry '50 + 30'). Draft cost range 20-133 corrected to 3-133; status counts added."
+   },
+   "notes": "'Directly or indirectly' is the city's own broad classification. 64 winners matches GOV-016/GOV-017 (15+18+18+13). Status is as of the report (early 2025); the city's live tracker (GOV-017) is newer. Examples include the Astoria pedestrian crossing (20 M HUF, completed) and a greener Mester utca (50 M HUF, completed).",
+   "access_date": "2026-11-17"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# local_data_climaax progress
+- [x] map 2402 config fetched via /api/v2/maps/2402?include[]=data (52 data layers, 3 hazard groups)
+- [x] dataset metadata for 53 layers downloaded (meta/), full WFS GeoJSON for all layers (wfs/)
+- [x] spatial analysis done (analysis.json): house block polygon_757, 28 street blocks within 20 m of OSM Böszörményi út
+- [x] MARCAdapt D2 (Zenodo 18303828) and D3 (Zenodo 21722710) PDFs downloaded+extracted to scratchpad clx_dl/
+- [x] D2 read pp.8,17-44 (scenarios, layers, KRA severity/urgency/capacity/priority)
+- [x] Technical documentation excerpts (output summaries, feature list, Rainfall_hazard.xlsx) extracted to clx_dl/techdoc
+- [x] values.json: house block 757 + street segments 1705/1707 + ranges
+- [x] research/local_data/climaax_2402.json written (52 layers)
+- [x] research/local_data/climaax_2402.md written
+- [x] research/cards/local_climaax.json written (CLX-001..012)
+- note: map has 53 data layers (earlier line said 52). TASK COMPLETE 2026-11-18

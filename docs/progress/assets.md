@@ -1,0 +1,11 @@
+- 11:31 started assets stage (fresh: no prior progress file). Next: inspect Quaternius UBC/UAL.
+- Characters decided: UBC free = underwear-only bodies (not civilians) -> excluded. Use Kenney characterMedium (same file in all 3 packs, humanoid-style bone names, 3.77 m tall in file, faces Blender -Y) with 7 civilian skins + 2 recoloured variants, animated by Quaternius UAL1/UAL2 (non-RM) via Humanoid retargeting; Kenney idle/run kept as native fallback. Inspector: tools/blender_inspect.py.
+- Next: recolour 2 skins (tools/recolor_skin.py), copy characters, then furniture/icons/ui/audio, then ambientCG, then docs/ASSETS.md.
+- Copied Kenney_AnimatedCharacters (model, idle/run, 9 skins incl. derived humanMaleB/humanFemaleB) and Quaternius_UAL (UAL1/UAL2 non-RM FBX + licences). Next: furniture.
+- Copied Kenney_FurnitureKit: 123 FBX (no wall/floor/stairs/paneling) + SE isometric thumbnails. Next: icons.
+- Copied emotes (Style3 reaction, Style5 thought, Style8 glyph), game icons (44 white 100px), board icons (20 @128px), UI pack (Default res, 5 colours, fonts), interface/ui/impact sound subsets. Next: supplement icons (sun/tree/tram/ball/paw/cup/armchair - kenney.nl returns 403 to scripted fetches), then ambientCG.
+- ambientCG: 14 sets (8 floor, 6 wall) 1K Color/NormalGL/Roughness in Assets/ThirdParty/ambientCG_Interior/<id>/. Next: licence file, view swatches, supplement icons, ASSETS.md.
+- Supplement icons drawn (7, tools/make_supplement_icons.py). ambientCG licence written. Next: docs/ASSETS.md, check.sh, state file.
+- Ambience: OpenGameArt 'Park Ambiences' (CC0) birds -> 90 s mono loop in Assets/ThirdParty/OpenGameArt_ParkAmbience. Next: docs/ASSETS.md + state.
+- Survivor skins have stained clothes -> added humanMaleC (navy) and humanFemaleC (mustard); 9 clean looks + 2 survivors. ASSETS.md drafted; fixing details.
+- DONE: docs/ASSETS.md complete, docs/state/assets.json written (status done, notDone lists clip/verification gaps).

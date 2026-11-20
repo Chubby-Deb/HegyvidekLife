@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0de435b1989d4d2797f70004fd3988e, type: 3}
+  m_Name: IconLibrary
+  m_EditorClassIdentifier: HL.Game::HL.Game.Social.IconLibrary
+  entries:
+  - Key: need.hunger
+    Sprite: {fileID: 21300000, guid: 4e673446b0a5a4b07ae0a4f98fc8790d, type: 3}
+  - Key: need.energy
+    Sprite: {fileID: 21300000, guid: a1524d4a4558341088a0275abcf63083, type: 3}
+  - Key: need.social
+    Sprite: {fileID: 21300000, guid: ac036c678c48242e3b2328633ee1cb22, type: 3}
+  - Key: need.fun
+    Sprite: {fileID: 21300000, guid: 867beb4a1bef44947a81d55a15b9936d, type: 3}
+  - Key: need.hygiene
+    Sprite: {fileID: 21300000, guid: ca4f22236d38c4bbb89554c1df3e5732, type: 3}
+  - Key: need.comfort
+    Sprite: {fileID: 21300000, guid: ffa07bcdc8bd44b4f9139a828544a7ab, type: 3}
+  - Key: need.heat
+    Sprite: {fileID: 21300000, guid: 5b8c1eab26bbc4bf88e7141e048c0e1f, type: 3}
+  - Key: feeling.fine
+    Sprite: {fileID: 21300000, guid: df8097fbc88484a16b6044ff97ef6e27, type: 3}
+  - Key: feeling.overheated
+    Sprite: {fileID: 21300000, guid: 5b8c1eab26bbc4bf88e7141e048c0e1f, type: 3}
+  - Key: feeling.starving
+    Sprite: {fileID: 21300000, guid: 4e673446b0a5a4b07ae0a4f98fc8790d, type: 3}
+  - Key: feeling.exhausted
+    Sprite: {fileID: 21300000, guid: 77e98c30b9ec14258850335a349f0d29, type: 3}
+  - Key: feeling.lonely
+    Sprite: {fileID: 21300000, guid: 760e82498e4024829b1009736782a0e2, type: 3}
+  - Key: feeling.bored
+    Sprite: {fileID: 21300000, guid: 483e5b081ddc841c4a1d523a13e90d82, type: 3}
+  - Key: feeling.grubby
+    Sprite: {fileID: 21300000, guid: ca4f22236d38c4bbb89554c1df3e5732, type: 3}
+  - Key: feeling.sore
+    Sprite: {fileID: 21300000, guid: ffa07bcdc8bd44b4f9139a828544a7ab, type: 3}
+  - Key: feeling.cheerful
+    Sprite: {fileID: 21300000, guid: b51ce1a399c7b462bb68e009fad1a1e6, type: 3}
+  - Key: feeling.amused
+    Sprite: {fileID: 21300000, guid: 1cfa11cb2485f47ac87f3e33b05325cf, type: 3}
+  - Key: feeling.relaxed
+    Sprite: {fileID: 21300000, guid: 086f4d846c35b492192fd3b8b5926dd3, type: 3}
+  - Key: feeling.annoyed
+    Sprite: {fileID: 21300000, guid: faf766ffc146e4d99bf12962b2ab003b, type: 3}
+  - Key: feeling.embarrassed
+    Sprite: {fileID: 21300000, guid: 5129273c304a7449999a8fd6779e63f4, type: 3}
+  - Key: feeling.inspired
+    Sprite: {fileID: 21300000, guid: de42c0844955849febbd7a4d35cdaa27, type: 3}
+  - Key: mood.miserable
+    Sprite: {fileID: 21300000, guid: 760e82498e4024829b1009736782a0e2, type: 3}
+  - Key: mood.uncomfortable
+    Sprite: {fileID: 21300000, guid: 82d22e5aef1e347f88a96d7da7747fbc, type: 3}
+  - Key: mood.fine
+    Sprite: {fileID: 21300000, guid: df8097fbc88484a16b6044ff97ef6e27, type: 3}
+  - Key: mood.happy
+    Sprite: {fileID: 21300000, guid: b51ce1a399c7b462bb68e009fad1a1e6, type: 3}
+  - Key: mood.delighted
+    Sprite: {fileID: 21300000, guid: 73e6797c29ea44a788a1535d7827ec0d, type: 3}
+  - Key: topic.heat
+    Sprite: {fileID: 21300000, guid: 5b8c1eab26bbc4bf88e7141e048c0e1f, type: 3}
+  - Key: topic.shadeandtrees
+    Sprite: {fileID: 21300000, guid: 0714c41af1a65484199e07c1a86eef29, type: 3}
+  - Key: topic.tram
+    Sprite: {fileID: 21300000, guid: ef967ae17c1a1472a9276f0e573d40cf, type: 3}
+  - Key: topic.streetrenovation
+    Sprite: {fileID: 21300000, guid: 8dd81f37e1f5546658db997827a6d2bb, type: 3}
+  - Key: topic.foodandcafes
+    Sprite: {fileID: 21300000, guid: 82d48331d7e4b413d9d0fcf075fa8b0c, type: 3}
+  - Key: topic.pets
+    Sprite: {fileID: 21300000, guid: 1ae2847fb226243e5bb9e3dc1c9fc9a3, type: 3}
+  - Key: topic.football
+    Sprite: {fileID: 21300000, guid: e9038d01870a94142bb068820fe38fe8, type: 3}
+  - Key: topic.music
+    Sprite: {fileID: 21300000, guid: 5c922f83d4ff74a0eac0af13b9a6cbd7, type: 3}
+  - Key: topic.books
+    Sprite: {fileID: 21300000, guid: a7dda794d4494450fa24fe5a57f53d81, type: 3}
+  - Key: topic.gardening
+    Sprite: {fileID: 21300000, guid: 544121d9c7e9d48a4938e44c781be1db, type: 3}
+  - Key: topic.gossip
+    Sprite: {fileID: 21300000, guid: cbaff630e501a459b9389b5b86e87bea, type: 3}
+  - Key: topic.joke
+    Sprite: {fileID: 21300000, guid: 1cfa11cb2485f47ac87f3e33b05325cf, type: 3}
+  - Key: topic.compliment
+    Sprite: {fileID: 21300000, guid: 9281e6f367dc04144a0d768052dc5794, type: 3}
+  - Key: topic.complaint
+    Sprite: {fileID: 21300000, guid: bf1ae4fe73722412fa8200e38ad9027c, type: 3}
+  - Key: topic.family
+    Sprite: {fileID: 21300000, guid: b7dad74b712db4e86aa3dfb48fe4c3d0, type: 3}
+  - Key: topic.weekendplans
+    Sprite: {fileID: 21300000, guid: 21352392ee4824b9dbe14c50946a1ca3, type: 3}
+  - Key: reaction.laugh
+    Sprite: {fileID: 21300000, guid: 1cfa11cb2485f47ac87f3e33b05325cf, type: 3}
+  - Key: reaction.heart
+    Sprite: {fileID: 21300000, guid: 56c1135cdace44ef18895a91b71991e2, type: 3}
+  - Key: reaction.nod
+    Sprite: {fileID: 21300000, guid: b51ce1a399c7b462bb68e009fad1a1e6, type: 3}
+  - Key: reaction.shrug
+    Sprite: {fileID: 21300000, guid: 820f9592c15674f0daf9065fdb48a6ab, type: 3}
+  - Key: reaction.annoyed
+    Sprite: {fileID: 21300000, guid: bf1ae4fe73722412fa8200e38ad9027c, type: 3}
+  - Key: reaction.shocked
+    Sprite: {fileID: 21300000, guid: a9e226f4eb01d450c95a6d4ce063ea73, type: 3}
+  - Key: social.chat
+    Sprite: {fileID: 21300000, guid: 483e5b081ddc841c4a1d523a13e90d82, type: 3}
+  - Key: social.telljoke
+    Sprite: {fileID: 21300000, guid: 1cfa11cb2485f47ac87f3e33b05325cf, type: 3}
+  - Key: social.compliment
+    Sprite: {fileID: 21300000, guid: 9281e6f367dc04144a0d768052dc5794, type: 3}
+  - Key: social.complainaboutheat
+    Sprite: {fileID: 21300000, guid: 5b8c1eab26bbc4bf88e7141e048c0e1f, type: 3}
+  - Key: social.askaboutday
+    Sprite: {fileID: 21300000, guid: 820f9592c15674f0daf9065fdb48a6ab, type: 3}
+  - Key: social.invitein
+    Sprite: {fileID: 21300000, guid: b7dad74b712db4e86aa3dfb48fe4c3d0, type: 3}
+  - Key: social.saygoodbye
+    Sprite: {fileID: 21300000, guid: 5eddfad6e4e5c4652b1e9937627309e2, type: 3}
+  - Key: moodlet.none
+    Sprite: {fileID: 21300000, guid: df8097fbc88484a16b6044ff97ef6e27, type: 3}
+  - Key: moodlet.nicechat
+    Sprite: {fileID: 21300000, guid: 56c1135cdace44ef18895a91b71991e2, type: 3}
+  - Key: moodlet.awkwardchat
+    Sprite: {fileID: 21300000, guid: 5129273c304a7449999a8fd6779e63f4, type: 3}
+  - Key: moodlet.overheated
+    Sprite: {fileID: 21300000, guid: 5b8c1eab26bbc4bf88e7141e048c0e1f, type: 3}
+  - Key: moodlet.coolintheshade
+    Sprite: {fileID: 21300000, guid: 0714c41af1a65484199e07c1a86eef29, type: 3}
+  - Key: moodlet.wellrested
+    Sprite: {fileID: 21300000, guid: 77e98c30b9ec14258850335a349f0d29, type: 3}
+  - Key: moodlet.goodmeal
+    Sprite: {fileID: 21300000, guid: 4e673446b0a5a4b07ae0a4f98fc8790d, type: 3}
+  - Key: moodlet.lovelyroom
+    Sprite: {fileID: 21300000, guid: b7dad74b712db4e86aa3dfb48fe4c3d0, type: 3}
+  - Key: moodlet.filthysurroundings
+    Sprite: {fileID: 21300000, guid: 26a551f65b0654efeaef61bc375d5616, type: 3}
+  - Key: moodlet.newfriend
+    Sprite: {fileID: 21300000, guid: 73e6797c29ea44a788a1535d7827ec0d, type: 3}
+  - Key: moodlet.refreshed
+    Sprite: {fileID: 21300000, guid: ccd51c5d9d89348b1806eefb93ef948d, type: 3}
+  - Key: moodlet.amused
+    Sprite: {fileID: 21300000, guid: 1cfa11cb2485f47ac87f3e33b05325cf, type: 3}
+  - Key: moodlet.inspired
+    Sprite: {fileID: 21300000, guid: de42c0844955849febbd7a4d35cdaa27, type: 3}
+  - Key: moodlet.embarrassed
+    Sprite: {fileID: 21300000, guid: 5129273c304a7449999a8fd6779e63f4, type: 3}
+  - Key: moodlet.annoyed
+    Sprite: {fileID: 21300000, guid: bf1ae4fe73722412fa8200e38ad9027c, type: 3}
+  - Key: moodlet.relaxed
+    Sprite: {fileID: 21300000, guid: 086f4d846c35b492192fd3b8b5926dd3, type: 3}
+  - Key: interaction.sit_bench
+    Sprite: {fileID: 21300000, guid: ffa07bcdc8bd44b4f9139a828544a7ab, type: 3}
+  - Key: interaction.wait_shelter
+    Sprite: {fileID: 21300000, guid: ef967ae17c1a1472a9276f0e573d40cf, type: 3}
+  - Key: interaction.coffee_pastry
+    Sprite: {fileID: 21300000, guid: 82d48331d7e4b413d9d0fcf075fa8b0c, type: 3}
+  - Key: interaction.ice_cream
+    Sprite: {fileID: 21300000, guid: 0b94d3e28e103483ba3dd6c54728e137, type: 3}
+  - Key: interaction.sleep
+    Sprite: {fileID: 21300000, guid: 77e98c30b9ec14258850335a349f0d29, type: 3}
+  - Key: interaction.nap
+    Sprite: {fileID: 21300000, guid: a1524d4a4558341088a0275abcf63083, type: 3}
+  - Key: interaction.relax
+    Sprite: {fileID: 21300000, guid: ffa07bcdc8bd44b4f9139a828544a7ab, type: 3}
+  - Key: interaction.watch_tv
+    Sprite: {fileID: 21300000, guid: cbdf9527afb2b4104874082c5bdc958f, type: 3}
+  - Key: interaction.snack
+    Sprite: {fileID: 21300000, guid: 4e673446b0a5a4b07ae0a4f98fc8790d, type: 3}
+  - Key: interaction.cold_drink
+    Sprite: {fileID: 21300000, guid: 0b94d3e28e103483ba3dd6c54728e137, type: 3}
+  - Key: interaction.cook_meal
+    Sprite: {fileID: 21300000, guid: 5cce8a902582a4e00b5b5baefbe5bcc0, type: 3}
+  - Key: interaction.eat_meal
+    Sprite: {fileID: 21300000, guid: 544121d9c7e9d48a4938e44c781be1db, type: 3}
+  - Key: interaction.use_toilet
+    Sprite: {fileID: 21300000, guid: ccd51c5d9d89348b1806eefb93ef948d, type: 3}
+  - Key: interaction.shower
+    Sprite: {fileID: 21300000, guid: ca4f22236d38c4bbb89554c1df3e5732, type: 3}
+  - Key: interaction.bath
+    Sprite: {fileID: 21300000, guid: ca4f22236d38c4bbb89554c1df3e5732, type: 3}
+  - Key: interaction.wash_hands
+    Sprite: {fileID: 21300000, guid: 5eddfad6e4e5c4652b1e9937627309e2, type: 3}
+  - Key: interaction.read
+    Sprite: {fileID: 21300000, guid: a7dda794d4494450fa24fe5a57f53d81, type: 3}
+  - Key: interaction.browse
+    Sprite: {fileID: 21300000, guid: cbaff630e501a459b9389b5b86e87bea, type: 3}
+  - Key: interaction.work_from_home
+    Sprite: {fileID: 21300000, guid: c7e9a39593e5e469faf2a05190e28bdf, type: 3}
+  - Key: interaction.water_plant
+    Sprite: {fileID: 21300000, guid: 0714c41af1a65484199e07c1a86eef29, type: 3}
+  - Key: interaction.change_clothes
+    Sprite: {fileID: 21300000, guid: 22d1d3cc22a7e47548e1dcde585974ec, type: 3}
+  - Key: action.gohere
+    Sprite: {fileID: 21300000, guid: fc5b1d0400efb4a4889783a5244c169f, type: 3}
+  - Key: action.gohome
+    Sprite: {fileID: 21300000, guid: e721828b7b0494eada0fee338ddde0a7, type: 3}
+  - Key: action.gooutside
+    Sprite: {fileID: 21300000, guid: 95f8c993fb4544a389f77c65a84e1f00, type: 3}
+  - Key: ui.person
+    Sprite: {fileID: 21300000, guid: 22d1d3cc22a7e47548e1dcde585974ec, type: 3}
+  - Key: ui.money
+    Sprite: {fileID: 21300000, guid: f26495e215f17499689fba60f005383f, type: 3}
+  - Key: ui.sun
+    Sprite: {fileID: 21300000, guid: 5b8c1eab26bbc4bf88e7141e048c0e1f, type: 3}
+  - Key: ui.shade
+    Sprite: {fileID: 21300000, guid: 0714c41af1a65484199e07c1a86eef29, type: 3}
+  - Key: ui.night
+    Sprite: {fileID: 21300000, guid: 33e3a6e344c454d57a08980b2e8878fd, type: 3}
+  - Key: ui.indoors
+    Sprite: {fileID: 21300000, guid: e721828b7b0494eada0fee338ddde0a7, type: 3}
+  - Key: ui.temperature
+    Sprite: {fileID: 21300000, guid: 5b8c1eab26bbc4bf88e7141e048c0e1f, type: 3}
+  - Key: ui.fallback
+    Sprite: {fileID: 21300000, guid: 381052985215b4fb9a1c8a4add4c67b6, type: 3}
+  fallback: {fileID: 21300000, guid: 381052985215b4fb9a1c8a4add4c67b6, type: 3}
+  speechBody: {fileID: 21300000, guid: 802631520fd2049fca0c8ef5788d4ccf, type: 3}
+  speechTail: {fileID: 21300000, guid: c1d949e72032b46438bf4f3157ec4934, type: 3}
+  thoughtCloud: {fileID: 21300000, guid: 544d7a680eaa24b7390ac8f06843a604, type: 3}
+  reactionBalloons:
+  - {fileID: 21300000, guid: 36bc653b1f75f4f5190d641276d51458, type: 3}
+  - {fileID: 21300000, guid: 4a8090ef056fa4c4384a18d21bf3ce41, type: 3}
+  - {fileID: 21300000, guid: adeaa1e18c4a14800a860b3fd025f999, type: 3}
+  - {fileID: 21300000, guid: a7343a98ba4f2415881c126aa9b9cc1e, type: 3}
+  - {fileID: 21300000, guid: d6796ee10a00344c18cf2aeed6ee1f87, type: 3}
+  - {fileID: 21300000, guid: 13936233925024d319cfe0e6badcde38, type: 3}

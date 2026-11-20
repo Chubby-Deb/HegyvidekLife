@@ -1,0 +1,4 @@
+- 2026-11-16 11:31 resumed: no progress file existed; contracts+asmdefs on disk from earlier attempt. Next: verify asmdef refs, review contracts, write ARCHITECTURE.md.
+- 2026-11-16 11:35 reviewed all 10 contract files (complete, documented); added SceneNames.All, BuilderNames, ExecutionOrder, HoldReasons to GameConstants.cs; check OK. Next: write docs/ARCHITECTURE.md.
+- 2026-11-16 11:38 docs/ARCHITECTURE.md written (sections 0-10 incl. call sequences, hotkeys, save flow). Next: check.sh --tests, then one real Unity compile.
+- 2026-11-16 11:39 check.sh --tests OK; real compile OK (6 HL dlls, 0 errors). State file written: done.

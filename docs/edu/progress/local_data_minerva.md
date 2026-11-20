@@ -1,0 +1,5 @@
+- 2026-11-18 unit1 DONE: Minerva is MapGuide; mapagent open at https://minerva.bp12ker.hu/minerva/mapagent/mapagent.fcgi (anonymous session from internet.php); MapDefinition Library://XII/map/internet.MapDefinition = 596 layers, 42 groups; NO tree cadastre/heat/flood/noise layers found. Layer list in scratch.
+- 2026-11-18 unit2 DONE: Böszörményi út = parcel hrsz 7902/1 (19,415 m2, labels inside); 16a-b label in parcel 7739/1 near Ugocsa u. Tree layer 'Megtartandó fasor fa' (7/2026) has 2727 points, no attributes, 0 inside 7902/1. Full-layer scan running -> scratch scan.json
+- 2026-11-18 unit3 DONE: web docs fetched (klímastratégia 2022 PDF docID=87949; Környezetvédelmi Program 2025-29 docID=97005; LIFE in RUNOFF csapadékvíz akcióterv 2025.12 docID=103113 measure A6 p.84-85 Böszörményi út 7902/1; FŐKERT 2022 news ~30 acacia felled, 31/13 silver lindens). 88->109 tree count only in search snippet, UNVERIFIED.
+- 2026-11-18 unit4 DONE: research/local_data/minerva.md + minerva_layer_hits.json written
+- 2026-11-18 unit5 DONE: minerva.json + cards/local_minerva.json (MIN-001..014) written. TASK COMPLETE.

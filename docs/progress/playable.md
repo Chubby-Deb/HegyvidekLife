@@ -1,0 +1,13 @@
+- 2026-11-18 13:19:31 start: integration state done; next: check.sh --tests + compile
+- 2026-11-18 13:19:49 step1 OK: check.sh --tests OK, compile 0 errors; next: buildmac
+- 2026-11-18 13:24:45 step2 OK: MACBUILD OK 306 MB; next: smoke-play 90 s
+- 2026-11-18 13:26:37 smoke 1: app launches to start menu (Continue/New game/...), log no exceptions; only TMP Ellipsis font warnings. next: drive the menu via clicks, check HUD/camera
+- 2026-11-18 13:32:22 wrote Assets/Scripts/Game/Boot/PlayerSmokeCheck.cs (-smoke <dir> [-smokequit N]: injects Input System events, checks residents/HUD/camera/selection, screenshots); check.sh OK. next: rebuild mac + smoke run
+- 2026-11-18 13:38:42 smoke via virtual input devices: SMOKE RESULT OK (pan/orbit/zoom/Tab/F, HUD, 14 residents, 0 errors), app launched with open -g. next: view screenshots, PlayMode Screenshots, PLAYING.md
+- 2026-11-18 18:43:08 resume: last smoke (13:43) FAILED only 'zoom out to street overview': home-view max zoom 45 m < HomeViewSwitch leave 55 m, so scroll could never leave home view. Fixed GodCamera.homeMaxDistance 45->70. next: check.sh, rebuild, smoke
+- 2026-11-18 18:43:49 check.sh --tests OK, buildmac OK after camera fix; next: smoke run
+- 2026-11-18 18:48:13 smoke rerun after fix: SMOKE RESULT OK all 12 checks, 0 errors (needed caffeinate -u: display asleep stalls the player). next: view shots, PlayMode Screenshots, PLAYING.md
+- 2026-11-18 18:49:15 PlayMode Screenshots passed, Logs/screens refreshed (10 PNGs). next: PLAYING.md + state
+- 2026-11-18 18:50:01 wrote PLAYING.md; fixed title typo Hegyvídék->Hegyvidék in UI/Menus.cs; next: final rebuild + smoke + state
+- 2026-11-18 23:11:45 final check.sh --tests + buildmac done; next: final smoke
+- 2026-11-18 23:14:03 final smoke OK (12/12, 0 errors); wrote docs/state/playable.json status done

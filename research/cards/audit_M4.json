@@ -1,0 +1,602 @@
+{
+ "topic": "audit_M4",
+ "updated": "2026-11-17",
+ "cards": [
+  {
+   "id": "AGM4-001",
+   "claim": "Two GPS-collared wild boar sows tracked in Budapest (mainly District XII) did not leave the city area during tracking.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": 2,
+   "range": null,
+   "unit": "sows tracked",
+   "place": "Budapest, mainly District XII (2667 ha)",
+   "evidence_level": 1,
+   "level_note": "Telemetry study done mainly in Budapest District XII.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Csókás A., Schally G., Szabó L., Csányi S., Kovács F., Heltai M.",
+    "year": 2020,
+    "title": "Space use of wild boar (Sus scrofa) in Budapest: are they resident or transient city dwellers?",
+    "journal_or_publisher": "Biologia Futura 71: 39-51",
+    "doi": "10.1007/s42977-020-00010-y",
+    "url": "https://link.springer.com/article/10.1007/s42977-020-00010-y"
+   },
+   "quote": "Based on our results, we accepted our first hypothesis, as the wild boars had not left the area of Budapest.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; abstract (Crossref/OpenAlex) + Springer article page text read",
+    "result": "value present"
+   },
+   "notes": "Only two animals; tracked 430 and 265 days. A few fixes fell in Budaörs and District II."
+  },
+  {
+   "id": "AGM4-002",
+   "claim": "One GPS-tracked wild boar sow in Budapest District XII had a 90% kernel home range of 37.20 ha over the whole period and 29.22 ha in summer.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": 37.2,
+   "range": [
+    29.22,
+    37.2
+   ],
+   "unit": "ha",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "Telemetry study done mainly in Budapest District XII.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Csókás A., Schally G., Szabó L., Csányi S., Kovács F., Heltai M.",
+    "year": 2020,
+    "title": "Space use of wild boar (Sus scrofa) in Budapest: are they resident or transient city dwellers?",
+    "journal_or_publisher": "Biologia Futura 71: 39-51",
+    "doi": "10.1007/s42977-020-00010-y",
+    "url": "https://link.springer.com/article/10.1007/s42977-020-00010-y"
+   },
+   "quote": "KHR90 (total): 37.20 ... summer: 29.22 [Sow1, results section, as read from article page]",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; abstract (Crossref/OpenAlex) + Springer article page text read",
+    "result": "value present"
+   },
+   "notes": "One animal (Sow1). The second sow's KHR90 was 9.2 ha. Authors call urban home ranges 'remarkably smaller' than in natural habitats (cited KHR90 115-1410 ha) but give no 'times smaller' factor."
+  },
+  {
+   "id": "AGM4-003",
+   "claim": "The same sow's 60% kernel core area was 6.10 ha overall, and 4.69 ha in spring and 4.23 ha in summer.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": 6.1,
+   "range": [
+    4.23,
+    6.1
+   ],
+   "unit": "ha",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "Telemetry study done mainly in Budapest District XII.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Csókás A., Schally G., Szabó L., Csányi S., Kovács F., Heltai M.",
+    "year": 2020,
+    "title": "Space use of wild boar (Sus scrofa) in Budapest: are they resident or transient city dwellers?",
+    "journal_or_publisher": "Biologia Futura 71: 39-51",
+    "doi": "10.1007/s42977-020-00010-y",
+    "url": "https://link.springer.com/article/10.1007/s42977-020-00010-y"
+   },
+   "quote": "KHR60 (total): 6.10 ... spring: 4.69; summer: 4.23 [Sow1]",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; abstract (Crossref/OpenAlex) + Springer article page text read",
+    "result": "value present"
+   },
+   "notes": "One animal; second sow total KHR60 2.41 ha. Winter core area was larger (17.94 ha)."
+  },
+  {
+   "id": "AGM4-004",
+   "claim": "The same sow's minimum convex polygon ranged from 148 ha in summer 2015 to 729 ha in autumn 2014, with 1040 ha over the whole 430-day period.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": 1040,
+   "range": [
+    148,
+    729
+   ],
+   "unit": "ha",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "Telemetry study done mainly in Budapest District XII.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Csókás A., Schally G., Szabó L., Csányi S., Kovács F., Heltai M.",
+    "year": 2020,
+    "title": "Space use of wild boar (Sus scrofa) in Budapest: are they resident or transient city dwellers?",
+    "journal_or_publisher": "Biologia Futura 71: 39-51",
+    "doi": "10.1007/s42977-020-00010-y",
+    "url": "https://link.springer.com/article/10.1007/s42977-020-00010-y"
+   },
+   "quote": "MCP (total): 1040 ... autumn 2014: 729; spring 2015: 162; summer 2015: 148 [Sow1]",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title; abstract (Crossref/OpenAlex) + Springer article page text read",
+    "result": "value present"
+   },
+   "notes": "Authors note the total MCP was inflated by a few extreme points in early November. 430 days, not a calendar year."
+  },
+  {
+   "id": "AGM4-005",
+   "claim": "By mid-February 2026 District XII had caught 83 wild boars with 9 traps, run jointly with Pilisi Parkerdő; caught boars are put down because swine fever rules forbid moving them.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Hegyvidék",
+     "XII. kerület",
+     "Pilisi Parkerdő"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": 83,
+   "range": null,
+   "unit": "boars caught (cumulative)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal data reported by national news.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Telex (news)",
+    "year": 2026,
+    "title": "Már 83 vaddisznót befogott a hegyvidéki önkormányzat",
+    "journal_or_publisher": "Telex.hu, 2026-02-17",
+    "doi": null,
+    "url": "https://telex.hu/belfold/2026/02/17/budapest-hegyvidek-xii-kerulet-vaddiszno-onkormanyzat-csapda"
+   },
+   "quote": "Jelenleg 9 csapda üzemel a kerületben, és eddig 83 vaddisznót fogtak be. A befogott állatokat elaltatják, mivel a sertéspestis miatt nem lehet őket máshová áttelepíteni.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "WebFetch of article; sentences found",
+    "result": "value present"
+   },
+   "notes": "No trapping had taken place since 2019; trapping restarted autumn 2025."
+  },
+  {
+   "id": "AGM4-006",
+   "claim": "By 3 March 2026 District XII had caught 106 wild boars in total; two people released 10 caught boars from a trap.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Hegyvidék",
+     "XII. kerület"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": 106,
+   "range": null,
+   "unit": "boars caught (cumulative)",
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal data reported by news.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Telex (news)",
+    "year": 2026,
+    "title": "Fotón, ahogy valaki kiengedi a XII. kerületi befogott vaddisznókat, az önkormányzat feljelentést tett",
+    "journal_or_publisher": "Telex.hu, 2026-03-03",
+    "doi": null,
+    "url": "https://telex.hu/belfold/2026/03/03/xii-kerulet-vaddiszno-csapda-elengedes-rendorseg"
+   },
+   "quote": "Eddig összesen 106 vaddisznót fogtak be.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "WebFetch of article; sentence found",
+    "result": "value present"
+   },
+   "notes": "Cumulative since trapping restarted in autumn 2025."
+  },
+  {
+   "id": "AGM4-007",
+   "claim": "Experts quoted by 444.hu estimate that 300-500 wild boars may live in the Buda Hills within and just outside the Budapest city limits.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "Budai-hegység",
+     "Budapest"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": null,
+   "range": [
+    300,
+    500
+   ],
+   "unit": "individuals",
+   "place": "Buda Hills inside and just outside Budapest",
+   "evidence_level": 2,
+   "level_note": "Covers Budapest's Buda Hills, not District XII alone; no District XII-only count found (444.hu 2026-08 says exact stock unknown).",
+   "programme": null,
+   "study_type": "expert estimate",
+   "source": {
+    "authors": "444.hu (news)",
+    "year": 2025,
+    "title": "Szabotázs a hegyvidéki éjszakában: elindult a harc a budapesti vaddisznók ellen",
+    "journal_or_publisher": "444.hu, 2025-10-13",
+    "doi": null,
+    "url": "https://444.hu/2025/10/13/szabotazs-a-hegyvideki-ejszakaban-elindult-a-harc-a-budapesti-vaddisznok-ellen"
+   },
+   "quote": "A szakemberek szerint 300-500 példány élhet a városhatáron belül és közvetlenül azon kívül a Budai-hegység területén.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "WebFetch of article; sentence found",
+    "result": "value present"
+   },
+   "notes": "Unnamed experts; 'élhet' (may live) - an estimate, not a count."
+  },
+  {
+   "id": "AGM4-008",
+   "claim": "A Leslie-matrix model of published wild boar vital rates found population growth most sensitive to adult survival in poor conditions and to juvenile survival in good conditions (good mast, mild winter).",
+   "names": {
+    "hu": [
+     "vaddisznó"
+    ],
+    "scientific": [
+     "Sus scrofa"
+    ],
+    "en": [
+     "wild boar"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": "elasticity",
+   "place": "European wild boar (published vital rates)",
+   "evidence_level": 5,
+   "level_note": "Europe-wide model; no District XII, Budapest or Hungarian demographic model found.",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Bieber C., Ruf T.",
+    "year": 2005,
+    "title": "Population dynamics in wild boar Sus scrofa: ecology, elasticity of growth rate and implications for the management of pulsed resource consumers",
+    "journal_or_publisher": "Journal of Applied Ecology 42(6): 1203-1213",
+    "doi": "10.1111/j.1365-2664.2005.01094.x",
+    "url": "https://doi.org/10.1111/j.1365-2664.2005.01094.x"
+   },
+   "quote": "elasticity of λ to adult survival was highest in poor environments [e(Padult) = 0·36, e(Pjuvenile) = 0·22], the elasticity of λ to juvenile survival was highest under good conditions",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title + OpenAlex abstract states values",
+    "result": "value present"
+   },
+   "notes": "'Good conditions' combine food (beech/oak mast) and winter climate."
+  },
+  {
+   "id": "AGM4-009",
+   "claim": "In the same model, more frequent full beech mast years led to a rapid rise in wild boar population growth rate.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "bükk"
+    ],
+    "scientific": [
+     "Sus scrofa",
+     "Fagus sylvatica"
+    ],
+    "en": [
+     "wild boar",
+     "beech"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "European wild boar (model)",
+   "evidence_level": 5,
+   "level_note": "Europe-wide model; nothing local found.",
+   "programme": null,
+   "study_type": "model",
+   "source": {
+    "authors": "Bieber C., Ruf T.",
+    "year": 2005,
+    "title": "Population dynamics in wild boar Sus scrofa: ecology, elasticity of growth rate and implications for the management of pulsed resource consumers",
+    "journal_or_publisher": "Journal of Applied Ecology 42(6): 1203-1213",
+    "doi": "10.1111/j.1365-2664.2005.01094.x",
+    "url": "https://doi.org/10.1111/j.1365-2664.2005.01094.x"
+   },
+   "quote": "Modelling different beech mast scenarios showed that an increase in full mast frequency will lead to a rapid increase in λ.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title + OpenAlex abstract states values",
+    "result": "value present"
+   },
+   "notes": "Authors also found 'some indication' of more full masts in recent decades."
+  },
+  {
+   "id": "AGM4-010",
+   "claim": "Across Europe, wild boar population increases are strongly associated with increasingly mild winters, with region-specific threshold temperatures; plentiful beech nuts can outweigh the effect of cold winters.",
+   "names": {
+    "hu": [
+     "vaddisznó",
+     "bükk"
+    ],
+    "scientific": [
+     "Sus scrofa",
+     "Fagus sylvatica"
+    ],
+    "en": [
+     "wild boar",
+     "beech"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Europe (multi-country hunting-bag data)",
+   "evidence_level": 5,
+   "level_note": "Europe-wide analysis; no Hungary-specific equivalent found.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Vetter S.G., Ruf T., Bieber C., Arnold W.",
+    "year": 2015,
+    "title": "What Is a Mild Winter? Regional Differences in Within-Species Responses to Climate Change",
+    "journal_or_publisher": "PLOS ONE 10(7): e0132178",
+    "doi": "10.1371/journal.pone.0132178",
+    "url": "https://doi.org/10.1371/journal.pone.0132178"
+   },
+   "quote": "population increases across Europe are strongly associated with increasingly mild winters, yet with region-specific threshold temperatures for the onset of exponential growth",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "Crossref DOI resolves to title + OpenAlex abstract states values",
+    "result": "value present"
+   },
+   "notes": "The draft cited this as Global Change Biology 21(8); the real paper is PLOS ONE. Analysis based on long-term population indices; study_type classed as measurement (statistical analysis of observed data)."
+  },
+  {
+   "id": "AGM4-011",
+   "claim": "In District XII, the Budakeszi úti-forrás and the Hangya-forrás have dried up, and the Szarvas-kút on Hármaskút-tető no longer exists; the Ibolya-forrás now holds only a little water.",
+   "names": {
+    "hu": [
+     "Budakeszi úti-forrás",
+     "Hangya-forrás",
+     "Szarvas-kút",
+     "Hármaskút-tető",
+     "Ibolya-forrás",
+     "Csillagvölgy",
+     "Hegyvidék"
+    ],
+    "scientific": [],
+    "en": []
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII municipal publication.",
+   "programme": null,
+   "study_type": "review",
+   "source": {
+    "authors": "Barta B., Földváry G., Horváth Zs., Márton Zs.",
+    "year": 2024,
+    "title": "Vízben rejlő értékeink",
+    "journal_or_publisher": "Hegyvidéki Zöld Iroda, Budapest",
+    "doi": null,
+    "url": "https://zold.hegyvidek.hu/tudastar/kiadvanyok/vizben-rejlo-ertekeink"
+   },
+   "quote": "volt a Budakeszi úti-forrás, amelynek vize még az 1960-as évek végén megtalálható volt, de mára elapadt. Ugyanígy járt ... a Hangya-forrás is",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded from Zöld Iroda page and text extracted (pp.37-38)",
+    "result": "value present"
+   },
+   "notes": "No cause or date of drying is given; the booklet does not link it to climate change. No '15 springs, 6 dry' count found."
+  },
+  {
+   "id": "AGM4-012",
+   "claim": "A HUN-REN Centre for Ecological Research survey of the Béka-tó near Normafa recorded two amphibians: smooth newt and agile frog.",
+   "names": {
+    "hu": [
+     "Béka-tó",
+     "Normafa",
+     "pettyes gőte",
+     "erdei béka"
+    ],
+    "scientific": [
+     "Lissotriton vulgaris",
+     "Rana dalmatina"
+    ],
+    "en": [
+     "smooth newt",
+     "agile frog"
+    ]
+   },
+   "value": 2,
+   "range": null,
+   "unit": "amphibian species listed",
+   "place": "Béka-tó, Normafa, Budapest District XII",
+   "evidence_level": 1,
+   "level_note": "District XII site, municipal publication.",
+   "programme": null,
+   "study_type": "measurement",
+   "source": {
+    "authors": "Barta B., Földváry G., Horváth Zs., Márton Zs.",
+    "year": 2024,
+    "title": "Vízben rejlő értékeink",
+    "journal_or_publisher": "Hegyvidéki Zöld Iroda, Budapest",
+    "doi": null,
+    "url": "https://zold.hegyvidek.hu/tudastar/kiadvanyok/vizben-rejlo-ertekeink"
+   },
+   "quote": "Kétéltűek: Pettyes gőte (Lissotriton vulgaris) ... Erdei béka (Rana dalmatina)",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF text extracted (pp.24-26)",
+    "result": "value present"
+   },
+   "notes": "Common toad (Bufo bufo) is not listed. Booklet also notes high ammonium in the pond can be dangerous for organisms."
+  },
+  {
+   "id": "AGM4-013",
+   "claim": "The pannongyík is strictly protected in Hungary (nominal value 250,000 Ft) and is on Annex IV, but not Annex II, of the EU Habitats Directive, so it is not a Natura 2000 designating species.",
+   "names": {
+    "hu": [
+     "pannongyík"
+    ],
+    "scientific": [
+     "Ablepharus kitaibelii fitzingeri"
+    ],
+    "en": [
+     "Pannonian snake-eyed skink"
+    ]
+   },
+   "value": 250000,
+   "range": null,
+   "unit": "HUF (nominal conservation value)",
+   "place": "Hungary",
+   "evidence_level": 4,
+   "level_note": "National legal status; applies everywhere in Hungary including Sas-hegy.",
+   "programme": null,
+   "study_type": "official data",
+   "source": {
+    "authors": "Harmos K., Halpern B. (compilers)",
+    "year": 2024,
+    "title": "Fajmegőrzési terv: pannongyík (Ablepharus kitaibelii fitzingeri)",
+    "journal_or_publisher": "Agrárminisztérium Természetmegőrzési Főosztály (LIFE-IP GRASSLAND-HU)",
+    "doi": null,
+    "url": "https://termeszetvedelem.hu/wp-content/uploads/2024/09/Fajmegorzesi-terv-Pannongyik_honlap_2024.pdf"
+   },
+   "quote": "Magyarországon fokozottan védett faj, továbbá szerepel az élőhelyvédelmi irányelv IV. mellékletében ... de nem szerepel a II. mellékletben, tehát nem Natura 2000 jelölő faj.",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded and text extracted; value found in text",
+    "result": "value present"
+   },
+   "notes": "Value set by 13/2001 KöM rendelet. The draft wrongly said Annex II & IV."
+  },
+  {
+   "id": "AGM4-014",
+   "claim": "Invasive woody plants that typically threaten pannongyík habitats are black locust, tree of heaven and lilac.",
+   "names": {
+    "hu": [
+     "pannongyík",
+     "fehér akác",
+     "mirigyes bálványfa",
+     "orgona",
+     "Sas-hegy"
+    ],
+    "scientific": [
+     "Ablepharus kitaibelii fitzingeri",
+     "Robinia pseudoacacia",
+     "Ailanthus altissima",
+     "Syringa vulgaris"
+    ],
+    "en": [
+     "Pannonian snake-eyed skink",
+     "black locust",
+     "tree of heaven",
+     "lilac"
+    ]
+   },
+   "value": null,
+   "range": null,
+   "unit": null,
+   "place": "Hungary (species range)",
+   "evidence_level": 4,
+   "level_note": "National species plan; it cites studies of the skink on Sas-hegy, Budapest, but gives no District XII population numbers.",
+   "programme": null,
+   "study_type": "review",
+   "source": {
+    "authors": "Harmos K., Halpern B. (compilers)",
+    "year": 2024,
+    "title": "Fajmegőrzési terv: pannongyík (Ablepharus kitaibelii fitzingeri)",
+    "journal_or_publisher": "Agrárminisztérium Természetmegőrzési Főosztály (LIFE-IP GRASSLAND-HU)",
+    "doi": null,
+    "url": "https://termeszetvedelem.hu/wp-content/uploads/2024/09/Fajmegorzesi-terv-Pannongyik_honlap_2024.pdf"
+   },
+   "quote": "Az idegenhonos inváziós fásszárúak közül a pannongyík élőhelyeit jellemzően veszélyeztető fajok: fehér akác (Robinia pseudoacacia), mirigyes bálványfa (Ailanthus altissima), orgona (Syringa vulgaris).",
+   "access_date": "2026-11-17",
+   "verified": true,
+   "verification": {
+    "how": "PDF downloaded and text extracted; value found in text",
+    "result": "value present"
+   },
+   "notes": "No percentage decline given. Plan also names large game, including wild boar, as a threat in hill habitats. Hungarian names taken from this plan."
+  }
+ ]
+}

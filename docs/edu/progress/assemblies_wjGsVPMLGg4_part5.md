@@ -1,0 +1,4 @@
+- chunk lines 7821-8319 done (notes written through agenda item 11 start)
+- chunk lines 8320-8819 done
+- chunk lines 8820-9319 done
+- chunk lines 9320-9775 done; file COMPLETE

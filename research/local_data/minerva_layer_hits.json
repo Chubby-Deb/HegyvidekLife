@@ -1,0 +1,538 @@
+[
+ {
+  "group": "",
+  "layer": "search_hidden",
+  "resource": "Library://XII/alapterkep_kereses/layers/search_hidden.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 59,
+  "features_intersecting_parcel_7739_1": 5,
+  "attribute_values": []
+ },
+ {
+  "group": "Önkormányzati EVK",
+  "layer": "2014_Valasztokerulet_felirat_T",
+  "resource": "Library://XII/valasztasi_korzetek/2014/layers/2014_Valasztokerulet_felirat_T.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": [
+   "4."
+  ]
+ },
+ {
+  "group": "Kerületrészek - tradicionális felosztás",
+  "layer": "Trandicionalis_keruletresz",
+  "resource": "Library://XII/keruletreszek/layers/Trandicionalis_keruletresz.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 2,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": [
+   "Krisztinaváros",
+   "Németvölgy"
+  ]
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "HATÁLYON KÍVÜL",
+  "resource": "Library://XII/kvsz/szabterv_HATALYON_KIVULI_TERULETEK_KESZ/layers/TELJES_KSZT_00_HATALYON_KIVUL_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 4,
+  "features_intersecting_parcel_7739_1": 4,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_08_K-07-Építési hely-kóta_T",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/01_SZOVEGES_ELEMEK/20250806_Del-Hegyvidek_08_K-07-Építési hely-kóta_T.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": [
+   "5,5"
+  ]
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_01_Méretek_T",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/01_SZOVEGES_ELEMEK/20150429_01_Méretek_T.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 2,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": [
+   "5"
+  ]
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "HRSZ_ALKOTAS_20200130_T",
+  "resource": "Library://XII/kvsz/ZZZ - HRSZ OSSZES KVSZ/layers/HRSZ_ALKOTAS_20200130_T.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 2,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": [
+   "(7902/1)",
+   "7739/1"
+  ]
+ },
+ {
+  "group": "Kissvábhegy KÉSZ - 35-2021.  (XII.14.) - 2025.05.01. - Hatályos Szabályozási Terv",
+  "layer": "HRSZ_KISSVABHEGY_20201210_T",
+  "resource": "Library://XII/kvsz/ZZZ - HRSZ OSSZES KVSZ/layers/HRSZ_KISSVABHEGY_20201210_T.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": [
+   "(7902/1)"
+  ]
+ },
+ {
+  "group": "Szavazókörök - 150 m-es sugarú kör lehatárolás",
+  "layer": "20140210_Szavazókör_150m_PL",
+  "resource": "Library://XII/Szavazokorok 150m lehatarolas/layers/Szavazókör_150m_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "3. mell. - Látványvédelem",
+  "layer": "Előkerti kerítés nem létesíthető",
+  "resource": "Library://XII/TKR/20211001/layers/3mell_Latvanyvedelem/20211001_3mell_Latvanyvedelem_01_Elokerti kerites nem letesitheto_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 38,
+  "features_intersecting_parcel_7739_1": 2,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "20210513_Alkotas_01_K-04-Építési övezet - övezet határa_L",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/02_VONALAS_ELEMEK/20210513_Alkotas_01_K-04-Építési övezet - övezet határa_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "20210513_Alkotas_15_O-04-Nyilvántartott régészeti lelőhely_L",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/02_VONALAS_ELEMEK/20210513_Alkotas_15_O-04-Nyilvántartott régészeti lelőhely_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 9,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "20210513_Alkotas_21_K-30-Kerékpáros infrastruktúra_L",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/02_VONALAS_ELEMEK/20210513_Alkotas_21_K-30-Kerékpáros infrastruktúra_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 3,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "20210513_Alkotas_27_K-17-Szerkezetii jelentőségű megtartandó fasor_TSZT_L",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/02_VONALAS_ELEMEK/20210513_Alkotas_27_K-17-Szerkezetii jelentőségű megtartandó fasor_TSZT_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 28,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "20210513_Alkotas_41_K-37-Tervezési terület határa_L",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/02_VONALAS_ELEMEK/20210513_Alkotas_41_K-37-Tervezési terület határa_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 5,
+  "features_intersecting_parcel_7739_1": 5,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_01_K-04-Építési övezet - övezet határa_L",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/02_VONALAS_ELEMEK/20250806_Del-Hegyvidek_01_K-04-Építési övezet - övezet határa_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 12,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_15_O-04-Nyilvántartott régészeti lelőhely_L",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/02_VONALAS_ELEMEK/20250806_Del-Hegyvidek_15_O-04-Nyilvántartott régészeti lelőhely_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 37,
+  "features_intersecting_parcel_7739_1": 27,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_16_O-02-Műemléki környezet határa_L",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/02_VONALAS_ELEMEK/20250806_Del-Hegyvidek_16_O-02-Műemléki környezet határa_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 15,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_27_K-17- Szerkezeti jelentőségű megtartandó fasor_L",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/02_VONALAS_ELEMEK/20250806_Del-Hegyvidek_27_K-17- Szerkezeti jelentőségű megtartandó fasor_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 62,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_29_K-11-Meghatározott eltéréssel szabályozott építési vonal_L",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/02_VONALAS_ELEMEK/20250806_Del-Hegyvidek_29_K-11-Meghatározott eltéréssel szabályozott építési vonal_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 0,
+  "features_intersecting_parcel_7739_1": 2,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_30_K-07-Építési hely-kóta_L",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/02_VONALAS_ELEMEK/20250806_Del-Hegyvidek_30_K-07-Építési hely-kóta_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 4,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_38_K-03 Szabályozási szélesség_L",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/02_VONALAS_ELEMEK/20250806_Del-Hegyvidek_38_K-03 Szabályozási szélesség_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 2,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_41_K-37-Tervezési terület_L",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/02_VONALAS_ELEMEK/20250806_Del-Hegyvidek_41_K-37-Tervezési terület_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 7,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_01_K-03 Építési övezet határa_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_01_K-03 Építési övezet határa_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 13,
+  "features_intersecting_parcel_7739_1": 2,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_02_K-04 épitési övezet jele_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_02_K-04 épitési övezet jele_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_24_T-209 Fővárosi jelentőségű védett fasor_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_24_T-209 Fővárosi jelentőségű védett fasor_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_44_K-25 Kerékpárút_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_44_K-25 Kerékpárút_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 209,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_50_K-15 Megtartandó fasor_ fa_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_50_K-15 Megtartandó fasor_ fa_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 128,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_52_K-13 Övezethatár menti telekhatár_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_52_K-13 Övezethatár menti telekhatár_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_53_K-110 Irányadó építési vonal_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_53_K-110 Irányadó építési vonal_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 0,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_58_K-05 Elővásárlási joggal terhelt terület határa_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_58_K-05 Elővásárlási joggal terhelt terület határa_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 86,
+  "features_intersecting_parcel_7739_1": 21,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_65_I-021 Eltérő területfelhasználású terület határa közterületen_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_65_I-021 Eltérő területfelhasználású terület határa közterületen_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 2,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_66_I-02 Ajánlott telekhatár - 2011_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_66_I-02 Ajánlott telekhatár - 2011_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_68_I-01 Ajánlott megszüntetés_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_68_I-01 Ajánlott megszüntetés_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_69_9-Méretek_L",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/02_VONALAS_ELEMEK/20150429_69_9-Méretek_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 4,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "20210513_Alkotas_22_K-38-2-Fásított köztér 50-os zöldfelületi mértékkel_PL",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/03_TERULETI_ELEMEK/20210513_Alkotas_22_K-38-2-Fásított köztér 50-os zöldfelületi mértékkel_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "20210513_Alkotas_22_K-38-Fásított közterek területe(Kt-Fk)_S",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/03_TERULETI_ELEMEK/20210513_Alkotas_22_K-38-Fásított közterek területe(Kt-Fk)_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "K-23-II rendű főutak területe KÖu-3",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/03_TERULETI_ELEMEK/20210513_Alkotas_23_K-23-II rendű főutak területe_KÖu-3_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "K-24-Településszerkezeti jelentőségű gyűjtőutak területe KÖu-4",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/03_TERULETI_ELEMEK/20210513_Alkotas_24_K-24-Településszerkezeti jelentőségű gyűjtőutak területe_KÖu-4_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 5,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Alkotás KÉSZ - 18-2021. (V. 28.). - 2021.06.12. - Hatályos Szabályozási Terv",
+  "layer": "K-25-Kerületi jelentőségű közutak területe Kt-Kk",
+  "resource": "Library://XII/kvsz/szabterv_20210513_ALKOTAS_KESZ/layers/03_TERULETI_ELEMEK/20210513_Alkotas_25_K-25-Kerületi jelentőségű közutak területe_Kt-Kk_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_02_K-08-Az építési hely kizárólag terepszint alatt beépíthető része_PL",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/03_TERULETI_ELEMEK/20250806_Del-Hegyvidek_02_K-08-Az építési hely kizárólag terepszint alatt beépíthető része_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_13_H-01-Kerületi egyedi védelemmel érintett ingatlan_PL",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/03_TERULETI_ELEMEK/20250806_Del-Hegyvidek_13_H-01-Kerületi egyedi védelemmel érintett ingatlan_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_13_H-01-Kerületi területi védelemmel érintett ingatlan_PL",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/03_TERULETI_ELEMEK/20250806_Del-Hegyvidek_13_H-01-Kerületi területi védelemmel érintett ingatlan_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "20250806_Del-Hegyvidek_14_K-35-Szöveges szabályozási elem_PL",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/03_TERULETI_ELEMEK/20250806_Del-Hegyvidek_14_K-35-Szöveges szabályozási elem_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 3,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "K-26-Önálló gyalogos utak területe (Kt-Kgy)",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/03_TERULETI_ELEMEK/20250806_Del-Hegyvidek_21_K-26-Önálló gyalogos utak területe (Kt-Kgy)_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 4,
+  "features_intersecting_parcel_7739_1": 2,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "23_K-23-II rendű főutak területe_KÖu-3",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/03_TERULETI_ELEMEK/20250806_Del-Hegyvidek_23_K-23-II rendű főutak területe_KÖu-3_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 2,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "K-24-Településszerkezeti jelentőségű gyűjtőutak területe_KÖu-4",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/03_TERULETI_ELEMEK/20250806_Del-Hegyvidek_24_K-24-Településszerkezeti jelentőségű gyűjtőutak területe_KÖu-4_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 4,
+  "features_intersecting_parcel_7739_1": 3,
+  "attribute_values": []
+ },
+ {
+  "group": "Dél-Hegyvidék KÉSZ - 36-2021.  (XII.14.) - 2025.08.06. - Hatályos Szabályozási Terv",
+  "layer": "K-25-Kerületi jelentőségű közutak területe_Kt-Kk",
+  "resource": "Library://XII/kvsz/szabterv_20250806_DEL_HEGYVIDEK_KESZ/layers/03_TERULETI_ELEMEK/20250806_Del-Hegyvidek_25_K-25-Kerületi jelentőségű közutak területe_Kt-Kk_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 4,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_14_T-215 FSZKT szöveges előírásai_zold_PL",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/03_TERULETI_ELEMEK/20150429_14_T-215 FSZKT szöveges előírásai_zold_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_24_K-29 Szöveges szabályozási elem - kek_TAK_PL",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/03_TERULETI_ELEMEK/20150429_24_K-29 Szöveges szabályozási elem - kek_TAK_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 2,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "20150429_27_I-03 Helyi védelemre javasolt épület_PL",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/03_TERULETI_ELEMEK/20150429_27_I-03 Helyi védelemre javasolt épület_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 10,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "K-19 Főutak és szerkezeti jelentőségű gyűjtő utak",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/03_TERULETI_ELEMEK/20150429_30_K-19 Főutak és szerkezeti jelentőségű gyűjtő utak_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 12,
+  "features_intersecting_parcel_7739_1": 2,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "K-20 Helyi jelentősegű gyűjtő utak, kiszolgáló utak",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/03_TERULETI_ELEMEK/20150429_32_K-20 Helyi jelentősegű gyűjtő utak, kiszolgáló utak_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 6,
+  "features_intersecting_parcel_7739_1": 2,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "K-21 Forgalomcsillapított zóna",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/03_TERULETI_ELEMEK/20150429_33_K-21 Forgalomcsillapított zóna_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 3,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Hatályos Szabályozási terv - 14-2005. VIII. 10. - 2022.01.13. - ",
+  "layer": "K-22 Gyalogos utak",
+  "resource": "Library://XII/kvsz/szabterv_20150429_modositas/layers/03_TERULETI_ELEMEK/20150429_34_K-22 Gyalogos utak_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 4,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": []
+ },
+ {
+  "group": "Szintvonalak",
+  "layer": "Szintvonal - méteres",
+  "resource": "Library://XII/szintvonalak/layers/szintvonal_1m_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 20,
+  "features_intersecting_parcel_7739_1": 2,
+  "attribute_values": []
+ },
+ {
+  "group": "Szintvonalak",
+  "layer": "szintvonal_5m_DWF",
+  "resource": "Library://XII/szintvonalak/layers/szintvonal_5m_L.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 5,
+  "features_intersecting_parcel_7739_1": 2,
+  "attribute_values": []
+ },
+ {
+  "group": "Önkormányzati EVK",
+  "layer": "04. számú egyéni választókerület_PL",
+  "resource": "Library://XII/valasztasi_korzetek/2014/layers/04. számú egyéni választókerület_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 37,
+  "features_intersecting_parcel_7739_1": 3,
+  "attribute_values": []
+ },
+ {
+  "group": "Önkormányzati EVK",
+  "layer": "08. számú egyéni választókerület_PL",
+  "resource": "Library://XII/valasztasi_korzetek/2014/layers/08. számú egyéni választókerület_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 10,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "1B-1C mell. - Helyi területi védelem  ",
+  "layer": "20211001_1B_1C_Helyi teruleti vedelem_Hollosy Simon utca_S",
+  "resource": "Library://XII/TKR/20211001/layers/1B-1C_Helyi teruleti vedelem/20211001_1B_1C_Helyi teruleti vedelem_Hollosy Simon utca_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": [
+   "Hollósy Simon utcai terület"
+  ]
+ },
+ {
+  "group": "2. mell. - Karaktertérkép",
+  "layer": "20211001_01 Nagyvarosias karakter_S",
+  "resource": "Library://XII/TKR/20211001/layers/2mell_Karakterterkep/20211001_01 Nagyvarosias karakter_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": []
+ },
+ {
+  "group": "2. mell. - Karaktertérkép",
+  "layer": "20211001_02 Kisvarosias karakter_S",
+  "resource": "Library://XII/TKR/20211001/layers/2mell_Karakterterkep/20211001_02 Kisvarosias karakter_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "2. mell. - Karaktertérkép",
+  "layer": "20211001_08 Torteneti telepszeru beepites_S",
+  "resource": "Library://XII/TKR/20211001/layers/2mell_Karakterterkep/20211001_08 Torteneti telepszeru beepites_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 0,
+  "attribute_values": []
+ },
+ {
+  "group": "Kertész ügyintézők",
+  "layer": "20160119_Kertesz_ugyintezok_Kiraly_Eva_PL",
+  "resource": "Library://XII/ugyintezok_kertesz/layers/20160119_Kertesz_ugyintezok_Kiraly_Eva_PL.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": []
+ },
+ {
+  "group": "Országgyűlési választókör - 2026.",
+  "layer": "2026-Orszaggyulesi_valasztokor_OEVK_3_S",
+  "resource": "Library://XII/orszaggyulesi szavazokor/layers/2026/2026-Orszaggyulesi_valasztokor_OEVK_3_S.LayerDefinition",
+  "features_intersecting_street_parcel_7902_1": 1,
+  "features_intersecting_parcel_7739_1": 1,
+  "attribute_values": []
+ }
+]

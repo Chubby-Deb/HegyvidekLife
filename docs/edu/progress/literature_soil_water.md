@@ -1,0 +1,12 @@
+# literature_soil_water progress
+- 2026-11-17 started; local cards CLX-003..009, MIN-006..008 already cover District XII rain/drought maps (do not duplicate)
+- WATER-001, WATER-002, WATER-003, WATER-004, WATER-005, WATER-006, WATER-007, WATER-008, WATER-009, WATER-010, WATER-011, WATER-012 done: LIFE action plan cards (hegyvidek m01 pdf)
+- WATER-013, WATER-014, WATER-015 done: Budapest Szivacsváros handbook cards
+- WATER-016, WATER-017, WATER-018, WATER-019 done: Skala 2019 Prague green roof; Sebestyen 2025 Nagykovacsi
+- WATER-020 done: Strausz 2023 Budapest permeable paving
+- WATER-021, WATER-022 done: Budapest sealing 44% (BKAE 2021); Gabric 2019 Budapest dry spells
+- WATER-023 done: HungaroMet 2026 observed changes
+- gaps searched without result: District XII sealing %; measured LIFE rain-garden/green-roof performance (varosieso.hu Öröm utca page: monitoring planned, no data); Buda Hills soil infiltration values (only qualitative geology: Kiscelli clay, landslide risk); observed Budapest soil-moisture trend
+- tooling: scite MCP unavailable (no paid plan); used Crossref + OpenAlex + direct PDF reads
+- STATUS: DONE 23 cards (all verified=true), 2026-11-17
+- 2026-11-18 restart: progress file says DONE; draft re-checked (23 cards, all verified, valid JSON); no further work

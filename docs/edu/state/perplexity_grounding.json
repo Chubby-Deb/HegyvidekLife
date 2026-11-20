@@ -1,0 +1,1 @@
+{"stage":"perplexity_grounding","status":"BLOCKED","date":"2026-11-17","reason":"no Keychain item hegyvidek-perplexity","unblock":"add the Perplexity API key to the Keychain item hegyvidek-perplexity, then relaunch with this stage removed from args.done"}

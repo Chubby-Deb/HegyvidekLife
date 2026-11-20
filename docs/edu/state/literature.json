@@ -1,0 +1,101 @@
+{
+  "stage": "literature",
+  "status": "done",
+  "date": "2026-11-17",
+  "outputs": [
+    "/Users/csabadebreceni/Unity Projects/HegyvidekLife/research/cards/heat_canopy.json",
+    "/Users/csabadebreceni/Unity Projects/HegyvidekLife/research/cards/plants_native_invasive.json",
+    "/Users/csabadebreceni/Unity Projects/HegyvidekLife/research/cards/pollinators_insects.json",
+    "/Users/csabadebreceni/Unity Projects/HegyvidekLife/research/cards/large_animals.json",
+    "/Users/csabadebreceni/Unity Projects/HegyvidekLife/research/cards/soil_water.json",
+    "/Users/csabadebreceni/Unity Projects/HegyvidekLife/research/cards/ssp_climate.json",
+    "/Users/csabadebreceni/Unity Projects/HegyvidekLife/research/cards/governance.json",
+    "/Users/csabadebreceni/Unity Projects/HegyvidekLife/research/cards/household_actions.json"
+  ],
+  "counts": {
+    "heat_canopy": {
+      "total": 19,
+      "L1": 0,
+      "L2": 12,
+      "L3": 0,
+      "L4": 3,
+      "L5": 4
+    },
+    "plants_native_invasive": {
+      "total": 29,
+      "L1": 15,
+      "L2": 3,
+      "L3": 1,
+      "L4": 9,
+      "L5": 1
+    },
+    "pollinators_insects": {
+      "total": 23,
+      "L1": 8,
+      "L2": 2,
+      "L3": 1,
+      "L4": 5,
+      "L5": 7
+    },
+    "large_animals": {
+      "total": 25,
+      "L1": 15,
+      "L2": 5,
+      "L3": 0,
+      "L4": 1,
+      "L5": 4
+    },
+    "soil_water": {
+      "total": 24,
+      "L1": 12,
+      "L2": 7,
+      "L3": 1,
+      "L4": 3,
+      "L5": 1
+    },
+    "ssp_climate": {
+      "total": 26,
+      "L1": 8,
+      "L2": 8,
+      "L3": 0,
+      "L4": 3,
+      "L5": 7
+    },
+    "governance": {
+      "total": 22,
+      "L1": 7,
+      "L2": 7,
+      "L3": 0,
+      "L4": 2,
+      "L5": 6
+    },
+    "household_actions": {
+      "total": 27,
+      "L1": 6,
+      "L2": 8,
+      "L3": 0,
+      "L4": 6,
+      "L5": 7
+    },
+    "_all": {
+      "total": 195,
+      "L1": 71,
+      "L2": 52,
+      "L3": 3,
+      "L4": 32,
+      "L5": 37
+    },
+    "_dropped": {
+      "heat_canopy": 1,
+      "plants_native_invasive": 0,
+      "pollinators_insects": 1,
+      "large_animals": 0,
+      "soil_water": 0,
+      "ssp_climate": 0,
+      "governance": 0,
+      "household_actions": 0,
+      "_all": 2
+    }
+  },
+  "notes": "All 8 topic files parse; every card verified=true with DOI/URL and evidence_level. Format fixes only: unit null->'qualitative (no numeric value)' for FLORA-004, FLORA-005, FLORA-015, GOV-005; dropped/large_animals.json had escaped quotes, unescaped. No dropped/ssp_climate.json (counted 0). Most cards at L1-L2; heat_canopy has no L1 card."
+}

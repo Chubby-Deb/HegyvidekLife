@@ -1,0 +1,3 @@
+- 2026-11-18: read all 4 chunks (all COMPLETE)
+- 2026-11-18: wrote header + agenda table to research/assemblies/OMtquTsbzFg.md
+- 2026-11-18: wrote thematic sections, commitments, not-found; file COMPLETE

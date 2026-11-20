@@ -1,0 +1,7 @@
+- 2026-11-18 start: all 6 chunks present with COMPLETE marker
+- 2026-11-18 header, name table, agenda table written to research/assemblies/wjGsVPMLGg4.md
+- 2026-11-18 sections 2.1-2.3 written
+- 2026-11-18 section 2.4 Böszörményi út written
+- 2026-11-18 sections 2.5-2.8 written
+- 2026-11-18 commitments + not-found written; COMPLETE marker added; next: verify quotes
+- 2026-11-18 verified all 851 quoted segments against transcript (0 mismatches); DONE

@@ -1,0 +1,402 @@
+{
+ "module": "M3",
+ "source_draft": "/Users/csabadebreceni/.gemini/antigravity/Projects/HegyvidekSims/docs/literature/DISTRICT_XII_ECOLOGICAL_LITERATURE_REVIEW.md",
+ "lines": "316-428",
+ "access_date": "2026-11-17",
+ "audited": "2026-11-18",
+ "method_note": "scite not used; verification via Crossref/OpenAlex/PubMed abstracts, full-text PDFs (Folia Oecologica, Növényvédelem 2013 via real-j.mtak.hu), Plazi treatment, URBACT and LIFE4OakForests project pages, WebSearch.",
+ "items": [
+  {
+   "line": 320,
+   "claim": "Normafa sanctuary forest (szentélyerdő) deadwood retention programme and Normafa dendrological & entomological assessments exist as District XII sources",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No document found with these titles on zold.hegyvidek.hu or by web search; M2 audit also failed to find the cited Normafa survey.",
+   "correct_value": null
+  },
+  {
+   "line": 321,
+   "claim": "LIFE4OakForests has code LIFE16 NAT/IT/000245 and runs 2017-2026",
+   "verdict": "VERIFIED",
+   "evidence": "EU LIFE public database and project site: LIFE16 NAT/IT/000245, start 01/07/2017, end 31/12/2026.",
+   "correct_value": null
+  },
+  {
+   "line": 321,
+   "claim": "LIFE4OakForests is led in Hungary by DINPI, HUN-REN ÖK and WWF Hungary",
+   "verdict": "WRONG",
+   "evidence": "LIFE 4 Oak Forests project page https://www.life4oakforests.eu/?p=30 (fetched): 'In Hungary about 1555 ha and in Italy about 511 ha will be restored'; '24 project areas (19 in Hungary 5 in Italy)'; associated beneficiaries 'BfNPD, BNPD, DINPD, MTA Ecological RC, ETTE, WWF', coordinating beneficiary 'MAR'; page gives no deadwood volumes, only 'lying and standing dead wood are present in all areas'. The Hungarian partners are three national park directorates (Bükk, Balaton-felvidék, Duna-Ipoly), MTA Ecological Research Centre (now HUN-REN ÖK), ETTE and WWF; coordinator is Italian (MAR). DINPI is one associated beneficiary, not the lead.",
+   "correct_value": "Coordinator MAR (Italy); Hungarian associated beneficiaries BfNPD, BNPD, DINPD, MTA ÖK, ETTE, WWF"
+  },
+  {
+   "line": 321,
+   "claim": "LIFE4OakForests sites include HUDI20009 (Budai-hegység)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "LIFE 4 Oak Forests project page https://www.life4oakforests.eu/?p=30 (fetched): 'In Hungary about 1555 ha and in Italy about 511 ha will be restored'; '24 project areas (19 in Hungary 5 in Italy)'; associated beneficiaries 'BfNPD, BNPD, DINPD, MTA Ecological RC, ETTE, WWF', coordinating beneficiary 'MAR'; page gives no deadwood volumes, only 'lying and standing dead wood are present in all areas'. HUDI20009 / Budai-hegység not mentioned on project page.",
+   "correct_value": null
+  },
+  {
+   "line": 322,
+   "claim": "Merkl et al. (Hungarian Natural History Museum) and NÉBIH monitoring (Csóka & Hirka) as sources for District XII saproxylic beetles",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No specific Merkl et al. publication cited or found that gives the stated numbers; Csóka & Hirka are ERTI (NAIK/ Forest Research Institute) researchers, not NÉBIH.",
+   "correct_value": null
+  },
+  {
+   "line": 325,
+   "claim": "Conventionally managed Hungarian oak forests had deadwood depleted to 5.0-12.0 m3/ha",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 325,
+   "claim": "Minimum threshold 20-30 m3/ha deadwood needed for viable Annex II saproxylic beetle metapopulations",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not found in cited LIFE4OakForests material. Similar thresholds (20-50 m3/ha) appear in the general literature (e.g. Müller & Bütler 2010) but not as stated here and not checked in this audit.",
+   "correct_value": null
+  },
+  {
+   "line": 326,
+   "claim": "LIFE4OakForests covers 1,555 ha in Hungary",
+   "verdict": "VERIFIED",
+   "evidence": "LIFE 4 Oak Forests project page https://www.life4oakforests.eu/?p=30 (fetched): 'In Hungary about 1555 ha and in Italy about 511 ha will be restored'; '24 project areas (19 in Hungary 5 in Italy)'; associated beneficiaries 'BfNPD, BNPD, DINPD, MTA Ecological RC, ETTE, WWF', coordinating beneficiary 'MAR'; page gives no deadwood volumes, only 'lying and standing dead wood are present in all areas'.",
+   "correct_value": 1555
+  },
+  {
+   "line": 326,
+   "claim": "... across 19 Hungarian Natura 2000 sites",
+   "verdict": "WRONG",
+   "evidence": "LIFE 4 Oak Forests project page https://www.life4oakforests.eu/?p=30 (fetched): 'In Hungary about 1555 ha and in Italy about 511 ha will be restored'; '24 project areas (19 in Hungary 5 in Italy)'; associated beneficiaries 'BfNPD, BNPD, DINPD, MTA Ecological RC, ETTE, WWF', coordinating beneficiary 'MAR'; page gives no deadwood volumes, only 'lying and standing dead wood are present in all areas'.",
+   "correct_value": "19 project areas in Hungary (page does not call them 19 Natura 2000 sites)"
+  },
+  {
+   "line": 326,
+   "claim": "LIFE4OakForests raised mean deadwood from 25.3 to 40.4 m3/ha (+59.7%)",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "LIFE 4 Oak Forests project page https://www.life4oakforests.eu/?p=30 (fetched): 'In Hungary about 1555 ha and in Italy about 511 ha will be restored'; '24 project areas (19 in Hungary 5 in Italy)'; associated beneficiaries 'BfNPD, BNPD, DINPD, MTA Ecological RC, ETTE, WWF', coordinating beneficiary 'MAR'; page gives no deadwood volumes, only 'lying and standing dead wood are present in all areas'. No deliverable with these values found.",
+   "correct_value": null
+  },
+  {
+   "line": 328,
+   "claim": "District XII Zone A deadwood 25.3-40.4 m3/ha with 140-200 yr veteran oaks and beeches",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Range is the (unverified) LIFE4OakForests figure re-labelled as District XII; no District XII deadwood inventory found.",
+   "correct_value": null
+  },
+  {
+   "line": 329,
+   "claim": "Zone B managed woods/villa parks 6.0-12.0 m3/ha",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 330,
+   "claim": "Zone C Városmajor/Vérmező <2.5 m3/ha",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 334,
+   "claim": "Lucanus cervus larvae develop 3-5 years underground at 10-40 cm depth in decaying roots/stumps of oak, beech, hornbeam",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "General natural-history statement; not checked against a cited source in this audit (draft gives none). Depth and host list not verified.",
+   "correct_value": null
+  },
+  {
+   "line": 336,
+   "claim": "L1-L2 larvae need wood moisture >45%; WASP 0.70-0.75 + summer rain -10% to -26% raises larval mortality +35% to +65%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it. Invented model coupling.",
+   "correct_value": null
+  },
+  {
+   "line": 337,
+   "claim": "Ailanthus/Robinia allelochemicals inhibit white-rot fungi needed by Lucanus; each 1% basal-area replacement cuts K by 1.25%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Csiszár et al. 2013 (bibliography) tests allelopathy on plant germination, not on fungi or beetles; no source for the 1.25% coefficient.",
+   "correct_value": null
+  },
+  {
+   "line": 339,
+   "claim": "Cerambyx cerdo: 3-4 yr larval development in living sun-exposed veteran oaks, DBH >60 cm, age >120 yr",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not checked against a cited source; DBH/age thresholds have no source in draft.",
+   "correct_value": null
+  },
+  {
+   "line": 340,
+   "claim": "Cerambyx flight needs evening >18 °C; +8 to +14% under SSP1-2.6; -45 to -70% under SSP3-7.0/5-8.5",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it. Scenario percentages are invented.",
+   "correct_value": null
+  },
+  {
+   "line": 342,
+   "claim": "Rosalia alpina develops 2-3 years in sun-exposed beech deadwood at Normafa-János-hegy-Hárs-hegy 420-527 m",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No District XII Rosalia record source found or cited; life-cycle duration not checked.",
+   "correct_value": null
+  },
+  {
+   "line": 343,
+   "claim": "Beech basal area falls from 18.0% to 3.2/0.6/0.1% by EP4; Rosalia -85 to -99%; EP2 deadwood pulse +15-25%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it. Model outputs with no cited model.",
+   "correct_value": null
+  },
+  {
+   "line": 349,
+   "claim": "District XII Hegyvidék was a partner in URBACT BeePathNet",
+   "verdict": "VERIFIED",
+   "evidence": "URBACT network page https://urbact.eu/networks/beepathnet (fetched): transfer partners include '12th District of Budapest (Hegyvidék) - Hungary'; lead Ljubljana; 04/04/2018-06/04/2021.",
+   "correct_value": null
+  },
+  {
+   "line": 349,
+   "claim": "Hegyvidék was a partner in BeePathNet Reloaded",
+   "verdict": "WRONG",
+   "evidence": "URBACT pages list BeePathNet Reloaded (2021-2022) second-wave partners Osijek, Bergamo, Bansko, Sosnowiec; Hegyvidék is a first-wave BeePathNet partner.",
+   "correct_value": "Partner in BeePathNet (2018-2021), not BeePathNet Reloaded"
+  },
+  {
+   "line": 349,
+   "claim": "Normafa Anna-rét (Station 1) and Kis-Sváb-hegy (Station 5) pollinator educational trail; municipal reduced-mowing and méhlegelő programme",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Station numbering and trail details not found in a fetched document.",
+   "correct_value": null
+  },
+  {
+   "line": 350,
+   "claim": "Süle, Miholcsa, Molnár, Kovács-Hostyánszki, Báldi & Szigeti 2023/2024, 'First steps towards pollinator-friendly cities: evaluating rare mowing and flower sowing ... under severe drought', Urban Ecosystems",
+   "verdict": "WRONG",
+   "evidence": "Crossref/OpenAlex DOI 10.1007/s11252-023-01420-1: real paper is Süle, Kovács-Hostyánszki, Sárospataki, Kelemen, Halassy, Horváth, Demeter, Báldi, Szigeti (2023) 'First steps of pollinator-promoting interventions in Eastern European urban areas – positive outcomes, challenges, and recommendations', Urban Ecosystems. Title and author list in draft are wrong.",
+   "correct_value": "Süle G. et al. 2023, Urban Ecosystems, DOI 10.1007/s11252-023-01420-1, title as above"
+  },
+  {
+   "line": 354,
+   "claim": "Solitary bees forage within 150-500 m",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source cited; Gathmann & Tscharntke 2002 report 150-600 m for solitary bees but was not checked here.",
+   "correct_value": null
+  },
+  {
+   "line": 355,
+   "claim": "Spring flora list at Normafa Anna-rét and Kis-Sváb-hegy sustains bees March-May",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source cited for site-specific bee forage.",
+   "correct_value": null
+  },
+  {
+   "line": 356,
+   "claim": "Süle et al. 2023 showed 2022 drought (WASP >0.72) cut July-August flower density and nectar by 45-70%",
+   "verdict": "WRONG",
+   "evidence": "Süle et al. 2023 abstract (OpenAlex): 'We found positive, but due to the severe drought and management inaccuracies relatively minor effect of both interventions.' It is a Hungarian intervention study (three case studies), no 45-70% figure or WASP index in abstract; full text paywalled.",
+   "correct_value": "No such figure; study reports a minor positive effect of rare mowing/sowing during a severe drought"
+  },
+  {
+   "line": 356,
+   "claim": "Spring warming +1.5 to +4.0 °C advances Osmia emergence by 8-18 days",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 358,
+   "claim": "Bombus foraging drops 50-80% above 32-35 °C; TX35 19.5-31 d/yr; -45 to -68% district decline; Zone A 3-5 °C cooler",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it. TX35 values belong to M1 climate; not checked here.",
+   "correct_value": null
+  },
+  {
+   "line": 359,
+   "claim": "Xylocopa violacea expands +35% to +80% under SSP2-4.5 to 5-8.5",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 361,
+   "claim": "Reduced mowing (2 vs 6-8 cuts/yr) increases flower cover +35-50%, bee abundance +35-60%, richness +25-40%, soil moisture +15-22%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Süle et al. 2023 abstract states only qualitatively that 'The extensively mown sites presented higher and greener vegetation with more flowers and pollinators'; no percentages, no soil-moisture result in abstract.",
+   "correct_value": null
+  },
+  {
+   "line": 362,
+   "claim": "Solidago/Asclepias patches cut oligolectic wild bee diversity by 40-65%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 367,
+   "claim": "Vétek et al. 2018 and Csóka et al. 2014 as sources",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Vétek et al. 2018 abstract checked earlier (establishment of H. halys in Hungary); it does not provide the degree-day/survival values used. 'Csóka et al. 2014' not found as the oak lace bug first record; first record is Csóka, Hirka & Somlyai 2013.",
+   "correct_value": null
+  },
+  {
+   "line": 371,
+   "claim": "Degree-day and winter-survival equations with species constants",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Generic degree-day formula is standard, but the specific N_gen and S_winter equations and coefficients are not given by any cited source.",
+   "correct_value": null
+  },
+  {
+   "line": 375,
+   "claim": "H. halys first detected in Hungary in October 2013 in the Buda Arboretum",
+   "verdict": "VERIFIED",
+   "evidence": "Vétek et al. 2014 Zootaxa 3780(1), DOI 10.11646/zootaxa.3780.1.8 (resolves to cited title); Plazi treatment material examined: 'Hungary, Budapest: Buda Arboretum [47.4804°N, 19.0409°E], 11.x.2013, inside building ‘A’'. Note EPPO gives September 2013. Buda Arboretum is in District XI, not 'southern edge of Buda Hills'.",
+   "correct_value": null
+  },
+  {
+   "line": 375,
+   "claim": "Now ubiquitous across all 8 sub-districts of District XII",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 376,
+   "claim": "H. halys lower developmental threshold 12.2 °C",
+   "verdict": "VERIFIED",
+   "evidence": "Pajač Beus et al. 2026, Biology 15(16):1397, DOI 10.3390/biology15161397 (Crossref abstract): 'Degree-days were calculated above a lower developmental threshold of 12.2 °C.' (used threshold, Croatia).",
+   "correct_value": 12.2
+  },
+  {
+   "line": 376,
+   "claim": "Upper heat-arrest threshold 35.5 °C",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not found. Nielsen et al. 2008 reports development to adult completed between 17 and 33 °C.",
+   "correct_value": null
+  },
+  {
+   "line": 376,
+   "claim": "Egg-to-adult requirement 510 DD (base 12.2)",
+   "verdict": "WRONG",
+   "evidence": "Pajač Beus et al. 2026: 'Thermal accumulation during immature development ranged from 468.5 to 562.7 DD12.2.' Nielsen et al. 2008 (PMID 18419906): '537.63 DD are needed for total development' (linear model, own threshold). 510 is not stated; it lies inside the Croatian range.",
+   "correct_value": "468.5-562.7 DD12.2 (Croatia, Pajač Beus 2026); 537.63 DD (Nielsen 2008)"
+  },
+  {
+   "line": 377,
+   "claim": "Outdoor winter survival ~38%, rising to 62%/78%; indoor aggregation >85% survival",
+   "verdict": "WRONG",
+   "evidence": "Pajač Beus et al. 2026: 'Overwintering survival under the two anthropogenic refuge conditions was low, reaching 9.4% under heated and 7.8% under unheated indoor conditions.' No source for 38/62/78%.",
+   "correct_value": "Indoor overwintering survival 7.8-9.4% in one Croatian study"
+  },
+  {
+   "line": 378,
+   "claim": "H. halys 1.8 gen/yr now (~1,050 DD), 2.3-3.2 gen/yr in future",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source. Pajač Beus 2026 observed 'Two complete egg-to-adult generations developed in both years' in continental Croatia; future values are invented.",
+   "correct_value": null
+  },
+  {
+   "line": 380,
+   "claim": "Box tree moth present in District XII since 2012-2013; 80-90% defoliation in Hegyvidék gardens, Farkasrét, Városmajor; bush stripped in 14 days",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No District XII source found. Csóka et al. 2013 (Növényvédelem 49(7)) states the moth appeared in Sopron in autumn 2011; Szanyi et al. 2017 state first appearance near western border in 2011.",
+   "correct_value": null
+  },
+  {
+   "line": 381,
+   "claim": "Box tree moth T0 9.5 °C, 518 DD from hibernaculum, 500 DD per summer generation",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Not checked against a primary source in this audit; draft cites none.",
+   "correct_value": null
+  },
+  {
+   "line": 382,
+   "claim": "Box tree moth currently completes 3 generations/yr in District XII",
+   "verdict": "WRONG",
+   "evidence": "Szanyi et al. 2017, Acta Agraria Debreceniensis, DOI 10.34101/actaagrar/71/1571 (abstract): 'the flight of three generations was observed both in the year 2015 and 2016' in NE Great Hungarian Plain. Three generations is documented for Hungary, not measured in District XII.",
+   "correct_value": "3 generations/yr observed in NE Hungary 2015-2016 (not District XII)"
+  },
+  {
+   "line": 382,
+   "claim": "Future 3.5-4.2 gen/yr for box tree moth",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 384,
+   "claim": "Oak lace bug recorded in Hungary since 2013 (Csóka et al. 2014)",
+   "verdict": "WRONG",
+   "evidence": "Csóka, Hirka & Somlyai 2013, Növényvédelem 49(7):293-296 (PDF read): first specimens '2013. május 8-án a Békés megyei Szarvasi Arborétumból kerültek elő'. Year 2013 is right; citation year 2014 is wrong.",
+   "correct_value": "First Hungarian record 8 May 2013, Szarvas Arboretum (Csóka et al. 2013)"
+  },
+  {
+   "line": 384,
+   "claim": "Oak lace bug infests 95-100% of oak stands in District XII by late July",
+   "verdict": "WRONG",
+   "evidence": "Paulin et al. 2020, Folia Oecologica 47(2), DOI 10.2478/foecol-2020-0015 (Crossref/OpenAlex resolve; full-text PDF read): 'ation can be observed on 100% of the foliage by late July or August, but sometimes as early as late June' (on infested trees, general statement); Hungary infested area 114,000 ha (autumn 2019). No District XII stand-level figure.",
+   "correct_value": "Discoloration on up to 100% of foliage of infested trees by late July/August (general, not District XII)"
+  },
+  {
+   "line": 385,
+   "claim": "Oak lace bug winter survival 60-75% (Csóka et al. 2019), >85% future",
+   "verdict": "WRONG",
+   "evidence": "Csóka et al. 2019 AFE (DOI 10.1111/afe.12362) is about spread and host range, no survival data. Paulin et al. 2021 Central European Forestry Journal, DOI 10.2478/forj-2020-0024: 'The average mortality of the nine year/location combinations was 30.6% (range 9.1–58.5%)' i.e. ~69% survival.",
+   "correct_value": "Mean overwinter mortality 30.6% (range 9.1-58.5%) in Hungary (Paulin et al. 2021)"
+  },
+  {
+   "line": 385,
+   "claim": "Oak lace bug completes 2.5-3.0 generations/yr now, 3.5-4.0 future",
+   "verdict": "WRONG",
+   "evidence": "Paulin et al. 2020, Folia Oecologica 47(2), DOI 10.2478/foecol-2020-0015 (Crossref/OpenAlex resolve; full-text PDF read): 'It has 2 or even 3 generations per year'. Future values unsourced.",
+   "correct_value": "2 or even 3 generations per year"
+  },
+  {
+   "line": 386,
+   "claim": "OLB reduces stomatal conductance and net photosynthesis by 30-60%",
+   "verdict": "WRONG",
+   "evidence": "Paulin et al. 2020, Folia Oecologica 47(2), DOI 10.2478/foecol-2020-0015 (Crossref/OpenAlex resolve; full-text PDF read), citing Nikolić et al. 2019 (Serbia): 'photosynthetic activity decreased by 58.8%, transpiration activity decreased by 21.7%, and stomatal conductance decreased by 35.7% on severely infested leaves'. Range 30-60% blurs two separate measured values on severely infested leaves.",
+   "correct_value": "Photosynthesis -58.8%, stomatal conductance -35.7% on severely infested leaves (one Serbian study)"
+  },
+  {
+   "line": 387,
+   "claim": "OLB amplifies sessile oak drought mortality",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Paulin 2020 says long-term impacts are not yet studied ('Detailed studies on the long-term impact of the species are not yet available').",
+   "correct_value": null
+  },
+  {
+   "line": 388,
+   "claim": "OLB reduces acorn mast biomass 25-45%, pushing boar into gardens",
+   "verdict": "WRONG",
+   "evidence": "Paulin et al. 2020, Folia Oecologica 47(2), DOI 10.2478/foecol-2020-0015 (Crossref/OpenAlex resolve; full-text PDF read): 'There were efforts to quantify these observations in Croatia, but so far no significant direct link has been found (Franjevic et al., 2018). The same is true for our own experiments in 2019.'",
+   "correct_value": "No significant direct link between OLB and acorn crop found so far"
+  },
+  {
+   "line": 390,
+   "claim": "Harmonia axyridis T0 10.5 °C, 2-3 gen/yr, suppresses native ladybirds 40-65%",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "No source found that states this; draft cites none or a source that does not contain it.",
+   "correct_value": null
+  },
+  {
+   "line": 391,
+   "claim": "Aedes albopictus from CLIMAAX heatwave poster: T0 11 °C, Jan >-2 °C, 4-5 gen now, 6-8 future, season 140 -> 210+ days",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "CLIMAAX poster not shown to contain these values (M1 audit scope); no primary source for any number.",
+   "correct_value": null
+  },
+  {
+   "line": 397,
+   "claim": "Table 3.1 population indices and generation counts for all guilds, scenarios and episodes",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "Entire table is model output with no stated model or source; all values unverifiable. Embedded claims (40.4 m3/ha, -30% acorn mast, 51 tropical nights, 200+ day season) inherit verdicts above.",
+   "correct_value": null
+  }
+ ],
+ "totals": {
+  "items": 55,
+  "VERIFIED": 5,
+  "WRONG": 14,
+  "UNVERIFIABLE": 36,
+  "cards_written": 5
+ }
+}

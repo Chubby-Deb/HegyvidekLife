@@ -1,0 +1,3 @@
+- 2026-11-17 started; lines 1-500 read
+- lines 1-1000 read; header + opening + agenda section written
+- lines 1-1968 read; all sections written; file COMPLETE

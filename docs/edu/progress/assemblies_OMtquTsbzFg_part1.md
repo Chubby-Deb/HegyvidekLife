@@ -1,0 +1,5 @@
+- 2026-11-17 started part1 (lines 1-1946)
+- read lines 1-500, notes written
+- read lines 501-1000, notes written
+- read lines 1001-1500, notes written
+- read lines 1501-1946, notes written; file marked COMPLETE

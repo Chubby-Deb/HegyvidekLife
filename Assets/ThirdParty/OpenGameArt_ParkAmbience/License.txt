@@ -1,0 +1,8 @@
+"Park Ambiences" by Thimras, OpenGameArt.org (posted 2022-07-25)
+Page: https://opengameart.org/content/park-ambiences
+Source file: https://opengameart.org/sites/default/files/park_ambience_birds.wav (downloaded 2026-11-16)
+Licence shown on the page: "License(s): CC0"  (Creative Commons CC0 1.0 Universal,
+https://creativecommons.org/publicdomain/zero/1.0/)
+
+ambience_park_birds_loop.wav = 90 s cut (from 0:30) of park_ambience_birds.wav, mono, 22050 Hz,
+2 s crossfaded loop seam; made with tools/make_ambience_loop.py.

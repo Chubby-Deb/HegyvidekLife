@@ -1,0 +1,4 @@
+- lines 1-500 read and notes written (2026-11-17)
+- lines 501-979 read and notes written (2026-11-17)
+- lines 980-1479 read and notes written (2026-11-17)
+- lines 1480-1955 read and notes written; file COMPLETE (2026-11-17)

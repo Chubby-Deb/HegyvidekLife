@@ -1,0 +1,25 @@
+{
+  "stage": "assemblies",
+  "status": "done",
+  "date": "2026-11-17",
+  "outputs": [
+    "research/assemblies/OMtquTsbzFg.md",
+    "research/assemblies/OMtquTsbzFg.verification.md",
+    "research/assemblies/wjGsVPMLGg4.md",
+    "research/assemblies/wjGsVPMLGg4.verification.md",
+    "research/assemblies/SDxODelnBdU.md",
+    "research/assemblies/SDxODelnBdU.verification.md",
+    "research/assemblies/ANTIGRAVITY_POLICY_NOTES_AUDIT.md"
+  ],
+  "counts": {
+    "verified_session_notes": 3,
+    "audit_claims_total": 194,
+    "audit_verified": 79,
+    "audit_wrong": 84,
+    "audit_unverifiable": 31,
+    "antigravity_named_verbatim_quotes_checked": 20,
+    "antigravity_named_verbatim_quotes_matching": 0,
+    "section5_design_ideas_listed_not_adopted": 6
+  },
+  "notes": "All six session note/verification files end with COMPLETE. Antigravity policy-notes draft audited against auto-caption transcripts: all 20 long named 'verbatim' quotes are paraphrases (caption text supplied), session years wrong (2026 not 2025), several misattributions (puffersor speaker, 6000 utilities = Vissi hypothetical, Városmajor Főkert = Novák, Cséri speech not Szaniszló), most agenda numbers wrong; core figures mostly hold. Captions are machine-generated: check names/quotes against video or minutes before real-name use. Audit run 2026-11-18; source access date 2026-11-17."
+}

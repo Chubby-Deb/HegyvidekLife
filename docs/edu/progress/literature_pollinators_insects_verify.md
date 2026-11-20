@@ -1,0 +1,31 @@
+# Verify progress: pollinators_insects (adversarial check)
+Started 2026-11-18. Draft: research/cards/pollinators_insects.draft.json (23 cards INSECT-001..023).
+Working file: research/cards/pollinators_insects.work.json (copy of draft, edited in place; final file written at end).
+- INSECT-004: DONE verified (Crossref DOI ok; Europe PMC full text PMC12361876: 1051 sites, 28 datasets, 360 settlements, 12 countries, Table 1 total pollinator abundance 0.438 SE 0.050; 'never negative' pooled; ordbeta GLMM on 0-1 scaled data). No change.
+- INSECT-005: DONE verified (same full text; Table 1 bumblebee 0.498/0.073, butterfly 0.471/0.069, hoverfly 0.315/0.073, other wild bee 0.271/0.056, honey bee 0.117/0.074 p=0.115). No change.
+- INSECT-015: DONE fixed+verified (Springer OA page read in browser; claim corrected: drought AND management inaccuracies; tendency April/June; programme Horizon)
+- INSECT-016: DONE fixed+verified (overstatement removed: exceptions green cover and flower abundance in August)
+- INSECT-017: DONE verified (percentages verbatim)
+- INSECT-012: DONE fixed+verified (range is spread of per-meadow means; 7 groups only)
+- INSECT-013: DONE verified (biomass fresh weight per 100 sweeps; note 'pasture' wording)
+- INSECT-014: DONE fixed+verified (added fine substrates to driver)
+- INSECT-011: DONE verified (Pensoft PDF; author order confirmed from PDF; fieldwork 2010 added)
+- INSECT-023: DONE fixed+verified (MDPI abstract; added 'present but moderate' hedge and increasing groups)
+- INSECT-001: DONE verified (municipal page re-read in browser)
+- INSECT-002: DONE verified
+- INSECT-016 names: fixed programme name to 'méhbarát kerület program' (from zold.hegyvidek.hu)
+- INSECT-003: DONE fixed+verified (title and byline corrected; values verbatim)
+- INSECT-006: DONE verified (municipal page re-read)
+- INSECT-008/009/010: DONE verified (WWF PDF text extracted; values verbatim; 010 notes add scrub encroachment threat)
+- INSECT-018: DONE verified (Safeguard news parts 1 and 2 read; URL for part 1 added)
+- INSECT-019: DONE verified (AGRIS English summary)
+- INSECT-021: DONE verified (AGRIS)
+- INSECT-022: DONE verified (AGRIS; year unknown)
+- INSECT-020: DROP (unit not in English summary; original Hungarian text unavailable) - to be written to dropped file at end
+- INSECT-007: DONE fixed+verified (PDF read; 'first published record' wording due to 2010 conflict)
+- All 23 draft cards checked. Next: search for conflicting/higher-level evidence, then write final + dropped files.
+- INSECT-024: NEW card added (Kovács-Hostyánszki et al. 2022, Vácrátót botanical garden, L3; nuance on native vs non-native plants)
+- INSECT-017: level corrected 2->4 (pooled Budapest+Veszprém); arithmetic in level_note fixed (5,013 not 4,013)
+- FINAL written: research/cards/pollinators_insects.json (23 verified cards: INSECT-001..019, 021..024). Dropped: research/cards/dropped/pollinators_insects.json (INSECT-020).
+- Tool notes: scite MCP refused (no paid plan) so verify_papers/check_claim not used; DOIs checked via Crossref API, full texts via Europe PMC, Springer/MDPI pages in browser pane, Pensoft PDF, WWF PDF, AGRIS records, municipal pages.
+- STATUS: COMPLETE 2026-11-18

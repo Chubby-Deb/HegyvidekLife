@@ -1,0 +1,36 @@
+# plants_native_invasive verification progress
+Started 2026-11-18. Draft: research/cards/plants_native_invasive.draft.json (27 cards FLORA-001..027).
+Working copy: research/cards/plants_native_invasive.work.json (verification fields added as I go).
+- FLORA-001: checked -> verified=True ; Confirmed verbatim on PDF p.16 (document p.12), section 2.1.2 'ERDŐK': 1 160 ha, species list as in claim.
+- FLORA-002: checked -> verified=True ; Confirmed on PDF p.16 (document p.12): 'közel 50%', 'kb. 30%', 'A jó minőségű erdők aránya alacsony, a teljes erdőterület kb. 25%-a.' Claim 
+- FLORA-003: checked -> verified=True ; Confirmed on PDF p.17 (document p.13): 'Területén több mint 600 faj található, köztük 44 védett' and '...sziklafüves lejtősztyepp, ahol 11 v
+- FLORA-004: checked -> verified=True ; Confirmed on PDF p.17 (doc p.13) for protected areas and neighbouring land with the three named species, and PDF p.28 (doc p.24): 'súlyos pr
+- FLORA-005: checked -> verified=True ; Confirmed on PDF p.28 (doc p.24) and in measure A(3) table: 'A növényállomány egyhangú, elsősorban gyepből és örökzöldekből áll.'
+- FLORA-004: checked -> verified=True ; Confirmed on PDF p.17 (doc p.13) for protected areas and neighbouring land with the three named species, and PDF p.27-28 (doc p.23-24): larg
+- FLORA-007: checked -> verified=True ; All values (approx. 2,100 ha, 482 occurrences, 38%, 21%, 18%, 193 forest occurrences, 42%, 69%) stated verbatim in the abstract.
+- FLORA-008: checked -> verified=True ; Abstract states: 2016-2019 nationwide surveys; 'recognised by only 59% of respondents representing local governments'; eradication 86% NPDs,
+- FLORA-020: checked -> verified=True ; Full text states the 2018 programme start, 'six sites sown with a herbaceous seed mixture of 44 native and adventive plant species', '40 dif
+- FLORA-022: checked -> verified=True ; Abstract states 12 garden centres, three seasons, 'A total of 93,788 individuals of 67 alien species were recorded, seven of which were reco
+- FLORA-023: checked -> verified=True ; Abstract states results from 144 PAs; 'Hungarian respondents put IAS in first place' vs European habitat loss and fragmentation; domestic ca
+- FLORA-027: checked -> verified=True ; Abstract states the grassland threat 'due to changes in light regime, microclimate and soil conditions', the factors favouring 'Robinia mono
+- FLORA-011: checked -> verified=True ; Appendix table (PDF p.13-14) row '17. Ördög-orom természetvédelmi terület': fehér akác 3, kisvirágú nebáncsvirág 2, feketefenyő 3, kései meg
+- FLORA-012: checked -> verified=True ; Table row '18. Kis-Sváb-hegy természetvédelmi terület': feketefenyő (Pinus nigra) telepítés 4, közönséges orgona 1, zöld juhar 2, bálványfa 
+- FLORA-013: checked -> verified=True ; Table row '19. Denevér utcai-gyepfolt természetvédelmi terület': bálványfa 1, fehér akác 1, közönséges orgona 3, kisvirágú nebáncsvirág 2, k
+- FLORA-014: checked -> verified=True ; PDF p.1-2: 'mintegy 2.700 őshonos növényfajból több mint 1.400 megtalálható a fővárosban, amelyek közül 197 élvez törvényes oltalmat, 14 faj
+- FLORA-009: checked -> verified=True ; PDF states the list 'ismételten bővült 26 fajjal, amelyen immár összesen 114 faj található meg'; Reynoutria japonica and R. × bohemica 'term
+- FLORA-010: checked -> verified=True ; Table 'Fafajmegoszlás' gives Akác 24,1 (2013. I. 1.) and 24,2 (2014. I. 1.); text: 'A fafajcsoportok közül a legnagyobb területet az akác fo
+- FLORA-024: checked -> verified=True ; 17. § (4): 'A földhasználó köteles az ingatlanon a parlagfű virágbimbójának kialakulását megakadályozni...'; (4a): report of breach -> '5 na
+- FLORA-025: checked -> verified=True ; Exactly five plant rows marked widespread: Ailanthus altissima mirigyes bálványfa (2019.08.15.), Asclepias syriaca közönséges selyemkóró (20
+- FLORA-026: checked -> verified=True ; 10. § (1) a)-d) states the four ranges verbatim, as the fine under Tvt. 80/A. § ('inváziós bírság'). Draft omitted category b); added.
+- FLORA-006: checked -> verified=True ; Title states 12 ha; body names black locust, ailanthus, common hackberry 'and 15 other invasive and alien plants on a total of 30 hectares a
+- FLORA-015: checked -> verified=True ; Asterisk definition verbatim on p.2; section 1 'ERKÉLYRE, TERASZRA, BALKONLÁDÁBA, CSERÉPBE ÜLTETHETŐ NÖVÉNYEK' lists Salvia pratensis*, S. n
+- FLORA-016: checked -> verified=True ; List p.3 section 2 shrubs: 'Közönséges orgona (Syringa vulgaris) és fajtái' and 'Illatos nyáriorgona (Buddleja davidii) és fajtái', both wit
+- FLORA-017: checked -> verified=True ; Text: 'Az évi kaszálások számának ötről kettőre történő csökkentése ... közel két és fél hektárral növelte meg a természetközeli élőhelyek f
+- FLORA-018: checked -> verified=True ; Text: '2020 tavaszán ... összesen 800 m2 közterületi zöldfelületen létesítettünk magszórással méhlegelőket'; 'Városi kaszáló program 2018 ta
+- FLORA-019: checked -> verified=True ; Text: 'A kérdőívre összesen 1282 válasz érkezett, a válaszadók 93%-a kerületi ... 67% rendelkezik kerttel vagy telekkel, 55%-nak van balkonj
+- FLORA-021: checked -> verified=True ; Text: 'minimum 50 m2 alapterületű, természetes talajkapcsolattal rendelkező kerttel'; seven listed criteria (1 plant and animal diversity, 2
+- 18:49 all 27 draft cards checked; interim final file written (27 verified). Next: conflict search / new cards.
+- FLORA-028: NEW -> verified=True ; Full text states the 2018-2023 survey of 1,613 street sections and squares in all districts, secondary habitats only, and lists Ailanthus al
+- FLORA-029: NEW -> verified=True ; Abstract gives the quoted conclusion; Methods 2.1-2.2 list the nine Hungarian sites with minimum 70% A. altissima cover, 50 quadrats of 10 ×
+- 23:12 FLORA-026 quote trimmed to <=40 words (schema check); schema check of all 29 cards passed otherwise.
+- 23:12 Crossref re-check of FLORA-028/029 DOIs OK. DONE: final file 29 verified cards, 0 dropped.

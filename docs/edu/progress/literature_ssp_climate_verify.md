@@ -1,0 +1,13 @@
+# literature_ssp_climate_verify progress
+
+Started 2026-11-18. Draft: research/cards/ssp_climate.draft.json (25 cards SSP-001..SSP-025).
+Scratch downloads: session scratchpad (not durable; re-download on restart).
+
+- KLIMADAT data re-downloaded (BPK12, BPK00, HUM020) 2026-11-18; area codes confirmed in app.js (kerulet id 12 -> '12. kerület', megye id 020 -> Budapest). Current user guide Felhasznaloi_utmutato.pdf (PDF dated 2026-07-14) says urban data = 4 SURFEX runs (ALADIN-Climate+REMO x RCP4.5/8.5), 5-yr steps; older Alkalmazas_segedlet (2022) said 2 runs. Draft notes outdated on this.
+- SSP-009..012 checked vs C1 PDF: values+quotes present; fix SSP-009 note (internal-variability attribution not in source; C1 2nd-degree alert = mean>=27C 3 days). SSP-017 slide 15 rendered: colour legend confirms 2-8 = 2021-2050, 6-27 = 2071-2100.
+- SSP-008 CLIMAAX WFS re-queried (1827 features, single value per layer; no ssp245 layer); D2 deliverable confirms 5-model CMIP6 mean, WASP = precipitation anomaly index. SSP-015 met.hu page OK (586 mm not tied to station on page). SSP-016 Eghajlatkutatas OK. SSP-018 Crossref+OpenAlex abstract OK. SSP-025 SPM Table SPM.1 + 0.85 note OK; scite returned 'paid plan required' -> not usable.
+- SSP-019..024: 268 Atlas CSVs (tas_land/pr_land, historical+ssp126/245/585, WCE column) re-downloaded; independent script (scratchpad scripts/wce_check.py, not the drafter's) reproduces every draft median/p10/p90/min/max exactly.
+- Conflict check: found Megyeri-Korotaj et al. 2023 Atmosphere 14:448 (doi 10.3390/atmos14030448, Crossref+OpenAlex abstract): REMO2015 underestimates hot days, warms less than ALADIN5.2 -> new card SSP-026. No Hungarian-source name for AR6 region WCE found -> names.hu emptied on SSP-019..024. LIFE20 CCA/HU/001774 confirmed on varosieso.hu. NEXT: write final ssp_climate.json via scratchpad scripts/make_final.py
+- Cards checked: SSP-001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025 -> all verified (none dropped). New: SSP-026.
+- Fixes: 001-006 notes (4 runs ALADIN+REMO, not 2), claims say "four model runs, RCP4.5/8.5 pooled"; 007 interpretive clause removed; 008 model set confirmed from D2; 009 unsupported 'internal variability' removed + 27C definition; 015 station attribution narrowed; 017 period mapping confirmed, baseline wording; 019-024 verified by independent recomputation, names.hu emptied (no Hungarian source name for WCE); 001/002 causal notes softened.
+- 2026-11-18 DONE: wrote research/cards/ssp_climate.json (26 cards, all verified) and synced corrected cards back into ssp_climate.draft.json. No dropped file needed (0 dropped).

@@ -1,0 +1,12 @@
+# Progress: verify large_animals.draft.json (21 cards)
+Started 2026-11-18. Working file: research/cards/large_animals.work.json
+- 2026-11-18 restart: draft now has 23 cards (FAUNA-001..023); work file re-copied from current draft (no cards had been checked before).
+- 2026-11-18 (restart 2): fetched hegyvidek.hu hibrid page (22.04.2026); values for FAUNA-001,002,003,004,006,008,011 found verbatim.
+- fetched hegyvidek.hu 2025-06-11 (FAUNA-007 ok), 2017-11-09 (FAUNA-012 ok, needs attribution fix; no electric wire in text), Hegyvidék újság 2025-11-04 (FAUNA-005: date is Nov not Sept), Hegyvidék újság 2026-02-10 'Napról napra ritkul' (83 boar; 'kevéssé megalapozott' confirmed), 444.hu 2025-10-13 (300-500 = city + adjacent Buda Hills, scope conflict)
+- council video OMtquTsbzFg: description (agenda item 2, fence grant) fetched live = FAUNA-009 ok; captions not downloadable today, 206/207 checked in stored auto-caption transcript lines 2108/7294-7295 (FAUNA-010 kept with caveat). 444.hu 2026-02-17 (83) and 2026-03-03 (106) confirm trend.
+- scite MCP unavailable (no paid plan) -> using Crossref + full text. Crossref resolves all 5 DOIs + book DOI 10.54597/mate.0017. Csókás 2020 PDF read: FAUNA-013 (fix 'never left Budapest': 9 fixes in Budaörs, 1 in District II), FAUNA-014 ok, FAUNA-015 ok (secondary; level -> 2). Sütő 2020 PDF read: FAUNA-016 ok, claim wording on shrub cover fixed (Széchenyi-hegy had highest shrub cover).
+- Heltai 2022 PDF read: FAUNA-017 ok (+author says boar presumably not drawn in by food abundance), FAUNA-018 ok (Tóth Apáthy 1998 cited), FAUNA-019 ok, FAUNA-020 ok (Table 9 also nyest 6-8/km2; table source not named).
+- FAUNA-021 PubMed abstract (PMID 22108019) ok. FAUNA-022 Springer full text via WebFetch: 81 collected/77 analysed, FIS 0.120/0.020/0.017, FST 0.015, >10% sampled ok; 95% CI not readable (tables blocked) -> range removed.
+- FAUNA-023 OpenAlex abstract ok. New cards planned: FAUNA-024 (Bobek 2011 via Heltai 2022: urban 4.3 vs forest 3.8 piglets/sow, context for FAUNA-002), FAUNA-025 (Stillfried 2017 PLOS ONE, Berlin 247 stomachs, few anthropogenic food; checks FAUNA-006 framing). Next: write final JSON.
+- work file updated: FAUNA-001..012 fixed + verification objects (fix1.py)
+- DONE 2026-11-18: final large_animals.json written (25 cards: 23 verified/corrected + FAUNA-024, FAUNA-025 new); none dropped; dropped/large_animals.json written empty.

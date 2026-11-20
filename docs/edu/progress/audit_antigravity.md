@@ -1,0 +1,3 @@
+- 2026-11-18 read 7 audit JSONs; totals match item counts; all 98 audit_* cards verified=true
+- 2026-11-18 wrote research/audit/ANTIGRAVITY_AUDIT.md (totals, top 15 WRONG, verdict)
+- 2026-11-18 FINAL: stage done. 1191 items: 159 verified / 139 wrong / 893 unverifiable; 98/98 audit cards verified=true; state file written.

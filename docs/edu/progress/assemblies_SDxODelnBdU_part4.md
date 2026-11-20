@@ -1,0 +1,7 @@
+- 2026-11-18 started; lines 5865-6404 read
+- lines 6405-7404 read (notes not yet written)
+- notes section A (közbiztonság) written
+- notes items 6-9 written
+- notes items 10-21 written
+- notes items 22-23 written
+- items 24-25, summary table, not-found list written; file COMPLETE
