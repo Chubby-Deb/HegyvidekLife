@@ -31,3 +31,14 @@ Gender-by-name (USER-008) is then simple: women from #1/#3, men from #2; the eld
 ## Next
 1. Art QA critique of the previews (reviewer != author).
 2. Next queue item: download the zips for #1 and #2 into `candidates/` (outside `Assets/`), check rig/clips, then hand the import to Build via god.
+
+## Addendum: zip actually opened (2026-11-26)
+**Quaternius Ultimate Animated Character Pack** (CC0, 52 characters, FBX/OBJ/Blend, animations embedded per FBX, 48 MB):
+https://opengameart.org/content/animated-characters-pack · preview `candidates/quaternius_ultimate-animated-character-pack_preview.png`.
+Downloaded and inspected outside the repo (`hive/agents/characters-mwxhre5f/dl/`). Contains matched male/female pairs for residents:
+Casual (3 variants), Casual_Bald, Doctor young/old, OldClassy (elderly), Suit, Worker, Chef. Clips are baked into each FBX
+(e.g. Walk_Carry, Shoot_OneHanded; full clip list not checked); skeleton has Hips (not Mixamo-named).
+Fit: fills the elderly + occupation gap, same-author pairs make gender-by-name trivial. Against: chibi proportions, **black faces with
+white eyes** (reads as a silhouette, not a person), fantasy filler (52 incl. orcs, zombies). Use only the ~20 civilian models;
+the owner should see the preview before choosing between this chibi style and the realistic-ish proportions of #1/#2.
+Owner-only choice (style): chibi civilians (#6, full age range) vs flat low-poly adults (#1/#2, no elderly women/children).
