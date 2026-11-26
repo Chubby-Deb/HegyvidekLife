@@ -17,7 +17,162 @@ the "not recorded" card, which states the documented history of the row: mostly 
 hárs, japánakác and kőris planned in 2022 (Hegyvidék újság 2022-03-10); ezüsthárs planting announced in November 2022
 (MIN-014). District-level lists (MIN-012) do not place species on this street. No random, proportional or "most likely"
 assignment. Linked species come only from `street_fauna.json` `links` with confidence `medium`/`high`.
-As of 2026-11-25 no street tree meets the rule, so all 94 show the "not recorded" card.
+Because about 30 trees were felled in 2022, only photos taken after May 2022 can place a species. The model's street trees
+are generated stand-ins at regular spacing, so an assignment means "the real tree seen at this spot in the photo is X",
+not a surveyed individual. A card never names a rank finer than the source: a genus-level identification ("Tilia sp.")
+shows a genus entry, never a species entry.
+As of 2026-11-26 (`team/reality/species/tree_positions.json`, KartaView photos of 2026-05-09, all `medium`): fehér akác
+at tree 40, kőris (genus) at tree 45 and hárs (genus) at tree 42. The other 91 show the "not recorded" card.
 
 **SP-3 Seen-species journal.** The first time a species card stays open for 1 s, the species is added to a list in the
 order found. No score, count, total, badge or reward. (The 1 s is a UI threshold, not an evidence value.)
+
+## CLIM: climate path across episodes (owner answers Q1 and Q2, 2026-11-26)
+
+**Status: DRAFT, logic review pending.** CLIM-1 reworked to the District XII range by owner decision CLIM-O1 (2026-11-26). The free reviewer (`call_model.py --role reviewer`) returned HTTP 429 (daily free cap) on 2026-11-26; review re-runs after the reset (2026-11-27 00:00 UTC). Not for implementation before then.
+
+Episodes: present, 2040, 2060, 2080 (CHARTER §1.6). The future episodes use the 30-year windows centred on them:
+District XII (KLIMADAT, SSP-001…006) 2026-2055 / 2046-2075 / 2066-2095; Western and Central Europe (IPCC AR6 region WCE,
+SSP-019…022) 2031-2050 / 2051-2070 / 2071-2090. Every climate parameter stores its value, unit, card id and evidence level.
+
+**CLIM-1 Temperatures per path.** Annual and summer (June-August) mean temperature come from the District XII four-run
+minimum, median and maximum of the window (annual SSP-001, summer SSP-002), placed by path the same way as CLIM-2:
+SSP2-4.5 = median; SSP1-2.6 = midpoint of minimum and median; SSP5-8.5 = midpoint of median and maximum. Data label:
+"position chosen by the game, ordering from L5 (SSP-019…022)". Owner decision CLIM-O1, 2026-11-26: "Local range for
+temperatures too". (The first draft added the Western/Central Europe change to the District XII baseline as the Q1 answer
+proposed; that gave values above the highest District XII run in 9 of 18 cells, so the owner chose the local range.)
+
+| °C (SSP1-2.6 / SSP2-4.5 / SSP5-8.5) | 1991-2020 | 2040 | 2060 | 2080 |
+|---|---|---|---|---|
+| Annual mean (SSP-001) | 10.3 | 10.8 / 11.0 / 11.2 | 11.1 / 11.7 / 12.1 | 11.6 / 12.3 / 12.8 |
+| District XII 4-run range | | 10.61-11.33 | 10.47-12.51 | 10.85-13.37 |
+| Summer mean (SSP-002) | 20.3 | 20.5 / 20.8 / 21.0 | 20.8 / 21.5 / 21.8 | 21.3 / 21.9 / 22.6 |
+| District XII 4-run range | | 20.31-21.17 | 20.15-22.14 | 20.59-23.24 |
+
+Every value is inside the District XII range by construction, and each path warms from episode to episode. The ordering of
+the paths (SSP1-2.6 < SSP2-4.5 < SSP5-8.5) comes from SSP-019…022, not from the local runs, whose minimum is not necessarily
+the low-emission run (SSP-001 notes). The local runs may understate warming (SSP-026; observed warming ahead of the model
+median, SSP-007, SSP-002 notes); the game does not correct for this (EV-2).
+
+**CLIM-2 Day counts per path.** Hot days (Tmax ≥ 30 °C, SSP-003), tropical nights (Tmin > 20 °C, SSP-004), heatwave days
+(daily mean ≥ 25 °C, SSP-005) and frost days (Tmin < 0 °C, SSP-006) come from the District XII four-run minimum, median and
+maximum of the window. SSP2-4.5 = median; SSP1-2.6 = midpoint of minimum and median; SSP5-8.5 = midpoint of median and
+maximum (for frost days, which fall with warming, the two ends swap). Data label: "position chosen by the game, ordering
+from L5 (SSP-019…022)". No source gives the local split, and the four-run minimum is not necessarily the low-emission run
+(SSP-001 notes).
+
+| Days a year (SSP1-2.6 / SSP2-4.5 / SSP5-8.5) | 1991-2020 | 2040 | 2060 | 2080 |
+|---|---|---|---|---|
+| Hot days (SSP-003) | 19 | 20 / 23 / 25 | 22 / 27 / 30 | 26 / 32 / 36 |
+| Tropical nights (SSP-004) | 3 | 9 / 10 / 11 | 11 / 15 / 18 | 15 / 19 / 27 |
+| Heatwave days (SSP-005) | 8 | 13 / 14 / 16 | 15 / 19 / 22 | 18 / 23 / 29 |
+| Frost days (SSP-006) | 90 | 80 / 74 / 69 | 75 / 64 / 55 | 68 / 52 / 46 |
+
+Rounded to whole days. Each path rises (frost: falls) from episode to episode. Observed District XII hot days for 1996-2025
+are 21.9 (SSP-007), above the SSP1-2.6 value for 2040; how the present episode is calibrated is Q8 (not answered), so no
+rule here compares the present with the futures.
+
+**CLIM-3 The path changes only between episodes.** At the start of the 2040, 2060 and 2080 episodes the path (SSP1-2.6,
+SSP2-4.5 or SSP5-8.5) is set from the player's choices summed over all earlier episodes. Within an episode the CLIM-1 and
+CLIM-2 values are fixed. Which choices count, and by how much, is not defined here: it needs a rule built on cards (open
+point CLIM-O2). One household or one district does not change regional climate by itself (Q2); the path stands for the
+direction the wider society takes, not for an effect of the player's street.
+
+**CLIM-4 Small differences stay small.** The 2040 episode uses the CLIM-1/CLIM-2 values unchanged: the three paths differ by
+at most 0.4 °C (annual) and 0.5 °C (summer) and 5 hot days. The game adds no effect, event or visual that widens the
+gap between paths beyond these values. The paths separate mainly by 2080 (annual 11.6 to 12.8 °C, hot days 26 to 36).
+
+**CLIM-5 Choices inside an episode act on local quantities only.** Within an episode the player's choices change only local
+quantities: shade and felt heat (HEAT-006, HEAT-007), rain runoff and storage (WATER-014, HOME-017, WATER-001…003,
+WATER-009), tropical nights through green share (AGM5-014), flowers and flower visitors (INSECT-002, INSECT-004) and boar
+visits (FAUNA-006, FAUNA-015). How each is simulated follows NS-1…NS-3. No in-episode choice changes a CLIM-1 or CLIM-2 value.
+
+Open points:
+- **CLIM-O1:** resolved by the owner on 2026-11-26: local range for temperatures too (CLIM-1).
+- **CLIM-O2:** the choice → path rule (CLIM-3) needs a card-based list of choices and their weights; not part of Q1-Q3.
+- **CLIM-O3:** resolved with CLIM-O1: temperatures and day counts now come from the same District XII runs.
+
+## NS: what is simulated as a number and what as a state (owner answer Q3, 2026-11-26)
+
+**Status: DRAFT, logic review pending.** The free reviewer (`call_model.py --role reviewer`) returned HTTP 429 (daily free cap) on 2026-11-26; review re-runs after the reset (2026-11-27 00:00 UTC). Not for implementation before then.
+
+**NS-1 Numbers only where a card gives a bounded local value.** These quantities are simulated with numbers inside the card
+range, each parameter storing card id and evidence level:
+- felt heat under a tree crown, sun vs under one large tree: median PET (felt temperature) −9.3 °C, mean radiant
+  temperature about −20 to −22 °C, air temperature only −0.5 °C (HEAT-007, L4: Szeged, one japánakác, five days May-June 2015);
+- share of sunlight passing a crown, by species: medians 0.04-0.21 (HEAT-006, L4: Szeged, single adult trees);
+- runoff coefficient (share of rain that runs off) by surface: asphalt/concrete 0.80-0.90, unpaved 0.10-0.15 (HOME-017,
+  L2); paving stones on sand 0.7, pavers with over 15 % joints 0.6, stabilised gravel 0.3, grass-grid pavers 0.1
+  (WATER-014, L2);
+- storage volumes: rain barrel 300 L (WATER-009), rain garden about 65 m³ (WATER-001), extensive green roof about 16 m³ per
+  500 m² (WATER-002), underground cisterns/storage 20 and 30 m³ (WATER-003), all L1, District XII;
+- tropical nights from green share (district scale, April-October, HungaroMet model for 2045): green share raised 40→70 %
+  with trees −3.9 nights; green share cut to 10 % without trees +6.8 to +7.9 nights (AGM5-014, L1). Only these two published
+  cases are used (scenarios as described in AGM5-012/013); no in-between value is interpolated, and one garden does not move the district green share.
+A value outside its card range, or scaled from another place without a card that gives the scaling, is not used.
+
+**NS-2 States where no local number exists.** Street-level air temperature differences, the wild boar population, and insect
+or flower-visitor counts per garden have no local number (EVIDENCE §2, §5, §6). They are shown as coarse states ("kevés /
+néhány / sok": few / some / many) with no number on screen. The direction of a state change follows the cards only:
+- more flowering plants and flower visitors where mowing is reduced or bee pasture is sown (INSECT-002, L1; INSECT-004, L5);
+- boar visits rise with the listed attractants (green waste, pet food left out, fallen fruit, vegetable patches, ponds,
+  pools, flower beds, irrigated lawns, abandoned plots) and fall when they are removed (FAUNA-006, L1); fence damage and
+  rooting are the most reported damage types (FAUNA-015, L2).
+Because no card gives an effect size, one player action moves a state by at most one step (a game convention, not an
+evidence value).
+
+**NS-3 No number on screen without a card.** Every number the student sees (climate value, day count, PET, runoff share,
+volume) comes from CLIM-1, CLIM-2 or NS-1 and can show its card id. NS-2 states never show a number.
+NS-1's L4 Szeged values (HEAT-006, HEAT-007) are allowed by EV-1: no District XII or Budapest value exists for them.
+
+## EV: which evidence level a parameter may use (owner answer Q4, 2026-11-26)
+
+**Status: DRAFT, logic review pending** (same 429 block as CLIM/NS; review after 2026-11-27 00:00 UTC).
+
+**EV-1 First level that has data.** A parameter takes its value from the most local evidence level that has one, in the
+CHARTER §1 item 4 order (L1 District XII → L2 Budapest → L3 Central Hungary → L4 Hungary → L5 Central Europe; the cards use the AR6 Western and Central Europe region as L5). Every parameter stores its evidence level
+and card id next to its value, so the source line on screen (NS-3) can show both. Examples already in use: tree shade by
+species and felt heat (HEAT-006/007, L4 Szeged), the ordering of the three SSP paths (SSP-019…022, L5, used by CLIM-1 and CLIM-2).
+
+**EV-2 No scaling without a card.** A value from another place is used as it is. It is not scaled, adjusted or converted
+to Budapest or District XII unless a card gives that scaling. CLIM-1 and CLIM-2 use the District XII values
+as they are and take only the ordering of the paths from the European cards.
+
+**EV-3 Direction-only evidence changes direction only.** Where the cards give only the direction of an effect, with no size
+(for example INSECT-002 flowering plants and pollinators on bee pastures; FAUNA-006 boar attractants), the mechanic changes
+the direction of a state (NS-2) and never sets a number from it.
+
+## GO: substantive and performative commitments in the Green Office simulation (owner answer Q5, 2026-11-26)
+
+**Status: DRAFT, logic review pending** (same 429 block; review after 2026-11-27 00:00 UTC).
+
+**GO-1 Classification.** A statement is SUBSTANTIVE if it names at least one of: a budget amount, a deadline, or a
+responsible body or person; otherwise it is PERFORMATIVE (CHARTER §1 6a; the classification already applied in EVIDENCE §11).
+Tone, speaker and topic are not used. A motion that was voted down (for example V1 [02:04:03], V2 [04:58:21] in EVIDENCE §11)
+creates nothing, whatever it named.
+
+**GO-2 A performative statement changes nothing in the world.** It appears only as a verbatim quote with its session and
+timestamp (owner, Q5). Before a quote is shown with a real name, it is checked against the video or the minutes
+(jegyzőkönyv) (EVIDENCE §11; CHARTER §1). The paraphrased "quotes" of the Antigravity policy notes are never used
+(EVIDENCE §11).
+
+**GO-3 A substantive commitment schedules a change.** An adopted substantive commitment creates one scheduled change in the
+world, with only the budget, date and responsible body it stated; anything it did not state is not shown and not invented.
+Example: the boar-fence grant, at most 500,000 Ft per property from a 23 M Ft envelope (V1 [01:43:59], FAUNA-004).
+
+**GO-4 Delivery is uncertain and depends on age.** Whether a scheduled change shows up on the street is drawn from the
+Budapest participatory-budget tracker (GOV-017, L2, chosen over GOV-011 L5 by EV-1): of 80 winning ideas, completed share by
+cycle as counted in 2026: 2020/21 13 of 15, 2021/22 15 of 18, 2022/23 8 of 18, 2023/24 0 of 13, 2024/25 0 of 16; 2 of 80
+could not be implemented. So a change is never delivered within its first two years, a little under half (8 of 18) after about three,
+and most after four to five; about 1 in 40 never is. A stated deadline does not change these odds (no card links deadlines to
+delivery; Böszörményi út's timetable already slipped, V1 [04:10:47]). GOV-011 (12 % of reported adaptation actions completed
+across EU Covenant of Mayors signatories, L5) is shown only as context, not used in the draw.
+
+**GO-5 The student is not told which is which.** No label, colour or score marks a statement as substantive or performative.
+The student sees announcements and, later, what does or does not appear on the street.
+
+Open points:
+- **GO-O1:** GOV-017 measures participatory-budget winners, not Green Office commitments; it is the closest Budapest-level
+  delivery record on the cards. A District XII delivery record would replace it (EV-1).
+- **GO-O2:** the delivery shares by age are read from one snapshot of a live tracker (GOV-017 notes); the card date is the
+  reference.

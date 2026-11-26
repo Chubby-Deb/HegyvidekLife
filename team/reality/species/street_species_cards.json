@@ -1,8 +1,8 @@
 {
   "task": "A3",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "author": "HL · Reality & species (Claude Code, Opus 5.5)",
-  "note": "Species entries reuse research/cards ids; new cards SPC-001..005 below in research/cards format. Only A1 'present/planned' trees covered; other A1/A2 taxa pending.",
+  "note": "Species entries reuse research/cards ids; new cards SPC-001..005 below in research/cards format. Covers A1 'present/planned' trees plus genus entries for lime, maple and hackberry (2026-11-26). Not carded (no verified function or low confidence): Rosa, Brassicaceae, Euonymus, fauna.",
   "species": [
     {
       "id": "SP-ROB",
@@ -58,8 +58,8 @@
       "id": "SP-TIL",
       "name_hu": "ezüst hárs; hárs",
       "name_hu_source": "MIN-012 ('hársak'); HEAT-014 ('ezüst hárs')",
-      "scientific": "Tilia tomentosa (31 announced 2022); Tilia spp. (planned 2022)",
-      "on_street": "Planned replacement 2022; 31 silver limes announced Nov 2022 (A1 rows 7, 10)",
+      "scientific": "Tilia tomentosa (announced Nov 2022, MIN-014); Tilia spp. (planned 2022)",
+      "on_street": "Planned replacement 2022 (A1 rows 7, 10); Nov 2022: 31 and 13 silver limes announced for Böszörményi út and Kútvölgyi út, split not stated (MIN-014)",
       "status": {
         "refs": [
           "SPC-003 (WCVP: Hungary, not introduced)"
@@ -269,6 +269,139 @@
           "place": "Sopron"
         }
       ]
+    },
+    {
+      "id": "SP-TILG",
+      "name_hu": "hárs",
+      "name_hu_source": "MIN-012 ('hárs'); SPC-001 (2022 planned replacement)",
+      "scientific": "Tilia spp. (street species not recorded)",
+      "rank": "genus",
+      "hover_id": "tilia",
+      "on_street": "Planned replacement 2022 (A1 row 8, 'hárs'); one young lime seen east side near Böszörményi út 44-46 in a 2026-05-09 photo (tree_positions.json T42, medium); district-typical (MIN-012)",
+      "status": {
+        "refs": [
+          "SPC-003 (T. tomentosa native)",
+          "SPC-006 (T. cordata, T. platyphyllos native)"
+        ],
+        "class": "the three limes checked (T. tomentosa, T. cordata, T. platyphyllos) are native in Hungary; the street species is not recorded"
+      },
+      "functions": [
+        {
+          "text": "Lime is named among the typical street-row trees of District XII.",
+          "card_ids": [
+            "MIN-012"
+          ],
+          "evidence_level": 1,
+          "place": "District XII"
+        },
+        {
+          "text": "Lime was one of the main species planned in 2022 to replace the felled locusts on Böszörményi út.",
+          "card_ids": [
+            "SPC-001"
+          ],
+          "evidence_level": 1,
+          "place": "Böszörményi út"
+        },
+        {
+          "text": "Silver lime had the highest net photosynthesis of three Budapest roadside trees in 2021. Species-level: T. tomentosa.",
+          "card_ids": [
+            "HEAT-014"
+          ],
+          "evidence_level": 2,
+          "place": "Budapest"
+        },
+        {
+          "text": "Small-leaved lime crown let through a median 0.08 of sunlight (one Szeged tree). Species-level: T. cordata.",
+          "card_ids": [
+            "HEAT-006"
+          ],
+          "evidence_level": 4,
+          "place": "Szeged"
+        },
+        {
+          "text": "Small-leaved lime was among the most drought-sensitive urban trees in stem growth. Species-level: T. cordata.",
+          "card_ids": [
+            "HEAT-019"
+          ],
+          "evidence_level": 5,
+          "place": "Berlin, Munich, Würzburg"
+        },
+        {
+          "text": "Dead bumblebees under flowering limes: starvation the main cause; poisonous nectar not supported.",
+          "card_ids": [
+            "SPC-005"
+          ],
+          "evidence_level": 5,
+          "place": "Norway"
+        }
+      ]
+    },
+    {
+      "id": "SP-ACE",
+      "name_hu": "juhar",
+      "name_hu_source": "MIN-012 ('juhar'); HEAT-014 ('korai juhar')",
+      "scientific": "Acer spp. (street species not recorded)",
+      "rank": "genus",
+      "hover_id": "acer",
+      "on_street": "District-typical only (A1 row 'juhar', medium); not seen on Böszörményi út photos",
+      "status": {
+        "refs": [
+          "SPC-006"
+        ],
+        "class": "depends on species: A. platanoides and A. campestre native; A. negundo (zöld juhar) on the 269/2007 invasive annex"
+      },
+      "functions": [
+        {
+          "text": "Maple is named among the typical street-row trees of District XII.",
+          "card_ids": [
+            "MIN-012"
+          ],
+          "evidence_level": 1,
+          "place": "District XII"
+        },
+        {
+          "text": "Norway maple net photosynthesis 5.77 µmol m⁻² s⁻¹ in 2021 Budapest roadside measurements, between silver lime (7.63) and common ash (5.29). Species-level: A. platanoides.",
+          "card_ids": [
+            "HEAT-014"
+          ],
+          "evidence_level": 2,
+          "place": "Budapest"
+        }
+      ]
+    },
+    {
+      "id": "SP-CEL",
+      "name_hu": "ostorfa (nyugati ostorfa)",
+      "name_hu_source": "MIN-012 ('ostorfa'); HEAT-006 ('nyugati ostorfa')",
+      "scientific": "Celtis spp. (street species not recorded)",
+      "rank": "genus",
+      "hover_id": "celtis",
+      "on_street": "District-typical only (A1 row 'ostorfa', medium); not seen on Böszörményi út photos",
+      "status": {
+        "refs": [
+          "SPC-006",
+          "SPC-002 (not listed)"
+        ],
+        "class": "C. occidentalis introduced (WCVP, GRIIS, DAISIE); not on the 269/2007 annex"
+      },
+      "functions": [
+        {
+          "text": "Hackberry is named among the typical street-row trees of District XII.",
+          "card_ids": [
+            "MIN-012"
+          ],
+          "evidence_level": 1,
+          "place": "District XII"
+        },
+        {
+          "text": "Hackberry gave the densest shade of four Szeged street trees: its crown let through a median 0.04 of sunlight (one tree per species). Species-level: C. occidentalis.",
+          "card_ids": [
+            "HEAT-006"
+          ],
+          "evidence_level": 4,
+          "place": "Szeged"
+        }
+      ]
     }
   ],
   "new_cards": [
@@ -396,11 +529,77 @@
         "result": "quote/data found"
       },
       "notes": "Study place not in abstract; authors' affiliations are Norwegian. Flag as below level 5 if the PM requires Central Europe."
+    },
+    {
+      "id": "SPC-006",
+      "claim": "The World Checklist of Vascular Plants records Norway maple, field maple, small-leaved lime and large-leaved lime as present in Hungary without an 'introduced' flag (native), and common hackberry as introduced in Hungary (also GRIIS Hungary and DAISIE). The annex of Government Decree 269/2007 lists box elder (zöld juhar, Acer negundo) among woody invasive species; common hackberry is not in that annex.",
+      "names": {
+        "hu": [
+          "korai juhar",
+          "mezei juhar",
+          "zöld juhar",
+          "kislevelű hárs",
+          "nagylevelű hárs",
+          "nyugati ostorfa"
+        ],
+        "scientific": [
+          "Acer platanoides",
+          "Acer campestre",
+          "Acer negundo",
+          "Tilia cordata",
+          "Tilia platyphyllos",
+          "Celtis occidentalis"
+        ],
+        "en": [
+          "Norway maple",
+          "field maple",
+          "box elder",
+          "small-leaved lime",
+          "large-leaved lime",
+          "common hackberry"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "Hungary",
+      "evidence_level": 4,
+      "source": [
+        {
+          "authors": "Royal Botanic Gardens, Kew (via GBIF species API)",
+          "year": 2026,
+          "title": "World Checklist of Vascular Plants (WCVP), distribution records",
+          "journal_or_publisher": "GBIF",
+          "doi": null,
+          "url": "https://api.gbif.org/v1/species/{key}/distributions"
+        },
+        {
+          "authors": "Magyar Kormány",
+          "year": 2007,
+          "title": "269/2007. (X. 18.) Korm. rendelet, Melléklet",
+          "journal_or_publisher": "Nemzeti Jogszabálytár",
+          "doi": null,
+          "url": "https://njt.hu/jogszabaly/2007-269-20-22"
+        }
+      ],
+      "quote": "269/2007 annex, 1. Fásszárú inváziós és termőhely-idegen növényfajok: … zöld juhar Acer negundo",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "GBIF API species/match + /distributions, Hungary rows, 2026-11-26 (keys: A. platanoides 3189846, A. campestre 3189863, T. cordata 3152047, T. platyphyllos 3152048, C. occidentalis 2984481); njt.hu annex text fetched 2026-11-26",
+        "result": "quote/data found"
+      },
+      "notes": "Native = WCVP lists Hungary without establishmentMeans; for C. occidentalis WCVP, GRIIS and DAISIE all give INTRODUCED. EU Union list status not checked for these taxa. Box elder is not recorded on Böszörményi út."
     }
   ],
   "review": {
     "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer), given the cited card claims",
     "date": "2026-11-25",
     "result": "22 items: 20 OK, 2 FIX (SP-AES light transmission 'one tree'; INSECT-022 counts adults not pupae), both applied"
+  },
+  "review_2026_11_26": {
+    "status": "PENDING",
+    "items": "SP-TILG, SP-ACE, SP-CEL, SPC-006 + hover tilia/acer/celtis (hu, en)",
+    "why": "OpenRouter free-models-per-day limit (HTTP 429) on 2026-11-26; rerun after 2026-11-27 00:00 UTC with team/reality/progress/HL-TREES-review-prompt-2026-11-26.txt",
+    "self_check": "author (Claude) checked each sentence against the cited card claims; not an independent review"
   }
 }

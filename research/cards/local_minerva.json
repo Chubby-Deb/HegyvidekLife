@@ -1,6 +1,6 @@
 {
  "topic": "local_minerva",
- "updated": "2026-11-18",
+ "updated": "2026-11-26",
  "cards": [
   {
    "id": "MIN-001",
@@ -573,7 +573,7 @@
   },
   {
    "id": "MIN-014",
-   "claim": "According to the district's English news page (November 2022), FŐKERT planned to plant 31 and 13 silver limes on Böszörményi út and Kútvölgyi út.",
+   "claim": "According to the district's official English news page (16 November 2022), FŐKERT was to plant 31 and 13 silver lindens on Böszörményi út and Kútvölgyi út (the page does not say which number belongs to which street).",
    "names": {
     "hu": [
      "Böszörményi út",
@@ -593,7 +593,7 @@
     13,
     31
    ],
-   "unit": "trees planted (per street not stated)",
+   "unit": "trees to be planted (per street not stated)",
    "place": "Böszörményi út and Kútvölgyi út",
    "evidence_level": 1,
    "level_note": "Level 1: District XII official source about a District XII street.",
@@ -608,13 +608,14 @@
     "url": "https://hegyvidek.hu/english/news/autumn-tree-planting"
    },
    "quote": "31 and 13 silver lindens on Böszörményi road and Kútvölgyi road",
-   "access_date": "2026-11-17",
-   "verified": false,
+   "access_date": "2026-11-26",
+   "verified": true,
    "verification": {
-    "how": "WebFetch of the English page",
-    "result": "quote found; split per street ambiguous; Hungarian original not found"
+    "how": "hegyvidek.hu English page re-fetched 2026-11-26 (curl): dated 2022. 11. 16., quote found verbatim; English 'silver linden' = Tilia tomentosa = Hungarian 'ezüsthárs' per GBIF vernacular names (Catalogue of Life, GRIN; GBIF key 4259350), checked 2026-11-26",
+    "result": "quote/data found",
+    "by": "Reality (hive agent), 2026-11-26, on PM request after CHANGE_REVIEW_2026-11-26 finding 1"
    },
-   "notes": "Likely reading 31 on Böszörményi út, 13 on Kútvölgyi út, but the text does not say so. Hungarian name 'ezüsthárs' and Tilia tomentosa not checked against the Hungarian article.",
+   "notes": "Announcement (future tense), not confirmation that planting happened. Per-street split NOT stated: do not use '31 on Böszörményi út'. Hungarian original not found (web search 2026-11-26); species and Hungarian name rest on the English page plus GBIF/Catalogue of Life name match. Spelling: Catalogue of Life 'ezüsthárs'; HEAT-014 'ezüst hárs'.",
    "spot_check": {
     "date": "2026-11-18",
     "result": "Quote reproduced (English page re-fetched). Left verified=false: per-street split not stated; Hungarian original not found."

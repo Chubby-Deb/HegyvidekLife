@@ -38,3 +38,8 @@ New Buzz agent "Code-reuse scout" (Goose harness, GitHub Copilot provider) in #m
 new code that is reused GitHub code (`tools/ext/reuse_metric.py`, baseline 36,005 own C# lines / 0 reused). Rule: every coding
 task asks the scout before code is written. Role and registry: `team/code-reuse/`. Waiting on: owner's Copilot sign-in in
 `goose configure`, and approval of the Buzz create-agent form (the Buzz PM opens it).
+
+## 2026-11-26: PM is Munder Difflin's manager (Michael)
+Queue now: (1) owner answers QUESTIONS.md, one at a time on the ASK ME card; (2) per-tree species from photos (Reality, running);
+(3) EDU-1 species hover: build now, data-driven, so the tree positions arrive later as data only (PM decision, dispatched to build);
+(4) roads: the build finished round 3 and USER-001 is DONE; the round-3 critique goes to the owner (dispatched to art-qa); (5) Copilot sign-in (owner, low).

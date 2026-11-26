@@ -493,8 +493,13 @@
    "side": "east",
    "nearest_address": "Böszörményi út 44-46",
    "address_ds_m": 9,
-   "species": null,
-   "assignment": "unknown"
+   "species": "robinia_pseudoacacia",
+   "assignment": "verified",
+   "confidence": "medium",
+   "source_url": "https://kartaview.org/details/11671127/351",
+   "source_date": "2026-05-09",
+   "source_licence": "CC BY-SA 4.0 (KartaView)",
+   "source_file": "team/reality/species/tree_positions.json"
   },
   {
    "index": 41,
@@ -517,8 +522,13 @@
    "side": "east",
    "nearest_address": "Böszörményi út 44-46",
    "address_ds_m": 28,
-   "species": null,
-   "assignment": "unknown"
+   "species": "tilia",
+   "assignment": "verified",
+   "confidence": "medium",
+   "source_url": "https://kartaview.org/details/11671127/360",
+   "source_date": "2026-05-09",
+   "source_licence": "CC BY-SA 4.0 (KartaView)",
+   "source_file": "team/reality/species/tree_positions.json"
   },
   {
    "index": 43,
@@ -553,8 +563,13 @@
    "side": "east",
    "nearest_address": "Böszörményi út 40",
    "address_ds_m": 2,
-   "species": null,
-   "assignment": "unknown"
+   "species": "fraxinus",
+   "assignment": "verified",
+   "confidence": "medium",
+   "source_url": "https://kartaview.org/details/11671127/373",
+   "source_date": "2026-05-09",
+   "source_licence": "CC BY-SA 4.0 (KartaView)",
+   "source_file": "team/reality/species/tree_positions.json"
   },
   {
    "index": 46,
@@ -1132,5 +1147,7 @@
    "species": null,
    "assignment": "unknown"
   }
- ]
+ ],
+ "updated": "2026-11-26",
+ "assignment_note": "Species from team/reality/species/tree_positions.json (Reality & species, 2026-11-26). The model trees are generated stand-ins at regular spacing; an assignment means 'the real tree seen at this spot in a 2022+ photo is X', not a surveyed individual. 'tilia' (genus) has no entry in hover_text_hu.json yet: the build shows the 'not recorded' card for it until Reality & species adds one."
 }

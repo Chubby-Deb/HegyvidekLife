@@ -76,11 +76,22 @@ contradicted by a later event recorded in the inventory. Every assigned tree sto
 Rows with confidence `low` never place a species, not even with a photo match in the model: a weak identification stays
 weak however well the crown position matches.
 
-Applied today: **no street tree is assigned.** All 94 show the "not recorded" card.
-- Vadgesztenye at the Kiss János altábornagy utca stop: `low` since the recheck (only a few edge leaflets; the street
-  trees in the photo are pinnate). It needs a clearer photo first (Reality & species). The earlier Art & QA photo-match
-  step is withdrawn.
-- Pinnate tree at No. 28: `low` (akác or japánakác; photo from 2014, before the felling).
+Photos taken before May 2022 never place a species, because about 30 trees were felled and replaced in 2022. A card never
+names a rank finer than its source (genus stays genus).
+
+Applied 2026-11-26, from `team/reality/species/tree_positions.json` (Reality & species; KartaView 360° photos of
+2026-05-09, CC BY-SA 4.0; each identification checked by eye by Claude, none by the vision critic, which proved
+unreliable). All three are `medium`:
+- **Tree 40** (east, by No. 44–46): fehér akác → `robinia_pseudoacacia`. Pinnate leaves and white flower clusters on 9 May.
+- **Tree 45** (east, by No. 40): kőris → `fraxinus` (genus). Ash-type leaflets; species not decidable.
+- **Tree 42** (east, by No. 44–46): hárs → `tilia` (genus). A young FŐKERT planting; which lime is not decidable. There
+  is no `tilia` entry in `hover_text_hu.json` yet, so by §6 it shows "not recorded" until Reality & species adds one.
+  It is **not** shown as ezüsthárs: the photo does not tell silver lime from other limes.
+- The other 91 street trees: "not recorded". This includes the possible vadgesztenye (`low`) and the pinnate tree at No. 28
+  (`low`, 2014 photo).
+
+The model's street trees are generated at regular 7/10/13/20 m spacing, not surveyed. An assignment means "the real tree
+seen at this spot in the photo is X". The model tree is a stand-in for it.
 
 No tree gets a species by chance, by proportion or by "most likely". Drawing hárs/japánakác/kőris at random would put a
 species on a tree where nobody has seen it, which is invention. If the owner wants a filled street before the data exist,
@@ -225,9 +236,9 @@ EditMode:
 
 PlayMode (one Unity run through the project workflow):
 
-7. With a test fixture that sets one street tree to `assignment: verified`, species `aesculus_hippocastanum`: pointer
-   over it → card with the name, sentences and source line. Pointer away → card gone within one frame. (The real data
-   assign no tree today, so this runs on the fixture only.)
+7. With the real data: pointer over tree 40 → "fehér akác" card with its sentences and source line; tree 45 → "kőris"
+   genus card; tree 42 → "Utcai sorfa" card while `tilia` has no entry (and the log names the missing id). Pointer
+   away → card gone within one frame.
 8. Pointer over a street tree near No. 28 → "Utcai sorfa" card, no species name.
 9. Pointer over a yard tree or a backdrop tree → no species card.
 10. Save, quit, load → journal entries kept.
@@ -242,11 +253,11 @@ PlayMode (one Unity run through the project workflow):
   resolves. Covered: fehér akác, ezüsthárs, japánakác, kőris (genus), közönséges vadgesztenye, jegenyenyár (status
   only), vadgesztenyelevél-aknázómoly. Not covered (no verified facts): juhar, ostorfa, shrubs, herbs, all other fauna.
   These get the "not recorded" card if they are street trees, otherwise no species card. Rózsa therefore has no card yet.
-- **What the student sees with today's data:** because no street tree has a tree-level source (§3.2), every street tree
-  shows "Utcai sorfa", and the seven species cards appear only in the fixture test. The journal stays empty, because
-  "not recorded" trees do not enter it. The feature is built and tested now, and species appear without code changes
-  as soon as `street_trees.json` gets verified rows (§3.4). That makes owner decision D1 and the BP Fatár lookup the real
-  next step for students to see anything.
+- **What the student sees with today's data (2026-11-26):** two street trees at the south end, by No. 40–46, show
+  species cards (fehér akác, kőris), and the journal can hold those two entries. The other street trees show
+  "Utcai sorfa". More species appear without code changes as `tree_positions.json` gains rows.
+- **For Reality & species (not blocking):** a genus-level `tilia` entry ("hárs") in `hover_text_hu.json`, so tree 42
+  can show its card. It should carry only genus-level facts (e.g. the 2022 replacement plan, SPC-001).
 - **For Reality & species (wording, not blocking):** `tilia_tomentosa.name_hu` is "ezüst hárs" while the sentence and
   MIN-014 say "ezüsthárs". One spelling from a Hungarian source, please. `populus_nigra_italica.name_hu_source` still
   needs a Hungarian scientific source.
@@ -289,3 +300,9 @@ planting, and the "not recorded" text now says so; ezüsthárs back in that text
 spots reduced to rózsa at the Town Hall fountain; linked species limited to `links` with confidence `medium`/`high`
 (today only *Cameraria ohridella* on vadgesztenye); test 5 checks this and test 7 uses a fixture. Not re-sent to the
 reviewer: every change removes or weakens a claim.
+
+**Inputs added, 2026-11-26.** Per-tree photo identifications (`team/reality/species/tree_positions.json`, 3 of 94, all
+`medium`) copied into `team/mechanics-hover/street_trees.json` (all 94 rows match on index and x/y within 0.5 m). SP-2
+now names the post-May-2022 photo rule, the stand-in caveat and "genus stays genus". Test 7 runs on real data. Tilia
+stays "not recorded" until a genus entry exists. Not re-sent to the reviewer: no new rule logic, only data under the
+existing rule.

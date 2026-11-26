@@ -1,6 +1,6 @@
 {
   "lang": "hu",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "source_cards": "team/reality/species/street_species_cards.json (A3) + research/cards",
   "species": [
     {
@@ -78,6 +78,43 @@
       "linked": [],
       "image": null,
       "_words": 41
+    },
+    {
+      "id": "tilia",
+      "scientific": "Tilia",
+      "rank": "genus",
+      "kind": "tree",
+      "name_hu": "hárs",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012: 'hársak')",
+      "status": {
+        "text": "Őshonossága fajtól függ: az ezüst hárs őshonos Magyarországon; az utcai fák faja nincs feljegyezve.",
+        "cards": [
+          "SPC-003"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "A kerület fasorainak jellemző fafajai közé tartozik.",
+          "cards": [
+            "MIN-012"
+          ]
+        },
+        {
+          "text": "2022-ben a Böszörményi úti fasor pótlására tervezett fák egyike.",
+          "cards": [
+            "SPC-001"
+          ]
+        },
+        {
+          "text": "A virágzó hársak alatt talált elpusztult poszméheket egy vizsgálat főként éhezéssel magyarázta, nem mérgező nektárral.",
+          "cards": [
+            "SPC-005"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 45
     },
     {
       "id": "styphnolobium_japonicum",
@@ -245,6 +282,68 @@
       "linked": [],
       "image": null,
       "_words": 28
+    },
+    {
+      "id": "acer",
+      "scientific": "Acer",
+      "rank": "genus",
+      "kind": "tree",
+      "name_hu": "juhar",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012: 'juhar')",
+      "status": {
+        "text": "Őshonossága fajtól függ: a korai és a mezei juhar őshonos, a zöld juhar inváziós (269/2007. Korm. rendelet); az utcai fák faja nincs feljegyezve.",
+        "cards": [
+          "SPC-006"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "A kerület fasorainak jellemző fafajai közé tartozik.",
+          "cards": [
+            "MIN-012"
+          ]
+        },
+        {
+          "text": "Budapesti mérésekben (2021) a korai juhar fotoszintézise az ezüst hárs és a magas kőris között volt.",
+          "cards": [
+            "HEAT-014"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 46
+    },
+    {
+      "id": "celtis",
+      "scientific": "Celtis",
+      "rank": "genus",
+      "kind": "tree",
+      "name_hu": "ostorfa",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012: 'ostorfa')",
+      "status": {
+        "text": "A nyugati ostorfa nem őshonos Magyarországon, de a 269/2007. Korm. rendelet inváziós listáján nem szerepel; az utcai fák faja nincs feljegyezve.",
+        "cards": [
+          "SPC-006"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "A kerület fasorainak jellemző fafajai közé tartozik.",
+          "cards": [
+            "MIN-012"
+          ]
+        },
+        {
+          "text": "Egy szegedi mérésben a négy vizsgált fa közül a nyugati ostorfa árnyékolt a legjobban: koronája a napfény mediánban 4%-át engedte át.",
+          "cards": [
+            "HEAT-006"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 49
     }
   ],
   "unknown_street_tree": {
@@ -275,5 +374,10 @@
     "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer), given card claims",
     "date": "2026-11-25",
     "result": "27 items: 23 OK, 4 FIX. Applied 3 (dropped 'norvég' (study place not stated in abstract); 13% sentence marked as one Szeged measurement; Aceria host given as Fraxinus pennsylvanica, rejected the suggested 'zöld kőris' since the Hungarian source calls F. pennsylvanica 'amerikai kőris'). Not applied: unknown_street_tree sentence 1 is sourced to the A1 not_found list, as the EDU-1 format allows 'sources'."
+  },
+  "review_2026_11_26": {
+    "status": "PENDING",
+    "items": "tilia, acer, celtis",
+    "why": "OpenRouter free daily limit (429); see street_species_cards.json review_2026_11_26"
   }
 }

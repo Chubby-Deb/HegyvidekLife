@@ -100,6 +100,6 @@ Source codes: **C** = CLIMAAX map 2402, MARCAdapt (Hegyvidék Municipality), Hor
 | Zenodo D2 / D3 / XLSX | D2 p.24 and p.28 quotes; D3 p.8 severity sentence and Figure 1 table; XLSX four change values; output-summary "single data point" quote | All reproduced (CLX-006 to 010) |
 | Minerva map agent | 596 layers / 42 groups; 2,727 tree points; parcel 7902/1 area 19,415 m² and 0 points inside | All reproduced (MIN-001 to 003) |
 | hegyvidek.hu PDFs | LIFE p.84, p.85 cost; LIFE junction item; KP p.16, p.18, p.31, p.56; KS p.28 | All reproduced except **MIN-008**: the junction item is on p.59 in the list of flooding expected from the simulation, not "district experience" on p.47. Set verified=false; minerva.md corrected |
-| hegyvidek.hu English news | MIN-013 and MIN-014 quotes | Quotes reproduced; cards stay verified=false (MIN-013 claim uses past tense where the source uses future tense) |
+| hegyvidek.hu English news | MIN-013 and MIN-014 quotes | Quotes reproduced; MIN-013 stays verified=false (claim uses past tense where the source uses future tense); MIN-014 verified 2026-11-26 (claim narrowed to the announcement, split not stated) |
 
 Not spot-checked this round: CLX-011, CLX-012, MIN-004, MIN-005 (still verified=true from the first pass).

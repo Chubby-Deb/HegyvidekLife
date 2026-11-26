@@ -26,7 +26,7 @@ session notes and the policy-notes audit in `research/assemblies/`, `research/au
 
 | Stage | Status | Notes |
 |---|---|---|
-| local_data | done | 26 cards (CLX-001…012, MIN-001…014); MIN-008, MIN-013, MIN-014 are `verified: false` |
+| local_data | done | 26 cards (CLX-001…012, MIN-001…014); MIN-008, MIN-013 are `verified: false` (MIN-014 verified 2026-11-26) |
 | literature | done | 195 cards in 8 topic files, all `verified: true`; 2 cards dropped |
 | audit_antigravity | done | 98 verified audit cards; the Antigravity literature draft is not usable as a source (13% of 1,191 claims verified) |
 | assemblies | done | 3 verified session notes; policy-notes draft audit: 79 verified, 84 wrong, 31 unverifiable of 194 claims |
@@ -110,8 +110,9 @@ district** (CLX-006). Heat-island core 3-6 °C (MIN-011).
 - Unpublished Minerva layers (climate-risk 2026-08-03, LIDAR tree cadastre 2023-03, sewer and green-space data) were not
   opened; route: Hegyvidéki Zöld Iroda or the user.
 - Periods for drought layers and for all exposure/vulnerability layers are "TODO" in the metadata (CLX-005, SSP-008).
-- Tree works on the street: the February 2022 felling (about 30 "acacia") and November 2022 planting (31 and 13 silver
-  limes, split not stated) are **unverified** (MIN-013, MIN-014: `verified: false`).
+- Tree works on the street: the February 2022 felling (about 30 "acacia") is **unverified** (MIN-013: `verified: false`).
+  The November 2022 announcement of 31 and 13 silver limes for Böszörményi út and Kútvölgyi út (split not stated) is
+  verified as an announcement (MIN-014, verified 2026-11-26), not as a completed planting.
 
 **Conflicts.**
 - Heat hazard raw values are **lower under RCP8.5 than RCP4.5** in 1,821 of 1,827 units, which conflicts with the D2 report
@@ -725,7 +726,7 @@ Play is Hungarian-only (CHARTER §1 6a). These 12 cards have an empty `names.hu`
 
 Other name issues to settle before shipping:
 - Tree of heaven: "mirigyes bálványfa" (national EU-list table) vs "bálványfa" (district and city documents) (FLORA-025).
-- Silver lime: "ezüst hárs" (HEAT-014) vs "ezüsthárs" (MIN-014, not checked against the Hungarian article).
+- Silver lime: "ezüst hárs" (HEAT-014) vs "ezüsthárs" (MIN-014; Catalogue of Life Hungarian name, checked via GBIF 2026-11-26; Hungarian article not found).
 - Japanese pagoda tree: "japánakác" (district strategy, MIN-012) vs "közönséges pagodafa" (HEAT-006/007 list both).
 - "acacia" in MIN-013 may be "akác" or "japánakác"; not verified.
 - Knotweeds: "japán keserűfű" (FLORA-004) vs "japán óriáskeserűfű" (FLORA-009, FLORA-025); the national table misspells

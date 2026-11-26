@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "source_cards": "team/reality/species/street_species_cards.json (A3) + research/cards",
   "species": [
     {
@@ -80,6 +80,44 @@
       "image": null,
       "_words": 42,
       "name_en": "silver lime"
+    },
+    {
+      "id": "tilia",
+      "scientific": "Tilia",
+      "rank": "genus",
+      "kind": "tree",
+      "name_hu": "hárs",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012: 'hársak')",
+      "status": {
+        "text": "Native status depends on the species: silver lime is native in Hungary; the species of the street trees is not recorded.",
+        "cards": [
+          "SPC-003"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "It is one of the typical tree species of the district's street rows.",
+          "cards": [
+            "MIN-012"
+          ]
+        },
+        {
+          "text": "One of the trees planned in 2022 to replace felled trees in the Böszörményi út row.",
+          "cards": [
+            "SPC-001"
+          ]
+        },
+        {
+          "text": "A study explained dead bumblebees under flowering limes mainly by starvation, not poisonous nectar.",
+          "cards": [
+            "SPC-005"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 45,
+      "name_en": "lime (linden)"
     },
     {
       "id": "styphnolobium_japonicum",
@@ -252,6 +290,70 @@
       "image": null,
       "_words": 28,
       "name_en": "horse-chestnut leaf miner"
+    },
+    {
+      "id": "acer",
+      "scientific": "Acer",
+      "rank": "genus",
+      "kind": "tree",
+      "name_hu": "juhar",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012: 'juhar')",
+      "name_en": "maple",
+      "status": {
+        "text": "Native status depends on the species: Norway and field maple are native, box elder is invasive (Decree 269/2007); the species of the street trees is not recorded.",
+        "cards": [
+          "SPC-006"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "It is one of the typical tree species of the district's street rows.",
+          "cards": [
+            "MIN-012"
+          ]
+        },
+        {
+          "text": "In Budapest measurements (2021) Norway maple's photosynthesis lay between silver lime and common ash.",
+          "cards": [
+            "HEAT-014"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 54
+    },
+    {
+      "id": "celtis",
+      "scientific": "Celtis",
+      "rank": "genus",
+      "kind": "tree",
+      "name_hu": "ostorfa",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012: 'ostorfa')",
+      "name_en": "hackberry",
+      "status": {
+        "text": "Common hackberry is not native in Hungary but is not on the invasive list of Decree 269/2007; the species of the street trees is not recorded.",
+        "cards": [
+          "SPC-006"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "It is one of the typical tree species of the district's street rows.",
+          "cards": [
+            "MIN-012"
+          ]
+        },
+        {
+          "text": "In one Szeged study, common hackberry shaded best of four trees: its crown let through a median 4% of sunlight.",
+          "cards": [
+            "HEAT-006"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 59
     }
   ],
   "unknown_street_tree": {
@@ -277,5 +379,10 @@
         ]
       }
     ]
+  },
+  "review_2026_11_26": {
+    "status": "PENDING",
+    "items": "tilia, acer, celtis",
+    "why": "OpenRouter free daily limit (429); see street_species_cards.json review_2026_11_26"
   }
 }

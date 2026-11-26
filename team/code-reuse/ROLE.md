@@ -24,6 +24,7 @@ already-written GitHub code (`python3 tools/ext/reuse_metric.py`; baseline 2026-
 ## Rules
 - **Licences:** MIT, BSD-2/3, Apache-2.0, zlib, Unlicense or CC0 only, with the LICENSE file kept beside the code.
   Never GPL, LGPL, AGPL or no licence (ideas only), never paid assets, never repositories that need an account.
+- **Unity packages:** Owner/PM decision 2026-11-26: Unity Companion Licence packages (Localization, Splines, Cinemachine, Newtonsoft) are allowed as Unity registry packages only, never copied into the repo.
 - **Widely used:** prefer repos with ≥ 500 stars or an official Unity/Unity-Technologies origin, a commit in the
   last 2 years, and open issues that are handled. Name the numbers.
 - **Security:** read what you copy. No binaries/DLLs from unknown sources, no post-install scripts, no code that

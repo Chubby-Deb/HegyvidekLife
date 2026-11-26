@@ -9,6 +9,29 @@ Licence note: the official Unity packages (Cinemachine, Splines, Localization, A
 Newtonsoft) ship under the **Unity Companion License** (use inside Unity projects only; fine for this game, but it is
 not on ROLE.md's list, so the PM confirms once). They come from Unity's registry, so no files are copied.
 
+## Licence verdicts (checked 2026-11-26 by the Code-reuse scout, Claude)
+
+Read from the files themselves: the package tarballs on `packages.unity.com` (`LICENSE.md`, `Third Party Notices.md`) and the
+GitHub `LICENSE` files. I did **not** read the full text of the Unity Companion License (UCL) page, only the notice that
+points to it, so the UCL terms below are my summary, not legal advice. Registry packages carry no SPDX field.
+
+| Candidate | Licence (what the file says) | May we vendor into `Assets/ThirdParty/`? | Verdict |
+|---|---|---|---|
+| `com.unity.localization` 1.5.14 | UCL "for Unity-dependent projects"; its Third Party Notices add MIT and Apache-2.0 parts | No: install from the registry (already in `Packages/manifest.json`); keep it there | OK, PM confirms UCL once |
+| `com.unity.splines` 2.9.2 | UCL (LICENSE.md, copyright Unity Technologies ApS 2024) | No: registry only | OK, same confirmation |
+| `com.unity.cinemachine` 3.1.8 | LICENSE.md says UCL; the package also ships `license.txt` = "Unity Companion Cinemachine Code License 1.0" (not read in full); notices add Clipper (Boost) | No: registry only | OK for use as a package; PM confirms, and the build session keeps both files in the package untouched |
+| `com.unity.nuget.newtonsoft-json` 3.2.2 | Wrapper is UCL; the Newtonsoft code inside is MIT | No: registry only | OK |
+| `com.unity.addressables` 5.0.0, `com.unity.behavior` 1.0.17 | Official Unity packages, UCL expected; **licence files not opened yet** | No | Unverified: read the tarball `LICENSE.md` before adopting |
+| `UnityEngine.Pool` | Part of the engine | n/a | OK, nothing to install |
+| LitMotion v2.0.2 (annulusgames, 2026-05-10) | **MIT**, copyright 2023 Yusuke Nakada (LICENSE read) | **Yes**: copy with LICENSE into `Assets/ThirdParty/LitMotion/`, or UPM git URL pinned to tag `v2.0.2` (preferred: keeps the licence in the package) | OK. Needs Burst 1.6, Collections 1.5.1, Mathematics 1.0.1 (Unity registry packages) |
+| UniTask 2.5.11 (Cysharp) | **MIT**, copyright Cysharp (LICENSE head read) | Yes, same two routes | OK, only if async is wanted |
+
+What the UCL means for us (summary): free to use and ship inside a Unity-built game; code may not be lifted out and used
+outside Unity. So official packages stay **packages from the registry**; we never copy their sources into `Assets/ThirdParty/`
+or into our own scripts. MIT code (LitMotion, UniTask) may be vendored or pinned as a git package, with the LICENSE beside it.
+**Decided 2026-11-26 (PM): Unity Companion Licence packages (Localization, Splines, Cinemachine, Newtonsoft) are allowed as Unity registry packages only, never copied into the repo.** `ROLE.md` lists MIT/BSD/Apache/zlib/Unlicense/CC0 only, so the UCL packages need the PM's one-time yes (asked in the
+done message to god). The compile check is requested in `team/dispatch/build/2026-11-26-reuse-compile-check.md`.
+
 ## Use now
 
 | Need | Library | Licence | Stars / last commit | Unity 6 OK? | Replaces in `Assets/Scripts` |

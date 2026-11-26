@@ -19,7 +19,7 @@ For day counts (hot days, tropical nights, heatwave days, frost days), use the D
 place SSP1-2.6 / SSP2-4.5 / SSP5-8.5 at the low / middle / high part of it, recorded in the data as "position chosen by the
 game, ordering from L5 (SSP-019…022)", because no source gives the local split.
 
-Answer:
+Answer: Use the suggested answer (owner, 2026-11-26, via the Munder Difflin ASK ME card).
 
 ### Q2. Should the player's choices change the climate itself, or only what the climate does to their street?
 
@@ -32,7 +32,7 @@ episodes, from the player's cumulative choices, and make the 2040 episode show a
 (as the data say). Within each episode, the player's choices act on local quantities only: shade, felt heat, runoff,
 flowers and insects, boar visits.
 
-Answer:
+Answer: Use the suggested answer (owner, 2026-11-26, via the Munder Difflin ASK ME card).
 
 ### Q3. Which quantities should the game simulate with numbers, and which only as states?
 
@@ -45,7 +45,7 @@ Suggested answer: Simulate with numbers only the first group, within the card ra
 (for example "few / some / many" boar visits or flower visitors) whose direction of change follows the cards
 (INSECT-002, INSECT-004, FAUNA-006, FAUNA-015), with no invented numbers on screen.
 
-Answer:
+Answer: Use the suggested answer (owner, 2026-11-26, via the Munder Difflin ASK ME card).
 
 ### Q4. When there is no District XII or Budapest value, may a mechanic use a Hungarian or European value?
 
@@ -57,7 +57,7 @@ Suggested answer: Yes, use the first level that has data (CHARTER §1 item 4) an
 parameter. Do not scale a foreign value to Budapest unless a card gives the scaling. If a value exists only as a direction
 (no size), the mechanic changes direction only.
 
-Answer:
+Answer: Use the suggested answer (owner, 2026-11-26, via the Munder Difflin ASK ME card).
 
 ### Q5. What should a substantive vs a performative commitment do in the Green Office simulation?
 
@@ -70,7 +70,7 @@ Suggested answer: A performative statement changes nothing in the world (it can 
 substantive one creates a scheduled change with its stated budget and date, and a chance of delay or non-delivery taken from
 GOV-017 and GOV-011. The player learns the difference by watching which announcements later show up on the street.
 
-Answer:
+Answer: Use the suggested answer; performative statements are shown as verbatim quotes (owner, 2026-11-26, via the Munder Difflin ASK ME card).
 
 ### Q6. How big is the Green Office's budget in the game, given that no source states it?
 
