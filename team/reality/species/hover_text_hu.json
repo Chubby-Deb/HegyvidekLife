@@ -344,6 +344,39 @@
       "linked": [],
       "image": null,
       "_words": 49
+    },
+    {
+      "id": "rosa",
+      "scientific": "Rosa",
+      "rank": "genus",
+      "kind": "shrub",
+      "name_hu": "rózsa",
+      "name_hu_source": "team/reality/species/street_inventory.json; SPC-007 ('Rózsa (Rosa) fajok')",
+      "status": {
+        "text": "Faja nincs feljegyezve.",
+        "cards": [],
+        "sources": [
+          "team/reality/species/street_inventory.json rows 'rózsa' (Wikimedia Commons photo 2021-09-12, checked 2026-11-25)"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "A Városháza előtti szökőkút melletti ágyásban nő.",
+          "cards": [],
+          "sources": [
+            "team/reality/species/street_inventory.json rows 'rózsa' (Wikimedia Commons photo 2021-09-12, checked 2026-11-25)"
+          ]
+        },
+        {
+          "text": "A kerület beporzóbarát növénylistája a rózsafajokat a beporzóknak ajánlott növények közé sorolja.",
+          "cards": [
+            "SPC-007"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 22
     }
   ],
   "unknown_street_tree": {
@@ -377,7 +410,7 @@
   },
   "review_2026_11_26": {
     "status": "PENDING",
-    "items": "tilia, acer, celtis",
+    "items": "tilia, acer, celtis, rosa",
     "why": "OpenRouter free daily limit (429); see street_species_cards.json review_2026_11_26"
   }
 }

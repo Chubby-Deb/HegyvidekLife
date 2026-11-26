@@ -354,6 +354,40 @@
       "linked": [],
       "image": null,
       "_words": 59
+    },
+    {
+      "id": "rosa",
+      "scientific": "Rosa",
+      "rank": "genus",
+      "kind": "shrub",
+      "name_hu": "rózsa",
+      "name_en": "rose",
+      "name_hu_source": "team/reality/species/street_inventory.json; SPC-007 ('Rózsa (Rosa) fajok')",
+      "status": {
+        "text": "The species is not recorded.",
+        "cards": [],
+        "sources": [
+          "team/reality/species/street_inventory.json rows 'rózsa' (Wikimedia Commons photo 2021-09-12, checked 2026-11-25)"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "It grows in the bed beside the fountain in front of the Town Hall.",
+          "cards": [],
+          "sources": [
+            "team/reality/species/street_inventory.json rows 'rózsa' (Wikimedia Commons photo 2021-09-12, checked 2026-11-25)"
+          ]
+        },
+        {
+          "text": "The district's pollinator-friendly plant list includes rose species among plants recommended for pollinators.",
+          "cards": [
+            "SPC-007"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 32
     }
   ],
   "unknown_street_tree": {
@@ -382,7 +416,7 @@
   },
   "review_2026_11_26": {
     "status": "PENDING",
-    "items": "tilia, acer, celtis",
+    "items": "tilia, acer, celtis, rosa",
     "why": "OpenRouter free daily limit (429); see street_species_cards.json review_2026_11_26"
   }
 }

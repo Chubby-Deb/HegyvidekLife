@@ -35,8 +35,8 @@
         "level": 4
       },
       "pollinators": {
-        "visitors_when_flowering": "many",
-        "basis": "game convention scaled from SPC-009 (Hungary's main honey plant; honey bees)",
+        "visitors_when_flowering": "some",
+        "basis": "game convention (EDU-3 §2.1: every flowering species with pollinator cards shows 'some'); SPC-009 ranks honey production in Hungary, not visitors per tree",
         "groups": [
           "honey bee"
         ],
