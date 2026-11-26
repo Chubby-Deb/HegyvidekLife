@@ -116,7 +116,7 @@ namespace HL.Game.Residents
             var dayRng = new System.Random(unchecked((svc.Simulation != null ? svc.Simulation.Seed : 12345) ^ (resident.Id * 104729) ^ (day * 7907)));
             bool owl = resident.HasTrait(Trait.NightOwl);
             wakeHour = 6.0f + (float)dayRng.NextDouble() * 3.0f + (owl ? 1.5f : 0f);
-            bedHour = Mathf.Min(23.75f, 20.5f + (float)dayRng.NextDouble() * 2.0f + (owl ? 1.25f : 0f));
+            bedHour = Mathf.Min(LatestBedHour, 20.5f + (float)dayRng.NextDouble() * 2.0f + (owl ? 1.25f : 0f));
             hasBreak = dayRng.NextDouble() < 0.45;
             breakStart = 11.5f + (float)dayRng.NextDouble() * 4f;
             breakEnd = breakStart + 1f + (float)dayRng.NextDouble() * 1.5f;
@@ -328,12 +328,25 @@ namespace HL.Game.Residents
 
         // ------------------------------------------------------------------ going home and coming out
 
+        /// <summary>Latest hour a neighbour starts for home (night owls included); with the 30 min grace and a walk of up to
+        /// ~70 game minutes inside the 80 m band they are in before 01:00 (NightRoutineTests, AC10).</summary>
+        public const float LatestBedHour = 23f;
+        /// <summary>After this hour (past midnight) a neighbour still walking home slips in where they are.</summary>
+        public const float SlipAwayHour = 0.75f;
+
         private void HeadHome(float hour)
         {
             ActionItem current = resident.CurrentAction;
-            if (current != null && current.Request.Kind == ActionKind.GoHome) return;
             IReadOnlyList<ActionItem> queue = resident.Queue;
-            for (int i = 0; i < queue.Count; i++) if (queue[i].Request.Kind == ActionKind.GoHome) return;
+            bool goingHome = current != null && current.Request.Kind == ActionKind.GoHome;
+            for (int i = 0; !goingHome && i < queue.Count; i++) if (queue[i].Request.Kind == ActionKind.GoHome) goingHome = true;
+            if (goingHome)
+            {
+                // AC10 (integration after review 1): a long walk home must not drag on into the small hours; past
+                // SlipAwayHour the neighbour slips in where they are, as for an unreachable door
+                if (hour < wakeHour && hour >= SlipAwayHour && (current == null || current.Request.Source != ActionSource.Player)) GoAwayNow(true);
+                return;
+            }
 
             float late = hour >= bedHour ? hour - bedHour : (hour < wakeHour ? 1f : 0f);
             if (current != null || queue.Count > 0 || resident.ConversationId != 0)
@@ -345,7 +358,10 @@ namespace HL.Game.Residents
                 resident.ClearQueue();
             }
 
-            if (resident.HomePosition.sqrMagnitude < 1e-6f || goHomeAttempts >= MaxGoHomeAttempts)
+            ResidentAgent agent = Agent;
+            bool homeReachable = resident.HomePosition.sqrMagnitude >= 1e-6f
+                && (agent == null || agent.CanReach(resident.HomePosition) || (agent.LeaveIslandIfStranded() && agent.CanReach(resident.HomePosition)));
+            if (!homeReachable || goHomeAttempts >= MaxGoHomeAttempts)
             {
                 // no reachable door: slip away where they are (they are behind a corner or far from the camera most times)
                 GoAwayNow(true);
@@ -430,7 +446,10 @@ namespace HL.Game.Residents
                 else done = TryChat();
                 if (done) return;
             }
-            TryStroll(wantShade);
+            if (TryStroll(wantShade)) return;
+            // nothing reachable at all: the neighbour may stand on a NavMesh patch cut off from the street
+            ResidentAgent agent = Agent;
+            if (agent != null) agent.LeaveIslandIfStranded();
         }
 
         /// <summary>Queues the nearest free <paramref name="kind"/> within <paramref name="range"/> (shaded ones first when
@@ -440,8 +459,8 @@ namespace HL.Game.Residents
             if (svc.SmartObjects == null) return false;
             IReadOnlyList<SmartObject> all = svc.SmartObjects.All;
             Vector3 here = transform.position;
-            SmartObject best = null;
-            float bestScore = float.MaxValue;
+            ResidentAgent agent = Agent;
+            useCandidates.Clear();
             for (int i = 0; i < all.Count; i++)
             {
                 SmartObject so = all[i];
@@ -451,13 +470,29 @@ namespace HL.Game.Residents
                 float d = Vector3.Distance(here, so.Position);
                 if (d > range) continue;
                 if (keepNearHome && hasHomeDoor && Vector3.Distance(homeDoor, so.Position) > LiveBandMetres) continue;
+                if (agent != null && agent.IsRecentlyUnreachable(so.Id)) continue; // failed with no_path within the hour
                 float score = d + (float)rng.NextDouble() * 25f;
                 if (wantShade && so.Exposure == SunExposure.Sun) score += 80f;
-                if (score < bestScore) { bestScore = score; best = so; }
+                useCandidates.Add(new KeyValuePair<float, SmartObject>(score, so));
             }
-            if (best == null) return false;
-            return resident.Enqueue(ActionRequest.Use(best.Id, interactionId, ActionSource.Routine)) != null;
+            if (useCandidates.Count == 0) return false;
+            useCandidates.Sort((x, y) => x.Key.CompareTo(y.Key));
+            // best score first, but only a seat/table the neighbour can actually walk to from here (never a no_path retry loop)
+            for (int i = 0; i < useCandidates.Count && i < MaxReachChecks; i++)
+            {
+                SmartObject so = useCandidates[i].Value;
+                if (agent != null && !agent.CanReachObject(so)) continue;
+                useCandidates.Clear();
+                return resident.Enqueue(ActionRequest.Use(so.Id, interactionId, ActionSource.Routine)) != null;
+            }
+            useCandidates.Clear();
+            return false;
         }
+        private readonly List<KeyValuePair<float, SmartObject>> useCandidates = new List<KeyValuePair<float, SmartObject>>();
+        /// <summary>Path queries per routine pick (each is cached by <see cref="NavReach"/>).</summary>
+        private const int MaxReachChecks = 6;
+
+        private ResidentAgent Agent { get { return view != null ? view.Agent : null; } }
 
         private bool TryStroll(bool wantShade)
         {
@@ -470,7 +505,9 @@ namespace HL.Game.Residents
             float centre = homeS >= 0f ? homeS : currentS;
 
             SidewalkPoint pick = null;
-            for (int attempt = 0; attempt < 14; attempt++)
+            ResidentAgent agent = Agent;
+            int reachChecks = 0;
+            for (int attempt = 0; attempt < 20; attempt++)
             {
                 SidewalkPoint p = points[rng.Next(points.Count)];
                 if (p == null) continue;
@@ -482,6 +519,15 @@ namespace HL.Game.Residents
                 if (p.Side != side && rng.NextDouble() < 0.8) continue;
                 if (wantShade && svc.Heat != null && attempt < 10 &&
                     svc.Heat.SampleOutdoor(p.Position + Vector3.up * GameConstants.ChestHeight) == SunExposure.Sun) continue;
+                if (agent != null)
+                {
+                    // only pavement the neighbour can walk to from where it stands (some points are off the baked NavMesh or
+                    // on patches cut off from the street) and none that already failed with no_path within the hour
+                    if (agent.IsRecentlyUnreachable(p.Position)) continue;
+                    if (reachChecks >= MaxReachChecks) break;
+                    reachChecks++;
+                    if (!agent.CanReach(p.Position)) continue;
+                }
                 pick = p;
                 break;
             }

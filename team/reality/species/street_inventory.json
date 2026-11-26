@@ -1,0 +1,233 @@
+{
+  "street": "Böszörményi út",
+  "updated": "2026-11-25",
+  "rows": [
+    {
+      "name_hu": "kőris",
+      "scientific": "Fraxinus spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('kőrisek'); kerületi szintű stratégiai adat, nem utcaspecifikus.",
+      "check": "verified 2026-11-25 (Claude): PDF p.28 reads 'Jellemző fafajok: kőrisek, japánakác, juhar, akác, ostorfa, hársak.' District-level, not street-specific."
+    },
+    {
+      "name_hu": "japánakác",
+      "scientific": "Styphnolobium japonicum",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('japánakác'); kerületi szintű stratégiai adat, nem utcaspecifikus.",
+      "check": "verified 2026-11-25 (Claude): PDF p.28 reads 'Jellemző fafajok: kőrisek, japánakác, juhar, akác, ostorfa, hársak.' District-level, not street-specific."
+    },
+    {
+      "name_hu": "juhar",
+      "scientific": "Acer spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('juhar'); kerületi szintű stratégiai adat, nem utcaspecifikus.",
+      "check": "verified 2026-11-25 (Claude): PDF p.28 reads 'Jellemző fafajok: kőrisek, japánakác, juhar, akác, ostorfa, hársak.' District-level, not street-specific."
+    },
+    {
+      "name_hu": "akác",
+      "scientific": "Robinia pseudoacacia",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('akác'); kerületi szintű stratégiai adat, nem utcaspecifikus.",
+      "check": "verified 2026-11-25 (Claude): PDF p.28 reads 'Jellemző fafajok: kőrisek, japánakác, juhar, akác, ostorfa, hársak.' District-level, not street-specific."
+    },
+    {
+      "name_hu": "ostorfa",
+      "scientific": "Celtis spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('ostorfa'); kerületi szintű stratégiai adat, nem utcaspecifikus.",
+      "check": "verified 2026-11-25 (Claude): PDF p.28 reads 'Jellemző fafajok: kőrisek, japánakác, juhar, akác, ostorfa, hársak.' District-level, not street-specific."
+    },
+    {
+      "name_hu": "hárs",
+      "scientific": "Tilia spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('hársak'); kerületi szintű stratégiai adat, nem utcaspecifikus.",
+      "check": "verified 2026-11-25 (Claude): PDF p.28 reads 'Jellemző fafajok: kőrisek, japánakác, juhar, akác, ostorfa, hársak.' District-level, not street-specific."
+    },
+    {
+      "name_hu": "fehér akác",
+      "scientific": "Robinia pseudoacacia",
+      "where": "whole street",
+      "count": null,
+      "presence": "present until 2022 (former majority); mostly felled 2022",
+      "source_url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "source_type": "news",
+      "confidence": "high",
+      "notes": "Hegyvidék újság, 2022-03-10 ('Befejeződött a fasor megújítása'): the white locusts were the majority of the Böszörményi út row ('A mostanáig többségben lévő fehér akácok nem kerülnek vissza'); expert reports had marked 31 trees for felling, 2 were kept for rejuvenation; several locust trunks were hollow. The article does not give the species of every felled tree, so no count is stated here.",
+      "check": "verified 2026-11-25 (Claude). Gemini's 'counted: 30 felled locusts' was not in the source and is removed."
+    },
+    {
+      "name_hu": "hárs",
+      "scientific": "Tilia spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "planned replacement (2022)",
+      "source_url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "source_type": "news",
+      "confidence": "medium",
+      "notes": "Hegyvidék újság, 2022-03-10: FŐKERT 'a tervek szerint ... zömében hársot, japánakácot és kőrist' ültet a fasorba. A plan, not a confirmed planting; species of each new tree not given.",
+      "check": "verified 2026-11-25 (Claude): source states a plan; Gemini's 'telepített' (planted) overstated it."
+    },
+    {
+      "name_hu": "japánakác",
+      "scientific": "Styphnolobium japonicum",
+      "where": "whole street",
+      "count": null,
+      "presence": "planned replacement (2022)",
+      "source_url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "source_type": "news",
+      "confidence": "medium",
+      "notes": "Hegyvidék újság, 2022-03-10: FŐKERT 'a tervek szerint ... zömében hársot, japánakácot és kőrist' ültet a fasorba. A plan, not a confirmed planting; species of each new tree not given.",
+      "check": "verified 2026-11-25 (Claude): source states a plan; Gemini's 'telepített' (planted) overstated it."
+    },
+    {
+      "name_hu": "kőris",
+      "scientific": "Fraxinus spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "planned replacement (2022)",
+      "source_url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "source_type": "news",
+      "confidence": "medium",
+      "notes": "Hegyvidék újság, 2022-03-10: FŐKERT 'a tervek szerint ... zömében hársot, japánakácot és kőrist' ültet a fasorba. A plan, not a confirmed planting; species of each new tree not given.",
+      "check": "verified 2026-11-25 (Claude): source states a plan; Gemini's 'telepített' (planted) overstated it."
+    },
+    {
+      "name_hu": "ezüsthárs",
+      "scientific": "Tilia tomentosa",
+      "where": "whole street",
+      "count": 31,
+      "presence": "planting announced 2022-11-16",
+      "source_url": "https://hegyvidek.hu/english/news/autumn-tree-planting",
+      "source_type": "news",
+      "confidence": "medium",
+      "notes": "hegyvidek.hu (EN), 2022-11-16: 'FŐKERT will plant trees at three locations in the XII. district: 31 and 13 silver lindens on Böszörményi road and Kútvölgyi road'. 31 for Böszörményi út follows the word order; not confirmed as planted.",
+      "check": "verified 2026-11-25 (Claude)."
+    },
+    {
+      "name_hu": "fehér akác",
+      "scientific": "Robinia pseudoacacia",
+      "where": "Böszörményi út 28. (Budahegyvidéki Református Egyházközség temploma előtt)",
+      "count": 1,
+      "presence": "present in a 2014 photo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bud-XII.B%C3%B6sz%C3%B6rm%C3%A9nyi_%C3%BAt_28.Budahegyvid%C3%A9k_Reformed_Church4.JPG",
+      "source_type": "photo",
+      "confidence": "low",
+      "notes": "Wikimedia Commons, Globetrotter19, 2014, CC BY-SA 4.0. The street tree in front of the church has pinnate leaves and furrowed bark; at this resolution white locust cannot be told apart from Japanese pagoda tree. The photo predates the 2022 felling.",
+      "check": "photo viewed 2026-11-25 (Claude): genus uncertain (Robinia or Styphnolobium); licence corrected from CC BY-SA 3.0 to 4.0."
+    },
+    {
+      "name_hu": "közönséges vadgesztenye",
+      "scientific": "Aesculus hippocastanum",
+      "where": "Böszörményi út, Kiss János altábornagy utca kereszteződés / villamosmegálló",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6sz%C3%B6rm%C3%A9nyi_Stra%C3%9Fe,_Modulo_bus_212,_Stra%C3%9Fenbahn_59,_2021_N%C3%A9metv%C3%B6lgy.jpg",
+      "source_type": "photo",
+      "confidence": "low",
+      "notes": "Wikimedia Commons, Globetrotter19, 2021-09-12, CC BY-SA 3.0 (Kiss János altábornagy utca–Városháza stop). Only a few large leaflets at the top-left edge could be horse chestnut; the street trees that fill the photo have pinnate leaves (Robinia/Styphnolobium type).",
+      "check": "photo viewed 2026-11-25 (Claude): identification weak; needs a clearer photo."
+    },
+    {
+      "name_hu": "jegenyenyár",
+      "scientific": "Populus nigra 'Italica'",
+      "where": "Böszikert közösségi kert háttere, Böszörményi út (utcáról látható)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6szikert_(15).jpg",
+      "source_type": "photo",
+      "confidence": "medium",
+      "notes": "Wikimedia Commons, Elekes Andor, 2024-04-23, CC BY 4.0 ('Böszikert (community garden). Böszörményi út'). Several tall, narrow columnar trees behind the garden: habit matches Lombardy poplar; leaves not visible at this scale. House number not in the source.",
+      "check": "photo viewed 2026-11-25 (Claude): habit consistent; house number '20-22' removed (not in source)."
+    },
+    {
+      "name_hu": "rózsa",
+      "scientific": "Rosa sp.",
+      "where": "szökőkút és padok a Városháza előtt (Böszörményi út 23-25)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6sz%C3%B6rm%C3%A9nyi_Stra%C3%9Fe_Brunnen,_B%C3%A4nke,_2021_N%C3%A9metv%C3%B6lgy.jpg",
+      "source_type": "photo",
+      "confidence": "high",
+      "notes": "Wikimedia Commons, Globetrotter19, 2021-09-12, CC BY-SA 3.0 ('Fountain circa 2000s before Town Hall - Böszörményi Road'). Pink-flowered low shrub roses in the raised bed left of the fountain; plant labels in the beds.",
+      "check": "photo viewed 2026-11-25 (Claude): genus confirmed; location corrected from 'No. 34' to the Town Hall (No. 23-25) per the file description."
+    },
+    {
+      "name_hu": "sárga virágú keresztesvirágú (faj nem határozható)",
+      "scientific": "Brassicaceae sp.",
+      "where": "Böszikert közösségi kert, kerítésen belül (Böszörményi út)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6szikert_(14).jpg",
+      "source_type": "photo",
+      "confidence": "low",
+      "notes": "Wikimedia Commons, Elekes Andor, 2024-04-23, CC BY 4.0. Yellow four-petalled crucifers inside the fenced garden; Sinapis arvensis cannot be told from Brassica/Rapistrum etc. at this resolution.",
+      "check": "photo viewed 2026-11-25 (Claude): species downgraded to family; it is inside the garden, not on the street verge."
+    },
+    {
+      "name_hu": "repülő kecskerágó",
+      "scientific": "Euonymus fortunei",
+      "where": "Böszörményi út 17/c (Tik-Tak Presszó teraszi apácarácsos ládája)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://www.mapillary.com/app/?pKey=2633230256971326",
+      "source_type": "photo",
+      "confidence": "low",
+      "notes": "Mapillary fotó (key: 2633230256971326, CC BY-SA 4.0): A terasz étlapdoboza alatti virágládában tarka (fehér szegélyes), átellenes ovális levelű kúszó cserje.",
+      "check": "not verified 2026-11-25: Mapillary image needs the web app (JavaScript/login); not opened. Keep out of game content until checked."
+    }
+  ],
+  "not_found": [
+    "Budapest / FŐKERT nyilvános, böngészőből közvetlenül lekérdezhető fakatasztere (BP Fatár) a Böszörményi úti szakaszra: a BP Fatár hivatalosan mobilalkalmazásként érhető el (Android/iOS), szabadon hozzáférhető webes térképi adatbázis vagy letölthető nyílt adat a XII. kerületi fákra nem elérhető; a kerületi Minerva Térinformatikai Rendszer 596 rétege között pedig nem szerepel publikus fakataszter [MIN-001].",
+    "OpenStreetMap (OSM) taxon- vagy fajcímkével ellátott faegyedek a Böszörményi út mentén: az OSM API-ból és Overpass API-ból lekérdezve a 25 db 'Böszörményi út' nevű útvonal 25 méteres környezetében mindössze 3 db natural=tree csomópont található (node 12538971788: leaf_type=broadleaved; node 9894947260: natural=tree; node 9894947259: natural=tree), egyetlen pont sem tartalmaz 'species', 'species:hu', 'genus' vagy 'taxon' címkét.",
+    "A 2022. novemberi FŐKERT őszi faültetési hír (31 és 13 ezüsthárs a Böszörményi úton és a Kútvölgyi úton) magyar nyelvű eredeti közleménye vagy pontos utcánkénti megbontása önkormányzati vagy FŐKERT weboldalon (csak a hegyvidek.hu angol nyelvű archív cikkében maradt fenn).",
+    "Közterületről látható cserjék, sövények és előkerti növényzet hivatalos, teljes körű faji leltára vagy kataszteri felmérése a Böszörményi útra vonatkozóan."
+  ],
+  "removed_rows": [
+    {
+      "row": {
+        "name_hu": "szívlevelű bőrlevél",
+        "scientific": "Bergenia cordifolia",
+        "where": "Böszörményi út 20-22. (bejárati előkert / rámpa melletti kőágyás)",
+        "count": null,
+        "presence": "present",
+        "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6sz%C3%B6rm%C3%A9nyi_Stra%C3%9Fe_20-22,_Eingang,_2021_N%C3%A9metv%C3%B6lgy.jpg",
+        "source_type": "photo",
+        "confidence": "high",
+        "notes": "Wikimedia Commons (Globetrotter19, 2021-09-12, CC BY-SA 3.0): Kiemelt előkerti kőágyásban álló nagy, húsos-bőrnemű kerekded levelű évelő."
+      },
+      "reason": "2026-11-25 (Claude) viewed the photo: the raised bed by the 20-22 entrance holds ivy and a toothed, wrinkled-leaved plant, not Bergenia (smooth, glossy, rounded leaves). No other source."
+    }
+  ],
+  "recheck": "team/reality/recheck/A1_A2.md"
+}

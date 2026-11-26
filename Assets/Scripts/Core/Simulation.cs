@@ -386,6 +386,12 @@ namespace HL.Core
 
         internal void NotifyFailed(Resident r, ActionItem item)
         {
+            // throttle: the same action failing again and again (e.g. an unreachable target) is reported once per window
+            string key = item.Label + "|" + item.FailReason;
+            double now = clock.TotalMinutes;
+            if (key == r.LastFailNoticeKey && now - r.LastFailNoticeAt < Balance.FailNoticeThrottleMinutes) return;
+            r.LastFailNoticeKey = key;
+            r.LastFailNoticeAt = now;
             Notify(r.GivenName + ": \"" + item.Label + "\" failed (" + ReasonText(item.FailReason) + ").", NotificationKind.Warning, item.IconKey, r.Id);
         }
 
@@ -401,6 +407,7 @@ namespace HL.Core
                 case FailReasons.TargetBusy: return "they are busy";
                 case FailReasons.NoMoney: return "not enough money";
                 case FailReasons.Unavailable: return "not available";
+                case FailReasons.Moved: return "it was moved";
                 default: return string.IsNullOrEmpty(reason) ? "unknown reason" : reason;
             }
         }

@@ -117,8 +117,68 @@
 - Final verified state (attempt 3): check.sh --tests OK; real compile 0 errors / 0 warnings; BUILDALL OK (0 problems);
   EditMode 101/101; PlayMode 11/11; 10 screenshots reviewed (textured street, animated residents with rings, readable
   speech bubble in 03, tram stop, house facade, home cut-away with bubble, build catalogue, HUD with needs, heat
-  overlay, night). Playtest 08:00-16:00 (480 game min): 15 conversations, 0 errors/warnings, avg 1594 fps (worst
-  second 682); every neighbour's heat recovers (end heat 12-100, no low stretch ongoing for more than 80 min at the end),
+  overlay, night). Playtest 08:00-16:00 (480 game min): 15 conversations, 0 errors/warnings, sim-loop 1594 it/s (worst
+  second 682; batch mode draws no frames, so this is NOT the rendered frame rate: see the built player's perf.json,
+  review round 1 M9); every neighbour's heat recovers (end heat 12-100, no low stretch ongoing for more than 80 min at the end),
   no stuck residents (<= 1 stuck failure each), household needs >= 88 at the end.
 - Known minor (not blocking): night shot street lamps give weak light pools; household thought bubbles show through
   the house shell when home view is off (may be intended: the player sees what the household thinks).
+
+## Review round 1, CROSS fixes (2026-11-24)
+- Correction to attempt 3: shot 05_home_shell.png was listed as "house facade" OK, but the camera (pitch 18, 38 m) and
+  shot 10 (pitch 22, 45 m) sat inside the building across the street (floating balcony slabs, railings and glass in the
+  foreground; scores 2 and 3). ScreenshotTests now uses 35 deg / 18 m for 05 and 40 deg / 22 m for 10, and every shot
+  fails when the camera is inside a building other than the player's house. Not yet re-run.
+- USER-001 (camera zooms only at the player's house): implemented, but NOT verified. The recorded Logs/editmode.xml
+  (2026-11-18 01:05, 101 tests) predates HomeOcclusionTests, and Logs/playmode.xml (01:08) predates the GodCamera/Menus
+  edits. Pending: full `tools/unity.sh editmode` and `tools/unity.sh playmode` runs on the current code (no filter;
+  HomeOcclusionTests and FurnitureInUseTests must appear with failed="0"), then the Play Mode steps in
+  docs/requests/USER-001-camera-home-only-zoom.md. docs/state/playable.json is set to "partial" with this in notDone
+  until that run is logged here.
+
+## Integration pass "after review 1", attempt 1 (2026-11-24)
+- Requests applied: M7 5 (`PlacementIssue.BlocksPath = 8`; validator KeepsRoomConnected branch, IssueText "This would
+  block the way", UiText, test WardrobeAcrossTheHall switched), M7 6 (`PlacedItemSave.Paid`; CaptureLayout writes 0 for
+  starter items else the catalogue price, RestoreLayout marks Paid == 0 items free), M9 2 (unity.sh removes stray
+  Assets/InitTestScene*.unity after taking the lock), M3 1 (playtest.json `NoPathTargets` per resident), M3 2
+  (PlaytestTests asserts per resident StuckFailures and NoPathFailures <= 2 per 8 h). CROSS 1-2 and M7 1-3 documented in
+  ARCHITECTURE 8.2 / 8.4 (already in the contracts). M9 1 and M5 1 were already in place.
+- check.sh --tests OK.
+- Real compile 0 errors; BUILDALL OK (10.6 s, scene 0 problems, NavMesh 11560 tris); EditMode 123/123 (HomeOcclusionTests 4, FurnitureInUseTests 2, PlacementValidatorTests 5).
+- PlayMode run 1 (15:11): 10/13. Failing: (a) NightRoutineTests.NeighboursGoHomeAtNight: Gulyás Kinga (id 10) still on
+  the street at Day 2 01:00 (queue 1, awake); (b) PlaytestTests: new AC10 check, Pintér Kinga 8 no_path failures, all
+  to benches (#26, #31, #32, #35, #42); (c) ScreenshotTests 07: ghost at the "free spot" is OutsideRoom.
+- (c) root cause: the test runner's Game view has no focus, so the Input System routes the test's queued Mouse events
+  to the editor and the game's pointer action stays at (0, 0) (ghost drawn at the bottom-left corner, OutsideRoom).
+  Fix (test): ScreenshotTests sets InputSystem.settings backgroundBehavior = IgnoreFocus and
+  editorInputBehaviorInPlayMode = AllDeviceInputAlwaysGoesToGameView while it drives the pointer (restored in TearDown);
+  the failure text now includes the live pointer, the wanted point and the camera rect.
+- (b) root cause: Core autonomy picks street objects without any NavMesh knowledge (M3's routine already filters with
+  ResidentAgent.CanReachObject / IsRecentlyUnreachable); benches whose approach points lie on another NavMesh region
+  were chosen again and again (8 no_path for one neighbour, 1-2 for four others). Fix: new contract gate
+  `ObjectGates.ObjectReachable(residentId, SmartObject)` (Contracts/ObjectGates.cs, default true, same pattern as
+  SocialGates); Core Autonomy.Choose checks the chosen UseObject candidate, remembers an unreachable one in the
+  resident's fail memory (Resident.RememberUnreachable, 30 min) and takes the next candidate above the cut-off; M3
+  ResidentsRoot installs `agent.CanReachObject` in Awake and resets the gate in OnDestroy.
+- (a) root cause: night owls got bedHour up to 23:45, plus the 30 min "let it finish" grace, then up to ~60 game
+  minutes of walking home inside the 80 m band: still walking at 01:00. Fix (M3 NeighbourRoutine): LatestBedHour 23:00,
+  and after 00:45 a neighbour still walking (or queued) home slips in where they are (GoAwayNow(true), as for an
+  unreachable door).
+- EditMode 124/124 (new AutonomyTests.ObjectsTheSceneCannotReachAreNotChosen). PlayMode run 2: 12/13 (Night and
+  Playtest green); 07 still failed: pointer (0, 0). Diagnostics: the native Mouse was already DISABLED (the unfocused
+  editor applied BackgroundBehavior.ResetAndDisableNonBackgroundDevices before the test changed the setting), and a
+  disabled device drops queued events. Fix (test): InputSystem.EnableDevice(mouse) when disabled.
+- Then 07 passed but the shot showed no ghost: logged ghost bounds -> it stood on the bedroom floor behind the
+  full-height bedroom/living-room wall (cut-away lowers only walls facing the camera on the outside). Fix (test):
+  FindPlacementSpot only takes floor points the camera sees (no wall in between except the stub of a lowered wall).
+  Now 07 shows a green armchair ghost in the living room and 07b a red ghost in the hall. The build panel hint polls
+  every 0.1 s real time, so 07b still said "Looks good"; the test waits 0.5 s realtime before each build shot.
+- PlayMode run 3 (full): 10/13, but environmental: the Mac stalled (34 min gap between two 1-second tests, load average 18, playtest 231 sim-loop fps vs ~1800 before); timing tests (NeedsChangeOverTime, Heat recovery, Playtest 389/480 min) failed. Re-run under caffeinate. Playtest itself: 0 no_path for every resident, <= 2 stuck, 19 conversations, 0 errors.
+
+## Playable stage, USER-001 verification (2026-11-25)
+- check.sh --tests OK; real compile 0 errors / 0 warnings; EditMode 124/124.
+- USER-001 bug: the home prism is not on Layers.Buildings (SplitSelected -> Shade + ShellClick/Interactable), so the home
+  never pulled the street camera in. Fix (M5 GodCamera): cast also against the HomeShell-tagged shell collider
+  (HomeOccluder()), accept only that collider among non-Buildings hits. Details in docs/requests/USER-001-camera-home-only-zoom.md (DONE).
+- PlayerSmokeCheck gained OcclusionProbe (USER-001 in the built player). Built player smoke: SMOKE RESULT OK (15 checks,
+  0 errors, 0 exceptions, Player.log without warnings). PlayMode Screenshots+Smoke 11/11, Logs/screens refreshed.

@@ -108,6 +108,8 @@ namespace HL.EditorTools
             PlayerSettings.runInBackground = true;
             PlayerSettings.visibleInBackground = true;
             PlayerSettings.allowFullscreenSwitch = true;
+            // FrameTimingManager (CPU/GPU frame times) for the built player's perf probe (PlayerSmokeCheck, spec 6 / AC2).
+            PlayerSettings.enableFrameTimingStats = true;
             // CPU skinning: 14 residents x ~1k vertices is negligible, and GPU (batched) skinning is never dispatched in
             // batch-mode play mode, where the skinned residents then render as nothing in the PlayMode screenshots.
             PlayerSettings.gpuSkinning = false;

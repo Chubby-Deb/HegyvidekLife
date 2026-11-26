@@ -12,6 +12,12 @@ namespace HL.Core
     {
         private static readonly string[] none = new string[0];
         private readonly Dictionary<string, InteractionDef> defs = new Dictionary<string, InteractionDef>();
+        /// <summary>Flat interactions a neighbour guest may pick autonomously (no sleeping in the household's bed, no showers).</summary>
+        private readonly HashSet<string> guestAllowed = new HashSet<string>
+        {
+            InteractionIds.Relax, InteractionIds.WatchTv, InteractionIds.Snack, InteractionIds.ColdDrink, InteractionIds.EatMeal,
+            InteractionIds.UseToilet, InteractionIds.WashHands, InteractionIds.Read, InteractionIds.WaterPlant,
+        };
         private readonly Dictionary<SmartObjectKind, string[]> defaults = new Dictionary<SmartObjectKind, string[]>();
 
         /// <summary>Builds the library.</summary>
@@ -73,6 +79,9 @@ namespace HL.Core
         }
 
         /// <inheritdoc/>
+        /// <summary>True when a neighbour visiting the flat may choose this interaction on their own.</summary>
+        internal bool GuestAllowed(string interactionId) { return interactionId != null && guestAllowed.Contains(interactionId); }
+
         public InteractionDef Get(string interactionId)
         {
             if (interactionId == null) return null;

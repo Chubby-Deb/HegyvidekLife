@@ -18,6 +18,7 @@ namespace HL.Game.Home
         [SerializeField] private HomeLayoutAsset layout;
         [SerializeField] private MeshRenderer[] floorRenderers = new MeshRenderer[0];
         [SerializeField] private WallSegment[] walls = new WallSegment[0];
+        [SerializeField] private MeshRenderer plinthRenderer;
         [SerializeField] private Transform furnitureRoot;
         [SerializeField] private NavMeshLink entranceLink;
         [SerializeField] private Material defaultWallMaterial;
@@ -49,6 +50,7 @@ namespace HL.Game.Home
         private int viewFrame = -1;
         private bool viewValid;
         private Vector2 viewCamera;
+        private float viewCameraHeight;
         private Vector2 viewFocus;
 
         private ICatalogue catalogue;
@@ -220,8 +222,18 @@ namespace HL.Game.Home
         /// </summary>
         internal bool TryGetViewLocal(out Vector2 cameraLocal, out Vector2 focusLocal)
         {
+            float height;
+            return TryGetViewLocal(out cameraLocal, out focusLocal, out height);
+        }
+
+        /// <summary>
+        /// As above, plus the camera height above the flat floor (local y, i.e. camera.y − FloorY). Computed once per frame
+        /// in Play mode, on every call in edit mode (Time.frameCount does not advance there).
+        /// </summary>
+        internal bool TryGetViewLocal(out Vector2 cameraLocal, out Vector2 focusLocal, out float cameraHeight)
+        {
             int frame = Time.frameCount;
-            if (frame != viewFrame)
+            if (frame != viewFrame || !Application.isPlaying)
             {
                 viewFrame = frame;
                 viewValid = false;
@@ -232,18 +244,21 @@ namespace HL.Game.Home
                     Vector3 focus = WorldToLocal(rig.Pivot);
                     Vector2 size = Layout.Size;
                     viewCamera = new Vector2(cam.x, cam.z);
+                    viewCameraHeight = cam.y;
                     viewFocus = new Vector2(Mathf.Clamp(focus.x, 0f, size.x), Mathf.Clamp(focus.z, 0f, size.y));
                     viewValid = true;
                 }
             }
             cameraLocal = viewCamera;
             focusLocal = viewFocus;
+            cameraHeight = viewCameraHeight;
             return viewValid;
         }
 
         private void ApplyInteriorVisibility()
         {
             for (int i = 0; i < floorRenderers.Length; i++) if (floorRenderers[i] != null) floorRenderers[i].enabled = homeView;
+            if (plinthRenderer != null) plinthRenderer.enabled = homeView;
             for (int i = 0; i < walls.Length; i++) if (walls[i] != null) walls[i].SetShown(homeView);
             foreach (var pair in componentsById) if (pair.Value != null) pair.Value.SetVisible(homeView);
         }
@@ -311,6 +326,7 @@ namespace HL.Game.Home
             };
             var component = root.AddComponent<PlacedObject>();
             component.Initialise(info, homeView);
+            UpdateWallHost(component);
             if (catalogItem.Kind != SmartObjectKind.None)
             {
                 ISmartObjectRegistry registry = Registry();
@@ -343,9 +359,13 @@ namespace HL.Game.Home
             newPlacement.Rot = ((newPlacement.Rot % 4) + 4) % 4;
             info.Data = newPlacement;
             info.RoomId = RoomAtLocal(newPlacement.X, newPlacement.Z);
+            // review round 1 (CROSS #2): anyone using or walking to this item holds a slot pose that is about to change;
+            // end their action first so nobody stays posed in mid-air at the old spot (covers undo/redo of moves too)
+            InterruptOccupants(component.Smart);
             component.transform.SetPositionAndRotation(LocalToWorld(new Vector3(newPlacement.X, newPlacement.Y, newPlacement.Z)),
                                                        Quaternion.Euler(0f, Layout.Yaw + 90f * newPlacement.Rot, 0f));
             component.UpdateSmartPose();
+            UpdateWallHost(component);
             LayoutChanged();
             return true;
         }
@@ -368,6 +388,7 @@ namespace HL.Game.Home
             if (componentsById.TryGetValue(instanceId, out component) && component != null)
             {
                 component.UnregisterSmartObject(Registry());
+                DetachFromWall(component);
             }
             placedById.Remove(instanceId);
             componentsById.Remove(instanceId);
@@ -378,6 +399,41 @@ namespace HL.Game.Home
                 Destroy(info.GameObject);
             }
             return true;
+        }
+
+        /// <summary>
+        /// Links a wall-mounted item to the wall it hangs on (found from its back face in flat-local XZ), so the item is hidden
+        /// while that wall is lowered. Non-wall items and items with no matching wall are detached.
+        /// </summary>
+        private void UpdateWallHost(PlacedObject component)
+        {
+            PlacedObjectInfo info = component.Info;
+            int host = -1;
+            if (info != null && info.Item != null && info.Item.Placement == PlacementKind.Wall)
+                host = WallFaceUtil.FindHostWall(Walls, new Vector2(info.Data.X, info.Data.Z), info.Data.Rot, info.Item.Footprint.y);
+            if (host == component.HostWallId) return;
+            DetachFromWall(component);
+            WallSegment segment = FindWallSegment(host);
+            if (segment == null) return;
+            segment.Attach(component);
+            component.HostWallId = host;
+        }
+
+        private void DetachFromWall(PlacedObject component)
+        {
+            if (component.HostWallId < 0) return;
+            WallSegment old = FindWallSegment(component.HostWallId);
+            if (old != null) old.Detach(component);
+            else component.SetWallVisible(true);
+            component.HostWallId = -1;
+        }
+
+        private WallSegment FindWallSegment(int wallId)
+        {
+            if (wallId < 0) return null;
+            if (wallId < walls.Length && walls[wallId] != null && walls[wallId].WallId == wallId) return walls[wallId];
+            for (int i = 0; i < walls.Length; i++) if (walls[i] != null && walls[i].WallId == wallId) return walls[i];
+            return null;
         }
 
         private void EnsureCollider(GameObject root, CatalogItem item)
@@ -548,6 +604,26 @@ namespace HL.Game.Home
             return catalogue;
         }
 
+        /// <summary>
+        /// Fails the current action of every resident holding a slot of <paramref name="so"/> (reason
+        /// <see cref="FailReasons.Moved"/>) and frees the slots at once. Selling goes through the registry's Unregister instead.
+        /// </summary>
+        public static void InterruptOccupants(SmartObject so)
+        {
+            if (so == null || so.Slots == null) return;
+            IResidentRegistry residents;
+            Services.TryGet(out residents);
+            for (int i = 0; i < so.Slots.Length; i++)
+            {
+                int occupant = so.Slots[i] != null ? so.Slots[i].OccupantId : 0;
+                if (occupant == 0) continue;
+                IResident r = residents != null ? residents.Get(occupant) : null;
+                ActionItem current = r != null ? r.CurrentAction : null;
+                if (current != null && current.Request.SmartObjectId == so.Id) r.FailCurrentAction(FailReasons.Moved);
+                so.ReleaseSlot(occupant);
+            }
+        }
+
         private ISmartObjectRegistry Registry()
         {
             if (smartObjects == null && !Services.TryGet(out smartObjects) && !warnedRegistry)
@@ -585,6 +661,12 @@ namespace HL.Game.Home
         }
 
         // ------------------------------------------------------------------ editor set-up
+
+        /// <summary>
+        /// Editor set-up: the paving slab over the whole house footprint, shown only in home view while the shell is hidden, so
+        /// the flat does not sit in a bare hole. Called by HL.EditorTools.HomeBuilder only.
+        /// </summary>
+        public void ConfigurePlinth(MeshRenderer plinth) { plinthRenderer = plinth; }
 
         /// <summary>Editor set-up of the generated prefab. Called by HL.EditorTools.HomeBuilder only.</summary>
         public void Configure(HomeLayoutAsset layoutAsset, MeshRenderer[] floors, WallSegment[] wallSegments, Transform furniture,

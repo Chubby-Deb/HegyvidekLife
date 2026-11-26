@@ -55,10 +55,27 @@ namespace HL.Tests.PlayMode
         /// </summary>
         public static IEnumerator Capture(Camera camera, string fileName, bool includeUi)
         {
+            return Capture(camera, fileName, includeUi, null, null);
+        }
+
+        /// <summary>
+        /// Like <see cref="Capture(Camera,string,bool)"/>. While the capture frames run, the live camera renders into the
+        /// <see cref="Width"/>×<see cref="Height"/> target, so <c>Camera.ScreenPointToRay</c> (game pointer rays) and
+        /// the UI raycasts of the switched canvases work in capture pixels. <paramref name="onRetargeted"/> runs right
+        /// after the switch (e.g. to queue a pointer at <c>camera.WorldToScreenPoint</c>, which now gives capture pixels);
+        /// <paramref name="beforeRender"/> runs after the capture frames, just before the final render (to record state).
+        /// </summary>
+        public static IEnumerator Capture(Camera camera, string fileName, bool includeUi, Action onRetargeted, Action beforeRender)
+        {
             LastPath = null;
             LastError = null;
             Session session = Begin(camera, includeUi);
             if (session == null) yield break;
+            if (onRetargeted != null)
+            {
+                try { onRetargeted(); }
+                catch (Exception e) { HLLog.Exception("screenshot onRetargeted callback failed", e); }
+            }
             // Warm-up render: culling marks the residents' SkinnedMeshRenderers visible, so the following frames skin them.
             try
             {
@@ -69,6 +86,12 @@ namespace HL.Tests.PlayMode
             catch (Exception e) { HLLog.Warn("screenshot warm-up render failed: " + e.Message); }
             yield return null;
             yield return null;
+            if (onRetargeted != null) yield return null; // the queued input is read at the start of a frame
+            if (beforeRender != null)
+            {
+                try { beforeRender(); }
+                catch (Exception e) { HLLog.Exception("screenshot beforeRender callback failed", e); }
+            }
             Finish(session, fileName);
         }
 

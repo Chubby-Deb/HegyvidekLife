@@ -1,0 +1,279 @@
+{
+  "lang": "hu",
+  "updated": "2026-11-25",
+  "source_cards": "team/reality/species/street_species_cards.json (A3) + research/cards",
+  "species": [
+    {
+      "id": "robinia_pseudoacacia",
+      "scientific": "Robinia pseudoacacia",
+      "rank": "species",
+      "kind": "tree",
+      "name_hu": "fehér akác",
+      "name_hu_source": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "status": {
+        "text": "Nem őshonos; a 269/2007. Korm. rendelet inváziós fajként sorolja fel, az EU inváziós listáján nem szerepel.",
+        "cards": [
+          "SPC-002",
+          "SPC-003",
+          "FLORA-025"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "2022 előtt ebből állt a Böszörményi úti fasor többsége; a FŐKERT szerint nem bírja a városi klímát, ezért nem tervezték visszaültetni.",
+          "cards": [
+            "SPC-001"
+          ]
+        },
+        {
+          "text": "Évgyűrű-vizsgálatokban a szárazságot legjobban tűrő városi fák közé tartozott.",
+          "cards": [
+            "HEAT-019"
+          ]
+        },
+        {
+          "text": "2014-ben Magyarország erdőterületének 24,2%-át borította.",
+          "cards": [
+            "FLORA-010"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 51
+    },
+    {
+      "id": "tilia_tomentosa",
+      "scientific": "Tilia tomentosa",
+      "rank": "species",
+      "kind": "tree",
+      "name_hu": "ezüst hárs",
+      "name_hu_source": "HEAT-014 (Acta Horticulturae 2025, Budapest; Hungarian name as given in the card)",
+      "status": {
+        "text": "Őshonos Magyarországon.",
+        "cards": [
+          "SPC-003"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "2022 novemberében ezüsthársak ültetését jelentették be a Böszörményi útra.",
+          "cards": [
+            "MIN-014"
+          ]
+        },
+        {
+          "text": "Budapesti mérésekben (2021) a három vizsgált utcai fafaj közül ennek volt a legnagyobb a fotoszintézise.",
+          "cards": [
+            "HEAT-014"
+          ]
+        },
+        {
+          "text": "A virágzó hársak alatt talált elpusztult poszméheket egy vizsgálat főként éhezéssel magyarázta, nem mérgező nektárral.",
+          "cards": [
+            "SPC-005"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 41
+    },
+    {
+      "id": "styphnolobium_japonicum",
+      "scientific": "Styphnolobium japonicum",
+      "rank": "species",
+      "kind": "tree",
+      "name_hu": "japánakác",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012)",
+      "status": {
+        "text": "Nem őshonos; sem a hazai, sem az EU inváziós listáján nem szerepel.",
+        "cards": [
+          "SPC-003",
+          "SPC-002",
+          "FLORA-025"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "2022-ben a Böszörményi úti fasor pótlására tervezett fák egyike.",
+          "cards": [
+            "SPC-001"
+          ]
+        },
+        {
+          "text": "Szegeden egy nagy japánakác árnyékában a hőérzetet mérő PET-index 9,3 °C-kal, a léghőmérséklet 0,5 °C-kal volt alacsonyabb, mint a napon.",
+          "cards": [
+            "HEAT-007"
+          ]
+        },
+        {
+          "text": "Egy szegedi mérésben a koronája a napfény kb. 13%-át engedte át.",
+          "cards": [
+            "HEAT-006"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 52
+    },
+    {
+      "id": "fraxinus",
+      "scientific": "Fraxinus",
+      "rank": "genus",
+      "kind": "tree",
+      "name_hu": "kőris",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012)",
+      "status": {
+        "text": "Őshonossága fajtól függ: a magas kőris őshonos, az amerikai kőris nem; az utcai fák faja nincs feljegyezve.",
+        "cards": [
+          "SPC-003",
+          "SPC-002"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "2022-ben a Böszörményi úti fasor pótlására tervezett fák egyike.",
+          "cards": [
+            "SPC-001"
+          ]
+        },
+        {
+          "text": "Az amerikai kőrisen (Fraxinus pennsylvanica) élő Aceria fraxiniflora gubacsatkát Budapest 5 budai és 9 pesti kerületében mutatták ki.",
+          "cards": [
+            "SPC-004"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 44
+    },
+    {
+      "id": "aesculus_hippocastanum",
+      "scientific": "Aesculus hippocastanum",
+      "rank": "species",
+      "kind": "tree",
+      "name_hu": "közönséges vadgesztenye",
+      "name_hu_source": "https://zold.hegyvidek.hu/lakossagnak/fa-kartevo-mentesitesi (INSECT-006)",
+      "status": {
+        "text": "Nem őshonos; sem a hazai, sem az EU inváziós listáján nem szerepel.",
+        "cards": [
+          "SPC-003",
+          "SPC-002",
+          "FLORA-025"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "Levelében él a vadgesztenyelevél-aknázómoly, amely a lehullott levelekben telel át.",
+          "cards": [
+            "INSECT-019"
+          ]
+        },
+        {
+          "text": "Utcai fák alatt több lepke telelt át, mint zárt állományokban.",
+          "cards": [
+            "INSECT-022"
+          ]
+        },
+        {
+          "text": "A kerület a kerti vadgesztenyék törzsinjektálásának felét megtéríti.",
+          "cards": [
+            "INSECT-006"
+          ]
+        },
+        {
+          "text": "Egy szegedi fa koronája nyáron a napfény 3%-át, október végén 47%-át engedte át.",
+          "cards": [
+            "HEAT-006"
+          ]
+        }
+      ],
+      "linked": [
+        "cameraria_ohridella"
+      ],
+      "image": null,
+      "_words": 53
+    },
+    {
+      "id": "populus_nigra_italica",
+      "scientific": "Populus nigra 'Italica'",
+      "rank": "cultivar",
+      "kind": "tree",
+      "name_hu": "jegenyenyár",
+      "name_hu_source": "NEEDS a Hungarian scientific source (only hu.wikipedia found)",
+      "status": {
+        "text": "Az őshonos fekete nyár ültetett fajtája.",
+        "cards": [
+          "SPC-003"
+        ]
+      },
+      "sentences": [],
+      "linked": [],
+      "image": null,
+      "_words": 6
+    },
+    {
+      "id": "cameraria_ohridella",
+      "scientific": "Cameraria ohridella",
+      "rank": "species",
+      "kind": "insect",
+      "name_hu": "vadgesztenyelevél-aknázómoly",
+      "name_hu_source": "INSECT-019 (Czencz & Bürgés 1996, Növényvédelem; Hungarian title)",
+      "status": {
+        "text": "Molylepke, amelynek hernyói a vadgesztenye levelében élnek.",
+        "cards": [
+          "INSECT-019"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "Évente három nemzedéke fejlődött ki (Keszthely, 1995); bábként a lehullott levelekben telel.",
+          "cards": [
+            "INSECT-019"
+          ]
+        },
+        {
+          "text": "A telelő bábok kb. 59%-a élte túl a telet.",
+          "cards": [
+            "INSECT-021"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 28
+    }
+  ],
+  "unknown_street_tree": {
+    "title": "Utcai sorfa",
+    "sentences": [
+      {
+        "text": "Ennek a fának a faja nincs feljegyezve.",
+        "sources": [
+          "team/reality/species/street_inventory.json not_found (no public tree cadastre, no OSM species tags)"
+        ]
+      },
+      {
+        "text": "A fasor 2022 előtt többségében fehér akácból állt.",
+        "sources": [
+          "SPC-001"
+        ]
+      },
+      {
+        "text": "2022 tavaszán a kivágott fák helyére zömében hárs, japánakác és kőris ültetését tervezték, novemberben pedig ezüsthársak ültetését jelentették be.",
+        "sources": [
+          "SPC-001",
+          "MIN-014"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer), given card claims",
+    "date": "2026-11-25",
+    "result": "27 items: 23 OK, 4 FIX. Applied 3 (dropped 'norvég' (study place not stated in abstract); 13% sentence marked as one Szeged measurement; Aceria host given as Fraxinus pennsylvanica, rejected the suggested 'zöld kőris' since the Hungarian source calls F. pennsylvanica 'amerikai kőris'). Not applied: unknown_street_tree sentence 1 is sourced to the A1 not_found list, as the EDU-1 format allows 'sources'."
+  }
+}

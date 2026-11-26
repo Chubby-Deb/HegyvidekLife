@@ -99,6 +99,14 @@ namespace HL.Core
         public const float DecisionIntervalMinutes = 1f;
         /// <summary>Game minutes to idle when nothing is worth doing.</summary>
         public const float IdleMinutes = 12f;
+        /// <summary>Game minutes autonomy avoids an object or resident it just failed to reach (no path, stuck, taken, busy).</summary>
+        public const float FailMemoryMinutes = 30f;
+        /// <summary>Game minutes a resident pauses before the next autonomous pick after such a failure.</summary>
+        public const float FailRetryIdleMinutes = 2f;
+        /// <summary>Most recent failures a resident remembers.</summary>
+        public const int FailMemoryCapacity = 6;
+        /// <summary>Game minutes within which a repeated "failed" warning for the same resident and action is not posted again.</summary>
+        public const float FailNoticeThrottleMinutes = 10f;
         /// <summary>Best scores below this mean "nothing worth doing".</summary>
         public const float MinUsefulScore = 1.5f;
         /// <summary>Among the top 3, candidates below this share of the best score are dropped before the weighted pick.</summary>

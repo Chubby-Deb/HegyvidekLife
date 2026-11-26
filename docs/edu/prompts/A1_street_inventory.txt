@@ -1,0 +1,9 @@
+Task A1 of the Hegyvidék Life backlog: STREET SPECIES INVENTORY for Böszörményi út, Budapest District XII (the street from Alkotás utca / Apor Vilmos tér to Nagyenyed utca, about 960 m).
+List every plant species really present on this street: street trees, shrubs, verges, and front gardens visible from the street. Use only these kinds of sources and cite each:
+- the Budapest/FŐKERT tree cadastre (fakataszter) if publicly viewable;
+- OpenStreetMap natural=tree nodes along the street with species/genus/taxon tags (Overpass API: nodes within ~25 m of the ways named "Böszörményi út");
+- the District XII climate strategy, which names ash, Japanese pagoda tree, maple, black locust, hackberry and lime as typical street trees of the district (district-wide, not street-specific: mark it so);
+- District XII / FŐKERT news about pruning, felling or planting on Böszörményi út (e.g. reports of felled acacias and silver limes planted, around 2022: re-check them and cite the page);
+- openly licensed street photos (Wikimedia Commons, Mapillary) where a species is identifiable (say what is visible).
+Write street_inventory.json in your workspace: {"street":"Böszörményi út","updated":"<today>","rows":[{"name_hu": "...", "scientific": "...", "where": "which part of the street or 'whole street'", "count": number or null, "presence": "counted" | "present" | "district-typical only", "source_url": "...", "source_type": "cadastre"|"OSM"|"municipal document"|"news"|"photo", "confidence": "high"|"medium"|"low", "notes": "..."}], "not_found": ["what you looked for and could not find"]}.
+Hungarian names must come from a Hungarian source (not your own translation). Add nothing from general knowledge. One row per species per source type is fine.

@@ -1,0 +1,7 @@
+{"stage":"synthesis","status":"done","date":"2026-11-17",
+ "outputs":["research/EVIDENCE.md","docs/edu/QUESTIONS.md","docs/edu/progress/synthesis.md"],
+ "counts":{"cards_total":319,"cards_literature":195,"cards_local":26,"cards_audit":98,"cards_not_verified":3,
+  "by_level":{"L1":165,"L2":62,"L3":5,"L4":45,"L5":42},
+  "by_topic":{"local_data":48,"heat_canopy":31,"flora":46,"insects":30,"large_animals":40,"soil_water":46,"ssp_climate":29,"governance":22,"household_actions":27},
+  "assembly_notes":3,"cards_missing_hu_names":12,"ssp_table_rows":38,"questions_added":9},
+ "notes":"Run 2026-11-24; source access date 2026-11-17. Inputs: verified card files (excluded *.draft.json, *.work.json, dropped/), local_data README, 3 assembly notes + policy audit, ANTIGRAVITY_AUDIT.md. perplexity grounding.json absent (stage BLOCKED). Key findings: no SSP-labelled value below L5 for temperature/rain (local KLIMADAT is RCP-pooled); only SSP-labelled local value is CLIMAAX WASP drought (periods not stated, no SSP2-4.5); heat_canopy L1 comes only from audit cards; Green Office budget not in any source. Unverified cards MIN-008, MIN-013, MIN-014 counted but flagged. Audit cards contain duplicates, so independent findings < 319."}

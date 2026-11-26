@@ -16,7 +16,11 @@ namespace HL.Game.Home
         private PlacedObjectInfo info;
         private SmartObject smart;
         private readonly List<Renderer> renderers = new List<Renderer>(8);
-        private bool visible = true;
+        private bool viewVisible = true;
+        private bool wallVisible = true;
+
+        /// <summary>Id of the wall a wall-mounted item hangs on, −1 = none. Maintained by HomeRoot.</summary>
+        internal int HostWallId = -1;
 
         /// <summary>Runtime record of the object (shared with <see cref="IHomeService.PlacedObjects"/>).</summary>
         public PlacedObjectInfo Info { get { return info; } }
@@ -74,8 +78,24 @@ namespace HL.Game.Home
         /// <summary>Shows or hides every renderer of the item (colliders stay). Called by HomeRoot on home-view changes.</summary>
         internal void SetVisible(bool show)
         {
-            visible = show;
-            for (int i = 0; i < renderers.Count; i++) if (renderers[i] != null) renderers[i].enabled = visible;
+            viewVisible = show;
+            ApplyRenderers();
+        }
+
+        /// <summary>
+        /// Hides a wall-mounted item while its host wall is lowered (cut away or walls down), so it does not float above the
+        /// stub. Colliders stay on so build-mode picking still works. Called by <see cref="WallSegment"/>.
+        /// </summary>
+        internal void SetWallVisible(bool show)
+        {
+            wallVisible = show;
+            ApplyRenderers();
+        }
+
+        private void ApplyRenderers()
+        {
+            bool on = viewVisible && wallVisible;
+            for (int i = 0; i < renderers.Count; i++) if (renderers[i] != null) renderers[i].enabled = on;
         }
 
         /// <summary>

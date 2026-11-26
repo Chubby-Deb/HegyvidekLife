@@ -2,8 +2,8 @@
  "asphalt": {
   "color": "gen_asphalt.jpg",
   "normal": "Asphalt025C_NormalGL.jpg",
-  "roughnessMap": "Asphalt025C_Roughness.jpg",
-  "roughness": null,
+  "roughnessMap": null,
+  "roughness": 0.93,
   "metallic": 0.0,
   "alphaClip": false,
   "tileMetres": 3.5
@@ -55,12 +55,12 @@
  },
  "bike_red": {
   "color": "gen_bike_red.jpg",
-  "normal": "Asphalt025C_NormalGL.jpg",
-  "roughnessMap": "Asphalt025C_Roughness.jpg",
-  "roughness": null,
+  "normal": "gen_bike_red_NormalGL.png",
+  "roughnessMap": null,
+  "roughness": 0.9,
   "metallic": 0.0,
   "alphaClip": false,
-  "tileMetres": 3.5
+  "tileMetres": 2.0
  },
  "bike_symbol": {
   "color": "gen_bike_symbol.png",
@@ -171,7 +171,7 @@
   "tileMetres": 3.0
  },
  "gravel": {
-  "color": "Gravel023_Color.jpg",
+  "color": "gen_gravel.jpg",
   "normal": "Gravel023_NormalGL.jpg",
   "roughnessMap": "Gravel023_Roughness.jpg",
   "roughness": null,
@@ -204,7 +204,7 @@
   "roughness": 0.85,
   "metallic": 0.0,
   "alphaClip": false,
-  "tileMetres": 1.5
+  "tileMetres": 1.0
  },
  "leaves": {
   "color": "gen_leaves.png",
@@ -433,9 +433,9 @@
  },
  "roof_flat": {
   "color": "gen_roof_flat.jpg",
-  "normal": "Asphalt025C_NormalGL.jpg",
-  "roughnessMap": "Asphalt025C_Roughness.jpg",
-  "roughness": null,
+  "normal": "gen_roof_flat_NormalGL.png",
+  "roughnessMap": null,
+  "roughness": 0.9,
   "metallic": 0.0,
   "alphaClip": false,
   "tileMetres": 3.0

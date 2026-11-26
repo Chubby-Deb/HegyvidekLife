@@ -91,6 +91,28 @@ namespace HL.Tests.EditMode.Core
         }
 
         [Test]
+        public void ObjectsTheSceneCannotReachAreNotChosen()
+        {
+            Resident r; SmartObject fridge, shelf, bed;
+            Simulation sim = Home(out r, out fridge, out shelf, out bed);
+            r.Needs[(int)NeedType.Hunger] = 5f;
+            int blocked = fridge.Id;
+            ObjectGates.ObjectReachable = (id, so) => so.Id != blocked;
+            try
+            {
+                ActionRequest req;
+                bool chose = sim.AutonomyImpl.Choose(r, (int)NeedType.Hunger, out req);
+                Assert.IsFalse(chose && req.SmartObjectId == fridge.Id, "an object the NavMesh gate refuses is not chosen");
+                Assert.IsTrue(r.RecentlyFailed(fridge.Id, 0, sim.ClockImpl.TotalMinutes), "the refused object is remembered for a while");
+                ObjectGates.Reset();
+                r.RecentFails.Clear();
+                Assert.IsTrue(sim.AutonomyImpl.Choose(r, (int)NeedType.Hunger, out req));
+                Assert.AreEqual(fridge.Id, req.SmartObjectId);
+            }
+            finally { ObjectGates.Reset(); }
+        }
+
+        [Test]
         public void NeighboursStayNearTheirOwnDoor()
         {
             Simulation sim = CoreTestKit.NewSim(1, 0, 1);
@@ -336,6 +358,93 @@ namespace HL.Tests.EditMode.Core
             // neighbours cannot be directed
             sim.Menu.BuildOptions(new ContextMenuRequest { ActorId = 2, TargetKind = ClickTargetKind.SmartObject, TargetId = fridge.Id }, options);
             Assert.AreEqual(0, options.Count);
+        }
+
+        // ------------------------------------------------------------------ review round 1
+
+        [Test]
+        public void FailedTargetIsAvoidedForAWhileAndTheWarningIsNotRepeated()
+        {
+            var hub = new EventHub();
+            Simulation sim = CoreTestKit.NewSim(hub, 1, 1, 0);
+            Resident r = CoreTestKit.R(sim, 1);
+            CoreTestKit.SetTraits(r, Trait.Neat);
+            CoreTestKit.SetAllNeeds(r, 95f);
+            r.SetPosition(Vector3.zero, 0f);
+            r.SetEnvironment(SunExposure.Indoors, 0);
+            SmartObject near = CoreTestKit.AddObject(sim, SmartObjectKind.Fridge, new Vector3(2f, 0f, 0f), SunExposure.Indoors, 1, 0);
+            SmartObject far = CoreTestKit.AddObject(sim, SmartObjectKind.Fridge, new Vector3(6f, 0f, 0f), SunExposure.Indoors, 1, 0);
+            int warnings = 0;
+            hub.Subscribe<NotificationPosted>(e => { if (e.Kind == NotificationKind.Warning && e.ResidentId == r.Id) warnings++; });
+            r.Needs[(int)NeedType.Hunger] = 10f;
+
+            ActionRequest req;
+            Assert.IsTrue(sim.AutonomyImpl.Choose(r, (int)NeedType.Hunger, out req));
+            Assert.AreEqual(near.Id, req.SmartObjectId, "the nearer fridge wins first");
+            r.Enqueue(req);
+            r.BeginNextAction();
+            r.FailCurrentAction(FailReasons.NoPath);
+            Assert.AreEqual(1, warnings);
+            Assert.Greater(r.IdleTimer, 0f, "a failure makes the next autonomous pick wait a little");
+            Assert.IsTrue(r.RecentlyFailed(near.Id, 0, sim.ClockImpl.TotalMinutes));
+
+            Assert.IsTrue(sim.AutonomyImpl.Choose(r, (int)NeedType.Hunger, out req));
+            Assert.AreEqual(far.Id, req.SmartObjectId, "the unreachable fridge is not picked again right away");
+            Assert.IsTrue(sim.AutonomyImpl.Choose(r, -1, out req));
+            Assert.AreEqual(far.Id, req.SmartObjectId);
+
+            // the same action failing again within the throttle window posts no second warning
+            r.Enqueue(ActionRequest.Use(near.Id, InteractionIds.Snack, ActionSource.Player));
+            r.BeginNextAction();
+            r.FailCurrentAction(FailReasons.NoPath);
+            Assert.AreEqual(1, warnings);
+
+            // the memory expires
+            Assert.IsFalse(r.RecentlyFailed(near.Id, 0, sim.ClockImpl.TotalMinutes + Balance.FailMemoryMinutes + 1f));
+        }
+
+        [Test]
+        public void WalkingResidentWithAReservedSeatDoesNotHideTheOtherSeat()
+        {
+            Simulation sim = CoreTestKit.NewSim(1, 2, 0);
+            Resident a = CoreTestKit.R(sim, 1), b = CoreTestKit.R(sim, 2);
+            CoreTestKit.SetAllNeeds(a, 95f);
+            CoreTestKit.SetAllNeeds(b, 95f);
+            a.SetPosition(Vector3.zero, 0f);
+            b.SetPosition(new Vector3(1f, 0f, 0f), 0f);
+            a.SetEnvironment(SunExposure.Shade, -1);
+            b.SetEnvironment(SunExposure.Shade, -1);
+            SmartObject table = CoreTestKit.AddObject(sim, SmartObjectKind.CafeTable, new Vector3(4f, 0f, 0f), SunExposure.Shade, 2, -1);
+            b.Enqueue(ActionRequest.Use(table.Id, InteractionIds.CoffeePastry, ActionSource.Autonomy));
+            ActionItem walking = b.BeginNextAction();
+            Assert.AreEqual(ActionState.Moving, walking.State);
+            table.ReserveSlot(b.Id, b.Position);
+            Assert.AreEqual(1, table.FreeSlotCount);
+
+            a.Needs[(int)NeedType.Hunger] = 10f;
+            ActionRequest req;
+            Assert.IsTrue(sim.AutonomyImpl.Choose(a, (int)NeedType.Hunger, out req), "the second chair is still free");
+            Assert.AreEqual(table.Id, req.SmartObjectId);
+        }
+
+        [Test]
+        public void NeighbourGuestDoesNotSleepInTheHouseholdBed()
+        {
+            Simulation sim = CoreTestKit.NewSim(1, 1, 1);
+            Resident host = CoreTestKit.R(sim, 1), guest = CoreTestKit.R(sim, 2);
+            Assert.IsFalse(guest.IsHousehold);
+            SmartObject bed = CoreTestKit.AddObject(sim, SmartObjectKind.Bed, new Vector3(2f, 0f, 0f), SunExposure.Indoors, 2, 0);
+            foreach (Resident r in new[] { host, guest })
+            {
+                CoreTestKit.SetAllNeeds(r, 95f);
+                r.SetPosition(Vector3.zero, 0f);
+                r.SetEnvironment(SunExposure.Indoors, 0);
+                r.Needs[(int)NeedType.Energy] = 5f;
+            }
+            ActionRequest req;
+            Assert.IsFalse(sim.AutonomyImpl.Choose(guest, (int)NeedType.Energy, out req), "a guest does not take the bed");
+            Assert.IsTrue(sim.AutonomyImpl.Choose(host, (int)NeedType.Energy, out req));
+            Assert.AreEqual(bed.Id, req.SmartObjectId);
         }
     }
 }

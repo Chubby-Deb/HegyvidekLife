@@ -14,7 +14,7 @@ Updated 2026-11-18 13:40 CET. Highest first. Each request has one owner who chan
 ## Visual critic loop (roads, then every 5 significant additions)
 1. Build session: after a fix, saves Play Mode screenshots to `docs/edu/visual/round-<n>/` — fixed set: top-down overview of the whole
    street, 3 street-level views (Alkotás u. end, house at Ugocsa u., upper end), 2 junction close-ups.
-2. Gemini critic (`agy -p --model gemini-4-hydrogen-xhigh`, falling back to -high at the first quota warning; never the Claude or GPT-OSS models agy also offers): compares them with the reference in
+2. Gemini critic (`agy -p --model gemini-3.8-flash-high`, falling back to -high at the first quota warning; never the Claude or GPT-OSS models agy also offers): compares them with the reference in
    `team/art-textures/road-spec.md`; writes `docs/edu/visual/round-<n>/critique.md` (gaps/seams, wrong widths or surfaces, tiling
    mismatch, each with screenshot name and a concrete fix).
 3. Realism wins over "fun"; the edu PM decides disputes; max 3 rounds per request, then report to the owner.
@@ -22,9 +22,19 @@ Updated 2026-11-18 13:40 CET. Highest first. Each request has one owner who chan
 ## Team rules added 2026-11-18 13:50
 - No agent sets a timer or recurring check shorter than 60 minutes. Only the Buzz Project Manager keeps a recurring heartbeat. Others wait for a mention.
 - When Phase R writes the assembly `.verification.md` sidecars, the edu PM pings #reality once. The Reality PM's 10-minute watch is removed.
-- Gemini models: hydrogen-xhigh for scout/critic (hydrogen-high after a quota warning), 3.8-flash for bulk jobs; never the Claude or GPT-OSS models listed by agy.
+- Gemini models: 3.8-flash-high for scout/critic (hydrogen-high after a quota warning), 3.8-flash for bulk jobs; never the Claude or GPT-OSS models listed by agy.
 
 ## 2026-11-18 13:55: constant-improvement format
 Owner directive: pre-assigned tasks so Codex/Gemini keep working when Claude is out; constant improvement; exact street species
 with literature-based ecological functions on hover. Queue, rules and the improvement loop: `docs/edu/BACKLOG.md`
 (track A species hover = owner priority, B realism, C enjoyability, D evidence). Dispatched to the Buzz PM 13:55.
+
+## 2026-11-24: Gemini model
+Hydrogen/Argon are no longer listed by `agy models`. Owner decision: Flash is fine. Use gemini-3.8-flash-high for scout, critic and
+research tasks, and flash-medium/low for bulk jobs.
+
+## 2026-11-24: GitHub code reuse (owner directive)
+New Buzz agent "Code-reuse scout" (Goose harness, GitHub Copilot provider) in #mechanics-code + #hq. Success measure = the share of
+new code that is reused GitHub code (`tools/ext/reuse_metric.py`, baseline 36,005 own C# lines / 0 reused). Rule: every coding
+task asks the scout before code is written. Role and registry: `team/code-reuse/`. Waiting on: owner's Copilot sign-in in
+`goose configure`, and approval of the Buzz create-agent form (the Buzz PM opens it).

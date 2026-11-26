@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Run one bounded Gemini (Antigravity CLI) task headless. Verified 2026-11-18 by the edu PM.
 # Usage: tools/ext/gemini_task.sh <model> <output_dir> <prompt_file> [timeout_seconds]
-#   model: gemini-4-hydrogen-xhigh (scout/critic) | gemini-4-hydrogen-high (after a quota warning) | gemini-3.8-flash-low|medium|high (bulk)
+#   model: gemini-3.8-flash-high (scout, critic, research) | gemini-3.8-flash-medium|low (bulk). Owner decision 2026-11-24: Flash is fine (Hydrogen/Argon no longer offered).
 #   Never a claude-* or gpt-oss-* model: those would put the load back on Claude/OpenAI.
 # Gemini runs sandboxed (terminal restrictions) with its workspace limited to <output_dir>; tool prompts are auto-approved
 # because headless mode cannot ask. It writes only inside <output_dir>. Log: <output_dir>/gemini_<time>.log

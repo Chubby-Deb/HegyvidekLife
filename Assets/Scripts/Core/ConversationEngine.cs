@@ -101,6 +101,9 @@ namespace HL.Core
             if (b.IsAsleep) return SocialStartResult.TargetAsleep;
             if (!a.HasPosition || !b.HasPosition) return SocialStartResult.TooFar;
             if ((a.Position - b.Position).sqrMagnitude > GameConstants.ConversationRange * GameConstants.ConversationRange) return SocialStartResult.TooFar;
+            // review round 1 (CROSS #5): within 2 m but on the other side of a wall is not "within 2 m facing each other";
+            // checked before the join and already-talking branches so joining through a wall is refused too
+            if (!SocialGates.Reachable(a.Position, b.Position)) return SocialStartResult.TooFar;
 
             // already talking together: a directed social becomes the initiator's next line
             if (a.ConversationId != 0 && a.ConversationId == b.ConversationId)
@@ -314,7 +317,7 @@ namespace HL.Core
                 case SocialKind.AskAboutDay: topic = TopicId.Family; line = Pick(TopicLibrary.AskAboutDayLines); break;
                 case SocialKind.InviteIn: topic = TopicId.FoodAndCafes; line = Pick(TopicLibrary.InviteInLines); c.InviteTurn = true; break;
                 default:
-                    topic = ChooseTopic(speaker, c);
+                    topic = ChooseTopic(speaker, listenerId, c);
                     line = Pick(TopicLibrary.Get(topic).Lines);
                     break;
             }
@@ -486,10 +489,10 @@ namespace HL.Core
         }
 
         /// <summary>Topic for a free turn: base weight × speaker taste, boosted by the heat, damped for repeats; gossip needs acquaintance.</summary>
-        private TopicId ChooseTopic(Resident speaker, Conversation c)
+        private TopicId ChooseTopic(Resident speaker, int listenerId, Conversation c)
         {
             float temperature = sim.WeatherImpl.TemperatureC;
-            float relationship = sim.RelationshipsImpl.Get(speaker.Id, c.ListenerId);
+            float relationship = sim.RelationshipsImpl.Get(speaker.Id, listenerId);
             float sum = 0f;
             for (int t = 0; t < TopicLibrary.Count; t++)
             {

@@ -1,0 +1,13 @@
+Task A2 of the Hegyvidék Life backlog: FAUNA LINKED TO THE STREET'S PLANTS, Böszörményi út, Budapest District XII.
+Input: the plant inventory in /Users/csabadebreceni/Unity Projects/HegyvidekLife/team/reality/species/street_inventory.json (read it).
+For each plant species there, find insects, birds and mammals documented IN BUDAPEST OR HUNGARY as using it: pollinators
+visiting its flowers (with flowering months), leaf miners/pests (e.g. horse-chestnut leaf miner Cameraria ohridella on
+Aesculus hippocastanum), birds nesting or feeding on it, mammals eating its fruit. Also list large animals documented near
+this street or in District XII's urban edge (wild boar, red fox, roe deer, beech marten, hedgehog), with the source.
+Write street_fauna.json in your workspace: {"updated":"<today>","links":[{"plant_scientific":"...", "animal_name_hu":"...",
+"animal_scientific":"...", "relation":"pollinator"|"pest/leaf miner"|"nesting"|"food"|"other", "months": "..." or null,
+"place_of_evidence":"Budapest"|"Hungary"|"Central Europe", "source_url_or_doi":"...", "quote":"short supporting passage",
+"confidence":"high"|"medium"|"low"}], "large_animals":[{"name_hu":"...", "scientific":"...", "evidence":"...", "source_url_or_doi":"..."}],
+"not_found":[...]}.
+Hungarian animal names must come from a Hungarian source. Prefer Budapest sources, then Hungary, then Central Europe; say which.
+Add nothing from general knowledge; leave a link out if you cannot cite it.

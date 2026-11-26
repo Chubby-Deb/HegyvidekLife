@@ -71,10 +71,12 @@ namespace HL.Game.Social
             Encounters = GetOrAdd<SocialEncounters>();
             Bubbles.Initialise(registeredLibrary, speechPrefab, reactionPrefab, thoughtPrefab, bubbleFont);
             Blips.Initialise(blipClips);
+            SocialReachability.Install(); // review round 1, CROSS #5: no conversations through walls
         }
 
         private void OnDestroy()
         {
+            SocialReachability.Uninstall();
             if (registeredLibrary != null) Services.Unregister<IIconService>(registeredLibrary);
             if (ownsLibrary && registeredLibrary != null) Destroy(registeredLibrary);
             registeredLibrary = null;

@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using HL.Contracts;
 using UnityEngine;
 
@@ -5,8 +6,9 @@ namespace HL.Game.Home
 {
     /// <summary>
     /// One wall of the flat. Holds a full-height renderer and a 0.25 m stub renderer and shows one of them according to
-    /// <see cref="IHomeService.WallMode"/>: Up = full, Down = stub, CutAway = stub when the wall stands between the camera
-    /// and the part of the flat being looked at (re-evaluated each LateUpdate while home view is on). Renderer-only: the
+    /// <see cref="IHomeService.WallMode"/>: Up = full, Down = stub, CutAway = exterior walls: stub when the camera is on their
+    /// outer side; interior walls: stub when the full wall would hide a floor strip behind it (occlusion test) or stands between
+    /// the camera and the part of the flat being looked at (re-evaluated each LateUpdate while home view is on). Renderer-only: the
     /// colliders on this object always stay full height and active. Created by HL.EditorTools.HomeBuilder.
     /// </summary>
     public sealed class WallSegment : MonoBehaviour
@@ -24,6 +26,7 @@ namespace HL.Game.Home
         private readonly Material[] materials = new Material[HomeMeshBuilder.WallSubmeshCount];
         private bool lowered;
         private bool shown;
+        private readonly List<PlacedObject> mounted = new List<PlacedObject>();
 
         /// <summary>Wall id (index in <see cref="IHomeService.Walls"/>).</summary>
         public int WallId { get { return wallId; } }
@@ -96,22 +99,62 @@ namespace HL.Game.Home
             lowered = low;
             if (fullRenderer != null) fullRenderer.enabled = shown && !lowered;
             if (stubRenderer != null) stubRenderer.enabled = shown && lowered;
+            bool itemsVisible = !(shown && lowered);
+            for (int i = mounted.Count - 1; i >= 0; i--)
+            {
+                if (mounted[i] == null) { mounted.RemoveAt(i); continue; }
+                mounted[i].SetWallVisible(itemsVisible);
+            }
+        }
+
+        /// <summary>Hangs a wall-mounted item on this wall: it is hidden while the wall is lowered. Called by HomeRoot.</summary>
+        internal void Attach(PlacedObject p)
+        {
+            if (p == null) return;
+            if (!mounted.Contains(p)) mounted.Add(p);
+            p.SetWallVisible(!lowered || !shown);
+        }
+
+        /// <summary>Takes an item off this wall and makes it wall-visible again. Called by HomeRoot.</summary>
+        internal void Detach(PlacedObject p)
+        {
+            if (p == null) return;
+            mounted.Remove(p);
+            p.SetWallVisible(true);
+        }
+
+        /// <summary>
+        /// Re-applies the current wall mode now instead of waiting for LateUpdate (edit-mode tests, screenshots).
+        /// </summary>
+        public void Refresh()
+        {
+            Evaluate(true);
         }
 
         private bool ShouldCut()
         {
             Vector2 cam, focus;
-            if (!owner.TryGetViewLocal(out cam, out focus)) return lowered;
+            float camHeight;
+            if (!owner.TryGetViewLocal(out cam, out focus, out camHeight)) return lowered;
             if (exterior)
             {
                 Vector2 outward = roomA < 0 ? localNormalA : -localNormalA;
                 float s = Vector2.Dot(cam - localMid, outward);
                 return lowered ? s > -0.5f : s > 0.5f;
             }
+            // Interior wall: occlusion test. A full-height wall seen from a camera camHeight above the floor and dist metres
+            // away (horizontally, across the wall) hides a floor strip behind it of depth ≈ wallHeight · dist / camHeight
+            // (similar triangles; exact for a camera above the wall top, conservative otherwise). Lower the wall when that
+            // strip is deeper than a few decimetres, so every interior wall seen face-on from the home camera is cut and
+            // walls seen almost edge-on stay up. Hysteresis 0.1 m.
             float sc = Vector2.Dot(cam - localMid, localNormalA);
-            if (Mathf.Abs(sc) < 0.05f) return lowered;
+            float dist = Mathf.Abs(sc);
+            if (dist < 0.05f) return lowered; // edge-on: hides nothing
+            float wallHeight = owner.Layout.WallHeight;
+            float hidden = wallHeight * dist / Mathf.Max(0.1f, camHeight);
+            if (lowered ? hidden > 0.25f : hidden > 0.35f) return true;
+            // very steep views: still cut a wall standing between the camera and the part of the flat being looked at
             float sf = Vector2.Dot(focus - localMid, localNormalA) * Mathf.Sign(sc);
-            // cut when the focus is not clearly on the camera's side of this wall (hysteresis 0.2 m)
             return lowered ? sf < 0.6f : sf < 0.4f;
         }
     }

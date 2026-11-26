@@ -83,3 +83,12 @@ Please make a separate workflow to continuously start working on this already, a
 Players manage their personal resources but also take on the role of Head of the Green Office at the district. As such, they'll be responsible for implementing changes and will experience on an institutional, as well as an individual level. For example, they will encounter the problem of politicians in the district thinking short-term and making performative statements they can publish on social media while not being really committed to long-term or more effective solutions. To represent this, have an agent watch and make notes of these two recent assemblies at the district to actually include in the game: https://www.youtube.com/watch?v=OMtquTsbzFg, https://www.youtube.com/watch?v=wjGsVPMLGg4. At the same time, the City of Budapest will be a partner in some of the developments to be made, as the city-level government and the mayor are committed to real green policies (https://www.youtube.com/watch?v=SDxODelnBdU). Make note that the entire project should strive to be this accurate to represent reality, going down to the smallest of details. Ask further questions with consideration for these deep implications.
 
 Make no mistakes.
+
+## C. Claude Code prompt, 2026-11-24 (binding; adds to B)
+
+Verbatim: "Create a plan to make use of this curated pollination data in the educational game project. Revise my instructions there and take away the most important details (notably: we try to dig into existing, but not readily usable data that has to be worked on to make use valuable use of; see the conversation). https://debreceni.app.n8n.cloud/assistant/88230428-35fb-431c-bdbe-6e7c4df01834 Once ready, start implementation in tandem with the PM of the game project."
+
+Distilled (to be completed once the n8n conversation is read; it needs the owner's n8n sign-in):
+- **Data principle.** Prefer data that already exists but is not ready to use (raw, scattered, uncleaned, in another format or language, not georeferenced to the street) and do the processing work that makes it valuable for the game. Do not settle for ready-made summaries or general knowledge, and do not generate new "data".
+- The curated pollination data from the n8n conversation is the first case. Plan: `docs/edu/POLLINATION_DATA_PLAN.md`.
+- Implementation runs with the edu PM, inside the existing rules (BACKLOG §1: evidence first, reviewer ≠ author, only the build session touches `Assets/`).

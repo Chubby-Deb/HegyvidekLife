@@ -47,3 +47,9 @@ On finish: write docs/edu/PHASE_R_SUMMARY.md and post a 5-line summary to Buzz #
 Task w6bvnuvr6 stopped when the owner's Claude usage limit hit (reset by 18:27). Done stages: local_data, audit_antigravity.
 On disk: 1 of 3 assembly verifications (OMtquTsbzFg), heat_canopy final cards, 7 other topic drafts.
 Args {"done": ["local_data", "audit_antigravity"], "date": "2026-11-17"}.
+
+## Run 1f — resumed 2026-11-24 13:40 CET (same run id, synthesis only)
+Run 1e finished all stages except synthesis, which failed on the owner's weekly Claude limit (reset Nov 21 15:00).
+Done: assemblies, local_data, literature, audit_antigravity; perplexity_grounding BLOCKED (no key).
+Args {"done": ["assemblies","local_data","literature","audit_antigravity","perplexity_grounding"], "date": "2026-11-17"}.
+- 2026-11-24: Phase R finished; PHASE_R_SUMMARY.md written; posted to #reality. Edu PM workflow stopped.

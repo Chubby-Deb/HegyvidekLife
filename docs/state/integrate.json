@@ -34,8 +34,9 @@
   "playtest": {
     "file": "Logs/playtest.json",
     "game_minutes": 480,
-    "average_fps": 1593.6,
-    "worst_second_fps": 682.4,
+    "sim_loop_fps_batchmode_no_rendering": 1593.6,
+    "worst_second_sim_loop_fps_batchmode_no_rendering": 682.4,
+    "rendered_fps_note": "not a frame rate: batch-mode PlayMode does not render; the spec 6 / AC2 rendered fps comes from the built player perf probe (PlayerSmokeCheck -> perf.json), review round 1 M9",
     "conversations": 15,
     "errors": 0,
     "warnings": 0
@@ -50,5 +51,5 @@
     "night street lamps give weak light pools",
     "household thought bubbles visible through the house shell when home view is off"
   ],
-  "summary": "Integration green: compile clean, BUILDALL OK, EditMode 101/101, PlayMode 11/11, 10 screenshots reviewed, playtest 480 game min, 15 conversations, 0 errors, avg 1594 fps; fixed exact resident position restore on load (AC11), conversation screenshot bubble fade-in, neighbour heat relief (shade above 30 C, long walks home)."
+  "summary": "Integration green: compile clean, BUILDALL OK, EditMode 101/101, PlayMode 11/11, 10 screenshots reviewed, playtest 480 game min, 15 conversations, 0 errors, sim-loop 1594 it/s (batch mode, no rendering, not a frame rate); fixed exact resident position restore on load (AC11), conversation screenshot bubble fade-in, neighbour heat relief (shade above 30 C, long walks home)."
 }

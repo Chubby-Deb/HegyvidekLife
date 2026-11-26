@@ -46,6 +46,48 @@ namespace HL.Core
         internal bool AsleepWhenLoaded;
         internal string[] LoadedQueueSummary;
 
+        /// <summary>Short-term memory of autonomous targets this resident just failed to reach (runtime only, not saved).</summary>
+        internal struct FailMemo { public int SmartObjectId; public int TargetResidentId; public double Until; }
+        internal readonly List<FailMemo> RecentFails = new List<FailMemo>(Balance.FailMemoryCapacity);
+        /// <summary>Throttle of the household "failed" warning (see <see cref="Simulation.NotifyFailed"/>).</summary>
+        internal string LastFailNoticeKey;
+        internal double LastFailNoticeAt = double.NegativeInfinity;
+
+        /// <summary>True when the object (<paramref name="soId"/> ≠ 0) or resident (<paramref name="targetId"/> ≠ 0) is in the
+        /// failure memory; expired entries are pruned.</summary>
+        internal bool RecentlyFailed(int soId, int targetId, double now)
+        {
+            bool hit = false;
+            for (int i = RecentFails.Count - 1; i >= 0; i--)
+            {
+                FailMemo m = RecentFails[i];
+                if (now >= m.Until) { RecentFails.RemoveAt(i); continue; }
+                if ((soId != 0 && m.SmartObjectId == soId) || (targetId != 0 && m.TargetResidentId == targetId)) hit = true;
+            }
+            return hit;
+        }
+
+        /// <summary>Autonomy skips <paramref name="soId"/> for <see cref="Balance.FailMemoryMinutes"/> (the scene says it cannot be walked to).</summary>
+        internal void RememberUnreachable(int soId, double now)
+        {
+            if (soId == 0) return;
+            if (RecentFails.Count >= Balance.FailMemoryCapacity) RecentFails.RemoveAt(0);
+            RecentFails.Add(new FailMemo { SmartObjectId = soId, Until = now + Balance.FailMemoryMinutes });
+        }
+
+        private void RememberFailure(ActionItem item, string reason)
+        {
+            if (item.Request.Source != ActionSource.Autonomy) return;
+            if (reason != FailReasons.NoPath && reason != FailReasons.Stuck && reason != FailReasons.Occupied && reason != FailReasons.TargetBusy) return;
+            FailMemo memo = new FailMemo { Until = sim.ClockImpl.TotalMinutes + Balance.FailMemoryMinutes };
+            if (item.Request.Kind == ActionKind.UseObject && item.Request.SmartObjectId != 0) memo.SmartObjectId = item.Request.SmartObjectId;
+            else if (item.Request.Kind == ActionKind.Social && item.Request.TargetResidentId != 0) memo.TargetResidentId = item.Request.TargetResidentId;
+            else return;
+            if (RecentFails.Count >= Balance.FailMemoryCapacity) RecentFails.RemoveAt(0);
+            RecentFails.Add(memo);
+            if (IdleTimer < Balance.FailRetryIdleMinutes) IdleTimer = Balance.FailRetryIdleMinutes;
+        }
+
         internal Resident(Simulation sim, int id, string givenName, string familyName, bool isHousehold, int appearance)
         {
             this.sim = sim;
@@ -542,6 +584,7 @@ namespace HL.Core
             item.State = state;
             item.FailReason = state == ActionState.Failed ? reason : null;
             LoadedQueueSummary = null;
+            if (state == ActionState.Failed) RememberFailure(item, reason);
 
             if (item.Request.Kind == ActionKind.Social && ConversationIdValue != 0) sim.ConversationsImpl.Detach(this, false);
 

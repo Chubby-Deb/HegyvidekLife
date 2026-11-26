@@ -38,12 +38,14 @@ namespace HL.Core
             request = default(ActionRequest);
             topCount = 0;
             BuildClaims(r);
+            double now = sim.ClockImpl.TotalMinutes;
 
             IReadOnlyList<SmartObject> objects = sim.SmartObjectsImpl.All;
             for (int i = 0; i < objects.Count; i++)
             {
                 SmartObject so = objects[i];
                 if (!Usable(r, so)) continue;
+                if (r.RecentlyFailed(so.Id, 0, now)) continue; // just failed to reach it: try something else for a while
                 if (r.HasPosition && (so.Position - r.Position).sqrMagnitude > Balance.ObjectSearchRadius * Balance.ObjectSearchRadius) continue;
                 if (!r.IsHousehold && so.RoomId < 0 && r.HomePosition.sqrMagnitude > 1e-6f
                     && (so.Position - r.HomePosition).sqrMagnitude > Balance.NeighbourHomeRadius * Balance.NeighbourHomeRadius) continue;
@@ -53,6 +55,7 @@ namespace HL.Core
                 {
                     InteractionDef def = sim.Library.Get(ids[k]);
                     if (def == null || !def.AllowAutonomy || !so.IsAvailable(def.Id)) continue;
+                    if (!r.IsHousehold && so.RoomId >= 0 && !sim.Library.GuestAllowed(def.Id)) continue; // guests: no bed, bath or shower
                     if (r.IsHousehold && def.Cost > 0 && !sim.EconomyImpl.CanAfford(def.Cost)) continue;
                     float s = ScoreInteraction(r, so, def, onlyNeed);
                     if (s > 0f) Offer(new Candidate { Score = s, Kind = ActionKind.UseObject, SmartObjectId = so.Id, InteractionId = def.Id });
@@ -93,10 +96,31 @@ namespace HL.Core
                 }
             }
 
+            // the scene's NavMesh gate (ObjectGates): never send a resident to an object it cannot walk to
+            if (!Reachable(r, top[chosen], now))
+            {
+                chosen = -1;
+                for (int i = 0; i < topCount; i++)
+                {
+                    if (onlyNeed < 0 && top[i].Score < best * Balance.TopPickRelativeCutoff) break;
+                    if (Reachable(r, top[i], now)) { chosen = i; break; }
+                }
+                if (chosen < 0) return false;
+            }
+
             Candidate c = top[chosen];
             if (c.Kind == ActionKind.UseObject) request = ActionRequest.Use(c.SmartObjectId, c.InteractionId, ActionSource.Autonomy);
             else request = ActionRequest.Talk(c.TargetResidentId, ChatKind(r, c.TargetResidentId), ActionSource.Autonomy);
             return true;
+        }
+
+        private bool Reachable(Resident r, Candidate c, double now)
+        {
+            if (c.Kind != ActionKind.UseObject) return true;
+            SmartObject so = sim.SmartObjectsImpl.Get(c.SmartObjectId);
+            if (so == null || ObjectGates.Reachable(r.Id, so)) return true;
+            r.RememberUnreachable(so.Id, now);
+            return false;
         }
 
         /// <summary>Top candidate count of the last <see cref="Choose"/> (tests).</summary>
@@ -129,6 +153,11 @@ namespace HL.Core
                     ActionItem item = q[k];
                     if (item.Request.Kind != ActionKind.UseObject) continue;
                     if (item.State != ActionState.Queued && item.State != ActionState.Moving) continue; // performing ones hold a slot already
+                    if (item.State == ActionState.Moving)
+                    {
+                        SmartObject target = sim.SmartObjectsImpl.Get(item.Request.SmartObjectId);
+                        if (target != null && target.SlotOf(o.Id) >= 0) continue; // walking there with a reserved slot: FreeSlotCount already excludes it
+                    }
                     int n;
                     claims.TryGetValue(item.Request.SmartObjectId, out n);
                     claims[item.Request.SmartObjectId] = n + 1;
@@ -205,6 +234,7 @@ namespace HL.Core
             if (!r.IsHousehold && other.IsHousehold && other.RoomId >= 0 && r.RoomId < 0) return 0f; // no barging into the flat
             float distance = (other.Position - r.Position).magnitude;
             if (distance > Balance.SocialSearchRadius) return 0f;
+            if (r.RecentlyFailed(0, other.Id, sim.ClockImpl.TotalMinutes)) return 0f;
             ActionItem current = other.CurrentAction;
             if (current != null && current.Request.Source == ActionSource.Player && current.Request.Kind != ActionKind.Social) return 0f;
             if (other.ConversationId != 0)

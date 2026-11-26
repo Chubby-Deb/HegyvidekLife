@@ -11,3 +11,12 @@
 - 2026-11-18 18:50:01 wrote PLAYING.md; fixed title typo Hegyvídék->Hegyvidék in UI/Menus.cs; next: final rebuild + smoke + state
 - 2026-11-18 23:11:45 final check.sh --tests + buildmac done; next: final smoke
 - 2026-11-18 23:14:03 final smoke OK (12/12, 0 errors); wrote docs/state/playable.json status done
+- 2026-11-25 14:57:12 resume (3rd): state was partial (USER-001 camera-only-home-zoom Play Mode verification pending, integration 'after review 1' changed code). next: check.sh --tests + compile, rebuild, smoke incl. USER-001 camera check
+- 2026-11-25 14:57:32 step1 OK: check.sh --tests OK, compile 0 errors; next: look at USER-001 camera code + PlayerSmokeCheck for a camera-distance check
+- 2026-11-25 14:58:40 added PlayerSmokeCheck.OcclusionProbe (USER-001: other buildings keep camera distance, home pulls in; shots smoke_06/07); check.sh OK. next: buildmac + smoke
+- 2026-11-25 15:01:21 smoke 1: 13/14 OK (other buildings 8/8 keep distance, 0 errors); home pose not found -> widened yaw/distance search. next: rebuild + smoke
+- 2026-11-25 15:04:53 FOUND USER-001 bug: home prism is not on Buildings layer (SplitSelected -> Shade + ShellClick/Interactable), so the home never pulled the camera in. Fixed GodCamera (casts also against the HomeShell-tagged shell collider, HomeOccluder()). check OK. next: EditMode HomeOcclusionTests, rebuild, smoke
+- 2026-11-25 15:07:33 EditMode 124/124; rebuild OK; smoke OK 15/15 incl. USER-001 both checks, 0 errors. next: view shots, PlayMode Screenshots + camera playmode tests, PLAYING.md
+- 2026-11-25 15:10:58 PlayMode Screenshots+Smoke 11/11, Logs/screens refreshed. next: final rebuild + smoke (shot timing fix), PLAYING.md, state
+- 2026-11-25 15:13:17 final rebuild + smoke OK (all checks, 0 errors); PLAYING.md updated (camera note); USER-001 marked DONE; INTEGRATION_LOG entry. next: state file
+- 2026-11-25 15:13:26 wrote docs/state/playable.json status done

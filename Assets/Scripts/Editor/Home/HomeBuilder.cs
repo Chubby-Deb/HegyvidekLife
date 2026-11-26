@@ -29,6 +29,7 @@ namespace HL.EditorTools
 
         private const string LitShader = "Universal Render Pipeline/Lit";
         private const string InteriorTextures = GeneratedPaths.ThirdPartyDir + "/ambientCG_Interior/";
+        private const string PlinthTexture = "Assets/World/Textures/Concrete034_Color.jpg";
         private const int NotWalkableArea = 1;
 
         /// <summary>Generates every M6 asset. Throws (logged by ModuleBuildRunner) when the world data is missing.</summary>
@@ -60,9 +61,11 @@ namespace HL.EditorTools
             Material floorMat = LoadOrCreateMaterial("HomeFloorDefault", Color.white, InteriorTextures + "WoodFloor051/WoodFloor051_1K-JPG_Color.jpg", 1.8f, 0.35f);
             Material exteriorMat = LoadOrCreateMaterial("HomeExterior", new Color(0.88f, 0.62f, 0.52f), InteriorTextures + "Plaster001/Plaster001_1K-JPG_Color.jpg", 2f, 0.1f);
             Material capMat = LoadOrCreateMaterial("HomeWallCap", new Color(0.18f, 0.17f, 0.16f), null, 1f, 0.05f);
+            Material plinthMat = LoadOrCreateMaterial("HomePlinth", new Color(0.78f, 0.77f, 0.74f), PlinthTexture, 3f, 0.1f);
 
             var meshes = new MeshStore(asset);
             GameObject root = BuildHierarchy(data, asset, meshes, wallMat, floorMat, exteriorMat, capMat);
+            BuildPlinth(root, data, house, meshes, plinthMat);
             meshes.RemoveUnused();
             try
             {
@@ -182,6 +185,33 @@ namespace HL.EditorTools
             GameObject furniture = Child(root, "Furniture", Layers.Furniture);
             home.Configure(asset, floorRenderers, segments, furniture.transform, link, wallMat, floorMat, exteriorMat, capMat);
             return root;
+        }
+
+        /// <summary>
+        /// Paving slab over the whole house footprint, just below the flat floor (and above the ground), shown in home view
+        /// while the shell is hidden. Renderer only: no collider, so the NavMesh bake (physics colliders) ignores it.
+        /// </summary>
+        private static void BuildPlinth(GameObject root, HomeLayoutData data, BuildingInfo house, MeshStore meshes, Material mat)
+        {
+            if (house.Footprint == null || house.Footprint.Length < 3) return;
+            var poly = new List<Vector2>(house.Footprint.Length);
+            for (int i = 0; i < house.Footprint.Length; i++)
+            {
+                Vector3 local = data.WorldToLocal(house.Footprint[i]);
+                poly.Add(new Vector2(local.x, local.z));
+            }
+            float houseFloor = Mathf.Min(house.FloorY - data.FloorY, 0f) - 0.03f;
+            float ground = house.GroundY - data.FloorY + 0.01f;
+            float y = Mathf.Min(Mathf.Max(houseFloor, ground), -0.01f);
+            GameObject go = Child(root, "Plinth", Layers.Default);
+            Mesh mesh = meshes.Get("Plinth");
+            HomeMeshBuilder.BuildPlinth(mesh, poly, y);
+            go.AddComponent<MeshFilter>().sharedMesh = mesh;
+            var renderer = go.AddComponent<MeshRenderer>();
+            renderer.sharedMaterial = mat;
+            renderer.shadowCastingMode = ShadowCastingMode.Off;
+            renderer.enabled = false;
+            root.GetComponent<HomeRoot>().ConfigurePlinth(renderer);
         }
 
         private static GameObject Child(GameObject parent, string name, int layer)

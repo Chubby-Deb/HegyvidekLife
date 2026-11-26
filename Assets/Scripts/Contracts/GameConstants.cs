@@ -457,6 +457,8 @@ namespace HL.Contracts
         public const string NoMoney = "no_money";
         /// <summary>The interaction is switched off on that object (for example no TV faces the sofa).</summary>
         public const string Unavailable = "unavailable";
+        /// <summary>The object was moved or rotated in build mode while in use (review round 1, CROSS #2).</summary>
+        public const string Moved = "moved";
     }
 
     /// <summary>

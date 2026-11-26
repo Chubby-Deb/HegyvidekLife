@@ -88,6 +88,10 @@ namespace HL.Game.CameraInput
         private bool poseInitialised;
 
         private readonly RaycastHit[] hitBuffer = new RaycastHit[16];
+        // USER-001: the player's house prism is not on the Buildings layer (WorldColliders.SplitSelected moves it to the
+        // shade layer and the shell's click collider), so the occlusion cast also looks for the shell's own collider.
+        private Collider homeOccluder;
+        private float nextHomeOccluderSearch;
         private System.Action<SettingsChanged> onSettingsChanged;
         private System.Action<HomeViewChanged> onHomeViewChanged;
 
@@ -340,14 +344,23 @@ namespace HL.Game.CameraInput
             {
                 float wanted = float.PositiveInfinity;
                 Vector3 origin = pivot + Vector3.up * 1.0f;
-                int n = Physics.SphereCastNonAlloc(origin, 0.35f, back, hitBuffer, distance, 1 << Layers.Buildings, QueryTriggerInteraction.Ignore);
+                // USER-001: a building that merely stands between the pivot and a camera out in the street does not pull the
+                // camera in (only the player's house does). But when the camera's end point would lie INSIDE a building
+                // (orbiting low across the street at 38-45 m), every hit counts and the nearest face wins, so the camera stops
+                // in front of that building instead of sitting inside it with its back-face-culled walls gone.
+                bool endInside = CameraClearance.IsInsideBuilding(pivot + back * distance, 0.5f);
+                Collider homeCol = HomeOccluder();
+                int mask = CameraClearance.BuildingMask | (homeCol != null ? 1 << homeCol.gameObject.layer : 0);
+                int n = Physics.SphereCastNonAlloc(origin, 0.35f, back, hitBuffer, distance, mask, QueryTriggerInteraction.Ignore);
                 Vector3[] homeFootprint = world != null && world.SelectedHouse != null ? world.SelectedHouse.Footprint : null;
                 for (int i = 0; i < n; i++)
                 {
                     float hd = hitBuffer[i].distance;
                     if (hd <= 0f || hd >= wanted) continue; // distance 0 = origin already inside: ignore
-                    // only the player's own house may pull the camera in; every other building is ignored
-                    if (!HomeOcclusion.IsOnFootprint(hitBuffer[i].point, homeFootprint, HomeOcclusion.WallMargin)) continue;
+                    Collider c = hitBuffer[i].collider;
+                    bool isHome = homeCol != null && c == homeCol;
+                    if (!isHome && (c == null || c.gameObject.layer != Layers.Buildings)) continue; // other objects on the shell's layer
+                    if (!endInside && !isHome && !HomeOcclusion.IsOnFootprint(hitBuffer[i].point, homeFootprint, HomeOcclusion.WallMargin)) continue;
                     wanted = hd;
                 }
                 bool occluded = !float.IsPositiveInfinity(wanted);
@@ -356,6 +369,12 @@ namespace HL.Game.CameraInput
                 // move in quickly when a building gets in the way, out gently while still limited, at zoom speed when free
                 float rate = target < current ? 14f : (occluded ? 4f : zoomSharpness);
                 occlusionDistance = Mathf.Lerp(current, target, Damp(rate, dt));
+                // never let the smoothing park the camera inside a building for a few frames (pulling in to a near face,
+                // or easing out through a building that stands between the pivot and the street): jump to the target instead
+                if (!Mathf.Approximately(occlusionDistance, target) && CameraClearance.IsInsideBuilding(pivot + back * occlusionDistance, 0.4f))
+                {
+                    occlusionDistance = target;
+                }
                 d = occlusionDistance;
             }
             else
@@ -366,10 +385,35 @@ namespace HL.Game.CameraInput
             Vector3 camPos = pivot + back * d;
             float groundY = GroundHeightAtCamera(camPos);
             if (camPos.y < groundY + groundClearance) camPos.y = groundY + groundClearance;
+            // safety net (street view only; home view cuts the shell away itself): still inside a building, e.g. because the
+            // 2 m minimum pull-in lies behind the near face, so rise over its roof
+            if (avoidBuildingOcclusion && !homeView && CameraClearance.IsInsideBuilding(camPos, 0.4f)
+                && CameraClearance.RoofAbove(camPos, out float roofY))
+            {
+                camPos.y = Mathf.Max(camPos.y, roofY + groundClearance);
+            }
 
             camTransform.position = camPos;
             Vector3 look = pivot - camPos;
             if (look.sqrMagnitude > 1e-6f) camTransform.rotation = Quaternion.LookRotation(look, Vector3.up);
+        }
+
+        /// <summary>The enabled collider of the house shell (tag HomeShell), looked up again every 2 s while missing.</summary>
+        private Collider HomeOccluder()
+        {
+            if (homeOccluder != null && homeOccluder.enabled && homeOccluder.gameObject.activeInHierarchy) return homeOccluder;
+            homeOccluder = null;
+            if (Time.unscaledTime < nextHomeOccluderSearch) return null;
+            nextHomeOccluderSearch = Time.unscaledTime + 2f;
+            GameObject shell;
+            try { shell = GameObject.FindWithTag(Tags.HomeShell); }
+            catch (UnityException) { return null; } // tag not defined (tests without project settings)
+            if (shell == null) return null;
+            foreach (Collider c in shell.GetComponentsInChildren<Collider>(false))
+            {
+                if (c.enabled && !c.isTrigger) { homeOccluder = c; break; }
+            }
+            return homeOccluder;
         }
 
         private float GroundHeightAtCamera(Vector3 camPos)
@@ -454,6 +498,39 @@ namespace HL.Game.CameraInput
             homeView = active;
             pitchOffset = Mathf.Clamp(pitchOffset, -pitchOffsetRange, pitchOffsetRange);
             targetDistance = ClampDistance(targetDistance);
+        }
+    }
+
+    /// <summary>
+    /// Keeps the street camera out of building volumes. Building colliders are non-convex MeshColliders, so an overlap test
+    /// alone only sees points near a wall; a point deep inside a building is found by a downward ray from above that hits a
+    /// roof (or slab, balcony, eave) above the point.
+    /// </summary>
+    public static class CameraClearance
+    {
+        public static int BuildingMask => 1 << Layers.Buildings;
+
+        /// <summary>Height above the point that the roof probe starts from (taller than any building on the street).</summary>
+        public const float ProbeHeight = 200f;
+
+        /// <summary>True when a sphere of <paramref name="radius"/> at <paramref name="p"/> touches a building collider, or a building surface lies above <paramref name="p"/>.</summary>
+        public static bool IsInsideBuilding(Vector3 p, float radius)
+        {
+            if (Physics.CheckSphere(p, radius, BuildingMask, QueryTriggerInteraction.Ignore)) return true;
+            return RoofAbove(p, out float roofY) && roofY > p.y; // a roof just below p is the safety net's job, not a pull-in
+        }
+
+        /// <summary>Top-most building surface above <paramref name="p"/> (at most <see cref="ProbeHeight"/> m up, down to 0.5 m below it).</summary>
+        public static bool RoofAbove(Vector3 p, out float roofY)
+        {
+            if (Physics.Raycast(new Vector3(p.x, p.y + ProbeHeight, p.z), Vector3.down, out RaycastHit hit, ProbeHeight + 0.5f,
+                    BuildingMask, QueryTriggerInteraction.Ignore))
+            {
+                roofY = hit.point.y;
+                return true;
+            }
+            roofY = p.y;
+            return false;
         }
     }
 

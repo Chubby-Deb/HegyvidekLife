@@ -59,6 +59,7 @@ namespace HL.Game.UI
     public sealed class UiLabel : MonoBehaviour
     {
         private TMP_Text tmp;
+        private bool ellipsis;
         private Text legacy;
         private string current;
 
@@ -82,6 +83,7 @@ namespace HL.Game.UI
                 t.richText = true;
                 t.textWrappingMode = wrap ? TextWrappingModes.Normal : TextWrappingModes.NoWrap;
                 t.overflowMode = wrap ? TextOverflowModes.Truncate : TextOverflowModes.Ellipsis;
+                label.ellipsis = !wrap;
                 t.alignment = ToTmp(align);
                 t.margin = Vector4.zero;
                 label.tmp = t;
@@ -123,8 +125,37 @@ namespace HL.Game.UI
         /// <summary>Sets bold on or off.</summary>
         public void SetBold(bool bold)
         {
-            if (tmp != null) tmp.fontStyle = bold ? FontStyles.Bold : FontStyles.Normal;
+            if (tmp != null)
+            {
+                tmp.fontStyle = bold ? FontStyles.Bold : FontStyles.Normal;
+                // TMP (ugui 2.0) looks the ellipsis U+2026 up at the label's weight, and for a non-regular weight it only
+                // searches a matching bold typeface, never the regular glyph that LiberationSans SDF does have. A bold
+                // label with Ellipsis overflow therefore logs "The character used for Ellipsis is not available" and
+                // falls back to Truncate anyway; choose Truncate up front so the log stays clean.
+                if (ellipsis) tmp.overflowMode = bold ? TextOverflowModes.Truncate : TextOverflowModes.Ellipsis;
+            }
             else if (legacy != null) legacy.fontStyle = bold ? FontStyle.Bold : FontStyle.Normal;
+        }
+
+        /// <summary>
+        /// Shrinks the text between <paramref name="minSize"/> and <paramref name="maxSize"/> so it fits its rect (for
+        /// single-line labels whose content length varies, e.g. trait lists).
+        /// </summary>
+        public void SetAutoSize(float minSize, float maxSize)
+        {
+            if (tmp != null)
+            {
+                tmp.enableAutoSizing = true;
+                tmp.fontSizeMin = minSize;
+                tmp.fontSizeMax = maxSize;
+            }
+            else if (legacy != null)
+            {
+                legacy.resizeTextForBestFit = true;
+                legacy.resizeTextMinSize = Mathf.RoundToInt(minSize);
+                legacy.resizeTextMaxSize = Mathf.RoundToInt(maxSize);
+                legacy.horizontalOverflow = HorizontalWrapMode.Wrap;
+            }
         }
 
         /// <summary>Sets the font size.</summary>

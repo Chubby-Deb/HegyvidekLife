@@ -4,8 +4,8 @@ using UnityEngine;
 namespace HL.Game.World
 {
     /// <summary>
-    /// Night lighting of the street (spec 5.1, performance budget 6): a fixed pool of real point lights (no shadows) is moved
-    /// every half second to the lamps nearest the camera, and every lamp lens glows through a runtime copy of the shared
+    /// Night lighting of the street (spec 5.1, performance budget 6): a fixed pool of real downward spot lights (no shadows)
+    /// is moved every half second to the lamps nearest the camera focus, and every lamp lens glows through a runtime copy of the shared
     /// emissive <c>lens</c> material. Switched by <see cref="DayNightCycle"/> through <see cref="SetLit"/>; fades in and out.
     /// </summary>
     [DisallowMultipleComponent]
@@ -17,17 +17,26 @@ namespace HL.Game.World
         [SerializeField] private Renderer[] lensRenderers = new Renderer[0];
         [SerializeField] private Material lensMaterial;
         [SerializeField] private Color lightColour = new Color(1f, 0.82f, 0.58f);
-        [SerializeField] private float lightIntensity = 3.2f;
-        [SerializeField] private float lightRange = 16f;
+        [Tooltip("Spot intensity. Lamp heads are ~8.5 m up, so the ground below gets about intensity / 72 (1/d² fall-off).")]
+        [SerializeField] private float lightIntensity = 30f;
+        [Tooltip("Must exceed the slant distance to the cone edge on the ground (8.5 m / cos 60° = 17 m).")]
+        [SerializeField] private float lightRange = 22f;
+        [SerializeField] private float spotAngle = 120f;
+        [SerializeField] private float innerSpotAngle = 70f;
+        [Tooltip("The light sits this far below the lamp head so the lamp mesh does not clip the cone.")]
+        [SerializeField] private float headDrop = 0.2f;
+        [Tooltip("Real lights in the pool; the pool grows at runtime (cloning the first light) if the prefab has fewer. Forward+.")]
+        [SerializeField] private int poolSize = 16;
         [SerializeField] private Color lensGlow = new Color(1f, 0.8f, 0.55f);
-        [SerializeField] private float lensGlowIntensity = 6f;
-        [Tooltip("Lamps farther than this from the camera never get a real light.")]
-        [SerializeField] private float maxLightDistance = 140f;
+        [SerializeField] private float lensGlowIntensity = 12f;
+        [Tooltip("Lamps farther than this from the camera focus never get a real light.")]
+        [SerializeField] private float maxLightDistance = 60f;
         [SerializeField] private float reassignSeconds = 0.5f;
         [SerializeField] private float fadeSeconds = 2f;
 
         private static readonly int EmissionColorId = Shader.PropertyToID("_EmissionColor");
         private static readonly Color DayLens = new Color(0.001f, 0.001f, 0.001f);
+        private static readonly Quaternion PointDown = Quaternion.Euler(90f, 0f, 0f);
 
         private readonly ViewPoint view = new ViewPoint();
         private Material lensInstance;
@@ -48,13 +57,10 @@ namespace HL.Game.World
         {
             distances = new float[lamps.Length];
             order = new int[lamps.Length];
+            GrowPool();
             for (int i = 0; i < lights.Length; i++)
             {
-                if (lights[i] == null) continue;
-                lights[i].enabled = false;
-                lights[i].shadows = LightShadows.None;
-                lights[i].color = lightColour;
-                lights[i].range = lightRange;
+                if (lights[i] != null) ConfigureLight(lights[i]);
             }
             if (lensMaterial != null)
             {
@@ -76,6 +82,41 @@ namespace HL.Game.World
                 }
             }
             else HLLog.Warn("StreetLampPool: no lens material; lamp heads will not glow at night");
+        }
+
+        /// <summary>Adds clones of the first light until the pool has <see cref="poolSize"/> lights (never more than lamps).</summary>
+        private void GrowPool()
+        {
+            int want = Mathf.Min(poolSize, lamps.Length);
+            if (lights.Length >= want) return;
+            Light template = null;
+            for (int i = 0; i < lights.Length && template == null; i++) template = lights[i];
+            if (template == null) return;
+            var grown = new Light[want];
+            System.Array.Copy(lights, grown, lights.Length);
+            for (int i = lights.Length; i < want; i++)
+            {
+                GameObject go = Instantiate(template.gameObject, template.transform.parent);
+                go.name = "LampLight_" + i;
+                grown[i] = go.GetComponent<Light>();
+            }
+            lights = grown;
+        }
+
+        /// <summary>
+        /// Every pooled light is a shadowless spot pointing straight down. Enforced at runtime so an older generated prefab
+        /// (point lights) gets the same look without a rebuild.
+        /// </summary>
+        private void ConfigureLight(Light light)
+        {
+            light.enabled = false;
+            light.type = LightType.Spot;
+            light.spotAngle = spotAngle;
+            light.innerSpotAngle = Mathf.Min(innerSpotAngle, spotAngle);
+            light.shadows = LightShadows.None;
+            light.color = lightColour;
+            light.range = lightRange;
+            light.transform.rotation = PointDown;
         }
 
         private void OnDestroy()
@@ -155,7 +196,7 @@ namespace HL.Game.World
                 Light light = lights[k];
                 if (light == null) continue;
                 bool use = k < count && distances[order[k]] <= maxSq;
-                if (use) light.transform.position = lamps[order[k]].HeadPosition;
+                if (use) light.transform.SetPositionAndRotation(lamps[order[k]].HeadPosition + Vector3.down * headDrop, PointDown);
                 light.enabled = use;
             }
         }

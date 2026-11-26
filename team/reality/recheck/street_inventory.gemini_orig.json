@@ -1,0 +1,210 @@
+{
+  "street": "Böszörményi út",
+  "updated": "2026-11-24",
+  "rows": [
+    {
+      "name_hu": "kőris",
+      "scientific": "Fraxinus spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('kőrisek'); kerületi szintű stratégiai adat, nem utcaspecifikus."
+    },
+    {
+      "name_hu": "japánakác",
+      "scientific": "Styphnolobium japonicum",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('japánakác'); kerületi szintű stratégiai adat, nem utcaspecifikus."
+    },
+    {
+      "name_hu": "juhar",
+      "scientific": "Acer spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('juhar'); kerületi szintű stratégiai adat, nem utcaspecifikus."
+    },
+    {
+      "name_hu": "akác",
+      "scientific": "Robinia pseudoacacia",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('akác'); kerületi szintű stratégiai adat, nem utcaspecifikus."
+    },
+    {
+      "name_hu": "ostorfa",
+      "scientific": "Celtis spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('ostorfa'); kerületi szintű stratégiai adat, nem utcaspecifikus."
+    },
+    {
+      "name_hu": "hárs",
+      "scientific": "Tilia spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "district-typical only",
+      "source_url": "https://hegyvidek.hu/1nr-klimastrategia",
+      "source_type": "municipal document",
+      "confidence": "medium",
+      "notes": "Budapest Főváros XII. kerület Hegyvidék Klímastratégiája 2030-ig (2022, 28. o.): a kerületi fasorok jellemző fafajaként nevesítve ('hársak'); kerületi szintű stratégiai adat, nem utcaspecifikus."
+    },
+    {
+      "name_hu": "fehér akác",
+      "scientific": "Robinia pseudoacacia",
+      "where": "whole street",
+      "count": 30,
+      "presence": "counted",
+      "source_url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "source_type": "news",
+      "confidence": "high",
+      "notes": "Hegyvidék újság (2022-03-08): 'Befejeződött a fasor megújítása' beszámolója szerint a korábban többségben lévő fasoralkotó fehér akácokból mintegy 30 elöregedett, átlukadt példányt vágtak ki balesetveszély miatt 2022 kora tavaszán a Böszörményi úton, kettő ifjítva megmaradt. További forrás: hegyvidek.hu/english/news/renewing-rows-of-trees."
+    },
+    {
+      "name_hu": "hárs",
+      "scientific": "Tilia spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "source_type": "news",
+      "confidence": "high",
+      "notes": "Hegyvidék újság (2022-03-08): A FŐKERT kötelező fapótlása keretében a városképhez illeszkedően hárs, japánakác és kőris egyedeket telepített a megújított Böszörményi úti fasorba a kivágott akácok helyére."
+    },
+    {
+      "name_hu": "japánakác",
+      "scientific": "Styphnolobium japonicum",
+      "where": "whole street",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "source_type": "news",
+      "confidence": "high",
+      "notes": "Hegyvidék újság (2022-03-08): A FŐKERT fapótlási terve szerinti fasoralkotó cserefa (hárs és kőris mellett) a 2022-es tavaszi fasorrekonstrukció során."
+    },
+    {
+      "name_hu": "kőris",
+      "scientific": "Fraxinus spp.",
+      "where": "whole street",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "source_type": "news",
+      "confidence": "high",
+      "notes": "Hegyvidék újság (2022-03-08): A FŐKERT fasorpótlásában megnevezett faj a Böszörményi úti fasorban."
+    },
+    {
+      "name_hu": "ezüsthárs",
+      "scientific": "Tilia tomentosa",
+      "where": "whole street",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://hegyvidek.hu/english/news/autumn-tree-planting",
+      "source_type": "news",
+      "confidence": "medium",
+      "notes": "Hegyvidéki Önkormányzat híre (2022-11-16, 'Autumn tree planting'): A FŐKERT őszi faültetése keretében 31 és 13 ezüsthársat ('silver lindens') ültetett a Böszörményi úton és a Kútvölgyi úton (az utcánkénti megosztás nincs külön bontva a szövegben, valószínűsíthetően 31 db a Böszörményi útra jutott)."
+    },
+    {
+      "name_hu": "fehér akác",
+      "scientific": "Robinia pseudoacacia",
+      "where": "Böszörményi út 28. (Budahegyvidéki Református Egyházközség temploma előtt)",
+      "count": 1,
+      "presence": "counted",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bud-XII.B%C3%B6sz%C3%B6rm%C3%A9nyi_%C3%BAt_28.Budahegyvid%C3%A9k_Reformed_Church4.JPG",
+      "source_type": "photo",
+      "confidence": "high",
+      "notes": "Wikimedia Commons (Globetrotter19, 2014, CC BY-SA 3.0): Utcai sorfa a Böszörményi út 28. templomépülete előtt, jól azonosítható mélyen barázdált kéreggel és szárnyas összetett levelekkel."
+    },
+    {
+      "name_hu": "közönséges vadgesztenye",
+      "scientific": "Aesculus hippocastanum",
+      "where": "Böszörményi út, Kiss János altábornagy utca kereszteződés / villamosmegálló",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6sz%C3%B6rm%C3%A9nyi_Stra%C3%9Fe,_Modulo_bus_212,_Stra%C3%9Fenbahn_59,_2021_N%C3%A9metv%C3%B6lgy.jpg",
+      "source_type": "photo",
+      "confidence": "high",
+      "notes": "Wikimedia Commons (Globetrotter19, 2021-09-12, CC BY-SA 3.0): A bal felső előtérben az úttest fölé hajló lombkorona tenyeresen összetett levelei (5-7 visszás-tojásdad levélke) alapján határozható vadgesztenye."
+    },
+    {
+      "name_hu": "jegenyenyár",
+      "scientific": "Populus nigra 'Italica'",
+      "where": "Böszörményi út 20-22. (Böszikert közösségi kert háttere, utcáról látható)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6szikert_(15).jpg",
+      "source_type": "photo",
+      "confidence": "high",
+      "notes": "Wikimedia Commons (Elekes Andor, 2024-04-23, CC BY 4.0): A Böszörményi út 20-22. szám alatti telken létesült közösségi kert mögött kiemelkedő, karcsú oszlopos habitusú lombhullató fák."
+    },
+    {
+      "name_hu": "rózsa",
+      "scientific": "Rosa sp.",
+      "where": "Böszörményi út 34. előtti köztér (szökőkút és padok mögött)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6sz%C3%B6rm%C3%A9nyi_Stra%C3%9Fe_Brunnen,_B%C3%A4nke,_2021_N%C3%A9metv%C3%B6lgy.jpg",
+      "source_type": "photo",
+      "confidence": "high",
+      "notes": "Wikimedia Commons (Globetrotter19, 2021-09-12, CC BY-SA 3.0): A gyalogos burkolat melletti kiemelt ágyásban dúsan virágzó rózsaszín talajtakaró cserjés rózsák."
+    },
+    {
+      "name_hu": "szívlevelű bőrlevél",
+      "scientific": "Bergenia cordifolia",
+      "where": "Böszörményi út 20-22. (bejárati előkert / rámpa melletti kőágyás)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6sz%C3%B6rm%C3%A9nyi_Stra%C3%9Fe_20-22,_Eingang,_2021_N%C3%A9metv%C3%B6lgy.jpg",
+      "source_type": "photo",
+      "confidence": "high",
+      "notes": "Wikimedia Commons (Globetrotter19, 2021-09-12, CC BY-SA 3.0): Kiemelt előkerti kőágyásban álló nagy, húsos-bőrnemű kerekded levelű évelő."
+    },
+    {
+      "name_hu": "vadrepce",
+      "scientific": "Sinapis arvensis",
+      "where": "Böszörményi út 20-22. (járda melletti drótkerítés padkája / ruderális gyepszegély)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%B6szikert_(14).jpg",
+      "source_type": "photo",
+      "confidence": "medium",
+      "notes": "Wikimedia Commons (Elekes Andor, 2024-04-23, CC BY 4.0): A Böszörményi úti járda melletti telekhatároló kerítés tövében sárgán virágzó négytagú keresztesvirágú ruderális gyomnövény."
+    },
+    {
+      "name_hu": "repülő kecskerágó",
+      "scientific": "Euonymus fortunei",
+      "where": "Böszörményi út 17/c (Tik-Tak Presszó teraszi apácarácsos ládája)",
+      "count": null,
+      "presence": "present",
+      "source_url": "https://www.mapillary.com/app/?pKey=2633230256971326",
+      "source_type": "photo",
+      "confidence": "medium",
+      "notes": "Mapillary fotó (key: 2633230256971326, CC BY-SA 4.0): A terasz étlapdoboza alatti virágládában tarka (fehér szegélyes), átellenes ovális levelű kúszó cserje."
+    }
+  ],
+  "not_found": [
+    "Budapest / FŐKERT nyilvános, böngészőből közvetlenül lekérdezhető fakatasztere (BP Fatár) a Böszörményi úti szakaszra: a BP Fatár hivatalosan mobilalkalmazásként érhető el (Android/iOS), szabadon hozzáférhető webes térképi adatbázis vagy letölthető nyílt adat a XII. kerületi fákra nem elérhető; a kerületi Minerva Térinformatikai Rendszer 596 rétege között pedig nem szerepel publikus fakataszter [MIN-001].",
+    "OpenStreetMap (OSM) taxon- vagy fajcímkével ellátott faegyedek a Böszörményi út mentén: az OSM API-ból és Overpass API-ból lekérdezve a 25 db 'Böszörményi út' nevű útvonal 25 méteres környezetében mindössze 3 db natural=tree csomópont található (node 12538971788: leaf_type=broadleaved; node 9894947260: natural=tree; node 9894947259: natural=tree), egyetlen pont sem tartalmaz 'species', 'species:hu', 'genus' vagy 'taxon' címkét.",
+    "A 2022. novemberi FŐKERT őszi faültetési hír (31 és 13 ezüsthárs a Böszörményi úton és a Kútvölgyi úton) magyar nyelvű eredeti közleménye vagy pontos utcánkénti megbontása önkormányzati vagy FŐKERT weboldalon (csak a hegyvidek.hu angol nyelvű archív cikkében maradt fenn).",
+    "Közterületről látható cserjék, sövények és előkerti növényzet hivatalos, teljes körű faji leltára vagy kataszteri felmérése a Böszörményi útra vonatkozóan."
+  ]
+}

@@ -1,0 +1,7 @@
+Task A5 pilot (3 images) for the Hegyvidék Life species hover cards. Use your IMAGE GENERATION tool (Nano Banana Pro / Gemini image model) if you have one. If you have no image-generation tool, write NO_IMAGE_TOOL.txt explaining which tools you have, and stop.
+Make 3 botanically accurate illustrations, one per species, in one consistent style: clean scientific-illustration look, white background, square 1024x1024, no text or labels in the image.
+1. Tilia tomentosa (ezüsthárs): a twig with leaves (dark green, glossy above, silvery-white felted underside visible on one leaf) and a pale bract with its cluster of yellowish flowers.
+2. Aesculus hippocastanum (közönséges vadgesztenye): a palmate leaf of 5-7 leaflets showing brown blotch mines of the horse-chestnut leaf miner (Cameraria ohridella), plus one spiny fruit capsule split open with a glossy brown seed.
+3. Robinia pseudoacacia (fehér akác): a pinnate leaf with oval leaflets, a pair of stipular spines at its base, and a hanging raceme of white pea-like flowers.
+Before drawing, look up a reference photo for each (Wikimedia Commons) and list the URLs you used in prompts.md together with the exact prompt you gave the image tool.
+Save as tilia_tomentosa.png, aesculus_hippocastanum.png, robinia_pseudoacacia.png in your workspace.

@@ -81,7 +81,25 @@ namespace HL.Game.Residents
             t.offsetMax = Vector2.zero;
             var image = go.AddComponent<Image>();
             image.raycastTarget = false;
+            Material overlay = OverlayMaterial();
+            if (overlay != null) image.material = overlay;
             return image;
+        }
+
+        private static Material overlayMaterial;
+
+        /// <summary>
+        /// The default UI material with depth testing off: the ring floats just above the head, where a shelter roof or a
+        /// balcony would otherwise cut it (review round 1, M3 #2). Draw order still follows the canvas sorting order.
+        /// </summary>
+        private static Material OverlayMaterial()
+        {
+            if (overlayMaterial != null) return overlayMaterial;
+            Material source = Canvas.GetDefaultCanvasMaterial();
+            if (source == null) return null;
+            overlayMaterial = new Material(source) { name = "MoodRingOverlay" };
+            overlayMaterial.SetInt("unity_GUIZTestMode", (int)UnityEngine.Rendering.CompareFunction.Always);
+            return overlayMaterial;
         }
 
         /// <summary>Hides the ring while a thought bubble is up (game minutes = scaled seconds).</summary>

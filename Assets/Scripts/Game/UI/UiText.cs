@@ -53,6 +53,7 @@ namespace HL.Game.UI
                 case PlacementIssue.OutsideRoom: return "Must stand fully inside one room.";
                 case PlacementIssue.Overlap: return "Overlaps another item.";
                 case PlacementIssue.BlocksDoor: return "Would block a doorway.";
+                case PlacementIssue.BlocksPath: return "Would block the way.";
                 case PlacementIssue.NeedsWall: return "Must hang on a wall.";
                 case PlacementIssue.NeedsSurface: return "Needs a table or counter to stand on.";
                 case PlacementIssue.NotEnoughMoney: return "Not enough money.";

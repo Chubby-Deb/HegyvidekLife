@@ -20,6 +20,7 @@ while ! mkdir "$LOCK" 2>/dev/null; do
 done
 echo $$ > "$LOCK/pid"
 trap 'rm -rf "$LOCK"' EXIT
+rm -f "$PROJ"/Assets/InitTestScene*.unity "$PROJ"/Assets/InitTestScene*.unity.meta
 NAME="$1"; shift
 LOG="$PROJ/Logs/$NAME.log"
 mkdir -p "$PROJ/Logs"

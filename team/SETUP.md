@@ -10,6 +10,7 @@ Done by Claude on 2026-11-18: Buzz CLI paired with Buzz ("Claude Code – Hegyvi
 | 3 | `codex login` (Terminal tab opened by Claude; browser sign-in with ChatGPT) | Codex logic reviewer | user |
 | 4 | `/Applications/Gemini.app/Contents/Helpers/agy` (Terminal tab; Google sign-in), then `agy models` | Gemini asset scout + Nano Banana Pro | user |
 | 5 | `goose configure` → Configure Providers → **GitHub Copilot** → device code in browser. Then in Buzz: New agent → name "Agent designer", Harness **Goose**, provider GitHub Copilot (best model offered), instructions = `team/agent-design/BUZZ-INSTRUCTIONS.md`, add to #agent-design. | Copilot agent designer | user |
+| 5b | Same Copilot sign-in as step 5. In Buzz: New agent → name **Code-reuse scout**, Harness **Goose**, provider GitHub Copilot (best model offered), instructions = `team/code-reuse/BUZZ-INSTRUCTIONS.md`, add to #mechanics-code and #hq. | GitHub code reuse (owner, 2026-11-24) | user |
 | 6 | openrouter.ai: create an account, add credit (e.g. $10), create a key **with a monthly spending limit**, then save it: `security add-generic-password -U -s hegyvidek-openrouter -a "$USER" -w` (prompts for the key) | DeepSeek coder, Grok tester, Perplexity grounding | user |
 | 7 | Mac: plugged in, lid open. | everything | user |
 

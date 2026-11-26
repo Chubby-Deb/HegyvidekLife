@@ -23,6 +23,8 @@ namespace HL.Game.UI
         private const float TileHeight = 122f;
         private const float InfoWidth = 310f;
         private const float ToolsWidth = 232f;
+        private const float TileSpacing = 8f;
+        private const float GridBarHeight = 8f;
         private const float HintSeconds = 0.1f;
 
         private sealed class Tile
@@ -45,6 +47,8 @@ namespace HL.Game.UI
         private Button redoButton;
         private RectTransform gridContent;
         private ScrollRect gridScroll;
+        private Scrollbar gridBar;
+        private float fittedGridWidth = -1f;
         private readonly List<Tile> tiles = new List<Tile>();
         private readonly List<CatalogItem> items = new List<CatalogItem>();
         private UiLabel budgetLabel;
@@ -131,9 +135,14 @@ namespace HL.Game.UI
 
             gridScroll = Kit.Scroll(middle, "Grid", true, out gridContent);
             UiKit.Fill((RectTransform)gridScroll.transform, 0f, 0f, 0f, 48f);
+            // Two tile rows (2 x 122 + 8 = 252) sit above a thin scrollbar that shows there is more to the right.
+            UiKit.Fill(gridScroll.viewport, 0f, GridBarHeight + 4f, 0f, 0f);
+            gridBar = BuildGridScrollbar((RectTransform)gridScroll.transform);
+            gridScroll.horizontalScrollbar = gridBar;
+            gridScroll.horizontalScrollbarVisibility = ScrollRect.ScrollbarVisibility.AutoHide;
             var grid = gridContent.gameObject.AddComponent<GridLayoutGroup>();
             grid.cellSize = new Vector2(TileWidth, TileHeight);
-            grid.spacing = new Vector2(8f, 8f);
+            grid.spacing = new Vector2(TileSpacing, TileSpacing);
             grid.startAxis = GridLayoutGroup.Axis.Vertical;
             grid.startCorner = GridLayoutGroup.Corner.UpperLeft;
             grid.childAlignment = TextAnchor.UpperLeft;
@@ -223,6 +232,47 @@ namespace HL.Game.UI
         {
             var b = Ctx.Build;
             if (b != null) b.SetActive(false);
+        }
+
+        /// <summary>Thin horizontal scrollbar along the bottom of the catalogue grid (hidden when everything fits).</summary>
+        private static Scrollbar BuildGridScrollbar(RectTransform gridRoot)
+        {
+            var track = UiKit.Rect("Scrollbar", gridRoot);
+            UiKit.Place(track, new Vector2(0f, 0f), new Vector2(1f, 0f), new Vector2(0.5f, 0f), Vector2.zero, new Vector2(0f, GridBarHeight));
+            var trackImage = track.gameObject.AddComponent<Image>();
+            trackImage.color = UiTheme.PanelInner;
+            var area = UiKit.Rect("SlidingArea", track);
+            UiKit.Fill(area, 0f);
+            var handle = UiKit.Rect("Handle", area);
+            UiKit.Fill(handle, 0f);
+            var handleImage = handle.gameObject.AddComponent<Image>();
+            handleImage.color = UiTheme.Accent;
+            var bar = track.gameObject.AddComponent<Scrollbar>();
+            bar.handleRect = handle;
+            bar.targetGraphic = handleImage;
+            bar.direction = Scrollbar.Direction.LeftToRight;
+            bar.navigation = new Navigation { mode = Navigation.Mode.None };
+            return bar;
+        }
+
+        /// <summary>
+        /// Narrows the grid viewport (and its scrollbar) to a whole number of tile columns, so no tile is cut mid-word
+        /// against the info panel. Runs whenever the available width changes (resolution or UI scale).
+        /// </summary>
+        private void FitGridToColumns()
+        {
+            var gridRoot = (RectTransform)gridScroll.transform;
+            float available = gridRoot.rect.width;
+            if (available <= 0f || Mathf.Approximately(available, fittedGridWidth)) return;
+            fittedGridWidth = available;
+            float step = TileWidth + TileSpacing;
+            int columns = Mathf.Max(1, Mathf.FloorToInt((available + TileSpacing) / step));
+            float width = Mathf.Min(available, columns * step - TileSpacing);
+            float cut = available - width;
+            var viewport = gridScroll.viewport;
+            viewport.offsetMax = new Vector2(-cut, viewport.offsetMax.y);
+            var bar = (RectTransform)gridBar.transform;
+            bar.offsetMax = new Vector2(-cut, bar.offsetMax.y);
         }
 
         private void ShowTab(int index)
@@ -438,6 +488,7 @@ namespace HL.Game.UI
         private void Update()
         {
             if (!root.gameObject.activeSelf) return;
+            FitGridToColumns();
             hintTimer -= Time.unscaledDeltaTime;
             if (hintTimer > 0f) return;
             hintTimer = HintSeconds;

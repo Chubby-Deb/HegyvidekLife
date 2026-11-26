@@ -63,6 +63,84 @@ namespace HL.Game.Home
             End(mesh, 1);
         }
 
+        /// <summary>
+        /// Flat upward-facing slab over a simple polygon (home-local x, z; any winding, closing duplicate allowed) at local height
+        /// <paramref name="y"/>, ear-clipped so concave footprints work. UVs are metres. Used for the home-view plinth.
+        /// </summary>
+        public static void BuildPlinth(Mesh mesh, IList<Vector2> polygon, float y)
+        {
+            Begin();
+            var pts = new List<Vector2>(polygon != null ? polygon.Count : 0);
+            if (polygon != null)
+            {
+                for (int i = 0; i < polygon.Count; i++)
+                    if (pts.Count == 0 || (polygon[i] - pts[pts.Count - 1]).sqrMagnitude > 1e-6f) pts.Add(polygon[i]);
+                while (pts.Count > 1 && (pts[0] - pts[pts.Count - 1]).sqrMagnitude <= 1e-6f) pts.RemoveAt(pts.Count - 1);
+            }
+            if (pts.Count >= 3)
+            {
+                float area = 0f;
+                for (int i = 0; i < pts.Count; i++)
+                {
+                    Vector2 a = pts[i], b = pts[(i + 1) % pts.Count];
+                    area += a.x * b.y - b.x * a.y;
+                }
+                float sign = area >= 0f ? 1f : -1f;
+                for (int i = 0; i < pts.Count; i++)
+                {
+                    verts.Add(new Vector3(pts[i].x, y, pts[i].y));
+                    norms.Add(Vector3.up);
+                    uvs.Add(pts[i]);
+                }
+                var idx = new List<int>(pts.Count);
+                for (int i = 0; i < pts.Count; i++) idx.Add(i);
+                int guard = pts.Count * pts.Count + 16;
+                while (idx.Count > 3 && guard-- > 0)
+                {
+                    bool clipped = false;
+                    for (int i = 0; i < idx.Count && !clipped; i++)
+                    {
+                        int n = idx.Count;
+                        int ia = idx[(i + n - 1) % n], ib = idx[i], ic = idx[(i + 1) % n];
+                        Vector2 a = pts[ia], b = pts[ib], c = pts[ic];
+                        float cr = ((b.x - a.x) * (c.y - b.y) - (b.y - a.y) * (c.x - b.x)) * sign;
+                        if (Mathf.Abs(cr) < 1e-7f) { idx.RemoveAt(i); clipped = true; break; }   // collinear: drop
+                        if (cr < 0f) continue;                                                   // reflex
+                        bool blocked = false;
+                        for (int j = 0; j < n && !blocked; j++)
+                        {
+                            int k = idx[j];
+                            if (k == ia || k == ib || k == ic) continue;
+                            blocked = InTriangle(pts[k], a, b, c);
+                        }
+                        if (blocked) continue;
+                        PlinthTriangle(ia, ib, ic);
+                        idx.RemoveAt(i);
+                        clipped = true;
+                    }
+                    if (!clipped) break;                                                         // self-intersecting: fan the rest
+                }
+                for (int i = 1; i + 1 < idx.Count; i++) PlinthTriangle(idx[0], idx[i], idx[i + 1]);
+            }
+            End(mesh, 1);
+        }
+
+        private static void PlinthTriangle(int a, int b, int c)
+        {
+            Vector3 n = Vector3.Cross(verts[b] - verts[a], verts[c] - verts[a]);
+            if (n.y < 0f) { int t = b; b = c; c = t; }   // Unity front faces are clockwise seen from above
+            tris[0].Add(a); tris[0].Add(b); tris[0].Add(c);
+        }
+
+        private static bool InTriangle(Vector2 p, Vector2 a, Vector2 b, Vector2 c)
+        {
+            float d1 = (p.x - b.x) * (a.y - b.y) - (a.x - b.x) * (p.y - b.y);
+            float d2 = (p.x - c.x) * (b.y - c.y) - (b.x - c.x) * (p.y - c.y);
+            float d3 = (p.x - a.x) * (c.y - a.y) - (c.x - a.x) * (p.y - a.y);
+            bool neg = d1 < 0f || d2 < 0f || d3 < 0f, pos = d1 > 0f || d2 > 0f || d3 > 0f;
+            return !(neg && pos);
+        }
+
         /// <summary>Render rectangle of a room's floor: the room grown under its walls (outer side to the outer wall face, inner sides to the partition centre).</summary>
         public static Rect FloorRenderRect(HomeLayoutData data, RoomInfo room)
         {

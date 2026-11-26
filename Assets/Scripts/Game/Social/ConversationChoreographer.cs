@@ -392,6 +392,9 @@ namespace HL.Game.Social
                 NavMeshHit hit;
                 bool valid = NavMesh.SamplePosition(spot, out hit, 1f, NavMesh.AllAreas);
                 if (valid) spot = hit.position;
+                // review round 1 (CROSS #5): a spot across a wall from the stage centre is no spot (the member keeps its place)
+                if (valid && Physics.Linecast(new Vector3(c.x, spot.y + SocialReachability.ChestHeight, c.z), spot + Vector3.up * SocialReachability.ChestHeight,
+                                              1 << Layers.HomeWall, QueryTriggerInteraction.Ignore)) valid = false;
                 bool changed = !stage.HasSpot[i] || (stage.Spots[i] - spot).sqrMagnitude > 0.09f;
                 stage.HasSpot[i] = valid;
                 stage.Spots[i] = spot;

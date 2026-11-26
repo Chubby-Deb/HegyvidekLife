@@ -115,8 +115,11 @@ namespace HL.Game.CameraInput
             var urp = camera.GetUniversalAdditionalCameraData(); // adds the component when missing
             urp.renderType = CameraRenderType.Base;
             urp.renderShadows = true;
-            urp.renderPostProcessing = true;
-            urp.antialiasing = AntialiasingMode.FastApproximateAntialiasing;
+            // review round 1 (CROSS #8): no Volume exists, so post-processing only ran FXAA on top of the URP asset's MSAA 2x
+            // (an extra HDR target and full-screen pass on the 8 GB M1). MSAA alone (alpha-to-coverage on the leaves) is
+            // enough; switch post-processing back on together with a Volume if grading or bloom is ever added.
+            urp.renderPostProcessing = false;
+            urp.antialiasing = AntialiasingMode.None;
             urp.requiresDepthTexture = false;
             urp.requiresColorTexture = false;
 

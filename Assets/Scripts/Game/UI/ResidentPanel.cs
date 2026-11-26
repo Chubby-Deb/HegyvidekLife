@@ -15,6 +15,13 @@ namespace HL.Game.UI
     {
         private const float PollSeconds = 0.25f;
         private const int MoodletRows = 6;
+        /// <summary>Widest the header name may get before it shrinks; the traits take the rest of the row.</summary>
+        private const float NameMaxWidth = 240f;
+        private const float HeaderGap = 14f;
+        private const float HeaderRight = 586f;
+        private const float TraitsMinSize = 11f;
+        /// <summary>Time column text for an untimed moodlet (fits the 72-unit column; the tooltip has the full wording).</summary>
+        public const string UntimedMoodletText = "ongoing";
 
         private RectTransform root;
         private GameObject content;
@@ -44,7 +51,9 @@ namespace HL.Game.UI
         private readonly string[] queueTips = new string[GameConstants.QueueMax];
         private UiLabel currentLabel;
         private UiBar currentBar;
-        private int shownProgress = -1;
+        // Sentinel distinct from every value RefreshProgress computes (-3 asleep, -2 idle, -1 moving, 0..100 progress).
+        private const int ProgressUnset = int.MinValue;
+        private int shownProgress = ProgressUnset;
 
         private int residentId;
         private float pollTimer;
@@ -77,7 +86,8 @@ namespace HL.Game.UI
 
             nameLabel = Kit.Label(c, "Name", string.Empty, UiTheme.HeaderSize, UiTheme.Text);
             nameLabel.SetBold(true);
-            UiKit.At(nameLabel, 80f, 8f, 300f, 34f);
+            nameLabel.SetAutoSize(UiTheme.SmallSize + 1f, UiTheme.HeaderSize);
+            UiKit.At(nameLabel, 80f, 8f, NameMaxWidth, 34f);
             feelingIcon = Kit.Icon(c, "FeelingIcon", null, UiTheme.Icon, 22f);
             UiKit.At(feelingIcon, 80f, 44f, 22f, 22f);
             moodLabel = Kit.Label(c, "Mood", string.Empty, UiTheme.SmallSize + 1f, UiTheme.Text);
@@ -85,7 +95,8 @@ namespace HL.Game.UI
             Kit.Tip(moodLabel, MoodTip);
 
             traitsLabel = Kit.Label(c, "Traits", string.Empty, UiTheme.SmallSize, UiTheme.TextDim, UiAlign.Right);
-            UiKit.At(traitsLabel, 380f, 12f, 206f, 26f);
+            traitsLabel.SetAutoSize(TraitsMinSize, UiTheme.SmallSize);
+            UiKit.At(traitsLabel, 80f + NameMaxWidth + HeaderGap, 12f, HeaderRight - 80f - NameMaxWidth - HeaderGap, 26f);
             Kit.Tip(traitsLabel, "Traits change how fast needs drop and which conversation topics they enjoy.");
             roleLabel = Kit.Label(c, "Role", string.Empty, UiTheme.SmallSize, UiTheme.Accent, UiAlign.Right);
             UiKit.At(roleLabel, 380f, 42f, 206f, 26f);
@@ -124,11 +135,13 @@ namespace HL.Game.UI
                 moodletIcons[i] = Kit.Icon(row.transform, "Icon", null, UiTheme.Icon, 22f);
                 UiKit.At(moodletIcons[i], 4f, 3f, 22f, 22f);
                 moodletNames[i] = Kit.Label(row.transform, "Name", string.Empty, UiTheme.SmallSize, UiTheme.Text);
-                UiKit.At(moodletNames[i], 30f, 0f, 136f, 28f);
+                UiKit.At(moodletNames[i], 30f, 0f, 112f, 28f);
+                // value right-aligned against x 178, time left-aligned from x 186: there is always an 8-unit gap, so
+                // "+10" and "3h 36m" can never run together into "+103h 36m"
                 moodletValues[i] = Kit.Label(row.transform, "Value", string.Empty, UiTheme.SmallSize, UiTheme.Good, UiAlign.Right);
-                UiKit.At(moodletValues[i], 166f, 0f, 36f, 28f);
-                moodletTimes[i] = Kit.Label(row.transform, "Time", string.Empty, UiTheme.SmallSize - 1f, UiTheme.TextDim, UiAlign.Right);
-                UiKit.At(moodletTimes[i], 204f, 0f, 54f, 28f);
+                UiKit.At(moodletValues[i], 144f, 0f, 34f, 28f);
+                moodletTimes[i] = Kit.Label(row.transform, "Time", string.Empty, UiTheme.SmallSize - 1f, UiTheme.TextDim, UiAlign.Left);
+                UiKit.At(moodletTimes[i], 186f, 0f, 72f, 28f);
                 moodletRows[i] = row.gameObject;
                 row.gameObject.SetActive(false);
             }
@@ -207,6 +220,11 @@ namespace HL.Game.UI
             string t = string.Empty;
             for (int i = 0; i < traits.Count; i++) t += (i > 0 ? " · " : string.Empty) + UiText.Trait(traits[i]);
             traitsLabel.SetText(t);
+            // The traits take whatever the name leaves of the header row (at least 586-334 = 252 units), and shrink to
+            // TraitsMinSize if still too long, so all three traits stay readable ("Heat-sensitive · Green-thumb ·
+            // Easy-going" fits at that size).
+            float traitsX = 80f + Mathf.Min(nameLabel.PreferredWidth, NameMaxWidth) + HeaderGap;
+            UiKit.At(traitsLabel, traitsX, 12f, HeaderRight - traitsX, 26f);
             roleLabel.SetText(r.IsHousehold ? "Household" : "Neighbour (view only)");
             roleLabel.SetColor(r.IsHousehold ? UiTheme.Accent : UiTheme.TextDim);
             for (int i = 0; i < GameConstants.NeedCount; i++)
@@ -289,7 +307,7 @@ namespace HL.Game.UI
                 int minutes = m.IsTimed ? Mathf.CeilToInt(m.RemainingMinutes) : -1;
                 if (minutes == shownMoodletMinutes[i]) continue;
                 shownMoodletMinutes[i] = minutes;
-                moodletTimes[i].SetText(minutes < 0 ? "while it lasts" : UiText.Duration(minutes));
+                moodletTimes[i].SetText(minutes < 0 ? UntimedMoodletText : UiText.Duration(minutes));
             }
             if (n != CountActiveRows()) moodletsDirty = true;
         }
@@ -318,14 +336,14 @@ namespace HL.Game.UI
                 string verb = r.IsHousehold ? "\nClick to cancel." : "\nNeighbours act on their own.";
                 queueTips[i] = (item.Label ?? "Action") + (current ? (item.State == ActionState.Moving ? " (on the way)" : " (now)") : " (queued)") + verb;
             }
-            shownProgress = -1;
+            shownProgress = ProgressUnset;
             RefreshProgress(r);
         }
 
         private void RefreshProgress(IResident r)
         {
             var item = r.CurrentAction;
-            int p = item == null ? -2 : item.State == ActionState.Moving ? -1 : Mathf.RoundToInt(item.Progress01 * 100f);
+            int p = item == null ? (r.IsAsleep ? -3 : -2) : item.State == ActionState.Moving ? -1 : Mathf.RoundToInt(item.Progress01 * 100f);
             if (p == shownProgress) return;
             shownProgress = p;
             if (item == null)

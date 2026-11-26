@@ -25,6 +25,16 @@ import sys
 import time
 import urllib.error
 import urllib.request
+import ssl
+
+
+def _ssl_context():
+    # python.org builds ship without CA certificates; fall back to certifi or the macOS system bundle.
+    try:
+        import certifi
+        return ssl.create_default_context(cafile=certifi.where())
+    except ImportError:
+        return ssl.create_default_context(cafile='/etc/ssl/cert.pem')
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 MODELS_FILE = ROOT / "docs" / "edu" / "models.json"
@@ -37,7 +47,7 @@ CHAT = {
     "openrouter": ("https://openrouter.ai/api/v1/chat/completions", "https://openrouter.ai/api/v1/models"),
 }
 # Roles -> (provider, models.json key). `--role coder` etc. picks the provider and model together.
-ROLES = {"coder": "role_coder", "tester": "role_tester", "grounding": "role_grounding"}
+ROLES = {"coder": "role_coder", "tester": "role_tester", "grounding": "role_grounding", "reviewer": "role_reviewer", "critic": "role_critic"}
 LEO = "https://cloud.leonardo.ai/api/rest/v1"
 
 
@@ -57,7 +67,7 @@ def http(method, url, k, body=None, timeout=600):
     req = urllib.request.Request(url, data=data, method=method, headers={
         "Authorization": f"Bearer {k}", "Content-Type": "application/json", "Accept": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with urllib.request.urlopen(req, timeout=timeout, context=_ssl_context()) as resp:
             return json.loads(resp.read().decode())
     except urllib.error.HTTPError as e:
         print(json.dumps({"status": "ERROR", "http": e.code, "body": e.read().decode()[:2000]}))
@@ -77,6 +87,7 @@ def main():
     ap.add_argument("--role", choices=list(ROLES))
     ap.add_argument("--model")
     ap.add_argument("--system")
+    ap.add_argument("--image", action="append", default=[], help="image file to attach (repeatable; vision models only)")
     ap.add_argument("--temperature", type=float)
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--out")
@@ -140,8 +151,18 @@ def main():
         print(json.dumps({"provider": a.provider, "status": "NO_MODEL",
                           "reason": f"set {a.provider} in {MODELS_FILE} or pass --model"}))
         sys.exit(3)
-    msgs = ([{"role": "system", "content": a.system}] if a.system else []) + \
-           [{"role": "user", "content": sys.stdin.read()}]
+    text = sys.stdin.read()
+    if a.image:
+        import base64, mimetypes
+        parts = [{"type": "text", "text": text}]
+        for f in a.image:
+            mt = mimetypes.guess_type(f)[0] or "image/png"
+            b64 = base64.b64encode(pathlib.Path(f).read_bytes()).decode()
+            parts.append({"type": "image_url", "image_url": {"url": f"data:{mt};base64,{b64}"}})
+        user = {"role": "user", "content": parts}
+    else:
+        user = {"role": "user", "content": text}
+    msgs = ([{"role": "system", "content": a.system}] if a.system else []) + [user]
     body = {"model": model, "messages": msgs}
     if a.temperature is not None:
         body["temperature"] = a.temperature

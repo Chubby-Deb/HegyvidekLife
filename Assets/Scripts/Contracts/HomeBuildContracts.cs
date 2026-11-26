@@ -159,6 +159,8 @@ namespace HL.Contracts
         public float Z;
         /// <summary>Rotation in 90° clockwise steps, 0…3.</summary>
         public int Rot;
+        /// <summary>Price paid in Ft (0 for starter furnishing; −1 = unknown/old save, treated as the catalogue price). Selling refunds SellRefund of it.</summary>
+        public int Paid;
     }
 
     /// <summary>Finishes of one room in a save file.</summary>

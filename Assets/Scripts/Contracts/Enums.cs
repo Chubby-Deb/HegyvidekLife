@@ -513,7 +513,9 @@ namespace HL.Contracts
         /// <summary>A surface item is not on a surface.</summary>
         NeedsSurface = 6,
         /// <summary>The household cannot afford it.</summary>
-        NotEnoughMoney = 7
+        NotEnoughMoney = 7,
+        /// <summary>The footprint would cut a room's doors or an item's use position off from the rest of the flat.</summary>
+        BlocksPath = 8
     }
 
     /// <summary>Whether a finish covers walls or the floor of a room.</summary>

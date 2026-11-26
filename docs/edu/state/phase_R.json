@@ -1,0 +1,11 @@
+{"phase":"R","date":"2026-11-17","run_date":"2026-11-24",
+ "stages":{
+  "local_data":{"status":"done","note":"26 cards; MIN-008, MIN-013, MIN-014 verified=false"},
+  "literature":{"status":"done","note":"195 cards in 8 topics, all verified"},
+  "audit_antigravity":{"status":"done","note":"98 verified audit cards; Antigravity draft not usable as a source (13% of 1,191 claims verified)"},
+  "assemblies":{"status":"done","note":"3 verified session notes; policy-notes audit 79 verified / 84 wrong / 31 unverifiable"},
+  "perplexity_grounding":{"status":"BLOCKED","note":"no Keychain item hegyvidek-perplexity; no independent grounding pass"},
+  "synthesis":{"status":"done","note":"research/EVIDENCE.md and docs/edu/QUESTIONS.md written"}
+ },
+ "phase_status":"partial",
+ "phase_note":"5 of 6 stages done; perplexity_grounding BLOCKED until the user adds the API key. Phase D can start from EVIDENCE.md, with the open questions in QUESTIONS.md."}

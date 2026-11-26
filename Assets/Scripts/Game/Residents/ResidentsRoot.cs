@@ -83,6 +83,15 @@ namespace HL.Game.Residents
             markerGo.transform.SetParent(transform, false);
             marker = markerGo.AddComponent<SelectionMarker>();
             marker.Initialize(ringSprite);
+            ObjectGates.ObjectReachable = AgentCanReach;
+        }
+
+        /// <summary>The ObjectGates gate for Core autonomy: can the resident's agent walk to a free slot of the object.</summary>
+        private bool AgentCanReach(int residentId, SmartObject so)
+        {
+            ResidentView view = GetView(residentId);
+            ResidentAgent agent = view != null ? view.Agent : null;
+            return agent == null || agent.CanReachObject(so);
         }
 
         private void Start()
@@ -112,6 +121,7 @@ namespace HL.Game.Residents
                 hub.Unsubscribe<ResidentAwayChanged>(OnAwayChanged);
                 hub.Unsubscribe<ThoughtShown>(OnThoughtShown);
             }
+            if (ObjectGates.ObjectReachable == (System.Func<int, SmartObject, bool>)AgentCanReach) ObjectGates.Reset();
             Services.Unregister<IResidentViews>(this);
         }
 
@@ -125,6 +135,7 @@ namespace HL.Game.Residents
         private void OnGameStarted(GameStarted evt)
         {
             svc.Resolve();
+            NavReach.Clear(); // a new game may come with a rebuilt NavMesh
             streetObjects.EnsureRegistered(svc);
             CacheWorldPoints();
             DespawnAll();
@@ -330,6 +341,7 @@ namespace HL.Game.Residents
             tramStops.Clear();
             reachableDoors.Clear();
             doorUse.Clear();
+            hasStreetNavPoint = false;
             if (svc.World == null) return;
             var allStops = new List<PoiInfo>();
             svc.World.GetPois(PoiKind.TramStop, allStops);
@@ -351,6 +363,8 @@ namespace HL.Game.Residents
             // neighbour placed there could never move (every action failed with no_path).
             Vector3 streetPoint;
             bool hasStreetPoint = TryStreetNavPoint(house, out streetPoint);
+            hasStreetNavPoint = hasStreetPoint;
+            streetNavPoint = streetPoint;
             var unreachable = new List<PoiInfo>();
             for (int i = 0; i < allDoors.Count; i++)
             {
@@ -389,12 +403,48 @@ namespace HL.Game.Residents
         /// <summary>True when there is NavMesh near <paramref name="position"/> and (if a street point is known) a complete path to it.</summary>
         private static bool ConnectedToStreet(Vector3 position, bool hasStreetPoint, Vector3 streetPoint)
         {
-            UnityEngine.AI.NavMeshHit hit;
-            if (!UnityEngine.AI.NavMesh.SamplePosition(position, out hit, GameConstants.NavSnapDistance, UnityEngine.AI.NavMesh.AllAreas)) return false;
-            if (!hasStreetPoint) return true;
-            var path = new UnityEngine.AI.NavMeshPath();
-            return UnityEngine.AI.NavMesh.CalculatePath(hit.position, streetPoint, UnityEngine.AI.NavMesh.AllAreas, path)
-                   && path.status == UnityEngine.AI.NavMeshPathStatus.PathComplete;
+            if (!hasStreetPoint) return NavReach.TrySnap(position, out _);
+            return NavReach.IsReachable(position, streetPoint, 0f);
+        }
+
+        private bool hasStreetNavPoint;
+        private Vector3 streetNavPoint;
+
+        /// <summary>The NavMesh point on the pavement in front of the selected house; every neighbour door and tram stop is
+        /// connected to it, so a neighbour that cannot walk there stands on a cut-off NavMesh island.</summary>
+        public bool TryStreetPoint(out Vector3 point)
+        {
+            point = streetNavPoint;
+            return hasStreetNavPoint;
+        }
+
+        /// <summary>
+        /// The pavement point nearest to <paramref name="near"/> (within <paramref name="range"/> metres) that is connected to
+        /// the street: where a neighbour stranded on a NavMesh island is put back (it could never walk off the island).
+        /// </summary>
+        public bool TryRecoveryPoint(Vector3 near, float range, out Vector3 point)
+        {
+            point = near;
+            IReadOnlyList<SidewalkPoint> points = svc.World != null ? svc.World.SidewalkPoints : null;
+            if (points == null || !hasStreetNavPoint) return false;
+            var order = new List<KeyValuePair<float, Vector3>>();
+            float max = range * range;
+            for (int i = 0; i < points.Count; i++)
+            {
+                if (points[i] == null) continue;
+                float d = (points[i].Position - near).sqrMagnitude;
+                if (d <= max) order.Add(new KeyValuePair<float, Vector3>(d, points[i].Position));
+            }
+            order.Sort((a, b) => a.Key.CompareTo(b.Key));
+            for (int i = 0; i < order.Count && i < 24; i++)
+            {
+                Vector3 snapped;
+                if (!NavReach.TrySnap(order[i].Value, out snapped)) continue;
+                if (!NavReach.IsReachable(snapped, streetNavPoint, 0f)) continue;
+                point = snapped;
+                return true;
+            }
+            return false;
         }
 
         /// <summary>

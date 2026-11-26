@@ -62,6 +62,8 @@ namespace HL.Game.Boot
         public string[] CompletedActions;
         /// <summary>Failure reasons with counts, e.g. "occupied x1".</summary>
         public string[] FailureReasons;
+        /// <summary>Where "no_path" failures pointed, with counts, e.g. "Bench #12 x2", "GoTo (12.3, 0.1, -40.0) x1".</summary>
+        public string[] NoPathTargets;
 
         /// <summary>Game minutes with heat comfort below <see cref="PlaytestTelemetry.HeatLowThreshold"/>.</summary>
         public float HeatLowMinutes;
@@ -71,6 +73,13 @@ namespace HL.Game.Boot
         public string LongestMovingAction;
         /// <summary>Game minutes spent moving, per action label and source, e.g. "Go here (Routine) 120 min".</summary>
         public string[] MovingMinutesByAction;
+        /// <summary>
+        /// Night check (AC10): state at the first 23:00 the run reaches. -1 = the run never reached 23:00, 1 = away (at
+        /// home behind the door), 0 = still out on the street, with <see cref="DistanceToNearestDoorAt23"/>.
+        /// </summary>
+        public int AwayAt23 = -1;
+        /// <summary>Metres to the nearest building door at 23:00 when still out (-1 when away, not reached or unknown; the contracts do not expose a neighbour's own door).</summary>
+        public float DistanceToNearestDoorAt23 = -1f;
 
         [NonSerialized] internal Vector3 LastPosition;
         [NonSerialized] internal bool HasLastPosition;
@@ -81,6 +90,7 @@ namespace HL.Game.Boot
         [NonSerialized] internal readonly Dictionary<string, float> MovingByAction = new Dictionary<string, float>();
         [NonSerialized] internal readonly Dictionary<string, int> CompletedCounts = new Dictionary<string, int>();
         [NonSerialized] internal readonly Dictionary<string, int> FailureCounts = new Dictionary<string, int>();
+        [NonSerialized] internal readonly Dictionary<string, int> NoPathCounts = new Dictionary<string, int>();
     }
 
     /// <summary>The whole playtest report written to Logs/playtest.json (spec 3).</summary>
@@ -101,12 +111,18 @@ namespace HL.Game.Boot
         public string StartClock;
         /// <summary>Clock at the end.</summary>
         public string EndClock;
-        /// <summary>Frames rendered while recording.</summary>
+        /// <summary>Player-loop iterations while recording (in a batch-mode test run nothing is drawn).</summary>
         public int Frames;
-        /// <summary>Frames / real seconds.</summary>
-        public float AverageFps;
-        /// <summary>Lowest one-second average fps.</summary>
-        public float WorstSecondFps;
+        /// <summary>
+        /// Player-loop iterations / real seconds. NOT the frame rate: in batch mode (the PlayMode playtest) the camera
+        /// does not render, so this only times the simulation loop. The rendered frame rate (spec 6, AC2) is measured by
+        /// the built player's perf probe (<see cref="PlayerSmokeCheck"/>, perf.json).
+        /// </summary>
+        public float SimLoopFps;
+        /// <summary>Lowest one-second average of <see cref="SimLoopFps"/>.</summary>
+        public float WorstSecondSimLoopFps;
+        /// <summary>True only when the loop also rendered frames (not batch mode); false makes the two numbers above sim-only.</summary>
+        public bool RenderingIncluded;
         /// <summary>Temperature range seen (°C).</summary>
         public float MinTemperature;
         /// <summary>Temperature range seen (°C).</summary>
@@ -135,6 +151,10 @@ namespace HL.Game.Boot
         public string[] Warnings;
         /// <summary>Per resident.</summary>
         public ResidentTelemetry[] Residents;
+        /// <summary>True when the run passed 23:00 and <see cref="ResidentTelemetry.AwayAt23"/> was recorded.</summary>
+        public bool ReachedNight23;
+        /// <summary>Neighbours (not household) still out on the street at 23:00; -1 when 23:00 was not reached.</summary>
+        public int NeighboursOutAt23 = -1;
     }
 
     /// <summary>
@@ -169,6 +189,8 @@ namespace HL.Game.Boot
         private float minTemperature = float.MaxValue;
         private float maxTemperature = float.MinValue;
         private PlaytestReport report;
+        private double night23TotalMinutes;
+        private bool night23Done;
 
         /// <summary>True between <see cref="Begin"/> and <see cref="Finish"/>.</summary>
         public bool IsRecording { get { return recording; } }
@@ -205,6 +227,8 @@ namespace HL.Game.Boot
             startRealTime = Time.realtimeSinceStartup;
             startTotalMinutes = clock.TotalMinutes;
             lastTotalMinutes = startTotalMinutes;
+            night23TotalMinutes = startTotalMinutes + Mathf.Repeat(Night23Minute - clock.MinuteOfDay, 1440f);
+            night23Done = false;
             RebuildResidents();
 
             hub.Subscribe<GameStarted>(OnGameStarted);
@@ -233,8 +257,9 @@ namespace HL.Game.Boot
             report.GameMinutes = (float)(clock.TotalMinutes - startTotalMinutes);
             report.EndClock = ClockText();
             report.Frames = frames;
-            report.AverageFps = real > 0f ? frames / real : 0f;
-            report.WorstSecondFps = worstSecondFps == float.MaxValue ? report.AverageFps : worstSecondFps;
+            report.SimLoopFps = real > 0f ? frames / real : 0f;
+            report.WorstSecondSimLoopFps = worstSecondFps == float.MaxValue ? report.SimLoopFps : worstSecondFps;
+            report.RenderingIncluded = !Application.isBatchMode;
             report.MinTemperature = minTemperature == float.MaxValue ? 0f : minTemperature;
             report.MaxTemperature = maxTemperature == float.MinValue ? 0f : maxTemperature;
             report.MoneyEnd = simulation.Economy.Money;
@@ -248,6 +273,7 @@ namespace HL.Game.Boot
                 if (r != null) for (int n = 0; n < GameConstants.NeedCount; n++) t.NeedEnd[n] = r.GetNeed((NeedType)n);
                 t.CompletedActions = Flatten(t.CompletedCounts);
                 t.FailureReasons = Flatten(t.FailureCounts);
+                t.NoPathTargets = Flatten(t.NoPathCounts);
                 if (t.CurrentMovingMinutes > t.LongestMovingMinutes)
                 {
                     t.LongestMovingMinutes = t.CurrentMovingMinutes;
@@ -312,6 +338,47 @@ namespace HL.Game.Boot
                 if (r == null) continue;
                 Sample(t, r, dt);
             }
+            if (!night23Done && total >= night23TotalMinutes) RecordNight23();
+        }
+
+        /// <summary>Minute of day of the night check (23:00).</summary>
+        public const float Night23Minute = 23f * 60f;
+
+        private void RecordNight23()
+        {
+            night23Done = true;
+            report.ReachedNight23 = true;
+            report.NeighboursOutAt23 = 0;
+            IWorldData world;
+            Services.TryGet(out world);
+            for (int i = 0; i < residents.Count; i++)
+            {
+                ResidentTelemetry t = residents[i];
+                IResident r = simulation.Residents.Get(t.Id);
+                if (r == null) continue;
+                t.AwayAt23 = r.IsAway ? 1 : 0;
+                if (r.IsAway) continue;
+                if (!t.IsHousehold) report.NeighboursOutAt23++;
+                t.DistanceToNearestDoorAt23 = NearestDoorDistance(world, r);
+            }
+        }
+
+        private static float NearestDoorDistance(IWorldData world, IResident r)
+        {
+            if (world == null || world.Buildings == null || !r.HasPosition) return -1f;
+            float best = float.MaxValue;
+            Vector3 p = r.Position;
+            IReadOnlyList<BuildingInfo> buildings = world.Buildings;
+            for (int i = 0; i < buildings.Count; i++)
+            {
+                BuildingInfo b = buildings[i];
+                if (b == null || !b.HasDoor) continue;
+                Vector3 d = b.DoorPosition - p;
+                d.y = 0f;
+                float m = d.magnitude;
+                if (m < best) best = m;
+            }
+            return best == float.MaxValue ? -1f : best;
         }
 
         private static void Sample(ResidentTelemetry t, IResident r, float dt)
@@ -422,6 +489,31 @@ namespace HL.Game.Boot
 
         private void OnGameStarted(GameStarted e) { RebuildResidents(); }
 
+        /// <summary>Where a failed walk was going (M3 request 1): object kind and id, GoTo position or the resident's home.</summary>
+        private string NoPathTarget(ActionEnded e)
+        {
+            if (e.Action == null) return "?";
+            ActionRequest q = e.Action.Request;
+            switch (q.Kind)
+            {
+                case ActionKind.UseObject:
+                    SmartObject so = simulation != null && simulation.SmartObjects != null ? simulation.SmartObjects.Get(q.SmartObjectId) : null;
+                    return (so != null ? so.Kind.ToString() : "Object") + " #" + q.SmartObjectId;
+                case ActionKind.GoTo:
+                    return "GoTo " + Pos(q.Position);
+                case ActionKind.GoHome:
+                    IResident r = simulation != null ? simulation.Residents.Get(e.ResidentId) : null;
+                    return "GoHome " + (r != null ? Pos(r.HomePosition) : "?");
+                default:
+                    return q.Kind.ToString();
+            }
+        }
+
+        private static string Pos(Vector3 p)
+        {
+            return string.Format(CultureInfo.InvariantCulture, "({0:0.0}, {1:0.0}, {2:0.0})", p.x, p.y, p.z);
+        }
+
         private void OnActionStarted(ActionStarted e)
         {
             ResidentTelemetry t = Find(e.ResidentId);
@@ -442,7 +534,7 @@ namespace HL.Game.Boot
                     t.ActionsFailed++;
                     string reason = e.Action != null && !string.IsNullOrEmpty(e.Action.FailReason) ? e.Action.FailReason : "unknown";
                     if (reason == FailReasons.Stuck) t.StuckFailures++;
-                    else if (reason == FailReasons.NoPath) t.NoPathFailures++;
+                    else if (reason == FailReasons.NoPath) { t.NoPathFailures++; Count(t.NoPathCounts, NoPathTarget(e)); }
                     Count(t.FailureCounts, reason);
                     break;
                 case ActionState.Cancelled:

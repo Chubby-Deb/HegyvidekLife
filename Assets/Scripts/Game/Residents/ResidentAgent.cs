@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using HL.Contracts;
 using UnityEngine;
 using UnityEngine.AI;
@@ -87,6 +88,9 @@ namespace HL.Game.Residents
         private Posture slotPosture;
         private Vector3 slotApproach;
         private Vector3 slotUsePosition;
+        /// <summary>Where the walk to the slot really ended (on the NavMesh); the resident stands up back to it, never onto an
+        /// approach point that may lie on a NavMesh island behind the bench or shelter.</summary>
+        private Vector3 slotStandPoint;
         private Quaternion slotUseRotation;
         private float desiredHips;
         private bool liftRefined;
@@ -106,6 +110,7 @@ namespace HL.Game.Residents
         private float socialRetarget;
         private float socialChase;
         private int socialTooFar;
+        private bool socialWallBetween;
         private Vector3 socialLastTargetPos;
         private bool convSpotPending;
         private Vector3 convSpot;
@@ -416,13 +421,22 @@ namespace HL.Game.Residents
             slotItem = item;
             if (so.Slots != null && so.Slots.Length > 0)
             {
-                int slot = so.ReserveSlot(resident.Id, transform.position);
+                // ReserveSlot takes the free slot nearest to the given point: hand it the approach point of the nearest slot
+                // this resident can actually walk to, so a seat whose approach is cut off is never the one chosen
+                int reachable;
+                int slot = so.SlotOf(resident.Id);
+                if (slot < 0)
+                {
+                    if (!NearestReachableSlot(so, out reachable)) { usedObject = null; slotItem = null; Fail(reachable < 0 ? FailReasons.Occupied : FailReasons.NoPath); return; }
+                    slot = so.ReserveSlot(resident.Id, so.Slots[reachable].ApproachPosition);
+                }
                 if (slot < 0) { usedObject = null; slotItem = null; Fail(FailReasons.Occupied); return; }
                 slotIndex = slot;
                 SmartSlot s = so.Slots[slot];
                 slotPosture = s.Posture;
                 slotApproach = s.ApproachPosition;
                 slotUsePosition = s.UsePosition;
+                slotStandPoint = s.ApproachPosition;
                 slotUseRotation = Quaternion.Euler(0f, s.UseYaw, 0f);
                 StartWalk(slotApproach, 0.3f, 0.6f);
             }
@@ -448,6 +462,7 @@ namespace HL.Game.Residents
             svc.Conversations.RequestWait(resident.Id, socialTargetId);
             socialChase = 0f;
             socialTooFar = 0;
+            socialWallBetween = false;
             socialRetarget = 1f;
             Vector3 tpos = targetView.Root.position;
             socialLastTargetPos = tpos;
@@ -490,6 +505,7 @@ namespace HL.Game.Residents
             destination = end;
             arriveRadius = radius;
             phase = Phase.Walking;
+            consecutiveNoPath = 0;
             stuckTimer = 0f;
             stuckStart = transform.position;
             progressTimer = 0f;
@@ -668,6 +684,7 @@ namespace HL.Game.Residents
         private void BeginAlign()
         {
             StopNav();
+            slotStandPoint = transform.position; // the walk ended here, on the NavMesh
             if (nav.enabled) nav.enabled = false; // seated residents leave the crowd simulation
             blendFromPos = transform.position;
             blendFromRot = transform.rotation;
@@ -722,9 +739,14 @@ namespace HL.Game.Residents
             float d = HorizontalDistance(transform.position, tpos);
             if (d <= SocialStartDistance && Mathf.Abs(tpos.y - transform.position.y) < 1f)
             {
-                StopNav();
-                TryStartConversation(tpos);
-                return;
+                // review round 1 (CROSS #5): close but with a wall between -> keep walking (round through the door)
+                if (SocialGates.Reachable(transform.position, tpos))
+                {
+                    StopNav();
+                    TryStartConversation(tpos);
+                    return;
+                }
+                if (!socialWallBetween) { socialWallBetween = true; socialRetarget = 0f; }
             }
 
             socialRetarget -= dt;
@@ -732,7 +754,10 @@ namespace HL.Game.Residents
             {
                 socialRetarget = 1f;
                 socialLastTargetPos = tpos;
-                if (TryPlan(SocialPoint(targetView), 3f, out Vector3 end) || TryPlan(tpos, 3f, out end))
+                // with a wall in between, the point in front of the target may snap to this side of it: walk to the target
+                Vector3 end;
+                if (socialWallBetween ? (TryPlan(tpos, 3f, out end) || TryPlan(SocialPoint(targetView), 3f, out end))
+                                      : (TryPlan(SocialPoint(targetView), 3f, out end) || TryPlan(tpos, 3f, out end)))
                 {
                     destination = end;
                     phase = Phase.Walking;
@@ -777,6 +802,13 @@ namespace HL.Game.Residents
         {
             if (phase == Phase.InSlot)
             {
+                // safety net (review round 1, CROSS #2): the object was moved under us -> stand up instead of hanging in the air
+                if (usedObject != null && usedObject.Slots != null && slotIndex >= 0 && slotIndex < usedObject.Slots.Length
+                    && (usedObject.Slots[slotIndex].UsePosition - slotUsePosition).sqrMagnitude > 0.0001f)
+                {
+                    if (resident.CurrentAction != null) resident.FailCurrentAction(FailReasons.Moved);
+                    return;
+                }
                 // hold the use pose exactly (nothing else may move a seated body)
                 transform.SetPositionAndRotation(slotUsePosition, slotUseRotation);
                 RefineLift();
@@ -855,6 +887,9 @@ namespace HL.Game.Residents
         private void ReleaseEverything(bool animateExit)
         {
             bool inSlot = (phase == Phase.InSlot || phase == Phase.Aligning) && slotIndex >= 0;
+            // review round 1 (CROSS #7): with the clock paused (build mode sells/moves the seat) the stand-up animation would
+            // never advance, leaving the body seated in mid-air; snap to the approach point instead
+            if (Time.timeScale <= 0f) animateExit = false;
             if (usedObject != null && resident != null) usedObject.ReleaseSlot(resident.Id);
             usedObject = null;
             slotIndex = -1;
@@ -869,7 +904,7 @@ namespace HL.Game.Residents
                     return;
                 }
                 // abrupt (hiding, teleport): back to the approach point at once; the NavMesh agent is re-enabled on demand
-                transform.position = slotApproach;
+                transform.position = slotStandPoint;
                 if (resident != null) resident.SetPosture(Posture.Standing);
                 if (driver != null) driver.ResetLift();
                 phase = Phase.Idle;
@@ -899,7 +934,7 @@ namespace HL.Game.Residents
             if (driver != null) driver.SetLiftTarget(0f);
             blendFromPos = transform.position;
             blendFromRot = transform.rotation;
-            blendToPos = slotApproach;
+            blendToPos = slotStandPoint;
             blendToRot = transform.rotation;
         }
 
@@ -925,9 +960,144 @@ namespace HL.Game.Residents
             lastPosition = transform.position;
         }
 
+        // ------------------------------------------------------------------ reachability (review round 1, M3 #1)
+
+        /// <summary>Game minutes a target that failed with no_path is skipped by the neighbour routine.</summary>
+        public const float UnreachableMemoryMinutes = 60f;
+        private const int UnreachableMemoryCapacity = 8;
+        /// <summary>Consecutive no_path failures after which the agent checks whether it stands on a cut-off NavMesh island.</summary>
+        private const int IslandCheckFailures = 3;
+        private struct UnreachableMemo { public int SmartObjectId; public Vector3 Position; public double At; }
+        private readonly List<UnreachableMemo> unreachable = new List<UnreachableMemo>(UnreachableMemoryCapacity);
+        private int consecutiveNoPath;
+
+        private double NowMinutes { get { return svc != null && svc.Clock != null ? svc.Clock.TotalMinutes : Time.time; } }
+
+        /// <summary>The point walks start from: the NavMesh position, or where a seated resident will stand up.</summary>
+        private Vector3 ReachOrigin()
+        {
+            if (phase == Phase.InSlot || phase == Phase.Aligning || phase == Phase.Exiting) return slotStandPoint;
+            if (nav != null && nav.enabled && nav.isOnNavMesh) return nav.nextPosition;
+            return transform.position;
+        }
+
+        /// <summary>
+        /// True when a walk from here to <paramref name="target"/> would succeed (same snapping and partial-path rule as the
+        /// walk itself). Also true when there is no NavMesh near the resident at all (nothing to judge; the walk reports it).
+        /// </summary>
+        public bool CanReach(Vector3 target, float partialTolerance = 2.5f)
+        {
+            Vector3 from = ReachOrigin();
+            if (!NavReach.TrySnap(from, out _)) return true;
+            return NavReach.IsReachable(from, target, partialTolerance, nav != null ? nav.areaMask : NavMesh.AllAreas);
+        }
+
+        /// <summary>True when the resident can walk to a free slot of <paramref name="so"/> (or to the object itself if it has none).</summary>
+        public bool CanReachObject(SmartObject so)
+        {
+            if (so == null) return false;
+            if (so.Slots == null || so.Slots.Length == 0) return CanReach(so.Position, 1.6f);
+            if (resident != null && so.SlotOf(resident.Id) >= 0) return true;
+            return NearestReachableSlot(so, out _);
+        }
+
+        /// <summary>The free slot nearest to the resident whose approach point can be walked to; <paramref name="slot"/> is
+        /// -1 when no slot is free at all (else the nearest free one when none is reachable).</summary>
+        private bool NearestReachableSlot(SmartObject so, out int slot)
+        {
+            slot = -1;
+            freeSlots.Clear();
+            for (int i = 0; i < so.Slots.Length; i++)
+                if (so.Slots[i] != null && so.Slots[i].OccupantId == 0) freeSlots.Add(i);
+            if (freeSlots.Count == 0) return false;
+            Vector3 here = transform.position;
+            freeSlots.Sort((x, y) => (so.Slots[x].ApproachPosition - here).sqrMagnitude.CompareTo((so.Slots[y].ApproachPosition - here).sqrMagnitude));
+            slot = freeSlots[0];
+            for (int k = 0; k < freeSlots.Count; k++)
+                if (CanReach(so.Slots[freeSlots[k]].ApproachPosition, 0.6f)) { slot = freeSlots[k]; return true; }
+            return false;
+        }
+        private readonly List<int> freeSlots = new List<int>(4);
+
+        /// <summary>True when walking to the object failed with no_path within the last <see cref="UnreachableMemoryMinutes"/>.</summary>
+        public bool IsRecentlyUnreachable(int smartObjectId)
+        {
+            if (smartObjectId == 0) return false;
+            double now = NowMinutes;
+            for (int i = 0; i < unreachable.Count; i++)
+                if (unreachable[i].SmartObjectId == smartObjectId && now - unreachable[i].At < UnreachableMemoryMinutes) return true;
+            return false;
+        }
+
+        /// <summary>True when a walk to a point within 3 m of <paramref name="position"/> failed with no_path recently.</summary>
+        public bool IsRecentlyUnreachable(Vector3 position)
+        {
+            double now = NowMinutes;
+            for (int i = 0; i < unreachable.Count; i++)
+            {
+                UnreachableMemo m = unreachable[i];
+                if (m.SmartObjectId != 0 || now - m.At >= UnreachableMemoryMinutes) continue;
+                Vector3 d = m.Position - position;
+                d.y = 0f;
+                if (d.sqrMagnitude < 9f) return true;
+            }
+            return false;
+        }
+
+        private void OnNoPath(ActionItem item)
+        {
+            consecutiveNoPath++;
+            if (item != null)
+            {
+                ActionRequest r = item.Request;
+                var memo = new UnreachableMemo { At = NowMinutes };
+                bool keep = true;
+                switch (r.Kind)
+                {
+                    case ActionKind.UseObject: memo.SmartObjectId = r.SmartObjectId; keep = r.SmartObjectId != 0; break;
+                    case ActionKind.GoTo: memo.Position = r.Position; break;
+                    case ActionKind.GoHome: memo.Position = resident.HomePosition; break;
+                    default: keep = false; break;
+                }
+                if (keep)
+                {
+                    if (unreachable.Count >= UnreachableMemoryCapacity) unreachable.RemoveAt(0);
+                    unreachable.Add(memo);
+                }
+            }
+            if (consecutiveNoPath >= IslandCheckFailures) LeaveIslandIfStranded();
+        }
+
+        /// <summary>
+        /// A neighbour that cannot walk to the street (it stands on a NavMesh patch cut off from it, e.g. after being snapped
+        /// onto one) would fail every action forever: put it back on the nearest pavement point connected to the street.
+        /// Returns true when it was moved.
+        /// </summary>
+        public bool LeaveIslandIfStranded()
+        {
+            consecutiveNoPath = 0;
+            if (resident == null || resident.IsHousehold || resident.IsAway || root == null) return false;
+            if (phase == Phase.InSlot || phase == Phase.Aligning || phase == Phase.Exiting) return false;
+            if (svc.Home != null && svc.Home.IsInside(transform.position)) return false;
+            Vector3 street;
+            if (!root.TryStreetPoint(out street)) return false;
+            Vector3 from = ReachOrigin();
+            if (!NavReach.TrySnap(from, out _) || NavReach.IsReachable(from, street, 0f)) return false;
+            Vector3 point;
+            if (!root.TryRecoveryPoint(transform.position, 80f, out point)) return false;
+            HLLog.Info("Residents: " + resident.FullName + " stood on NavMesh cut off from the street at " + transform.position + "; moved to " + point);
+            StopNav();
+            transform.position = point;
+            EnableNavAt(point);
+            lastPosition = transform.position;
+            unreachable.Clear();
+            return true;
+        }
+
         private void Fail(string reason)
         {
             if (resident == null) return;
+            if (reason == FailReasons.NoPath) OnNoPath(resident.CurrentAction);
             if (slotItem != null && usedObject != null) usedObject.ReleaseSlot(resident.Id);
             usedObject = null;
             slotIndex = -1;

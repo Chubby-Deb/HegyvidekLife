@@ -366,6 +366,11 @@ Per resident, `ResidentAgent.Update`:
 - `ReactionShown` → reaction bubble over `Get(ResidentId)` for `Minutes`; `Laugh`/`Heart` → `PlayGesture(Wave/Talk)`.
 - `ThoughtShown` → thought cloud with `IconKey` for `Minutes` (skip if a speech bubble is up on that resident).
 - `ConversationLeft/Ended` → clear bubbles; M3 resumes control when M1 completes the Social action (`ActionEnded`).
+- Reachability gate (review round 1, CROSS 2): `SocialGates.ConversationReachable` (Contracts/SocialGates.cs; default
+  always true; `SocialGates.Reachable(a, b)` treats a null or throwing gate as true). M1 `ConversationEngine.TryStart`
+  returns `TooFar` when it is false (before the join and already-talking branches). M4 `SocialRoot` installs
+  `SocialReachability.Reachable` in Awake (chest-height Linecast on `Layers.HomeWall`; if blocked, a NavMesh walk of at
+  most 1.5 × ConversationRange) and restores the default in OnDestroy; M4 `SocialEncounters` and M3's social chase use it.
 
 ### 8.3 M5 click → context-menu request → M8 menu → M3 execution
 1. M5 `ClickResolver` on `PointerClicked(Primary)` when not over UI and build mode inactive:
@@ -391,6 +396,12 @@ OwnerRef = instanceId, Slots = item.Slots → world (SmartSlot), Interactions = 
 `PlacedObjectInfo.SmartObjectId`; re-check TV-facing seats (`SetAvailable(InteractionIds.WatchTv, faces)`); update décor
 (`IDecorService.SetRoom`) and publish `HomeLayoutChanged`. `RemoveObject` unregisters the smart object first (M1 fails
 any action using it with `TargetGone`). Sell = remove + `IEconomy.Earn(round(price × SellRefund))`.
+Moving or rotating furniture in use (also undo/redo of moves) fails the occupants' actions with `FailReasons.Moved`
+("moved", text "it was moved"; `HomeRoot.InterruptOccupants`, plus the M3 safety net in `ResidentAgent.TickPerforming`).
+Placement issues include `BlocksPath` (the footprint cuts doors or use positions off from the rest of the flat).
+`IBuildService.GetPaintCost(roomId, finishId)` = `FinishDef.Price` (Ft per m²) × wall or floor area, rounded to 100 Ft;
+`IBuildService.CurrentIssue` is the live issue under the ghost. `PlacedItemSave.Paid` stores the price paid (0 = starter
+furnishing, refunds 0; −1 = unknown/old save → catalogue price).
 
 ### 8.5 M6 home view and interior NavMesh
 `IHomeService.SetHomeView(on)`: `IWorldView.SetHomeShellVisible(!on)`; flat renderers on/off (colliders stay);

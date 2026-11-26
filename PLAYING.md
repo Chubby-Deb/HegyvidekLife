@@ -17,7 +17,7 @@ To quit, press Esc and choose Quit, or press Cmd+Q. The game autosaves every 6 g
 |---|---|
 | Move the camera | WASD or arrow keys, or right-drag |
 | Turn the camera | Q / E, or middle-drag |
-| Zoom | Mouse wheel (zoom right out for the whole street) |
+| Zoom | Mouse wheel (zoom right out for the whole street). Out on the street, only your own house moves the camera in when it stands in the way; other buildings don't, so turn the camera (Q / E) if one blocks the view |
 | Select a resident | Left-click them, or Tab to switch between your two household members |
 | Follow the selected resident | F (press again to stop) |
 | Give an order | With a household member selected, left-click the ground, an object or another person, then pick from the menu |
@@ -65,5 +65,6 @@ To quit, press Esc and choose Quit, or press Cmd+Q. The game autosaves every 6 g
 - When home view is off, household thought bubbles can be seen through the house walls.
 - The furniture pack has no wardrobe or wall-picture models, so stand-ins are used. Characters have no wave or laugh
   animation, so a laugh shows as a bubble only.
-- The macOS log has harmless "Ellipsis character not available" font warnings.
+- Other buildings can block the view when the camera is behind them (this is on purpose: the camera only moves in
+  for your own house). Turn the camera to see past them.
 - This is the first playable build. Expect rough edges in balance and pacing.

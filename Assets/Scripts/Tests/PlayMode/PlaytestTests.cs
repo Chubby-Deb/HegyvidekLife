@@ -56,13 +56,21 @@ namespace HL.Tests.PlayMode
             string path = Path.Combine(GameTestUtil.LogsDirectory, "playtest.json");
             Assert.IsTrue(telemetry.Write(path), "could not write " + path);
             HLLog.Info("playtest: " + report.GameMinutes.ToString("0") + " game minutes in " + report.RealSeconds.ToString("0") + " s, "
-                + report.AverageFps.ToString("0.0") + " fps, " + report.ConversationsStarted + " conversations, "
+                + report.SimLoopFps.ToString("0.0") + " sim-loop fps (rendering " + (report.RenderingIncluded ? "included" : "NOT included, batch mode") + "), " + report.ConversationsStarted + " conversations, "
                 + report.ErrorCount + " errors");
 
             Assert.IsTrue(completed, "only " + report.GameMinutes.ToString("0") + " of " + (hours * 60f) + " game minutes ran within " + timeout + " s");
             Assert.IsNotNull(report.Residents);
             Assert.GreaterOrEqual(report.Residents.Length, GameConstants.HouseholdCount + 10, "resident telemetry is missing");
             Assert.AreEqual(0, report.ErrorCount, "errors were logged during the playtest:\n" + string.Join("\n", report.Errors));
+            // AC10 "no one gets stuck": scaled from the default 8-hour run (M3 request 2: more than 2 no_path failures fail)
+            int allowed = Mathf.Max(2, Mathf.CeilToInt(2f * report.GameMinutes / 480f));
+            foreach (var r in report.Residents)
+            {
+                Assert.LessOrEqual(r.StuckFailures, allowed, r.Name + " got stuck " + r.StuckFailures + " times");
+                Assert.LessOrEqual(r.NoPathFailures, allowed, r.Name + " had " + r.NoPathFailures + " no_path failures: "
+                    + (r.NoPathTargets != null ? string.Join(", ", r.NoPathTargets) : ""));
+            }
         }
 
         private static float Hours()

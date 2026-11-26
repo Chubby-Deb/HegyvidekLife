@@ -409,5 +409,47 @@ namespace HL.Tests.EditMode.Core
             Simulation sim = CoreTestKit.NewSim(11, 2, 4);
             Assert.AreEqual(RelationshipLevel.Friend, sim.Relationships.LevelOf(1, 2));
         }
+
+        // ------------------------------------------------------------------ review round 1
+
+        /// <summary>Topics of all free turns of one conversation per seed, with the pair's relationship pinned to a value.</summary>
+        private static int CountTopic(TopicId topic, float relationship, out int turns)
+        {
+            int count = 0;
+            turns = 0;
+            for (int seed = 1; seed <= 60; seed++)
+            {
+                var hub = new EventHub();
+                Resident a, b;
+                Simulation sim = Pair(hub, seed, out a, out b);
+                sim.RelationshipsImpl.Set(a.Id, b.Id, relationship);
+                int c = 0, t = 0;
+                hub.Subscribe<SpeechSpoken>(e => { t++; if (e.Topic == topic) c++; });
+                int cid;
+                if (sim.Conversations.TryStart(a.Id, b.Id, SocialKind.Chat, out cid) != SocialStartResult.Started) continue;
+                for (int i = 0; i < 60 && a.ConversationId != 0; i++) sim.Tick(1f);
+                count += c;
+                turns += t;
+            }
+            return count;
+        }
+
+        [Test]
+        public void TopicChoiceUsesTheCurrentListenersRelationship()
+        {
+            int turnsClose, turnsCold;
+            int gossipClose = CountTopic(TopicId.Gossip, 80f, out turnsClose);
+            int gossipCold = CountTopic(TopicId.Gossip, 0f, out turnsCold);
+            Assert.Greater(turnsClose, 150);
+            Assert.Greater(turnsCold, 150);
+            float rateClose = gossipClose / (float)turnsClose, rateCold = gossipCold / (float)turnsCold;
+            Assert.Greater(rateClose, rateCold * 1.8f, "close friends gossip clearly more (" + gossipClose + "/" + turnsClose + " vs " + gossipCold + "/" + turnsCold + ")");
+
+            int turnsNeutral, turnsDisliked;
+            int complimentNeutral = CountTopic(TopicId.Compliment, 20f, out turnsNeutral);
+            int complimentDisliked = CountTopic(TopicId.Compliment, -50f, out turnsDisliked);
+            Assert.Less(complimentDisliked / (float)turnsDisliked, complimentNeutral / (float)turnsNeutral,
+                "fewer compliments to someone disliked (" + complimentDisliked + "/" + turnsDisliked + " vs " + complimentNeutral + "/" + turnsNeutral + ")");
+        }
     }
 }

@@ -82,9 +82,12 @@ namespace HL.Game.Boot
 
         private bool IsPlaying { get { return flow != null && flow.Phase == GamePhase.Playing; } }
 
+        private bool autosavePending;
+
         private void OnGameStarted(GameStarted e)
         {
             hoursSinceAutosave = 0;
+            autosavePending = false;
             savedOnQuit = false;
         }
 
@@ -94,7 +97,16 @@ namespace HL.Game.Boot
             hoursSinceAutosave++;
             if (hoursSinceAutosave < GameConstants.AutosaveHours) return;
             hoursSinceAutosave = 0;
-            Save(GameConstants.AutoSaveSlot);
+            // review round 1 (CROSS #6): HourChanged fires inside Simulation.Step before HourBegan pays the daily income;
+            // saving here would store 18:00 without the income (lost on load). Save after the tick, in LateUpdate.
+            autosavePending = true;
+        }
+
+        private void LateUpdate()
+        {
+            if (!autosavePending) return;
+            autosavePending = false;
+            if (autosaveEnabled && IsPlaying) Save(GameConstants.AutoSaveSlot);
         }
 
         private void OnApplicationQuit()

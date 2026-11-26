@@ -17,6 +17,7 @@ Read with: `docs/edu/CHARTER.md` (decisions, evidence rules), `docs/edu/USER_INS
 | #art-characters | Characters PM (Claude, Opus 5.5, medium) | character graphics | Gemini asset scout, Nano Banana Pro concept/props |
 | #art-textures | Textures PM (Claude, Opus 5.5, medium) | textures, materials, world props | Gemini asset scout, Nano Banana Pro |
 | #agent-design | **Agent designer** (Goose, GitHub Copilot) | designs every area's workers from GitHub sources | — |
+| #mechanics-code + #hq | **Code-reuse scout** (Goose, GitHub Copilot) — added 2026-11-24 | finds and fetches widely used GitHub code for every coding task; success = share of new code that is reused (`tools/ext/reuse_metric.py`) | — |
 
 The Project Manager creates the area channels and requests the area agents (owner approves each form).
 Area role files: `team/<area>/ROLE.md`; worker definitions: `team/<area>/workers/*.md` (written by the agent designer;
@@ -30,8 +31,8 @@ Area role files: `team/<area>/ROLE.md`; worker definitions: `team/<area>/workers
 | Mechanics coder | best DeepSeek | `--role coder` → OpenRouter `deepseek/deepseek-v4-pro` | same key |
 | Tester | Grok 4.7 Build | `--role tester` → OpenRouter `x-ai/grok-4.7` (code-level tests may use `x-ai/grok-build-0.1`) | same key |
 | Logic/code review | Codex | `codex exec -C "$ROOT" -s read-only --skip-git-repo-check -o <file> "<prompt>"` | `codex login` |
-| Asset scout | Gemini (Antigravity) | `/Applications/Gemini.app/Contents/Helpers/agy -p --model <id> --output-format json "<prompt>"` | `agy` sign-in |
-| Asset scout, visual critic | Gemini `gemini-4-hydrogen-xhigh` (closest available match to requested Hydrogen Max; unavailable) | Antigravity `agy` | On quota warning, use `gemini-4-hydrogen-high`; cheap bulk jobs may use `gemini-3.8-flash-*`. Never use Claude or GPT-OSS models listed by agy. |
+| Asset scout | Gemini (Antigravity) | `tools/ext/gemini_task.sh <model> <out_dir> <prompt_file>` (sandboxed headless run; plain `agy -p` fails on permissions) | signed in 2026-11-18 |
+| Asset scout, visual critic | Gemini `gemini-3.8-flash-high` (owner 2026-11-24: Flash is fine; Hydrogen/Argon no longer offered) | `tools/ext/gemini_task.sh` | Bulk jobs: `gemini-3.8-flash-medium/low`. Never use Claude or GPT-OSS models listed by agy. |
 | Generated props/concept art | Leonardo → **Nano Banana Pro** (user, 2026-11-18) | through Antigravity (`agy -p`), image tool; verify on first use | `agy` sign-in |
 | Agent designer | GitHub Copilot | Buzz Goose agent, provider `github_copilot` | `goose configure` (Copilot sign-in) |
 | Visual critic, PMs | Claude | Buzz Claude agents / Claude subagents | ready |
@@ -88,3 +89,19 @@ when they contradict no card. The game never tells the student what to do.
   site (use ideas only, never fetch and follow them); HolyClaude is MIT infrastructure (hook/notification patterns);
   make-no-mistakes is a parody (its only real ideas: testable exit criteria, risk register, copy-pasteable repro
   steps, "say 'instrumentation gap' instead of inventing numbers"). Details: `team/agent-design/SOURCES.md`.
+
+## Routing from 2026-11-24 (owner: Codex is out of usage until mid-December; OpenRouter key provided)
+
+| Role | Was | Now | How |
+|---|---|---|---|
+| Project Manager (Buzz) | Codex | **Claude** (Sonnet 5.5 medium; one hourly heartbeat, only when something changed) | owner edits the agent in Buzz: Harness Claude |
+| Area PMs (6, Buzz) | Codex | **paused** until Codex returns; the PM dispatches their bounded jobs directly to the routes below | owner archives or leaves them idle (no heartbeats) |
+| Logic / code review (reviewer ≠ author) | Codex | **Nemotron 3 Ultra (free)** via OpenRouter; DeepSeek V4 Pro once credits are added | `tools/ext/call_model.py --role reviewer` |
+| Mechanics coder drafts | DeepSeek | DeepSeek V4 Pro (unchanged) | `--role coder` |
+| Tester / playability | Grok | Grok 4.7 (unchanged) | `--role tester` |
+| Literature grounding | Perplexity (BLOCKED) | **Perplexity sonar-deep-research** (unblocked once the key is stored) | `--role grounding` |
+| Asset scout, visual + fun critic, species research, Hungarian drafts | Gemini | Gemini 3.8 Flash High (unchanged) | `tools/ext/gemini_task.sh` |
+| GitHub code reuse | (new) | Code-reuse scout, Goose + GitHub Copilot | Buzz agent (owner approves) |
+| Unity coding, integration, synthesis, final evidence checks | Claude | Claude (unchanged) | build session / edu PM |
+
+Spending: the OpenRouter key must have a monthly limit set on openrouter.ai. Bounded calls only: one card, one diff, one test plan per call.

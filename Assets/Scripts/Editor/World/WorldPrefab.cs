@@ -18,7 +18,7 @@ namespace HL.EditorTools.World
     public static class WorldPrefab
     {
         /// <summary>Real point lights shared by all street lamps (the nearest lamps get them, the rest glow only).</summary>
-        public const int LampLightCount = 8;
+        public const int LampLightCount = 16;
         /// <summary>Crown spheres per collider GameObject.</summary>
         private const int CollidersPerObject = 64;
         /// <summary>NavMesh built-in area "Not Walkable".</summary>
@@ -349,7 +349,12 @@ namespace HL.EditorTools.World
             {
                 GameObject go = Child(group.transform, "LampLight_" + i, Layers.Default);
                 var light = go.AddComponent<Light>();
-                light.type = LightType.Point;
+                // Downward spot (no shadows): clear pools under the lamps for less pixel cost than a point light.
+                // StreetLampPool re-applies type, angles and rotation at runtime and moves the light to a lamp head.
+                light.type = LightType.Spot;
+                light.spotAngle = 120f;
+                light.innerSpotAngle = 70f;
+                go.transform.rotation = Quaternion.Euler(90f, 0f, 0f);
                 light.shadows = LightShadows.None;
                 light.lightmapBakeType = LightmapBakeType.Realtime;
                 light.enabled = false;

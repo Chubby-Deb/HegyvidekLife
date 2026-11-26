@@ -29,7 +29,7 @@ namespace HL.Game.World
         [SerializeField] private float sunIntensity = 1.45f;
         [SerializeField] private Color sunNoon = new Color(1f, 0.96f, 0.89f);
         [SerializeField] private Color sunLow = new Color(1f, 0.58f, 0.32f);
-        [SerializeField] private float moonIntensity = 0.12f;
+        [SerializeField] private float moonIntensity = 0.3f;
         [SerializeField] private Color moonColour = new Color(0.55f, 0.65f, 0.95f);
 
         [Header("Ambient (trilight)")]
@@ -38,9 +38,9 @@ namespace HL.Game.World
         [SerializeField] private Color groundDay = new Color(0.30f, 0.28f, 0.25f);
         [SerializeField] private Color skyDusk = new Color(0.52f, 0.42f, 0.48f);
         [SerializeField] private Color equatorDusk = new Color(0.50f, 0.38f, 0.32f);
-        [SerializeField] private Color skyNight = new Color(0.07f, 0.09f, 0.16f);
-        [SerializeField] private Color equatorNight = new Color(0.05f, 0.06f, 0.10f);
-        [SerializeField] private Color groundNight = new Color(0.03f, 0.03f, 0.04f);
+        [SerializeField] private Color skyNight = new Color(0.12f, 0.15f, 0.26f);
+        [SerializeField] private Color equatorNight = new Color(0.09f, 0.11f, 0.18f);
+        [SerializeField] private Color groundNight = new Color(0.05f, 0.05f, 0.07f);
 
         [Header("Street lamps")]
         [Tooltip("Lamps switch on when daylight drops below this value (dusk) and off above it (dawn).")]

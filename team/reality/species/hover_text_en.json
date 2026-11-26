@@ -1,0 +1,281 @@
+{
+  "lang": "en",
+  "updated": "2026-11-25",
+  "source_cards": "team/reality/species/street_species_cards.json (A3) + research/cards",
+  "species": [
+    {
+      "id": "robinia_pseudoacacia",
+      "scientific": "Robinia pseudoacacia",
+      "rank": "species",
+      "kind": "tree",
+      "name_hu": "fehér akác",
+      "name_hu_source": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor",
+      "status": {
+        "text": "Non-native; Government Decree 269/2007 lists it as invasive; it is not on the EU invasive list.",
+        "cards": [
+          "SPC-002",
+          "SPC-003",
+          "FLORA-025"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "Before 2022 it made up most of the Böszörményi út row; FŐKERT says it does not withstand the urban climate, so it was not planned for replanting.",
+          "cards": [
+            "SPC-001"
+          ]
+        },
+        {
+          "text": "In tree-ring studies it was among the most drought-tolerant urban trees.",
+          "cards": [
+            "HEAT-019"
+          ]
+        },
+        {
+          "text": "In 2014 it covered 24.2% of Hungary's forest area.",
+          "cards": [
+            "FLORA-010"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 51,
+      "name_en": "black locust"
+    },
+    {
+      "id": "tilia_tomentosa",
+      "scientific": "Tilia tomentosa",
+      "rank": "species",
+      "kind": "tree",
+      "name_hu": "ezüst hárs",
+      "name_hu_source": "HEAT-014 (Acta Horticulturae 2025, Budapest; Hungarian name as given in the card)",
+      "status": {
+        "text": "Native in Hungary.",
+        "cards": [
+          "SPC-003"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "In November 2022 the planting of silver limes on Böszörményi út was announced.",
+          "cards": [
+            "MIN-014"
+          ]
+        },
+        {
+          "text": "In Budapest measurements (2021) it had the highest photosynthesis of the three street tree species studied.",
+          "cards": [
+            "HEAT-014"
+          ]
+        },
+        {
+          "text": "A study explained dead bumblebees under flowering limes mainly by starvation, not poisonous nectar.",
+          "cards": [
+            "SPC-005"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 42,
+      "name_en": "silver lime"
+    },
+    {
+      "id": "styphnolobium_japonicum",
+      "scientific": "Styphnolobium japonicum",
+      "rank": "species",
+      "kind": "tree",
+      "name_hu": "japánakác",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012)",
+      "status": {
+        "text": "Non-native; it is on neither the Hungarian nor the EU invasive list.",
+        "cards": [
+          "SPC-003",
+          "SPC-002",
+          "FLORA-025"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "One of the trees planned in 2022 to replace felled trees in the Böszörményi út row.",
+          "cards": [
+            "SPC-001"
+          ]
+        },
+        {
+          "text": "In Szeged, in the shade of a large pagoda tree the felt-heat index PET was 9.3 °C lower and air temperature 0.5 °C lower than in the sun.",
+          "cards": [
+            "HEAT-007"
+          ]
+        },
+        {
+          "text": "In a Szeged measurement its crown let through about 13% of sunlight.",
+          "cards": [
+            "HEAT-006"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 48,
+      "name_en": "Japanese pagoda tree"
+    },
+    {
+      "id": "fraxinus",
+      "scientific": "Fraxinus",
+      "rank": "genus",
+      "kind": "tree",
+      "name_hu": "kőris",
+      "name_hu_source": "https://hegyvidek.hu/1nr-klimastrategia (MIN-012)",
+      "status": {
+        "text": "Native status depends on the species: common ash is native, American ash is not; the species of the street trees is not recorded.",
+        "cards": [
+          "SPC-003",
+          "SPC-002"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "One of the trees planned in 2022 to replace felled trees in the row.",
+          "cards": [
+            "SPC-001"
+          ]
+        },
+        {
+          "text": "The gall mite Aceria fraxiniflora, living on green ash (Fraxinus pennsylvanica), was found in 5 Buda and 9 Pest districts of Budapest.",
+          "cards": [
+            "SPC-004"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 42,
+      "name_en": "ash"
+    },
+    {
+      "id": "aesculus_hippocastanum",
+      "scientific": "Aesculus hippocastanum",
+      "rank": "species",
+      "kind": "tree",
+      "name_hu": "közönséges vadgesztenye",
+      "name_hu_source": "https://zold.hegyvidek.hu/lakossagnak/fa-kartevo-mentesitesi (INSECT-006)",
+      "status": {
+        "text": "Non-native; it is on neither the Hungarian nor the EU invasive list.",
+        "cards": [
+          "SPC-003",
+          "SPC-002",
+          "FLORA-025"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "The horse-chestnut leaf miner lives in its leaves and overwinters in fallen leaves.",
+          "cards": [
+            "INSECT-019"
+          ]
+        },
+        {
+          "text": "More moths overwintered under street trees than in closed stands.",
+          "cards": [
+            "INSECT-022"
+          ]
+        },
+        {
+          "text": "The district refunds half the cost of trunk injection for garden horse chestnuts.",
+          "cards": [
+            "INSECT-006"
+          ]
+        },
+        {
+          "text": "One Szeged tree's crown let through 3% of sunlight in summer and 47% in late October.",
+          "cards": [
+            "HEAT-006"
+          ]
+        }
+      ],
+      "linked": [
+        "cameraria_ohridella"
+      ],
+      "image": null,
+      "_words": 53,
+      "name_en": "horse chestnut"
+    },
+    {
+      "id": "populus_nigra_italica",
+      "scientific": "Populus nigra 'Italica'",
+      "rank": "cultivar",
+      "kind": "tree",
+      "name_hu": "jegenyenyár",
+      "name_hu_source": "NEEDS a Hungarian scientific source (only hu.wikipedia found)",
+      "status": {
+        "text": "A planted cultivar of the native black poplar.",
+        "cards": [
+          "SPC-003"
+        ]
+      },
+      "sentences": [],
+      "linked": [],
+      "image": null,
+      "_words": 6,
+      "name_en": "Lombardy poplar"
+    },
+    {
+      "id": "cameraria_ohridella",
+      "scientific": "Cameraria ohridella",
+      "rank": "species",
+      "kind": "insect",
+      "name_hu": "vadgesztenyelevél-aknázómoly",
+      "name_hu_source": "INSECT-019 (Czencz & Bürgés 1996, Növényvédelem; Hungarian title)",
+      "status": {
+        "text": "A moth whose caterpillars live inside horse-chestnut leaves.",
+        "cards": [
+          "INSECT-019"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "It completed three generations a year (Keszthely, 1995); it overwinters as pupae in fallen leaves.",
+          "cards": [
+            "INSECT-019"
+          ]
+        },
+        {
+          "text": "About 59% of overwintering pupae survived the winter.",
+          "cards": [
+            "INSECT-021"
+          ]
+        }
+      ],
+      "linked": [],
+      "image": null,
+      "_words": 28,
+      "name_en": "horse-chestnut leaf miner"
+    }
+  ],
+  "unknown_street_tree": {
+    "title": "Street tree",
+    "sentences": [
+      {
+        "text": "The species of this tree is not recorded.",
+        "sources": [
+          "team/reality/species/street_inventory.json not_found (no public tree cadastre, no OSM species tags)"
+        ]
+      },
+      {
+        "text": "Before 2022 the row was mostly black locust.",
+        "sources": [
+          "SPC-001"
+        ]
+      },
+      {
+        "text": "In spring 2022 mainly lime, Japanese pagoda tree and ash were planned to replace the felled trees, and in November the planting of silver limes was announced.",
+        "sources": [
+          "SPC-001",
+          "MIN-014"
+        ]
+      }
+    ]
+  }
+}

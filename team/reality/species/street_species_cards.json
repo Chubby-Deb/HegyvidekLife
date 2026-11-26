@@ -1,0 +1,406 @@
+{
+  "task": "A3",
+  "updated": "2026-11-25",
+  "author": "HL · Reality & species (Claude Code, Opus 5.5)",
+  "note": "Species entries reuse research/cards ids; new cards SPC-001..005 below in research/cards format. Only A1 'present/planned' trees covered; other A1/A2 taxa pending.",
+  "species": [
+    {
+      "id": "SP-ROB",
+      "name_hu": "fehér akác (akác)",
+      "name_hu_source": "MIN-012 ('akác'); SPC-001 ('fehér akác', Hegyvidék újság)",
+      "scientific": "Robinia pseudoacacia",
+      "on_street": "Former majority of the row; mostly felled 2022 (A1 rows 3, 6, 11)",
+      "status": {
+        "refs": [
+          "SPC-002 (269/2007 annex)",
+          "SPC-003 (WCVP: introduced)",
+          "FLORA-025 (not on EU Union list 1143/2014)"
+        ],
+        "class": "non-native, invasive (Hungarian legal list)"
+      },
+      "functions": [
+        {
+          "text": "Among the most drought-resistant urban trees in annual stem growth (Munich, Würzburg).",
+          "card_ids": [
+            "HEAT-019"
+          ],
+          "evidence_level": 5,
+          "place": "Munich, Würzburg"
+        },
+        {
+          "text": "Not replanted on Böszörményi út in 2022: FŐKERT says locusts do not withstand the urban climate.",
+          "card_ids": [
+            "SPC-001"
+          ],
+          "evidence_level": 1,
+          "place": "Böszörményi út"
+        },
+        {
+          "text": "24.2% of Hungary's forest area on 1 Jan 2014, the largest share of any tree group.",
+          "card_ids": [
+            "FLORA-010"
+          ],
+          "evidence_level": 4,
+          "place": "Hungary"
+        },
+        {
+          "text": "Named the most harmful species in most Hungarian protected areas; threatens dry and semi-dry grasslands.",
+          "card_ids": [
+            "FLORA-023",
+            "FLORA-027"
+          ],
+          "evidence_level": 4,
+          "place": "Hungary / Central Europe"
+        }
+      ]
+    },
+    {
+      "id": "SP-TIL",
+      "name_hu": "ezüst hárs; hárs",
+      "name_hu_source": "MIN-012 ('hársak'); HEAT-014 ('ezüst hárs')",
+      "scientific": "Tilia tomentosa (31 announced 2022); Tilia spp. (planned 2022)",
+      "on_street": "Planned replacement 2022; 31 silver limes announced Nov 2022 (A1 rows 7, 10)",
+      "status": {
+        "refs": [
+          "SPC-003 (WCVP: Hungary, not introduced)"
+        ],
+        "class": "native (Tilia tomentosa)"
+      },
+      "functions": [
+        {
+          "text": "Silver lime had the highest net photosynthesis of three Budapest roadside trees in 2021 (7.63 µmol m⁻² s⁻¹; Norway maple 5.77, common ash 5.29).",
+          "card_ids": [
+            "HEAT-014"
+          ],
+          "evidence_level": 2,
+          "place": "Budapest incl. Normafa"
+        },
+        {
+          "text": "Small-leaved lime crown let through a median 0.08 of sunlight (Szeged). Measured on T. cordata, not silver lime.",
+          "card_ids": [
+            "HEAT-006"
+          ],
+          "evidence_level": 4,
+          "place": "Szeged"
+        },
+        {
+          "text": "Small-leaved lime was among the most drought-sensitive urban trees in stem growth. Measured on T. cordata.",
+          "card_ids": [
+            "HEAT-019"
+          ],
+          "evidence_level": 5,
+          "place": "Berlin, Munich, Würzburg"
+        },
+        {
+          "text": "Dead bumblebees under flowering limes: starvation the main cause; poisonous nectar not supported.",
+          "card_ids": [
+            "SPC-005"
+          ],
+          "evidence_level": 5,
+          "place": "Norway"
+        }
+      ]
+    },
+    {
+      "id": "SP-STY",
+      "name_hu": "japánakác",
+      "name_hu_source": "MIN-012; Hegyvidék újság 2022 (SPC-001 source)",
+      "scientific": "Styphnolobium japonicum",
+      "on_street": "Planned replacement 2022 (A1 row 8); district-typical (MIN-012)",
+      "status": {
+        "refs": [
+          "SPC-003 (WCVP, DAISIE: introduced)",
+          "SPC-002 (not listed)",
+          "FLORA-025 (not listed)"
+        ],
+        "class": "non-native (East Asia); not on the Hungarian 269/2007 annex or the EU Union list"
+      },
+      "functions": [
+        {
+          "text": "Crown let through a median 0.13 of sunlight (Szeged, single urban tree).",
+          "card_ids": [
+            "HEAT-006"
+          ],
+          "evidence_level": 4,
+          "place": "Szeged"
+        },
+        {
+          "text": "Shade under a large japánakác lowered the felt-heat index PET by 9.3 °C but air temperature by only 0.5 °C.",
+          "card_ids": [
+            "HEAT-007"
+          ],
+          "evidence_level": 4,
+          "place": "Szeged"
+        }
+      ]
+    },
+    {
+      "id": "SP-FRA",
+      "name_hu": "kőris (magas kőris; amerikai kőris)",
+      "name_hu_source": "MIN-012 ('kőrisek'); HEAT-014 ('magas kőris'); SPC-002 ('amerikai kőris')",
+      "scientific": "Fraxinus spp. (street species not recorded)",
+      "on_street": "Planned replacement 2022 (A1 row 9); district-typical (MIN-012)",
+      "status": {
+        "refs": [
+          "SPC-003",
+          "SPC-002"
+        ],
+        "class": "depends on species: F. excelsior, F. angustifolia native; F. pennsylvanica introduced; F. americana invasive (269/2007 annex)"
+      },
+      "functions": [
+        {
+          "text": "Common ash net photosynthesis 5.29 µmol m⁻² s⁻¹ in Budapest roadside measurements (2021), lowest of the three species.",
+          "card_ids": [
+            "HEAT-014"
+          ],
+          "evidence_level": 2,
+          "place": "Budapest"
+        },
+        {
+          "text": "The gall mite Aceria fraxiniflora on green/white ash in 5 Buda and 9 Pest districts; galls flowers and fruits.",
+          "card_ids": [
+            "SPC-004"
+          ],
+          "evidence_level": 2,
+          "place": "Budapest"
+        }
+      ]
+    },
+    {
+      "id": "SP-AES",
+      "name_hu": "vadgesztenye (közönséges vadgesztenye)",
+      "name_hu_source": "HEAT-006, INSECT-006 (zold.hegyvidek.hu)",
+      "scientific": "Aesculus hippocastanum",
+      "on_street": "Low-confidence photo ID only (A1 row 12)",
+      "status": {
+        "refs": [
+          "SPC-003 (WCVP, DAISIE: introduced)",
+          "SPC-002",
+          "FLORA-025"
+        ],
+        "class": "non-native (Balkans); not on the Hungarian 269/2007 annex or EU Union list"
+      },
+      "functions": [
+        {
+          "text": "Crown let through a median 0.21 of sunlight; for one tree, 0.03 in midsummer rising to 0.47 by late October as leaves fell (Szeged).",
+          "card_ids": [
+            "HEAT-006"
+          ],
+          "evidence_level": 4,
+          "place": "Szeged"
+        },
+        {
+          "text": "Host of the horse-chestnut leaf miner: 3 generations a year; overwinters as pupae in fallen leaves; more overwintered adults under street-row trees than in closed stands (24 vs 9 per 100 g fallen leaves).",
+          "card_ids": [
+            "INSECT-019",
+            "INSECT-022"
+          ],
+          "evidence_level": 4,
+          "place": "Keszthely, Sopron"
+        },
+        {
+          "text": "District XII pays 50% of trunk injection (45,000 HUF gross per tree) against the leaf miner in private gardens.",
+          "card_ids": [
+            "INSECT-006"
+          ],
+          "evidence_level": 1,
+          "place": "District XII"
+        },
+        {
+          "text": "Grew less in drought years but recovered fast (Munich).",
+          "card_ids": [
+            "HEAT-019"
+          ],
+          "evidence_level": 5,
+          "place": "Munich"
+        }
+      ]
+    },
+    {
+      "id": "SP-POP",
+      "name_hu": "jegenyenyár",
+      "name_hu_source": "NOT YET from a Hungarian scientific source (hu.wikipedia only); needs check",
+      "scientific": "Populus nigra 'Italica'",
+      "on_street": "Behind Böszikert, photo 2024 (A1 row 13, medium)",
+      "status": {
+        "refs": [
+          "SPC-003 (WCVP: Populus nigra native in Hungary)"
+        ],
+        "class": "planted cultivar (clone) of the native black poplar"
+      },
+      "functions": [],
+      "functions_note": "No verified ecological function with a source yet (Gemini's Pemphigus link unverified). Hover card should only state name, status and that it is a planted cultivar."
+    },
+    {
+      "id": "SP-CAM",
+      "name_hu": "vadgesztenyelevél-aknázómoly",
+      "name_hu_source": "INSECT-019 (Hungarian article title)",
+      "scientific": "Cameraria ohridella",
+      "on_street": "Linked to vadgesztenye (street_fauna.json links, confidence high)",
+      "status": {
+        "refs": [
+          "no origin card yet"
+        ],
+        "class": "not given (no card on origin yet)"
+      },
+      "functions": [
+        {
+          "text": "3 generations a year (Keszthely 1995); overwinters only as pupae in fallen leaves.",
+          "card_ids": [
+            "INSECT-019"
+          ],
+          "evidence_level": 4,
+          "place": "Keszthely"
+        },
+        {
+          "text": "About 59% of pupae overwintered successfully; parasitoids killed 2.8%.",
+          "card_ids": [
+            "INSECT-021"
+          ],
+          "evidence_level": 4,
+          "place": "Keszthely"
+        },
+        {
+          "text": "More overwintered adults under street-row trees than closed stands (24 vs 9 per 100 g leaves).",
+          "card_ids": [
+            "INSECT-022"
+          ],
+          "evidence_level": 4,
+          "place": "Sopron"
+        }
+      ]
+    }
+  ],
+  "new_cards": [
+    {
+      "id": "SPC-001",
+      "claim": "The Böszörményi út street row was mostly white locust until 2022; after felling hollow, unsafe trees, FŐKERT said the locusts would not be replanted because in its experience they do not withstand the urban climate, and planned mainly lime, Japanese pagoda tree and ash instead.",
+      "names": null,
+      "value": null,
+      "unit": null,
+      "place": "Böszörményi út, District XII",
+      "evidence_level": 1,
+      "source": {
+        "authors": "Hegyvidék újság (M.)",
+        "year": 2022,
+        "title": "Befejeződött a fasor megújítása",
+        "journal_or_publisher": "Hegyvidék újság, 2022-03-10",
+        "doi": null,
+        "url": "https://hegyvidekujsag.hu/archivum/archivum-2022-marcius-8/befejezodott-fasor"
+      },
+      "quote": "A mostanáig többségben lévő fehér akácok nem kerülnek vissza, mert a tapasztalatok szerint nem bírják a városi klímát.",
+      "access_date": "2026-11-25",
+      "verified": true,
+      "verification": {
+        "how": "page text fetched 2026-11-25",
+        "result": "quote/data found"
+      },
+      "notes": "Practitioners' statement, not a measurement. Contrasts with HEAT-019 (locust drought-resistant in stem growth): different measures (tree-ring growth vs street-tree failure/safety)."
+    },
+    {
+      "id": "SPC-002",
+      "claim": "The annex of Government Decree 269/2007 lists white locust (akác, Robinia pseudo-acacia) and American (white) ash (amerikai kőris, Fraxinus americana) among woody invasive and site-alien species that threaten species and habitats of Community importance in Natura 2000 areas. Green ash (Fraxinus pennsylvanica) is not in that annex.",
+      "names": null,
+      "value": null,
+      "unit": null,
+      "place": "Hungary (legal list for Natura 2000 areas)",
+      "evidence_level": 4,
+      "source": {
+        "authors": "Magyar Kormány",
+        "year": 2007,
+        "title": "269/2007. (X. 18.) Korm. rendelet, Melléklet: A Natura 2000 területeken előforduló közösségi jelentőségű fajokat és élőhelyeket veszélyeztető lágy- és fásszárú inváziós és termőhely-idegen növényfajok",
+        "journal_or_publisher": "Nemzeti Jogszabálytár",
+        "doi": null,
+        "url": "https://njt.hu/jogszabaly/2007-269-20-22"
+      },
+      "quote": "1. Fásszárú inváziós és termőhely-idegen növényfajok: … akác Robinia pseudo-acacia; amerikai kőris Fraxinus americana; …",
+      "access_date": "2026-11-25",
+      "verified": true,
+      "verification": {
+        "how": "njt.hu consolidated text fetched 2026-11-25",
+        "result": "quote/data found"
+      },
+      "notes": "Legal reference for 'invasive' status in Hungary. White locust is NOT on the EU Union list (FLORA-025)."
+    },
+    {
+      "id": "SPC-003",
+      "claim": "The World Checklist of Vascular Plants records as introduced (non-native) in Hungary: white locust, Japanese pagoda tree, horse chestnut, green ash; and as native in Hungary: silver lime, common ash, narrow-leaved ash, black poplar.",
+      "names": null,
+      "value": null,
+      "unit": null,
+      "place": "Hungary (global checklist)",
+      "evidence_level": 5,
+      "source": {
+        "authors": "Royal Botanic Gardens, Kew (via GBIF species API)",
+        "year": 2026,
+        "title": "World Checklist of Vascular Plants (WCVP), distribution records",
+        "journal_or_publisher": "GBIF",
+        "doi": null,
+        "url": "https://api.gbif.org/v1/species/{key}/distributions"
+      },
+      "quote": null,
+      "access_date": "2026-11-25",
+      "verified": true,
+      "verification": {
+        "how": "GBIF API species/{key}/distributions, WCVP source rows for Hungary, 2026-11-25",
+        "result": "quote/data found"
+      },
+      "notes": "GBIF keys: Robinia 5352251 INTRODUCED; Styphnolobium 2963569 INTRODUCED (also DAISIE); Aesculus 3189815 INTRODUCED (also DAISIE); F. pennsylvanica 3172348 INTRODUCED (also GRIIS Hungary, DAISIE); Tilia tomentosa 4259350, F. excelsior 3172358, F. angustifolia 7325877, Populus nigra 3040227: Hungary listed without 'introduced'. Lombardy poplar is a planted cultivar (clone) of the native black poplar."
+    },
+    {
+      "id": "SPC-004",
+      "claim": "A Hungarian survey found the North American gall mite Aceria fraxiniflora on American (green) ash in 17 counties and in 5 Buda and 9 Pest districts of Budapest; its galls were also found on white ash (F. americana), the first such record in Europe. The authors note heavy galling of flowers and fruits could reduce the spread of invasive green ash.",
+      "names": null,
+      "value": null,
+      "unit": null,
+      "place": "Budapest (5 Buda + 9 Pest districts, not named) and 17 Hungarian counties",
+      "evidence_level": 2,
+      "source": {
+        "authors": "Erdészettudományi Közlemények authors (see DOI)",
+        "year": 2022,
+        "title": "Az Aceria fraxiniflora (Felt) (Acari: Eriophyoidea) gyors terjeszkedése és jelenleg ismert előfordulásai Magyarországon",
+        "journal_or_publisher": "Erdészettudományi Közlemények",
+        "doi": "10.17164/ek.2022.08",
+        "url": "https://doi.org/10.17164/ek.2022.08"
+      },
+      "quote": "A jelenség vizsgálata során összesen tizenhét megyében, a főváros öt budai és kilenc pesti kerületében sikerült bizonyítani a faj jelenlétét.",
+      "access_date": "2026-11-25",
+      "verified": true,
+      "verification": {
+        "how": "Crossref abstract read 2026-11-25",
+        "result": "quote/data found"
+      },
+      "notes": "Applies only if the street's ash is green or white ash; the street ash species is not recorded."
+    },
+    {
+      "id": "SPC-005",
+      "claim": "A study of dead bumblebees under flowering lime trees found starvation was the main driver of many deaths, with predation and ageing also contributing; it did not support the 'poisonous nectar' explanation.",
+      "names": null,
+      "value": null,
+      "unit": null,
+      "place": "Norway (outside the evidence hierarchy's Central Europe; nearest available study)",
+      "evidence_level": 5,
+      "source": {
+        "authors": "Vinnes MK, Haugen IMA, Diserud OH",
+        "year": 2022,
+        "title": "Why do we find dead bumblebees under linden trees?",
+        "journal_or_publisher": "Ecological Entomology 47:855",
+        "doi": "10.1111/een.13175",
+        "url": "https://doi.org/10.1111/een.13175"
+      },
+      "quote": "The present study did not support the poisonous nectar hypothesis.",
+      "access_date": "2026-11-25",
+      "verified": true,
+      "verification": {
+        "how": "OpenAlex abstract read 2026-11-25",
+        "result": "quote/data found"
+      },
+      "notes": "Study place not in abstract; authors' affiliations are Norwegian. Flag as below level 5 if the PM requires Central Europe."
+    }
+  ],
+  "review": {
+    "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer), given the cited card claims",
+    "date": "2026-11-25",
+    "result": "22 items: 20 OK, 2 FIX (SP-AES light transmission 'one tree'; INSECT-022 counts adults not pupae), both applied"
+  }
+}

@@ -171,6 +171,7 @@ namespace HL.Game.Social
                     float ux = dx / d;
                     float uz = dz / d;
                     if (!Faces(freeViews[a].Root, ux, uz) || !Faces(freeViews[b].Root, -ux, -uz)) continue;
+                    if (!SocialGates.Reachable(pa, pb)) continue; // review round 1, CROSS #5: not through a wall
 
                     IResident ra = free[a];
                     IResident rb = free[b];
@@ -225,6 +226,7 @@ namespace HL.Game.Social
                     if (!Faces(freeViews[i].Root, dx / d, dz / d, 0.3f)) continue;
 
                     int nearest = 0;
+                    Vector3 nearestPos = p;
                     float best = float.MaxValue;
                     bool disliked = false;
                     float relSum = 0f;
@@ -238,9 +240,10 @@ namespace HL.Game.Social
                         if (ov == null) continue;
                         Vector3 op = ov.Root.position;
                         float od = (op.x - p.x) * (op.x - p.x) + (op.z - p.z) * (op.z - p.z);
-                        if (od < best) { best = od; nearest = other; }
+                        if (od < best) { best = od; nearest = other; nearestPos = op; }
                     }
                     if (disliked || nearest == 0) continue;
+                    if (!SocialGates.Reachable(p, nearestPos)) continue; // review round 1, CROSS #5: no joining through a wall
                     long key = PairKey(r.Id, -info.Id);
                     double next;
                     if (pairNext.TryGetValue(key, out next) && now < next) continue;

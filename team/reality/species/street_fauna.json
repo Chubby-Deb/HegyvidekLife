@@ -1,0 +1,494 @@
+{
+  "updated": "2026-11-25",
+  "links": [
+    {
+      "plant_scientific": "Aesculus hippocastanum",
+      "animal_name_hu": "vadgesztenyelevél-aknázómoly",
+      "animal_scientific": "Cameraria ohridella",
+      "relation": "pest/leaf miner",
+      "months": "V-VIII (flight peaks early May, July, early Aug; Keszthely, INSECT-019)",
+      "place_of_evidence": "Budapest District XII",
+      "source_url_or_doi": "https://zold.hegyvidek.hu/lakossagnak/fa-kartevo-mentesitesi",
+      "quote": null,
+      "confidence": "high",
+      "card_ids": [
+        "INSECT-006",
+        "INSECT-019"
+      ],
+      "claim": "District XII subsidises trunk injection of private horse-chestnut trees against the horse-chestnut leaf miner (INSECT-006). Three generations a year, overwinters as pupae in fallen leaves (INSECT-019, Keszthely).",
+      "verification": "verified via existing cards",
+      "check": "original EPA PDF URL returns 404 (2026-11-25 (Claude)); re-sourced to verified cards INSECT-006/019."
+    },
+    {
+      "plant_scientific": "Tilia spp.",
+      "animal_name_hu": "hárs-gubacsatka",
+      "animal_scientific": "Eriophyes tiliae",
+      "relation": "pest/leaf miner",
+      "months": "IV-VIII",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.izeltlabuak.hu/faj/hars-gubacsatka",
+      "quote": null,
+      "confidence": "low",
+      "claim": "Species page on izeltlabuak.hu (Hungarian observations). The page does not state the host plant or a Budapest street occurrence; the Tilia link rests on the species name only.",
+      "verification": "partial",
+      "check": "URL opens the species page; Gemini's quote (Budapest street rows / Városliget) is not on the page (2026-11-25 (Claude))."
+    },
+    {
+      "plant_scientific": "Tilia spp.",
+      "animal_name_hu": "hársfa-tarkadíszbogár",
+      "animal_scientific": "Lamprodila rutilans",
+      "relation": "pest/leaf miner",
+      "months": "V-VII",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.izeltlabuak.hu/faj/harsfa-tarkadiszbogar",
+      "quote": null,
+      "confidence": "low",
+      "claim": "Species page on izeltlabuak.hu (Hungarian observations). The page does not state the host plant or a Budapest street occurrence; the Tilia link rests on the species name only.",
+      "verification": "partial",
+      "check": "URL opens the species page; Gemini's quote (Budapest street rows / Városliget) is not on the page (2026-11-25 (Claude))."
+    },
+    {
+      "plant_scientific": "Fraxinus pennsylvanica, F. americana (only if the street ash is one of these; street ash species not known)",
+      "animal_name_hu": "amerikai kőris-gubacsatka",
+      "animal_scientific": "Aceria fraxiniflora",
+      "relation": "gall mite (flowers/fruits)",
+      "months": "V-IX",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://doi.org/10.17164/ek.2022.08",
+      "quote": "A jelenség vizsgálata során összesen tizenhét megyében, a főváros öt budai és kilenc pesti kerületében sikerült bizonyítani a faj jelenlétét.",
+      "confidence": "medium",
+      "claim": "Found on American (green) ash; galls on white ash recorded for the first time in Europe. Districts are not named, so District XII is not confirmed.",
+      "verification": "verified (Crossref abstract)",
+      "check": "Gemini DOI 10.17164/EK.2022.009 returns 404; corrected DOI read 2026-11-25 (Claude). Erdészettudományi Közlemények 2022."
+    },
+    {
+      "plant_scientific": "Celtis spp.",
+      "animal_name_hu": "csőröslepke",
+      "animal_scientific": "Libythea celtis",
+      "relation": "larval host plant (the caterpillar feeds on Celtis); NOT a pest",
+      "months": "V-VIII",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.izeltlabuak.hu/faj/csoroslepke",
+      "quote": null,
+      "confidence": "low",
+      "claim": "Protected butterfly in Hungary (izeltlabuak.hu: 'Védettség: Védett', conservation value 5000 Ft). The Celtis host link is not stated on that page; a Hungarian source for it is still needed.",
+      "verification": "partial",
+      "check": "relation corrected (was 'pest/leaf miner'); smmi.hu homepage replaced with izeltlabuak.hu species page (2026-11-25 (Claude)). Budapest occurrence not checked."
+    }
+  ],
+  "large_animals": [
+    {
+      "name_hu": "vaddisznó",
+      "scientific": "Sus scrofa",
+      "evidence": "District XII removed 120 wild boar from its built-up area between Nov 2025 and end of March 2026 (FAUNA-001). Two GPS-collared sows in District XII spent 85% and 93% of fixes in built-up areas (FAUNA-013/014).",
+      "source_url_or_doi": "https://hegyvidek.hu/aktualis/hirek/xii-kerulet-hibrid ; doi:10.1007/s42977-020-00010-y",
+      "card_ids": [
+        "FAUNA-001",
+        "FAUNA-013",
+        "FAUNA-014"
+      ],
+      "verification": "verified via existing cards",
+      "confidence": "high",
+      "check": "Gemini source https://hegyvidekujsag.hu/archivum/archivum-2025-szeptember-9/diszno-saga-kezdodik returned 404 or was a homepage (2026-11-25 (Claude)); re-sourced to verified research/cards."
+    },
+    {
+      "name_hu": "vörös róka",
+      "scientific": "Vulpes vulpes",
+      "evidence": "Only a literature density range for cities in general (2-37 foxes/km², mostly outside Hungary; FAUNA-020, level 5). No District XII or Böszörményi út source found.",
+      "source_url_or_doi": "https://press.mater.uni-mate.hu/83/1/V%C3%A1rosi%20vadgazd%C3%A1lkod%C3%A1s_szakk%C3%B6nyv2022.pdf",
+      "card_ids": [
+        "FAUNA-020"
+      ],
+      "verification": "partial",
+      "confidence": "low",
+      "check": "Gemini source https://hegyvidekujsag.hu/archivum/archivum-2026-januar-27/a-roka-az-uj-vaddiszno returned 404 or was a homepage (2026-11-25 (Claude)); re-sourced to verified research/cards."
+    },
+    {
+      "name_hu": "nyest",
+      "scientific": "Martes foina",
+      "evidence": "Budapest stone martens: fruits (plum, grape, rose hip, cherry) are the most frequent food, 37.3% (FAUNA-018). Gemini's mural and 'eats hackberry fruit' claims had no working source and are removed.",
+      "source_url_or_doi": "https://press.mater.uni-mate.hu/83/1/V%C3%A1rosi%20vadgazd%C3%A1lkod%C3%A1s_szakk%C3%B6nyv2022.pdf",
+      "card_ids": [
+        "FAUNA-018"
+      ],
+      "verification": "verified via existing cards (Budapest)",
+      "confidence": "medium",
+      "check": "Gemini source https://hegyvidekujsag.hu/archivum/archivum-2025-szeptember-9/roka-nyest-es-vaddiszno returned 404 or was a homepage (2026-11-25 (Claude)); re-sourced to verified research/cards."
+    },
+    {
+      "name_hu": "őz",
+      "scientific": "Capreolus capreolus",
+      "evidence": "No Budapest source. Only FAUNA-023 (Kraków, level 5): roe deer on 37% of 60 urban plots. Gemini's 'Bükkös utca' claim had only a homepage as source.",
+      "source_url_or_doi": null,
+      "card_ids": [
+        "FAUNA-023"
+      ],
+      "verification": "unsupported for District XII",
+      "confidence": "none",
+      "check": "Gemini source https://parkerdo.hu/ returned 404 or was a homepage (2026-11-25 (Claude)); re-sourced to verified research/cards."
+    },
+    {
+      "name_hu": "keleti sün",
+      "scientific": "Erinaceus roumanicus",
+      "evidence": "247 northern white-breasted hedgehogs caught over two years in a central Budapest city park (FAUNA-021). Kis-Sváb-hegy and 'Sün utca' claims had a 404 source and are removed.",
+      "source_url_or_doi": "https://doi.org/10.1016/j.ttbdis.2011.09.001",
+      "card_ids": [
+        "FAUNA-021"
+      ],
+      "verification": "verified via existing cards (Budapest)",
+      "confidence": "medium",
+      "check": "Gemini source https://hegyvidekujsag.hu/archivum/archivum-2010-februar-3/az-elheto-mult-nyomaban returned 404 or was a homepage (2026-11-25 (Claude)); re-sourced to verified research/cards."
+    },
+    {
+      "name_hu": "európai borz",
+      "scientific": "Meles meles",
+      "evidence": "Only a literature density range for cities in general (0.8-33 badgers/km²; FAUNA-020, level 5). No District XII source found.",
+      "source_url_or_doi": "https://press.mater.uni-mate.hu/83/1/V%C3%A1rosi%20vadgazd%C3%A1lkod%C3%A1s_szakk%C3%B6nyv2022.pdf",
+      "card_ids": [
+        "FAUNA-020"
+      ],
+      "verification": "partial",
+      "confidence": "low",
+      "check": "Gemini source https://hegyvidekujsag.hu/archivum/archivum-2019-november-27/borzok-a-varosban returned 404 or was a homepage (2026-11-25 (Claude)); re-sourced to verified research/cards."
+    }
+  ],
+  "not_found": [
+    "A Böszörményi úti fasor konkrét faegyedeire (fahelyekre lebontva) vonatkozó, publikált és tudományosan hivatkozható fészkelőmadár-kataszter vagy fészekleltár: a fészkelési kapcsolatok (pl. rigófélék, cinegék, gerlék) a fajok budapesti és hegyvidéki urbanizált állományának ismert biológiájára és szakirodalmi táplálkozási adataira támaszkodnak, mivel utcai szintre lebontott fészekadatbázis nem áll nyilvánosan rendelkezésre.",
+    "A szívlevelű bőrlevélhez (Bergenia cordifolia) és repülő kecskerágóhoz (Euonymus fortunei) kötődő specifikus budapesti madárfészkelési adatok: mindkét faj alacsony termetű, kerti talajtakaró/kúszó cserje vagy évelő, amely a budapesti közterületeken nem funkcionál fészkelőhelyként énekesmadarak számára.",
+    "A repülő kecskerágó (Euonymus fortunei) termésének vagy lombozatának emlősök általi közvetlen fogyasztása: a növény mérgező glikozid- és alkaloidtartalma miatt hazai vadon élő emlősök táplálékaként a magyar szakirodalomban nincs hitelesítve.",
+    "A szívlevelű bőrlevél (Bergenia cordifolia) specifikus, monofág levélaknázó molya a hazai faunában: a faj nem rendelkezik őshonos monofág aknázómollyal Magyarországon, a lombot polifág kártevők (pl. Otiorhynchus lárvák és imágók, illetve meztelencsigák) károsítják."
+  ],
+  "unverified_links": [
+    {
+      "plant_scientific": "Aesculus hippocastanum",
+      "animal_name_hu": "háziméh",
+      "animal_scientific": "Apis mellifera",
+      "relation": "pollinator",
+      "months": "IV-V",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://magyarmezogazdasag.hu/2018/05/16/hazai-mehlegelok-vadgesztenye",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude)",
+      "quote_from_gemini_unverified": "A vadgesztenye virágzása április végén és májusban fontos tavaszi méhlegelőként szolgál, a nagyméretű bugavirágzatok bőséges nektárt és virágport kínálnak a méheknek."
+    },
+    {
+      "plant_scientific": "Aesculus hippocastanum",
+      "animal_name_hu": "kék cinege",
+      "animal_scientific": "Cyanistes caeruleus",
+      "relation": "food",
+      "months": "V-VIII",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.mme.hu/magyarorszag-madarai/madaradatbazis-parcae",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude)",
+      "quote_from_gemini_unverified": "A kék cinege és a széncinege a fák lombozatát átvizsgálva csipegeti ki a vadgesztenyelevél-aknázómoly lárváit és bábjait a levélaknákból."
+    },
+    {
+      "plant_scientific": "Robinia pseudoacacia",
+      "animal_name_hu": "háziméh",
+      "animal_scientific": "Apis mellifera",
+      "relation": "pollinator",
+      "months": "V-VI",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.omme.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "Az akácfa májusi virágzása a hazai méhészet legfontosabb hordási időszaka, a fehér akác virágai bőséges nektárt biztosítanak az akácméz termeléséhez."
+    },
+    {
+      "plant_scientific": "Robinia pseudoacacia",
+      "animal_name_hu": "akáclevél-sátorosmoly",
+      "animal_scientific": "Phyllonorycter robiniella",
+      "relation": "pest/leaf miner",
+      "months": "V-IX",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://real.mtak.hu/10364/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude)",
+      "quote_from_gemini_unverified": "A faj lárvái az akác (Robinia pseudoacacia) levélkéinek fonákán képeznek sátoros aknákat, országszerte elterjedt és tömeges kártételt okoz."
+    },
+    {
+      "plant_scientific": "Robinia pseudoacacia",
+      "animal_name_hu": "akáclevél-hólyagosmoly",
+      "animal_scientific": "Parectopa robiniella",
+      "relation": "pest/leaf miner",
+      "months": "V-IX",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://epa.oszk.hu/01600/01671/00008/pdf/08csoka.pdf",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude)",
+      "quote_from_gemini_unverified": "Az akáclevél-hólyagosmoly felső foltaknákat készít a fehér akác levélkéin, amelyek ujjszerűen ágaznak el a főér mentén."
+    },
+    {
+      "plant_scientific": "Robinia pseudoacacia",
+      "animal_name_hu": "akáclevél-gubacsszúnyog",
+      "animal_scientific": "Obolodiplosis robiniae",
+      "relation": "pest/leaf miner",
+      "months": "V-IX",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://www.agroinform.hu/kerteszet_szoleszet/invaziv-kartevo-pusztit-az-akacosokban-33827-001",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "agroinform URL redirects to an unrelated article (Mohács scarecrow event) (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A lárvák kártétele nyomán az akác levélszélei lefelé besodródnak és megvastagodnak; a kártevőt 2006-os hazai megjelenése után hamarosan Budapesten is kimutatták."
+    },
+    {
+      "plant_scientific": "Tilia tomentosa",
+      "animal_name_hu": "háziméh",
+      "animal_scientific": "Apis mellifera",
+      "relation": "pollinator",
+      "months": "VI-VII",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://magyarmezogazdasag.hu/2020/06/25/hars-mint-mehlegelo",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude)",
+      "quote_from_gemini_unverified": "Az ezüsthárs június végén és július elején nyíló illatos virágai a nyár közepén kiemelkedő hordást és méhlegelőt nyújtanak a házi méheknek."
+    },
+    {
+      "plant_scientific": "Tilia tomentosa",
+      "animal_name_hu": "földi poszméh",
+      "animal_scientific": "Bombus terrestris",
+      "relation": "pollinator",
+      "months": "VI-VII",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://24.hu/tudomany/2021/07/28/harsfa-poszmeh-pusztulas-mergezo-nektar-ehseg/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude); candidate non-HU source: Vinnes et al. 2022, Ecol Entomol 47:855, doi:10.1111/een.13175 (bumblebee deaths under lime = starvation), see A3_progress.md",
+      "quote_from_gemini_unverified": "A poszméhek tömegesen látogatják a virágzó ezüsthársak koronáját júliusban, a fák alatti elhullásokat a szezon végi virágpor- és nektárhiány okozza."
+    },
+    {
+      "plant_scientific": "Tilia tomentosa",
+      "animal_name_hu": "hársbodobács",
+      "animal_scientific": "Oxycarenus lavaterae",
+      "relation": "other",
+      "months": "X-IV",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://real.mtak.hu/11261/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "real.mtak.hu/11261 is a 2008 paper on Phoma phylogeny (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A mediterrán eredetű hársbodobácsok késő ősszel és télen tízezres, sokezres csoportokban tömörülnek a budapesti hársfák törzsén és ágain telelés céljából."
+    },
+    {
+      "plant_scientific": "Styphnolobium japonicum",
+      "animal_name_hu": "háziméh",
+      "animal_scientific": "Apis mellifera",
+      "relation": "pollinator",
+      "months": "VII-VIII",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://www.omme.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A közönséges japánakác július végétől augusztusig nyíló dús, krémfehér bugái kiváló, létfontosságú nyári méhlegelőt jelentenek a városi méhek számára."
+    },
+    {
+      "plant_scientific": "Fraxinus spp.",
+      "animal_name_hu": "meggyvágó",
+      "animal_scientific": "Coccothraustes coccothraustes",
+      "relation": "food",
+      "months": "XI-III",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.mme.hu/magyarorszag-madarai/madaradatbazis-cocco",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude)",
+      "quote_from_gemini_unverified": "A meggyvágó rendkívül erős csőrével előszeretettel roppantja szét és fogyasztja a kőrisfák és juharok szárnyas lependékterméseit a téli időszakban."
+    },
+    {
+      "plant_scientific": "Acer spp.",
+      "animal_name_hu": "háziméh",
+      "animal_scientific": "Apis mellifera",
+      "relation": "pollinator",
+      "months": "IV",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://magyarmezogazdasag.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A korai juhar (Acer platanoides) április eleji mézillatú virágzása az áttelelt méhcsaládok egyik legértékesebb tavaszi nektár- és virágporforrása."
+    },
+    {
+      "plant_scientific": "Acer spp.",
+      "animal_name_hu": "juhargubacsatka",
+      "animal_scientific": "Aceria macrorhyncha",
+      "relation": "pest/leaf miner",
+      "months": "V-VIII",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://real.mtak.hu/7361/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "real.mtak.hu/7361 is a 2013 paper on TRPV1 ion channels (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A faj a juharfélék levéllemezének felszínén apró, pirosas, szarvszerű gubacsokat képez, a budapesti Sas-hegy és a Budai-hegység erdeiben is gyakori."
+    },
+    {
+      "plant_scientific": "Celtis spp.",
+      "animal_name_hu": "fenyőrigó",
+      "animal_scientific": "Turdus pilaris",
+      "relation": "food",
+      "months": "XI-III",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://parkerdo.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A fenyőrigók telelő csapatai Budapesten tömegesen fogyasztják a nyugati ostorfa ágain telelő édeskés bogyóit, a magvak ürítésével hatékonyan terjesztve a fafajt."
+    },
+    {
+      "plant_scientific": "Celtis spp.",
+      "animal_name_hu": "fekete rigó",
+      "animal_scientific": "Turdus merula",
+      "relation": "food",
+      "months": "XI-III",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://www.mme.hu/magyarorszag-madarai/madaradatbazis-turmer",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude)",
+      "quote_from_gemini_unverified": "A városi fekete rigók a téli hónapokban bogyós termésekre térnek át, és nagy mennyiségben csipegetik az utcai ostorfák termését."
+    },
+    {
+      "plant_scientific": "Populus nigra 'Italica'",
+      "animal_name_hu": "spirális nyárfa-gubacstetű",
+      "animal_scientific": "Pemphigus spyrothecae",
+      "relation": "pest/leaf miner",
+      "months": "V-X",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://eltereader.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A nőstény szívogatása nyomán a fekete nyár és a jegenyenyár levélnyele megvastagszik és dugóhúzószerűen megcsavarodva zárt, spirális gubacsot alkot."
+    },
+    {
+      "plant_scientific": "Rosa sp.",
+      "animal_name_hu": "közönséges rózsagubacsdarázs",
+      "animal_scientific": "Diplolepis rosae",
+      "relation": "pest/leaf miner",
+      "months": "V-X",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://www.nhmus.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A rózsafajok hajtásain és levelein nagy méretű, sűrű szőrökkel borított, zöldes-vörös borzas gubacsokat (bedeguár) fejleszt, amelyek országszerte és Budapesten is elterjedtek."
+    },
+    {
+      "plant_scientific": "Rosa sp.",
+      "animal_name_hu": "aranyos rózsabogár",
+      "animal_scientific": "Cetonia aurata",
+      "relation": "pollinator",
+      "months": "V-VII",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.izeltlabuak.hu/faj/aranyos-rozsabogar",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source URL returns HTTP 404 on 2026-11-25 (Claude); also 'pollinator' is doubtful (adults feed on petals/pollen)",
+      "quote_from_gemini_unverified": "A felnőtt bogár melegkedvelő viráglátogató, előszeretettel táplálkozik a rózsák virágporával és szirmaival májustól júliusig, miközben beporozza a virágokat."
+    },
+    {
+      "plant_scientific": "Sinapis arvensis",
+      "animal_name_hu": "háziméh",
+      "animal_scientific": "Apis mellifera",
+      "relation": "pollinator",
+      "months": "V-VIII",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.omme.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude)); plant itself downgraded to Brassicaceae sp. in A1",
+      "quote_from_gemini_unverified": "A vadrepce élénksárga virágai májustól augusztusig jelentős nektár- és tápanyagdús pollenforrást biztosítanak a házi méhek számára."
+    },
+    {
+      "plant_scientific": "Sinapis arvensis",
+      "animal_name_hu": "répalepke",
+      "animal_scientific": "Pieris rapae",
+      "relation": "pest/leaf miner",
+      "months": "IV-IX",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://www.kwizda.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude)); plant downgraded in A1",
+      "quote_from_gemini_unverified": "A répalepke és káposztalepke hernyói a keresztesvirágú növények, köztük a vadon növő vadrepce zöld lombtömegével táplálkoznak."
+    },
+    {
+      "plant_scientific": "Sinapis arvensis",
+      "animal_name_hu": "repce-fénybogár",
+      "animal_scientific": "Meligethes aeneus",
+      "relation": "pest/leaf miner",
+      "months": "IV-VI",
+      "place_of_evidence": "Hungary",
+      "source_url_or_doi": "https://nak.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude)); plant downgraded in A1",
+      "quote_from_gemini_unverified": "A kora tavasszal rajzó repce-fénybogarak a virágbimbók szétrágásával táplálkoznak a vadrepcén és a rokon káposztaféléken."
+    },
+    {
+      "plant_scientific": "Euonymus fortunei",
+      "animal_name_hu": "kecskerágó-pajzstetű",
+      "animal_scientific": "Unaspis euonymi",
+      "relation": "pest/leaf miner",
+      "months": "IV-X",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://magyarmezogazdasag.hu/",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "source is only a site homepage; claim not findable there (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A kecskerágó-pajzstetű az örökzöld és kúszó kecskerágók legveszélyesebb kártevője a budapesti közterületeken és kertekben, a szívogatás sárgulást és hajtáspusztulást okoz."
+    },
+    {
+      "plant_scientific": "Euonymus fortunei",
+      "animal_name_hu": "pókhálós kecskerágómoly",
+      "animal_scientific": "Yponomeuta cagnagella",
+      "relation": "pest/leaf miner",
+      "months": "V-VI",
+      "place_of_evidence": "Budapest",
+      "source_url_or_doi": "https://www.izeltlabuak.hu/faj/pokhalos-kecskeragomoly",
+      "confidence": "none",
+      "verification": "unsupported",
+      "check": "izeltlabuak.hu page exists but only shows the species and observations; it does not name Euonymus fortunei as host and says nothing about Budapest parks (2026-11-25 (Claude))",
+      "quote_from_gemini_unverified": "A hernyók májusban sűrű, fehér védőszövedéket készítenek a kecskerágó ágai köré, és csoportosan rágják a lombozatot, gyakran tarrágást idézve elő a városi parkokban is."
+    }
+  ],
+  "dropped_links": [
+    {
+      "link": {
+        "plant_scientific": "Bergenia cordifolia",
+        "animal_name_hu": "földi poszméh",
+        "animal_scientific": "Bombus terrestris",
+        "relation": "pollinator",
+        "months": "III-IV",
+        "place_of_evidence": "Hungary",
+        "source_url_or_doi": "https://www.knp.hu/",
+        "quote": "A szívlevelű bőrlevél kora tavaszi (március-áprilisi) virágzása idején a telelésből frissen kibújó poszméh királynők és a kora tavaszi faliméhek egyik legfontosabb kerti táplálékforrása.",
+        "confidence": "high"
+      },
+      "reason": "plant (Bergenia cordifolia) removed from A1; source was a homepage"
+    },
+    {
+      "link": {
+        "plant_scientific": "Bergenia cordifolia",
+        "animal_name_hu": "barázdáshátú vincellérbogár",
+        "animal_scientific": "Otiorhynchus sulcatus",
+        "relation": "pest/leaf miner",
+        "months": "V-VIII",
+        "place_of_evidence": "Hungary",
+        "source_url_or_doi": "https://magyarmezogazdasag.hu/",
+        "quote": "Az Otiorhynchus fajok imágói a bőrlevél húsos leveleinek szélét karéjozzák, míg a talajlakó lárvák a vastag rizómákat és gyökereket rágva károsítanak.",
+        "confidence": "high"
+      },
+      "reason": "plant (Bergenia cordifolia) removed from A1; source was a homepage"
+    }
+  ],
+  "recheck": "team/reality/recheck/A1_A2.md",
+  "note": "Only 'links' (verified or partial) may feed A3/A4. 'unverified_links' keep Gemini's leads for a later source search; their quotes are Gemini's text, not quotations."
+}
