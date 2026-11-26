@@ -31,3 +31,9 @@ chat with directly. Rules from CHARTER.md, BACKLOG.md §1 and PRIORITIES.md stay
 - Reviewer ≠ author: Claude's work is reviewed by Nemotron (free); Gemini's and Nemotron's work is checked by Claude or the
   other free model.
 - One Unity at a time: only HL · Build starts Unity.
+
+## Update 2026-11-26: coordination moved to Munder Difflin
+Owner decision: only the coordinator moves; area agents stay here. The Project Manager is Munder Difflin's manager agent
+(Michael), briefed by `team/MD_PM_BRIEF.md`. It dispatches through `team/dispatch/<agent>/` files. **Every area session: when
+opened or woken, first read your `team/dispatch/<your area>/` folder, do the open tasks, and move each file to `done/`.**
+The edu PM session forwards urgent dispatches by SendMessage.
