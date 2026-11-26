@@ -33,8 +33,14 @@ namespace HL.Contracts
         public const float GridCell = 0.25f;
         /// <summary>Hour at which a new game starts (08:00 on day 1).</summary>
         public const int StartHour = 8;
-        /// <summary>Household money at the start of a new game, in Ft.</summary>
-        public const int StartMoney = 2500000;
+        /// <summary>Household money at the start of a new game, in Ft: fallback when Resources/HL/balance.json is missing.
+        /// USER-002 (owner, 2026-11-26): 1 % of the former 2,500,000 Ft.</summary>
+        public const int StartMoney = 25000;
+        /// <summary>
+        /// USER-008: the character library alternates women and men, so an appearance's gender is its parity:
+        /// even = woman, odd = man (HL.EditorTools.ResidentsBuilder keeps the library count even).
+        /// </summary>
+        public static bool AppearanceIsFemale(int appearance) { return (appearance & 1) == 0; }
         /// <summary>Daily household income in Ft, paid at <see cref="DailyIncomeHour"/>.</summary>
         public const int DailyIncome = 18000;
         /// <summary>Hour of day at which the daily income is paid.</summary>

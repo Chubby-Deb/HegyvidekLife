@@ -93,7 +93,7 @@ currency, language or characters from *The Sims* (no "Sims", "Simoleons", plumbo
   - Place with a ghost preview on a 0.25 m grid, rotate in 90° steps (R), valid/invalid tint, no overlaps, must be inside a room and not block doors; wall items snap to walls; rugs go under furniture; small items on surfaces is optional.
   - Pick up / move, sell (80 % refund), eyedropper (copy), undo/redo (Ctrl+Z / Ctrl+Shift+Z).
   - Paint walls per room (≥ 12 paints/wallpapers) and choose floors per room (≥ 8: wood, tiles, carpet…), each with a price.
-  - Budget: the household starts with 2,500,000 Ft; daily household income 18,000 Ft at 18:00; "work from home" pays 6,000 Ft per session.
+  - Budget: the household starts with 25,000 Ft (USER-002, owner 2026-11-26: 1 % of the former 2,500,000 Ft; data: Assets/Resources/HL/balance.json); daily household income 18,000 Ft at 18:00; "work from home" pays 6,000 Ft per session.
   - A sensible starter furnishing is pre-placed so every need can be met on day one.
 - Room **décor score** from item décor values, light and clutter feeds the "Lovely room" moodlet.
 - The layout (items, paints, floors, money) saves and loads with the game.

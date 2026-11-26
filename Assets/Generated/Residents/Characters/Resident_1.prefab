@@ -62,9 +62,9 @@ CapsuleCollider:
   m_Enabled: 1
   serializedVersion: 2
   m_Radius: 0.3
-  m_Height: 1.7149999
+  m_Height: 1.7849998
   m_Direction: 1
-  m_Center: {x: 0, y: 0.85749996, z: 0}
+  m_Center: {x: 0, y: 0.8924999, z: 0}
 --- !u!54 &4596956382432698433
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -128,9 +128,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: HL.Game::HL.Game.Residents.ResidentAnimatorDriver
   animator: {fileID: 8221673172038731038}
   modelRoot: {fileID: 2664280381272334180}
-  hipsHeight: 0.56579006
-  headTopAboveHeadBone: 0.48592663
-  headTopHeight: 1.7149999
+  hipsHeight: 0.5888835
+  headTopAboveHeadBone: 0.50576043
+  headTopHeight: 1.7849998
   mannequinWalkSpeed: 1.35
   mannequinHipsHeight: 0.88
   mannequinSitHipsHeight: 0.54
@@ -241,7 +241,7 @@ Transform:
   m_GameObject: {fileID: 6979252939733796366}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.8649999, z: 0}
+  m_LocalPosition: {x: 0, y: 1.9349998, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -261,15 +261,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 975503fce19a8405eb10f2ee963a4525, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.98
+      value: 1.02
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 975503fce19a8405eb10f2ee963a4525, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.98
+      value: 1.02
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 975503fce19a8405eb10f2ee963a4525, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.98
+      value: 1.02
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 975503fce19a8405eb10f2ee963a4525, type: 3}
       propertyPath: m_LocalPosition.x
@@ -382,7 +382,7 @@ PrefabInstance:
     - target: {fileID: -2049929814205202405, guid: 975503fce19a8405eb10f2ee963a4525, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: ffc847ae3b7c54f948809e792b93c263, type: 2}
+      objectReference: {fileID: 2100000, guid: dade37f1b747b439c9640b870749282f, type: 2}
     - target: {fileID: -1946453301020861864, guid: 975503fce19a8405eb10f2ee963a4525, type: 3}
       propertyPath: m_Layer
       value: 10

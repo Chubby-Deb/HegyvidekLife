@@ -80,7 +80,8 @@ namespace HL.EditorTools
             SaveAndRefresh();
 
             // 3b. EDU-1 species data (catalogue + localization table) from the team JSON; a data change needs only this step.
-            RunStep("SpeciesImporter", () => HL.EditorTools.Species.SpeciesImporter.Import());   // missing input = warning only (EDU-1 §6)
+            RunStep("SpeciesImporter", () => HL.EditorTools.Species.SpeciesImporter.Import());
+            RunStep("StreetDataImporter", HL.EditorTools.Street.StreetDataImporter.Import);   // EDU-3 data, missing = warning only   // missing input = warning only (EDU-1 §6)
             SaveAndRefresh();
 
             // 4. Main.unity with the NavMesh bake; 5. build settings (done inside SceneBuilder.Build).

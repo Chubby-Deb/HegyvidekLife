@@ -89,14 +89,24 @@ namespace HL.EditorTools
             var materials = new Material[Looks.Length];
             for (int i = 0; i < Looks.Length; i++) materials[i] = BuildSkinMaterial(Looks[i]);
 
-            int count = Looks.Length * 2;
+            // USER-008: women on even, men on odd indices (GameConstants.AppearanceIsFemale); each gender cycles its skins.
+            var female = new List<int>();
+            var male = new List<int>();
+            for (int i = 0; i < Looks.Length; i++)
+            {
+                if (materials[i] == null) continue;
+                (Looks[i].Contains("Female") ? female : male).Add(i);
+            }
+            if (female.Count == 0 || male.Count == 0) throw new InvalidOperationException(HLLog.Prefix + "ResidentsBuilder: need at least one female and one male skin");
+            int count = Looks.Length * 2;   // even, so appearance % count keeps the parity
             var prefabs = new List<GameObject>(count);
             var looks = new List<string>(count);
+            var uses = new int[Looks.Length];
             for (int n = 0; n < count; n++)
             {
-                int look = n % Looks.Length;
-                if (materials[look] == null) continue;
-                float scale = n < Looks.Length ? ScaleSetA[look] : ScaleSetB[look];
+                List<int> pool = GameConstants.AppearanceIsFemale(n) ? female : male;
+                int look = pool[(n / 2) % pool.Count];
+                float scale = uses[look]++ % 2 == 0 ? ScaleSetA[look] : ScaleSetB[look];
                 string path = CharactersDir + "/Resident_" + prefabs.Count + ".prefab";
                 GameObject prefab = BuildResidentPrefab(path, model, avatar, controller, materials[look], ring, scale, clips);
                 prefabs.Add(prefab);

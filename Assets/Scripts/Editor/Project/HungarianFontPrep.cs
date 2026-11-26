@@ -24,6 +24,11 @@ namespace HL.EditorTools
             foreach (TMP_FontAsset fallback in font.fallbackFontAssetTable)
             {
                 if (fallback == null || fallback.atlasPopulationMode == AtlasPopulationMode.Static) continue;
+                if (fallback.HasCharacters(HungarianLetters, out missing, false, false))
+                {
+                    HLLog.Info("HungarianFontPrep: '" + fallback.name + "' already has every Hungarian letter");
+                    return true;
+                }
                 string notAdded;
                 fallback.TryAddCharacters(HungarianLetters, out notAdded);
                 var so = new SerializedObject(fallback);   // no public setter in this TMP version

@@ -383,7 +383,7 @@ namespace HL.Tests.PlayMode
             Assert.IsTrue(saves.HasSave(slot), "HasSave is false right after saving");
 
             // Change everything the save covers.
-            economy.TrySpend(50000, "test");
+            Assert.IsTrue(economy.TrySpend(5000, "test"), "could not spend after saving");   // USER-002: 25,000 Ft start
             GameTestUtil.Get<ISimulation>().Tick(120f);
             registry.Household[0].SetNeed(NeedType.Fun, 90f);
             if (home.PlacedObjects.Count > 0) home.RemoveObject(home.PlacedObjects[0].Data.InstanceId);

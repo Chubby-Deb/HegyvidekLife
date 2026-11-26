@@ -367,6 +367,8 @@ namespace HL.Contracts
         public int HouseholdCount = GameConstants.HouseholdCount;
         /// <summary>Autonomous neighbours.</summary>
         public int NeighbourCount = GameConstants.NeighbourCount;
+        /// <summary>Household money at the start, in Ft (GameFlow fills it from Resources/HL/balance.json).</summary>
+        public int StartMoney = GameConstants.StartMoney;
     }
 
     // ------------------------------------------------------------------ services

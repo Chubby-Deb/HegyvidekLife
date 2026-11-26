@@ -86,7 +86,7 @@ namespace HL.Game.Boot
             LeaveBuildMode();
             try
             {
-                simulation.NewGame(new NewGameConfig { Seed = seed });
+                simulation.NewGame(new NewGameConfig { Seed = seed, StartMoney = GameBalance.Current.startMoney });
             }
             catch (Exception e)
             {

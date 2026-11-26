@@ -33,16 +33,22 @@ namespace HL.Core
         /// </summary>
         public static void Next(SimRandom rng, HashSet<string> used, string familyOverride, out string given, out string familyName)
         {
+            Next(rng, used, familyOverride, rng.Chance(0.5f), out given, out familyName);
+        }
+
+        /// <summary>Like <see cref="Next(SimRandom,HashSet{string},string,out string,out string)"/> with the given name's gender fixed (USER-008).</summary>
+        public static void Next(SimRandom rng, HashSet<string> used, string familyOverride, bool female, out string given, out string familyName)
+        {
+            string[] pool = female ? givenFemale : givenMale;
             for (int attempt = 0; attempt < 64; attempt++)
             {
-                string[] pool = rng.Chance(0.5f) ? givenFemale : givenMale;
                 given = pool[rng.Range(0, pool.Length)];
                 familyName = familyOverride ?? family[rng.Range(0, family.Length)];
                 string full = familyName + " " + given;
                 if (used.Add(full)) return;
             }
             // practically unreachable: fall back to a numbered name so ids stay unique
-            given = givenFemale[rng.Range(0, givenFemale.Length)];
+            given = pool[rng.Range(0, pool.Length)];
             familyName = (familyOverride ?? family[rng.Range(0, family.Length)]);
             int n = 2;
             while (!used.Add(familyName + " " + given + " " + n)) n++;

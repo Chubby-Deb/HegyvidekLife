@@ -42,7 +42,7 @@ To quit, press Esc and choose Quit, or press Cmd+Q. The game autosaves every 6 g
    above their heads. The **Relationships** tab (bottom right) shows how the relationship changes.
 4. **Go inside the home.** Press F1, then press V to switch between the wall display modes.
 5. **Build mode.** Press B. Choose a category, place an item on the grid (it turns red where it can't go), rotate it
-   with R, and try paints and floors for each room. Your money is shown at the top right (2,500,000 Ft at the start).
+   with R, and try paints and floors for each room. Your money is shown at the top right (25,000 Ft at the start; owner request USER-002).
 6. **Heat.** Speed the game up (3) until the afternoon. Watch heat comfort fall when a resident stands in the sun, and
    press H to see where the street is shaded.
 

@@ -122,7 +122,7 @@ namespace HL.Core
             rng.Reseed(seed);
             clock.Reset();
             weather.Refresh();
-            economy.ResetTo(GameConstants.StartMoney);
+            economy.ResetTo(Mathf.Max(0, config.StartMoney));
             relationships.Clear();
             BuildRoster(Mathf.Clamp(config.HouseholdCount, 0, 8), Mathf.Clamp(config.NeighbourCount, 0, 40));
             HLLog.Info("New game: seed " + seed + ", " + residents.Household.Count + " household, " + (residents.Count - residents.Household.Count) + " neighbours");
@@ -139,25 +139,37 @@ namespace HL.Core
             residents.Clear();
         }
 
+        /// <summary>The first <paramref name="count"/> appearance indices of one parity (0 = women, 1 = men), shuffled.</summary>
+        private List<int> ShuffledAppearances(int count, int parity)
+        {
+            var list = new List<int>(count);
+            for (int i = 0; i < count; i++) list.Add(2 * i + parity);
+            for (int i = list.Count - 1; i > 0; i--)
+            {
+                int j = rng.Range(0, i + 1);
+                int t = list[i]; list[i] = list[j]; list[j] = t;
+            }
+            return list;
+        }
+
         private void BuildRoster(int householdCount, int neighbourCount)
         {
             int total = householdCount + neighbourCount;
             var usedNames = new HashSet<string>();
             string householdFamily = NameGenerator.Family(rng);
-            var appearances = new int[total];
-            for (int i = 0; i < total; i++) appearances[i] = i;
-            for (int i = total - 1; i > 0; i--)
-            {
-                int j = rng.Range(0, i + 1);
-                int t = appearances[i]; appearances[i] = appearances[j]; appearances[j] = t;
-            }
+            // USER-008: the model's gender follows the name; even appearances are women, odd ones men (GameConstants).
+            List<int> women = ShuffledAppearances(total, 0), men = ShuffledAppearances(total, 1);
+            int nextWoman = 0, nextMan = 0;
             var traits = new List<Trait>(3);
             for (int i = 0; i < total; i++)
             {
                 bool household = i < householdCount;
                 string given, family;
-                NameGenerator.Next(rng, usedNames, household ? householdFamily : null, out given, out family);
-                var r = new Resident(this, i + 1, given, family, household, appearances[i]);
+                // USER-009: the household is a couple, a woman and a man
+                bool female = household ? i % 2 == 0 : rng.Chance(0.5f);
+                NameGenerator.Next(rng, usedNames, household ? householdFamily : null, female, out given, out family);
+                int appearance = female ? women[nextWoman++] : men[nextMan++];
+                var r = new Resident(this, i + 1, given, family, household, appearance);
                 RandomTraits(traits);
                 r.SetTraits(traits);
                 r.SetPersonalTastes(seed);

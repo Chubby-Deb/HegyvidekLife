@@ -17,7 +17,7 @@ namespace HL.Tests.EditMode.Core
             Simulation sim = CoreTestKit.NewSim();
             Assert.AreEqual(1, sim.Clock.Day);
             Assert.AreEqual(8f, sim.Clock.HourOfDay, 1e-4f);
-            Assert.AreEqual(2500000, sim.Economy.Money);
+            Assert.AreEqual(GameConstants.StartMoney, sim.Economy.Money);
             Assert.AreEqual(2, sim.Residents.Household.Count);
         }
 
@@ -150,13 +150,13 @@ namespace HL.Tests.EditMode.Core
         {
             Simulation sim = CoreTestKit.NewSim();
             CoreTestKit.RunUntilHour(sim, 17.9f);
-            Assert.AreEqual(2500000, sim.Economy.Money);
+            Assert.AreEqual(GameConstants.StartMoney, sim.Economy.Money);
             CoreTestKit.Run(sim, 10f);
-            Assert.AreEqual(2518000, sim.Economy.Money);
+            Assert.AreEqual(GameConstants.StartMoney + 18000, sim.Economy.Money);
             CoreTestKit.Run(sim, 23f * 60f);
-            Assert.AreEqual(2518000, sim.Economy.Money);
+            Assert.AreEqual(GameConstants.StartMoney + 18000, sim.Economy.Money);
             CoreTestKit.Run(sim, 60f);
-            Assert.AreEqual(2536000, sim.Economy.Money);
+            Assert.AreEqual(GameConstants.StartMoney + 36000, sim.Economy.Money);
         }
 
         [Test]
@@ -168,10 +168,10 @@ namespace HL.Tests.EditMode.Core
             SmartObject desk = CoreTestKit.AddObject(sim, SmartObjectKind.Desk, Vector3.zero);
             ActionItem item = CoreTestKit.StartUsing(sim, r, desk, InteractionIds.WorkFromHome);
             CoreTestKit.Run(sim, 60f);
-            Assert.AreEqual(2500000, sim.Economy.Money, "paid on completion");
+            Assert.AreEqual(GameConstants.StartMoney, sim.Economy.Money, "paid on completion");
             CoreTestKit.Run(sim, 61f);
             Assert.AreEqual(ActionState.Completed, item.State);
-            Assert.AreEqual(2506000, sim.Economy.Money);
+            Assert.AreEqual(GameConstants.StartMoney + 6000, sim.Economy.Money);
         }
 
         [Test]
@@ -181,7 +181,7 @@ namespace HL.Tests.EditMode.Core
             Resident r = CoreTestKit.R(sim, 1);
             SmartObject cafe = CoreTestKit.AddObject(sim, SmartObjectKind.CafeTable, Vector3.zero, SunExposure.Shade, 2);
             CoreTestKit.StartUsing(sim, r, cafe, InteractionIds.CoffeePastry);
-            Assert.AreEqual(2500000 - 1200, sim.Economy.Money);
+            Assert.AreEqual(GameConstants.StartMoney - 1200, sim.Economy.Money);
             r.ClearQueue();
             cafe.ReleaseSlot(r.Id);
 
