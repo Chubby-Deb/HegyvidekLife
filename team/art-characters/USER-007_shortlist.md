@@ -42,3 +42,32 @@ Fit: fills the elderly + occupation gap, same-author pairs make gender-by-name t
 white eyes** (reads as a silhouette, not a person), fantasy filler (52 incl. orcs, zombies). Use only the ~20 civilian models;
 the owner should see the preview before choosing between this chibi style and the realistic-ish proportions of #1/#2.
 Owner-only choice (style): chibi civilians (#6, full age range) vs flat low-poly adults (#1/#2, no elderly women/children).
+
+## Update 2026-11-26 (god's go: zip check, couple shot, age gaps)
+**Blocked: Quaternius Drive zips.** Modular Women (#1), Animated Men (#2), Animated Women (#3) are hosted on Google Drive folders; every
+file returns "Quota exceeded" (checked FBX and License.txt, 2 URL forms). Not bypassed. Folder ids for Build/owner to click by hand:
+Modular Women `1720N9IGyQHXYvtvZJzazhxtTTlz-y2Vf` (has a "Humanoid Rigs" folder), Animated Men `17LibivOaUidsQhSkcxP3YYvDr0n7wIwu`
+(Male_Casual/LongSleeve/Shirt/Suit + Smooth_ variants, 8 FBX), Animated Women `1c13R--fMqdR6r2MRlcKKsbPky0__T-yJ`
+(Female_Alternative/Casual/Dress/TankTop + Smooth_, 8 FBX). Each folder has License.txt (CC0 per pack page). Rig/clips of these stay **unverified**.
+No side-by-side couple render: Blender is not on the PATH (only Blender.app present, not driven) and #1/#2 files are not downloadable.
+
+**What I could verify (files in `candidates/`, outside `Assets/`)**
+| Source | Licence | Rig / clips (read from file) | Files |
+|---|---|---|---|
+| Quaternius Ultimate Animated Character Pack, 14 civilian FBX | CC0 (OpenGameArt page; no licence file in zip) | clips baked in each FBX; skeleton has Hips; clip list only partly read (Walk_Carry, Shoot_OneHanded seen) | `candidates/quaternius_ultimate_animated/` Casual 1-3 M/F, OldClassy M/F (elderly), Suit M/F, Worker M/F, Doctor old M/F |
+| **Gobkit** civilians (new; chibi, big heads, hair/clothes carry gender) | **CC0 1.0** (api + itch page) | all 13-joint shared skeleton; clips `Idle Walk Run Attack Death Hit Special` (capital, 30 fps), one atlas texture each; facing +Z | `candidates/gobkit/`: GrandmaShopper (elderly woman), Schoolkid, Schoolboy, Schoolgirl, BackpackPupil, BallKid, PinwheelGirl, TeddyGirl (children), Student, OfficeLady, Cashier, MarketVendor, Waitress, ClassTeacher; preview `candidates/gobkit_preview.jpg` |
+| Gobkit fauna (same licence, clips `idle attack dead walk`, 16 joints) | CC0 1.0 | verified | `candidates/gobkit/` WildBoar, Fox, Squirrel, Hedgehog, Bee. **Useful to Reality/Build for the ecology layer** (boar, fox, pollinator) |
+
+Gobkit also lists more civilian sets (office, school staff, restaurant, medical, farm, construction, police) at https://gobkit.com/api/free ;
+all CC0, direct .glb, no login. Wide fit for residents of every age. Limit: one chibi style, 13-joint skeleton, not Unity Humanoid-mapped yet.
+
+## Import list for Build (proposed; Build decides; nothing here is in Assets/)
+1. **Residents, all ages, both genders (chibi style, single coherent set):** `candidates/gobkit/*.glb` civilians above. Import glTF
+   (Unity needs a glTF importer; or convert to FBX in Blender), one skeleton -> one Animator controller with `Idle/Walk` (+`Run`).
+   Gender by name (USER-008): women = GrandmaShopper, OfficeLady, Cashier(?), Schoolgirl, PinwheelGirl, TeddyGirl, Waitress; men = Schoolboy, Student(?), BallKid(?); check each model visually before mapping (some are ambiguous at distance).
+2. **Alternative residents/couple in the less chibi flat style:** Quaternius Ultimate Animated Pack FBX in `candidates/quaternius_ultimate_animated/` (M/F pairs, elderly included, black faces).
+3. **Couple (USER-009):** god/Art QA ranked Modular Women white-tee + Animated Men light-blue tee, but their zips are not obtainable (Drive quota). Options (owner/god): (a) wait for the quota to reset and re-fetch; (b) owner downloads the two Drive folders by hand; (c) take the couple from the Quaternius Ultimate pack (Casual_Female + Casual_Male, same author, same rig, so they match side by side) or Gobkit.
+4. Licence file beside every import and a row in `docs/ASSETS.md`.
+
+## Not done
+Side-by-side render; Humanoid-rig check of #1; 20 m gender readability test (needs Unity or Blender; Build/Art QA). Teen (non-chibi) and a non-chibi elderly woman still unsourced; Universal Base Characters (#4) has teen bodies but nude bases.

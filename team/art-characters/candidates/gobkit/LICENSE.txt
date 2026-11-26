@@ -1,0 +1,1 @@
+Gobkit free packs: CC0 1.0 (public domain), per https://gobkit.com/api/free (field "license") and https://gobkit.itch.io/gobkit-free-character-pack-vol-1 ("License: CC0 1.0"). Fetched 2026-11-26.
