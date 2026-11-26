@@ -36,3 +36,7 @@
 
 # Local team tooling identifiers
 /team/tools/team.tsv
+
+# Hive dispatch folder for the Build agent (not a Unity build output)
+!team/dispatch/build/
+!team/dispatch/build/**
