@@ -76,6 +76,7 @@ namespace HL.Game.Boot
             runner = GetOrAdd<SimulationRunner>();
             GetOrAdd<HotkeyRouter>();
             Services.Register<ISpeciesService>(GetOrAdd<HL.Game.Species.SpeciesService>());   // EDU-1 species hover + journal
+            Services.Register<IStreetService>(GetOrAdd<HL.Game.Street.StreetService>());     // EDU-3 street interactions
 
             settings.Initialize(simulation, hub);
             Services.Register<ISettingsService>(settings);

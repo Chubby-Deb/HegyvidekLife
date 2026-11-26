@@ -191,7 +191,8 @@ namespace HL.Game.Boot
                     Sim = simulation.Capture(),
                     Home = CaptureHome(),
                     Settings = settings != null ? settings.Current.Clone() : new GameSettings(),
-                    Species = CaptureSpecies()
+                    Species = CaptureSpecies(),
+                    Street = CaptureStreet()
                 };
                 string json = JsonUtility.ToJson(game, true);
                 Directory.CreateDirectory(SaveDirectory);
@@ -218,6 +219,18 @@ namespace HL.Game.Boot
             {
                 HLLog.Exception("capturing the seen-species journal failed; saving it empty", e);
                 return new SpeciesJournalSave();
+            }
+        }
+
+        private static StreetStateSave CaptureStreet()
+        {
+            IStreetService street;
+            if (!Services.TryGet(out street)) return new StreetStateSave();
+            try { return street.Capture() ?? new StreetStateSave(); }
+            catch (Exception e)
+            {
+                HLLog.Exception("capturing the street plots failed; saving the start state", e);
+                return new StreetStateSave();
             }
         }
 
@@ -268,6 +281,13 @@ namespace HL.Game.Boot
             {
                 try { species.Restore(game.Species); }
                 catch (Exception e) { HLLog.Exception("restoring the seen-species journal from slot '" + slot + "' failed", e); }
+            }
+
+            IStreetService street;
+            if (Services.TryGet(out street))
+            {
+                try { street.Restore(game.Street); }
+                catch (Exception e) { HLLog.Exception("restoring the street plots from slot '" + slot + "' failed", e); }
             }
 
             HLLog.Info("loaded slot '" + slot + "' (day " + game.Sim.Clock.Day + ", " + GameConstants.FormatClock(game.Sim.Clock.MinuteOfDay) + ")");

@@ -121,6 +121,8 @@ namespace HL.Contracts
         public GameSettings Settings = new GameSettings();
         /// <summary>Seen-species journal (EDU-1 §5). Missing in older saves: then empty.</summary>
         public SpeciesJournalSave Species = new SpeciesJournalSave();
+        /// <summary>Street plots of EDU-3 (mowing, rainwater, boar). Missing in older saves: then the start state.</summary>
+        public StreetStateSave Street = new StreetStateSave();
     }
 
     /// <summary>

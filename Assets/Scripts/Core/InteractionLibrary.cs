@@ -6,7 +6,7 @@ namespace HL.Core
     /// <summary>
     /// Every advertised interaction of spec 5.4 (all <see cref="InteractionIds.All"/>) with need gains, duration, animation,
     /// price, pay and finish moodlet, and the default interactions of every <see cref="SmartObjectKind"/>. One place for
-    /// balancing. Read-only after construction.
+    /// balancing. Data-driven modules add their own interactions once with <see cref="Define"/> (EDU-3 street actions).
     /// </summary>
     public sealed class InteractionLibrary : IInteractionLibrary
     {
@@ -94,6 +94,18 @@ namespace HL.Core
         {
             string[] ids;
             return defaults.TryGetValue(kind, out ids) ? ids : none;
+        }
+
+        /// <summary>
+        /// Adds or replaces a data-driven interaction (EDU-3 street actions). Never autonomous unless the definition says so;
+        /// objects list such ids explicitly in <see cref="SmartObject.Interactions"/>.
+        /// </summary>
+        public void Define(InteractionDef def)
+        {
+            if (def == null || string.IsNullOrEmpty(def.Id)) { HLLog.Error("InteractionLibrary.Define: definition without id"); return; }
+            if (def.Gains == null) def.Gains = new NeedDelta[0];
+            if (string.IsNullOrEmpty(def.IconKey)) def.IconKey = IconKeys.Interaction(def.Id);
+            defs[def.Id] = def;
         }
 
         /// <summary>Every defined interaction (for tests and tooling).</summary>

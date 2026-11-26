@@ -394,7 +394,15 @@ namespace HL.Contracts
         /// <summary>Plant: water it.</summary>
         Plant = 25,
         /// <summary>Wardrobe: change clothes.</summary>
-        Wardrobe = 26
+        Wardrobe = 26,
+        /// <summary>EDU-3 grass strip of a plot: mow all, mosaic, leave it.</summary>
+        GrassStrip = 40,
+        /// <summary>EDU-3 paved yard of a plot: unseal to gravel or grass-grid.</summary>
+        YardSurface = 41,
+        /// <summary>EDU-3 roof gutter of a plot: rain barrel, water the garden from it.</summary>
+        Gutter = 42,
+        /// <summary>EDU-3 boar attractant on a plot (fallen fruit, green waste, pet bowl).</summary>
+        Attractant = 43
     }
 
     /// <summary>Kinds of point of interest exported from world.json. Filled by M2; used by M3 (spawning, routines) and M5 (camera).</summary>

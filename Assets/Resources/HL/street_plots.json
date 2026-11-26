@@ -1,0 +1,9 @@
+{
+  "source": "game layout, not world data (EDU-3 placeholder: world.json has no yard, roof or soil areas per plot; replace when Reality or Mechanics publish real ones)",
+  "plots": [
+    { "id": "n_south", "household": false, "yardM2": 40, "surface": "paving_on_sand", "roofM2": 30, "naturalSoilM2": 80, "fenced": false, "regime": "mow_none",   "fruit": true,  "greenWaste": false, "petBowl": false },
+    { "id": "bosz16",  "household": true,  "yardM2": 50, "surface": "asphalt",        "roofM2": 40, "naturalSoilM2": 60, "fenced": false, "regime": "mow_all",    "fruit": true,  "greenWaste": true,  "petBowl": false },
+    { "id": "n_north", "household": false, "yardM2": 30, "surface": "asphalt",        "roofM2": 25, "naturalSoilM2": 40, "fenced": false, "regime": "mow_all",    "fruit": true,  "greenWaste": false, "petBowl": true },
+    { "id": "n_north2","household": false, "yardM2": 35, "surface": "gravel",         "roofM2": 30, "naturalSoilM2": 70, "fenced": true,  "regime": "mow_mosaic", "fruit": false, "greenWaste": true,  "petBowl": false }
+  ]
+}
