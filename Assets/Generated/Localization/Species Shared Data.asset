@@ -1,0 +1,220 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Species Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Species
+  m_TableCollectionNameGuidString: a67e4b98cbe0141f1bd0cde061c62106
+  m_Entries:
+  - m_Id: 783278080
+    m_Key: species.robinia_pseudoacacia.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941376
+    m_Key: species.robinia_pseudoacacia.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941377
+    m_Key: species.robinia_pseudoacacia.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941378
+    m_Key: species.robinia_pseudoacacia.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941379
+    m_Key: species.robinia_pseudoacacia.s3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941380
+    m_Key: species.tilia_tomentosa.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941381
+    m_Key: species.tilia_tomentosa.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941382
+    m_Key: species.tilia_tomentosa.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941383
+    m_Key: species.tilia_tomentosa.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941384
+    m_Key: species.tilia_tomentosa.s3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941385
+    m_Key: species.styphnolobium_japonicum.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941386
+    m_Key: species.styphnolobium_japonicum.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941387
+    m_Key: species.styphnolobium_japonicum.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941388
+    m_Key: species.styphnolobium_japonicum.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941389
+    m_Key: species.styphnolobium_japonicum.s3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941390
+    m_Key: species.fraxinus.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941391
+    m_Key: species.fraxinus.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941392
+    m_Key: species.fraxinus.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941393
+    m_Key: species.fraxinus.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941394
+    m_Key: species.aesculus_hippocastanum.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941395
+    m_Key: species.aesculus_hippocastanum.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941396
+    m_Key: species.aesculus_hippocastanum.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941397
+    m_Key: species.aesculus_hippocastanum.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941398
+    m_Key: species.aesculus_hippocastanum.s3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941399
+    m_Key: species.aesculus_hippocastanum.s4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941400
+    m_Key: species.populus_nigra_italica.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941401
+    m_Key: species.populus_nigra_italica.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941402
+    m_Key: species.cameraria_ohridella.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941403
+    m_Key: species.cameraria_ohridella.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941404
+    m_Key: species.cameraria_ohridella.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941405
+    m_Key: species.cameraria_ohridella.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941406
+    m_Key: species.unknown_street_tree.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 888135680
+    m_Key: species.unknown_street_tree.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 888135681
+    m_Key: species.unknown_street_tree.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 888135682
+    m_Key: species.unknown_street_tree.s3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152648609792
+    m_Key: species.tilia.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387008
+    m_Key: species.tilia.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387009
+    m_Key: species.tilia.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387010
+    m_Key: species.tilia.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387011
+    m_Key: species.tilia.s3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387012
+    m_Key: species.acer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387013
+    m_Key: species.acer.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387014
+    m_Key: species.acer.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387015
+    m_Key: species.acer.s2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387016
+    m_Key: species.celtis.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387017
+    m_Key: species.celtis.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387018
+    m_Key: species.celtis.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387019
+    m_Key: species.celtis.s2
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3175698044329132056
+  references:
+    version: 2
+    RefIds:
+    - rid: 3175698044329132056
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795693834823

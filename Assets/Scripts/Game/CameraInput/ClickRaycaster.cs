@@ -49,8 +49,23 @@ namespace HL.Game.CameraInput
         /// <summary>Resolves the ray; false when nothing clickable was hit.</summary>
         public bool Resolve(Ray ray, bool useCache, out ClickHit result)
         {
+            bool crown;
+            Vector3 centre;
+            return Resolve(ray, useCache, false, out result, out crown, out centre);
+        }
+
+        /// <summary>
+        /// Same as <see cref="Resolve(Ray, bool, out ClickHit)"/>; with <paramref name="includeCrowns"/> the same raycast also
+        /// reports the nearest tree crown (sphere collider on <see cref="Layers.Shade"/>, EDU-1 species hover) that lies in
+        /// front of the resolved target. Crowns never become click targets.
+        /// </summary>
+        public bool Resolve(Ray ray, bool useCache, bool includeCrowns, out ClickHit result, out bool crownHit, out Vector3 crownCentre)
+        {
             result = default;
-            int n = Physics.RaycastNonAlloc(ray, hits, MaxDistance, Layers.ClickMask, QueryTriggerInteraction.Collide);
+            crownHit = false;
+            crownCentre = default;
+            int mask = includeCrowns ? Layers.ClickMask | (1 << Layers.Shade) : Layers.ClickMask;
+            int n = Physics.RaycastNonAlloc(ray, hits, MaxDistance, mask, QueryTriggerInteraction.Collide);
             if (n <= 0) return false;
             SortByDistance(n);
 
@@ -58,6 +73,16 @@ namespace HL.Game.CameraInput
             {
                 Collider col = hits[i].collider;
                 if (col == null) continue;
+                if (includeCrowns && col.gameObject.layer == Layers.Shade)
+                {
+                    var sphere = col as SphereCollider;
+                    if (!crownHit && sphere != null)
+                    {
+                        crownHit = true;
+                        crownCentre = sphere.transform.TransformPoint(sphere.center);
+                    }
+                    continue;
+                }
                 IClickTarget target = useCache ? Lookup(col) : col.GetComponentInParent<IClickTarget>();
                 if (IsAlive(target))
                 {

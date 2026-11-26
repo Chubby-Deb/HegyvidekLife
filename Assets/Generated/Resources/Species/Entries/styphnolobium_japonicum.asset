@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d05d8f66d74c444bdba78405bb38549f, type: 3}
+  m_Name: styphnolobium_japonicum
+  m_EditorClassIdentifier: HL.Game::HL.Game.Species.SpeciesEntry
+  Id: styphnolobium_japonicum
+  Scientific: Styphnolobium japonicum
+  Rank: species
+  Kind: tree
+  NameHu: "jap\xE1nak\xE1c"
+  StatusHu: "Nem \u0151shonos; sem a hazai, sem az EU inv\xE1zi\xF3s list\xE1j\xE1n nem szerepel."
+  StatusCards:
+  - SPC-003
+  - SPC-002
+  - FLORA-025
+  SentencesHu:
+  - "2022-ben a B\xF6sz\xF6rm\xE9nyi \xFAti fasor p\xF3tl\xE1s\xE1ra tervezett f\xE1k egyike."
+  - "Szegeden egy nagy jap\xE1nak\xE1c \xE1rny\xE9k\xE1ban a h\u0151\xE9rzetet m\xE9r\u0151 PET-index 9,3 \xB0C-kal, a l\xE9gh\u0151m\xE9rs\xE9klet 0,5 \xB0C-kal volt alacsonyabb, mint a napon."
+  - "Egy szegedi m\xE9r\xE9sben a koron\xE1ja a napf\xE9ny kb. 13%-\xE1t engedte \xE1t."
+  SentenceCards:
+  - SPC-001
+  - HEAT-007
+  - HEAT-006
+  Linked: []
+  Image: {fileID: 0}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Hungarian
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-Hungarian
+  m_GUID: 96f0174dacfb6442d963be9958ad1341
+  m_SerializeEntries:
+  - m_GUID: 71815566a479348f1a8c10fdbb5e4683
+    m_Address: Species_hu
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-hu
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: ab9adc71ffaff46f6a5434e74c263aff, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: ea2ece26c0b87459797ffbae94b864c7, type: 2}
+    - {fileID: 11400000, guid: 9a1bfcff893fc47c3b5a253e01d5ab35, type: 2}
+    - {fileID: 11400000, guid: 4a2036629a1684f6ea3c87d79fd5b659, type: 2}

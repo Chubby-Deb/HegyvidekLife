@@ -211,6 +211,7 @@ namespace HL.Game.CameraInput
             AddHotkey(list, Hotkey.Cancel, "<Keyboard>/escape");
             AddHotkey(list, Hotkey.ToggleHelp, "<Keyboard>/f2");
             AddHotkey(list, Hotkey.QuickSave, "<Keyboard>/f5");
+            AddHotkey(list, Hotkey.ToggleJournal, "<Keyboard>/j");
             hotkeys = list.ToArray();
         }
 

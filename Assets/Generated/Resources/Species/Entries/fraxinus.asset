@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d05d8f66d74c444bdba78405bb38549f, type: 3}
+  m_Name: fraxinus
+  m_EditorClassIdentifier: HL.Game::HL.Game.Species.SpeciesEntry
+  Id: fraxinus
+  Scientific: Fraxinus
+  Rank: genus
+  Kind: tree
+  NameHu: "k\u0151ris"
+  StatusHu: "\u0150shonoss\xE1ga fajt\xF3l f\xFCgg: a magas k\u0151ris \u0151shonos, az amerikai k\u0151ris nem; az utcai f\xE1k faja nincs feljegyezve."
+  StatusCards:
+  - SPC-003
+  - SPC-002
+  SentencesHu:
+  - "2022-ben a B\xF6sz\xF6rm\xE9nyi \xFAti fasor p\xF3tl\xE1s\xE1ra tervezett f\xE1k egyike."
+  - "Az amerikai k\u0151risen (Fraxinus pennsylvanica) \xE9l\u0151 Aceria fraxiniflora gubacsatk\xE1t Budapest 5 budai \xE9s 9 pesti ker\xFClet\xE9ben mutatt\xE1k ki."
+  SentenceCards:
+  - SPC-001
+  - SPC-004
+  Linked: []
+  Image: {fileID: 0}

@@ -17,7 +17,11 @@
         "Unity.AI.Navigation",
         "Unity.AI.Navigation.Editor",
         "glTFast",
-        "glTFast.Editor"
+        "glTFast.Editor",
+        "Unity.Localization",
+        "Unity.Localization.Editor",
+        "Unity.Addressables",
+        "Unity.Addressables.Editor"
     ],
     "includePlatforms": [
         "Editor"

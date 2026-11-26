@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Species_hu
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: hu
+  m_SharedData: {fileID: 11400000, guid: a67e4b98cbe0141f1bd0cde061c62106, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 783278080
+    m_Localized: "feh\xE9r ak\xE1c"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941376
+    m_Localized: "Nem \u0151shonos; a 269/2007. Korm. rendelet inv\xE1zi\xF3s fajk\xE9nt sorolja fel, az EU inv\xE1zi\xF3s list\xE1j\xE1n nem szerepel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941377
+    m_Localized: "2022 el\u0151tt ebb\u0151l \xE1llt a B\xF6sz\xF6rm\xE9nyi \xFAti fasor t\xF6bbs\xE9ge; a F\u0150KERT szerint nem b\xEDrja a v\xE1rosi kl\xEDm\xE1t, ez\xE9rt nem tervezt\xE9k vissza\xFCltetni."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941378
+    m_Localized: "\xC9vgy\u0171r\u0171-vizsg\xE1latokban a sz\xE1razs\xE1got legjobban t\u0171r\u0151 v\xE1rosi f\xE1k k\xF6z\xE9 tartozott."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941379
+    m_Localized: "2014-ben Magyarorsz\xE1g erd\u0151ter\xFClet\xE9nek 24,2%-\xE1t bor\xEDtotta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941380
+    m_Localized: "ez\xFCst h\xE1rs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941381
+    m_Localized: "\u0150shonos Magyarorsz\xE1gon."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941382
+    m_Localized: "2022 november\xE9ben ez\xFCsth\xE1rsak \xFCltet\xE9s\xE9t jelentett\xE9k be a B\xF6sz\xF6rm\xE9nyi \xFAtra."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941383
+    m_Localized: "Budapesti m\xE9r\xE9sekben (2021) a h\xE1rom vizsg\xE1lt utcai fafaj k\xF6z\xFCl ennek volt a legnagyobb a fotoszint\xE9zise."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941384
+    m_Localized: "A vir\xE1gz\xF3 h\xE1rsak alatt tal\xE1lt elpusztult poszm\xE9heket egy vizsg\xE1lat f\u0151k\xE9nt \xE9hez\xE9ssel magyar\xE1zta, nem m\xE9rgez\u0151 nekt\xE1rral."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941385
+    m_Localized: "jap\xE1nak\xE1c"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941386
+    m_Localized: "Nem \u0151shonos; sem a hazai, sem az EU inv\xE1zi\xF3s list\xE1j\xE1n nem szerepel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941387
+    m_Localized: "2022-ben a B\xF6sz\xF6rm\xE9nyi \xFAti fasor p\xF3tl\xE1s\xE1ra tervezett f\xE1k egyike."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941388
+    m_Localized: "Szegeden egy nagy jap\xE1nak\xE1c \xE1rny\xE9k\xE1ban a h\u0151\xE9rzetet m\xE9r\u0151 PET-index 9,3 \xB0C-kal, a l\xE9gh\u0151m\xE9rs\xE9klet 0,5 \xB0C-kal volt alacsonyabb, mint a napon."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941389
+    m_Localized: "Egy szegedi m\xE9r\xE9sben a koron\xE1ja a napf\xE9ny kb. 13%-\xE1t engedte \xE1t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941390
+    m_Localized: "k\u0151ris"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941391
+    m_Localized: "\u0150shonoss\xE1ga fajt\xF3l f\xFCgg: a magas k\u0151ris \u0151shonos, az amerikai k\u0151ris nem; az utcai f\xE1k faja nincs feljegyezve."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941392
+    m_Localized: "2022-ben a B\xF6sz\xF6rm\xE9nyi \xFAti fasor p\xF3tl\xE1s\xE1ra tervezett f\xE1k egyike."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941393
+    m_Localized: "Az amerikai k\u0151risen (Fraxinus pennsylvanica) \xE9l\u0151 Aceria fraxiniflora gubacsatk\xE1t Budapest 5 budai \xE9s 9 pesti ker\xFClet\xE9ben mutatt\xE1k ki."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941394
+    m_Localized: "k\xF6z\xF6ns\xE9ges vadgesztenye"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941395
+    m_Localized: "Nem \u0151shonos; sem a hazai, sem az EU inv\xE1zi\xF3s list\xE1j\xE1n nem szerepel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941396
+    m_Localized: "Level\xE9ben \xE9l a vadgesztenyelev\xE9l-akn\xE1z\xF3moly, amely a lehullott levelekben telel \xE1t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941397
+    m_Localized: "Utcai f\xE1k alatt t\xF6bb lepke telelt \xE1t, mint z\xE1rt \xE1llom\xE1nyokban."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941398
+    m_Localized: "A ker\xFClet a kerti vadgeszteny\xE9k t\xF6rzsinjekt\xE1l\xE1s\xE1nak fel\xE9t megt\xE9r\xEDti."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941399
+    m_Localized: "Egy szegedi fa koron\xE1ja ny\xE1ron a napf\xE9ny 3%-\xE1t, okt\xF3ber v\xE9g\xE9n 47%-\xE1t engedte \xE1t."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941400
+    m_Localized: "jegenyeny\xE1r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941401
+    m_Localized: "Az \u0151shonos fekete ny\xE1r \xFCltetett fajt\xE1ja."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941402
+    m_Localized: "vadgesztenyelev\xE9l-akn\xE1z\xF3moly"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941403
+    m_Localized: "Molylepke, amelynek herny\xF3i a vadgesztenye level\xE9ben \xE9lnek."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941404
+    m_Localized: "\xC9vente h\xE1rom nemzed\xE9ke fejl\u0151d\xF6tt ki (Keszthely, 1995); b\xE1bk\xE9nt a lehullott levelekben telel."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941405
+    m_Localized: "A telel\u0151 b\xE1bok kb. 59%-a \xE9lte t\xFAl a telet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883941406
+    m_Localized: Utcai sorfa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 888135680
+    m_Localized: "Ennek a f\xE1nak a faja nincs feljegyezve."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 888135681
+    m_Localized: "A fasor 2022 el\u0151tt t\xF6bbs\xE9g\xE9ben feh\xE9r ak\xE1cb\xF3l \xE1llt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 888135682
+    m_Localized: "2022 tavasz\xE1n a kiv\xE1gott f\xE1k hely\xE9re z\xF6m\xE9ben h\xE1rs, jap\xE1nak\xE1c \xE9s k\u0151ris \xFCltet\xE9s\xE9t tervezt\xE9k, novemberben pedig ez\xFCsth\xE1rsak \xFCltet\xE9s\xE9t jelentett\xE9k be."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152648609792
+    m_Localized: "h\xE1rs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387008
+    m_Localized: "\u0150shonoss\xE1ga fajt\xF3l f\xFCgg: az ez\xFCst h\xE1rs \u0151shonos Magyarorsz\xE1gon; az utcai f\xE1k faja nincs feljegyezve."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387009
+    m_Localized: "A ker\xFClet fasorainak jellemz\u0151 fafajai k\xF6z\xE9 tartozik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387010
+    m_Localized: "2022-ben a B\xF6sz\xF6rm\xE9nyi \xFAti fasor p\xF3tl\xE1s\xE1ra tervezett f\xE1k egyike."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387011
+    m_Localized: "A vir\xE1gz\xF3 h\xE1rsak alatt tal\xE1lt elpusztult poszm\xE9heket egy vizsg\xE1lat f\u0151k\xE9nt \xE9hez\xE9ssel magyar\xE1zta, nem m\xE9rgez\u0151 nekt\xE1rral."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387012
+    m_Localized: juhar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387013
+    m_Localized: "\u0150shonoss\xE1ga fajt\xF3l f\xFCgg: a korai \xE9s a mezei juhar \u0151shonos, a z\xF6ld juhar inv\xE1zi\xF3s (269/2007. Korm. rendelet); az utcai f\xE1k faja nincs feljegyezve."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387014
+    m_Localized: "A ker\xFClet fasorainak jellemz\u0151 fafajai k\xF6z\xE9 tartozik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387015
+    m_Localized: "Budapesti m\xE9r\xE9sekben (2021) a korai juhar fotoszint\xE9zise az ez\xFCst h\xE1rs \xE9s a magas k\u0151ris k\xF6z\xF6tt volt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387016
+    m_Localized: ostorfa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387017
+    m_Localized: "A nyugati ostorfa nem \u0151shonos Magyarorsz\xE1gon, de a 269/2007. Korm. rendelet inv\xE1zi\xF3s list\xE1j\xE1n nem szerepel; az utcai f\xE1k faja nincs feljegyezve."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387018
+    m_Localized: "A ker\xFClet fasorainak jellemz\u0151 fafajai k\xF6z\xE9 tartozik."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63152665387019
+    m_Localized: "Egy szegedi m\xE9r\xE9sben a n\xE9gy vizsg\xE1lt fa k\xF6z\xFCl a nyugati ostorfa \xE1rny\xE9kolt a legjobban: koron\xE1ja a napf\xE9ny medi\xE1nban 4%-\xE1t engedte \xE1t."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

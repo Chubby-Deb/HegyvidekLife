@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d05d8f66d74c444bdba78405bb38549f, type: 3}
+  m_Name: robinia_pseudoacacia
+  m_EditorClassIdentifier: HL.Game::HL.Game.Species.SpeciesEntry
+  Id: robinia_pseudoacacia
+  Scientific: Robinia pseudoacacia
+  Rank: species
+  Kind: tree
+  NameHu: "feh\xE9r ak\xE1c"
+  StatusHu: "Nem \u0151shonos; a 269/2007. Korm. rendelet inv\xE1zi\xF3s fajk\xE9nt sorolja fel, az EU inv\xE1zi\xF3s list\xE1j\xE1n nem szerepel."
+  StatusCards:
+  - SPC-002
+  - SPC-003
+  - FLORA-025
+  SentencesHu:
+  - "2022 el\u0151tt ebb\u0151l \xE1llt a B\xF6sz\xF6rm\xE9nyi \xFAti fasor t\xF6bbs\xE9ge; a F\u0150KERT szerint nem b\xEDrja a v\xE1rosi kl\xEDm\xE1t, ez\xE9rt nem tervezt\xE9k vissza\xFCltetni."
+  - "\xC9vgy\u0171r\u0171-vizsg\xE1latokban a sz\xE1razs\xE1got legjobban t\u0171r\u0151 v\xE1rosi f\xE1k k\xF6z\xE9 tartozott."
+  - "2014-ben Magyarorsz\xE1g erd\u0151ter\xFClet\xE9nek 24,2%-\xE1t bor\xEDtotta."
+  SentenceCards:
+  - SPC-001
+  - HEAT-019
+  - FLORA-010
+  Linked: []
+  Image: {fileID: 0}

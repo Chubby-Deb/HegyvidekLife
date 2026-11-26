@@ -13,7 +13,8 @@
         "Unity.InputSystem.TestFramework",
         "Unity.TextMeshPro",
         "UnityEngine.UI",
-        "Unity.AI.Navigation"
+        "Unity.AI.Navigation",
+        "Unity.Localization"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

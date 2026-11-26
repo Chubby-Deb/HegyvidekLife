@@ -22,6 +22,9 @@ namespace HL.Game.UI
         private LayoutElement labelLayout;
         private UiTooltipTrigger owner;
         private string worldText;
+        private string speciesText;
+        private Image speciesImage;
+        private Sprite speciesSprite;
         private string shownText;
         private float refreshTimer;
         private IInputService input;
@@ -41,6 +44,13 @@ namespace HL.Game.UI
             var fitter = box.gameObject.AddComponent<ContentSizeFitter>();
             fitter.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
             fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+            // EDU-1 species card: optional A5 illustration above the text (hidden when there is none: no empty frame)
+            speciesImage = kit.Image(box, "SpeciesImage", null, Color.white);
+            speciesImage.preserveAspect = true;
+            var imageLayout = speciesImage.gameObject.AddComponent<LayoutElement>();
+            imageLayout.preferredHeight = 120f;
+            imageLayout.preferredWidth = 160f;
+            speciesImage.gameObject.SetActive(false);
             label = kit.Label(box, "Text", string.Empty, UiTheme.SmallSize + 1f, UiTheme.Text, UiAlign.TopLeft, true);
             labelLayout = label.gameObject.AddComponent<LayoutElement>();
             box.gameObject.SetActive(false);
@@ -64,6 +74,7 @@ namespace HL.Game.UI
             hub = Services.Events;
             hub.Subscribe<HoverChanged>(OnHover);
             hub.Subscribe<BuildModeChanged>(OnBuildMode);
+            hub.Subscribe<SpeciesHoverChanged>(OnSpecies);
             subscribed = true;
         }
 
@@ -72,14 +83,24 @@ namespace HL.Game.UI
             if (!subscribed) return;
             hub.Unsubscribe<HoverChanged>(OnHover);
             hub.Unsubscribe<BuildModeChanged>(OnBuildMode);
+            hub.Unsubscribe<SpeciesHoverChanged>(OnSpecies);
         }
+
+        private void OnSpecies(SpeciesHoverChanged e)
+        {
+            speciesText = e.Card != null ? HL.Game.Species.SpeciesService.Format(e.Card) : null;
+            speciesSprite = e.Card != null ? e.Card.Image : null;
+        }
+
+        /// <summary>The text the tooltip shows right now, or null when hidden (tests).</summary>
+        public string ShownText { get { return box != null && box.gameObject.activeSelf ? label.Text : null; } }
 
         private void OnHover(HoverChanged e)
         {
             worldText = e.TargetKind == ClickTargetKind.None || e.TargetKind == ClickTargetKind.Ground ? null : e.DisplayName;
         }
 
-        private void OnBuildMode(BuildModeChanged e) { worldText = null; }
+        private void OnBuildMode(BuildModeChanged e) { worldText = null; speciesText = null; speciesSprite = null; }
 
         private void Update()
         {
@@ -98,10 +119,13 @@ namespace HL.Game.UI
                 }
                 text = shownText;
             }
-            else if (worldText != null && input != null && !input.IsPointerOverUI)
+            else if (input != null && !input.IsPointerOverUI)
             {
-                text = worldText;
+                text = worldText ?? speciesText;
             }
+            Sprite sprite = owner == null && worldText == null && text != null ? speciesSprite : null;
+            if (speciesImage != null && speciesImage.sprite != sprite) speciesImage.sprite = sprite;
+            if (speciesImage != null && speciesImage.gameObject.activeSelf != (sprite != null)) speciesImage.gameObject.SetActive(sprite != null);
 
             if (string.IsNullOrEmpty(text))
             {
@@ -122,7 +146,9 @@ namespace HL.Game.UI
         {
             if (input == null || canvasRect == null) return;
             Vector2 local;
-            if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(canvasRect, input.PointerPosition, null, out local)) return;
+            Canvas root = canvasRect.GetComponentInParent<Canvas>();
+            Camera cam = root != null && root.renderMode != RenderMode.ScreenSpaceOverlay ? root.worldCamera : null; // camera-space during screenshots
+            if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(canvasRect, input.PointerPosition, cam, out local)) return;
             Rect area = canvasRect.rect;
             Vector2 p = local - area.min + Offset; // position from the canvas' bottom-left corner
             Vector2 size = box.rect.size;

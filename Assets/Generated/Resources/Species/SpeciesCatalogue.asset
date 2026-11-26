@@ -1,0 +1,788 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd65ec080cd724da894342a2caedecdb, type: 3}
+  m_Name: SpeciesCatalogue
+  m_EditorClassIdentifier: HL.Game::HL.Game.Species.SpeciesCatalogue
+  Species:
+  - {fileID: 11400000, guid: 2f94cdb3fe2c04b1d80259763568ea24, type: 2}
+  - {fileID: 11400000, guid: 86478a23cbb77464792e9b7f349f27d9, type: 2}
+  - {fileID: 11400000, guid: ad9ca7dea2fd24641a0c42be8abb600d, type: 2}
+  - {fileID: 11400000, guid: 7e9449ea74db045a98f0e05449db0911, type: 2}
+  - {fileID: 11400000, guid: c45d432b164f944c3b7ec6f570b923be, type: 2}
+  - {fileID: 11400000, guid: fe30d1fcc9570463cb09cfba60bb9cbb, type: 2}
+  - {fileID: 11400000, guid: fe3d4730f9b1f4108b3f8e6b41fe23e9, type: 2}
+  - {fileID: 11400000, guid: 44743cbedc4ae48d6b279d9268993e8e, type: 2}
+  - {fileID: 11400000, guid: d29e5a04fee6a4ea098a8a26c2fff7de, type: 2}
+  - {fileID: 11400000, guid: 7f8c4e230b30d4821abf936d7bdc8fe9, type: 2}
+  UnknownTitle: Utcai sorfa
+  UnknownSentences:
+  - "Ennek a f\xE1nak a faja nincs feljegyezve."
+  - "A fasor 2022 el\u0151tt t\xF6bbs\xE9g\xE9ben feh\xE9r ak\xE1cb\xF3l \xE1llt."
+  - "2022 tavasz\xE1n a kiv\xE1gott f\xE1k hely\xE9re z\xF6m\xE9ben h\xE1rs, jap\xE1nak\xE1c \xE9s k\u0151ris \xFCltet\xE9s\xE9t tervezt\xE9k, novemberben pedig ez\xFCsth\xE1rsak \xFCltet\xE9s\xE9t jelentett\xE9k be."
+  UnknownSources:
+  - team/reality/species/street_inventory.json not_found (no public tree cadastre, no OSM species tags)
+  - SPC-001
+  - SPC-001; MIN-014
+  StreetTrees:
+  - WorldIndex: 0
+    X: -208.052
+    Y: -390.491
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 33"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 1
+    X: -206.717
+    Y: -383.692
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 33"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 2
+    X: -203.046
+    Y: -364.07
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 33"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 3
+    X: -201.207
+    Y: -354.233
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 33"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 4
+    X: -197.531
+    Y: -334.577
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 31"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 5
+    X: -195.69
+    Y: -324.744
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 31"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 6
+    X: -194.4
+    Y: -317.862
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 31"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 7
+    X: -192.002
+    Y: -305.085
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 29"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 8
+    X: -190.106
+    Y: -295.176
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 27"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 9
+    X: -188.031
+    Y: -285.292
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 27"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 10
+    X: -186.051
+    Y: -275.649
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 27"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 11
+    X: -184.249
+    Y: -265.884
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 27"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 12
+    X: -171.795
+    Y: -197.005
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 23-25"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 13
+    X: -166.284
+    Y: -176.492
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 23-25"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 14
+    X: -161.572
+    Y: -166.158
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 23-25"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 15
+    X: -157.58
+    Y: -159.822
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 23-25"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 16
+    X: -149.193
+    Y: -148.929
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 21-23"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 17
+    X: -142.84
+    Y: -141.229
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 21-23"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 18
+    X: -136.52
+    Y: -133.535
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 21-23"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 19
+    X: -130.282
+    Y: -125.796
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 21-23"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 20
+    X: -124.027
+    Y: -117.991
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 21-23"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 21
+    X: -117.772
+    Y: -110.189
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 21-23"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 22
+    X: -109.638
+    Y: -100.044
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 19c"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 23
+    X: -105.273
+    Y: -94.598
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 19c"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 24
+    X: -99.287
+    Y: -86.867
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 19c"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 25
+    X: -87.386
+    Y: -70.845
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 19c"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 26
+    X: -81.424
+    Y: -62.816
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 19b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 27
+    X: -75.459
+    Y: -54.784
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 19b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 28
+    X: -71.233
+    Y: -49.129
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 19a"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 29
+    X: -59.014
+    Y: -33.213
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 17/d"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 30
+    X: -51.066
+    Y: -22.901
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 17/c"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 31
+    X: -44.935
+    Y: -14.988
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 17/c"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 32
+    X: -26.659
+    Y: 8.742
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 17/b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 33
+    X: -20.58
+    Y: 16.683
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 17/a"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 34
+    X: -12.636
+    Y: 27.036
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 17/a"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 35
+    X: -8.229
+    Y: 32.628
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 17/a"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 36
+    X: -2.247
+    Y: 40.343
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 17/a"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 37
+    X: 10.459
+    Y: 56.162
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 13-15"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 38
+    X: 16.68
+    Y: 63.913
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 13-15"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 39
+    X: 49.472
+    Y: 101.999
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 13-15"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 40
+    X: -192.855
+    Y: -392.52
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 44-46"
+    Assignment: spot
+    Species: robinia_pseudoacacia
+    SourceUrl: https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNi82LzE3L3dyYXBwZWRfcHJvYy8xMTY3MTEyN18wOTJiY182YTMzMzM5YTExOTRlLmpwZw
+    SourceDate: 2026-05-09
+  - WorldIndex: 41
+    X: -189.106
+    Y: -372.775
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 44-46"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 42
+    X: -185.985
+    Y: -356.068
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 44-46"
+    Assignment: spot
+    Species: tilia
+    SourceUrl: https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNi82LzE3L3dyYXBwZWRfcHJvYy8xMTY3MTEyN19kMWVmZV82YTMzMzNhM2Q4MjU2LmpwZw
+    SourceDate: 2026-05-09
+  - WorldIndex: 43
+    X: -182.308
+    Y: -336.406
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 42"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 44
+    X: -179.178
+    Y: -319.701
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 42"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 45
+    X: -174.911
+    Y: -297.213
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 40"
+    Assignment: spot
+    Species: fraxinus
+    SourceUrl: https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNi82LzE3L3dyYXBwZWRfcHJvYy8xMTY3MTEyN19iOTMyM182YTMzMzNiNGE3ODdhLmpwZw
+    SourceDate: 2026-05-09
+  - WorldIndex: 46
+    X: -170.833
+    Y: -277.53
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 38/b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 47
+    X: -151.582
+    Y: -180.831
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 36a"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 48
+    X: -144.37
+    Y: -167.613
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 34a-34b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 49
+    X: -130.395
+    Y: -150.185
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 34a-34b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 50
+    X: -117.717
+    Y: -134.583
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 30-32"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 51
+    X: -105.209
+    Y: -118.979
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 30-32"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 52
+    X: -92.68
+    Y: -103.347
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 30-32"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 53
+    X: -78.679
+    Y: -84.783
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 28"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 54
+    X: -68.544
+    Y: -71.135
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 28"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 55
+    X: -46.278
+    Y: -41.75
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 28"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 56
+    X: -32.232
+    Y: -23.574
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 28"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 57
+    X: -21.812
+    Y: -10.093
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 18"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 58
+    X: -7.823
+    Y: 8.176
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 18"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 59
+    X: 18.503
+    Y: 41.856
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 18"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 60
+    X: 87.307
+    Y: 154.605
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 8"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 61
+    X: 78.585
+    Y: 163.157
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 9-11"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 62
+    X: 90.804
+    Y: 164.367
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 8"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 63
+    X: 82.512
+    Y: 173.395
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 9-11"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 64
+    X: 98.52
+    Y: 185.045
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 8"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 65
+    X: 90.35
+    Y: 194.116
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 9-11"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 66
+    X: 102.503
+    Y: 195.278
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 6"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 67
+    X: 94.354
+    Y: 204.368
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 9-11"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 68
+    X: 98.359
+    Y: 214.613
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 7"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 69
+    X: 110.513
+    Y: 215.767
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 6"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 70
+    X: 102.364
+    Y: 224.858
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 7"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 71
+    X: 114.519
+    Y: 226.012
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 6"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 72
+    X: 106.369
+    Y: 235.103
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 5/b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 73
+    X: 110.374
+    Y: 245.348
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 3/d"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 74
+    X: 122.529
+    Y: 246.504
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 75
+    X: 114.379
+    Y: 255.596
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 3/d"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 76
+    X: 126.533
+    Y: 256.718
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 77
+    X: 122.5
+    Y: 276.07
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 3b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 78
+    X: 134.661
+    Y: 277.152
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 79
+    X: 126.566
+    Y: 286.291
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 3b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 80
+    X: 138.727
+    Y: 287.373
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 81
+    X: 134.697
+    Y: 306.733
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 3b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 82
+    X: 146.858
+    Y: 307.815
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 83
+    X: 138.766
+    Y: 316.958
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 3b"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 84
+    X: 150.927
+    Y: 317.988
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 85
+    X: 146.965
+    Y: 337.362
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 3A"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 86
+    X: 159.149
+    Y: 338.392
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 87
+    X: 163.21
+    Y: 348.735
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 88
+    X: 167.251
+    Y: 358.76
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 89
+    X: 163.478
+    Y: 378.203
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 3A"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 90
+    X: 191.426
+    Y: 404.497
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 91
+    X: 199.066
+    Y: 410.938
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 1239
+    X: 216.501
+    Y: 413.915
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 4"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  - WorldIndex: 1353
+    X: -206.836
+    Y: -423.83
+    Address: "B\xF6sz\xF6rm\xE9nyi \xFAt 44-46"
+    Assignment: unknown
+    Species: 
+    SourceUrl: 
+    SourceDate: 
+  ImportNote: '2026-11-26: 10 species, 94 street trees (94 matched, 3 with species, 3 from tree_positions.json)'

@@ -182,3 +182,10 @@
   (HomeOccluder()), accept only that collider among non-Buildings hits. Details in docs/requests/USER-001-camera-home-only-zoom.md (DONE).
 - PlayerSmokeCheck gained OcclusionProbe (USER-001 in the built player). Built player smoke: SMOKE RESULT OK (15 checks,
   0 errors, 0 exceptions, Player.log without warnings). PlayMode Screenshots+Smoke 11/11, Logs/screens refreshed.
+
+## EDU-1 species hover (2026-11-26, hive Build agent build-mwxhrczj, continuing the desktop session's tree)
+- Species re-imported from the 15:52 data (10 species, 94 street trees matched, 3 with species from tree_positions.json; String Table 'Species' hu).
+- T06b fix (test): the count regex matched the decree number "269/2007." in sourced hover text; decree numbers are stripped before the check and words got \b boundaries ("pont" no longer matches "időpont").
+- UiTooltip.Position: in camera-space canvases (screenshot capture) the pointer is converted with the canvas camera; before, the card was placed off-screen and hover_01.png showed no card. T11 now re-queues the pointer in capture pixels and asserts the card is shown at capture time.
+- check.sh --tests OK; EditMode 173/173 (+4 WIN-1 tests red by design, not EDU-1); PlayMode EDU-1 9/9 (SpeciesHoverTests 6 + Requests.Edu1 3). Screens: docs/edu/visual/edu1/hover_01.png, hover_02_not_recorded.png, journal_01.png.
+- Reviewer pass (--role reviewer) pending: free cap until 2026-11-27 00:00 UTC.

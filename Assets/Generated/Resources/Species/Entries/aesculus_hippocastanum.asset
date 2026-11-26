@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d05d8f66d74c444bdba78405bb38549f, type: 3}
+  m_Name: aesculus_hippocastanum
+  m_EditorClassIdentifier: HL.Game::HL.Game.Species.SpeciesEntry
+  Id: aesculus_hippocastanum
+  Scientific: Aesculus hippocastanum
+  Rank: species
+  Kind: tree
+  NameHu: "k\xF6z\xF6ns\xE9ges vadgesztenye"
+  StatusHu: "Nem \u0151shonos; sem a hazai, sem az EU inv\xE1zi\xF3s list\xE1j\xE1n nem szerepel."
+  StatusCards:
+  - SPC-003
+  - SPC-002
+  - FLORA-025
+  SentencesHu:
+  - "Level\xE9ben \xE9l a vadgesztenyelev\xE9l-akn\xE1z\xF3moly, amely a lehullott levelekben telel \xE1t."
+  - "Utcai f\xE1k alatt t\xF6bb lepke telelt \xE1t, mint z\xE1rt \xE1llom\xE1nyokban."
+  - "A ker\xFClet a kerti vadgeszteny\xE9k t\xF6rzsinjekt\xE1l\xE1s\xE1nak fel\xE9t megt\xE9r\xEDti."
+  - "Egy szegedi fa koron\xE1ja ny\xE1ron a napf\xE9ny 3%-\xE1t, okt\xF3ber v\xE9g\xE9n 47%-\xE1t engedte \xE1t."
+  SentenceCards:
+  - INSECT-019
+  - INSECT-022
+  - INSECT-006
+  - HEAT-006
+  Linked:
+  - cameraria_ohridella
+  Image: {fileID: 0}

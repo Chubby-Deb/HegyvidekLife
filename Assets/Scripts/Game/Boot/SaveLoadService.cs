@@ -190,7 +190,8 @@ namespace HL.Game.Boot
                     SavedAt = DateTime.UtcNow.ToString("o", CultureInfo.InvariantCulture),
                     Sim = simulation.Capture(),
                     Home = CaptureHome(),
-                    Settings = settings != null ? settings.Current.Clone() : new GameSettings()
+                    Settings = settings != null ? settings.Current.Clone() : new GameSettings(),
+                    Species = CaptureSpecies()
                 };
                 string json = JsonUtility.ToJson(game, true);
                 Directory.CreateDirectory(SaveDirectory);
@@ -206,6 +207,18 @@ namespace HL.Game.Boot
             }
             hub.Publish(new GameSaved(slot, ok));
             return ok;
+        }
+
+        private static SpeciesJournalSave CaptureSpecies()
+        {
+            ISpeciesService species;
+            if (!Services.TryGet(out species)) return new SpeciesJournalSave();
+            try { return species.Capture() ?? new SpeciesJournalSave(); }
+            catch (Exception e)
+            {
+                HLLog.Exception("capturing the seen-species journal failed; saving it empty", e);
+                return new SpeciesJournalSave();
+            }
         }
 
         /// <inheritdoc/>
@@ -249,6 +262,13 @@ namespace HL.Game.Boot
             else HLLog.Warn("no IBuildService registered: the home layout of slot '" + slot + "' was not restored");
 
             if (settings != null && game.Settings != null) settings.Apply(game.Settings);
+
+            ISpeciesService species;
+            if (Services.TryGet(out species))
+            {
+                try { species.Restore(game.Species); }
+                catch (Exception e) { HLLog.Exception("restoring the seen-species journal from slot '" + slot + "' failed", e); }
+            }
 
             HLLog.Info("loaded slot '" + slot + "' (day " + game.Sim.Clock.Day + ", " + GameConstants.FormatClock(game.Sim.Clock.MinuteOfDay) + ")");
             if (flow != null) flow.EnterPlaying(false);

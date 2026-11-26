@@ -119,6 +119,8 @@ namespace HL.Contracts
         public HomeLayoutSave Home = new HomeLayoutSave();
         /// <summary>Settings (M9).</summary>
         public GameSettings Settings = new GameSettings();
+        /// <summary>Seen-species journal (EDU-1 §5). Missing in older saves: then empty.</summary>
+        public SpeciesJournalSave Species = new SpeciesJournalSave();
     }
 
     /// <summary>

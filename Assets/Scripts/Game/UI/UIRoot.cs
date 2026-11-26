@@ -32,6 +32,7 @@ namespace HL.Game.UI
         private SettingsMenu settingsMenu;
         private LoadMenu loadMenu;
         private HelpOverlay help;
+        private SpeciesJournalWindow journal;
         private ConfirmDialog confirm;
 
         private bool subscribed;
@@ -108,6 +109,7 @@ namespace HL.Game.UI
             settingsMenu = AddPanel<SettingsMenu>(modal);
             loadMenu = AddPanel<LoadMenu>(modal);
             help = AddPanel<HelpOverlay>(modal);
+            journal = AddPanel<SpeciesJournalWindow>(modal);
             confirm = AddPanel<ConfirmDialog>(modal);
         }
 
@@ -249,6 +251,7 @@ namespace HL.Game.UI
         private void OnHotkey(HotkeyPressed e)
         {
             if (e.Key == Hotkey.ToggleHelp) { ToggleHelp(); return; }
+            if (e.Key == Hotkey.ToggleJournal) { ToggleJournal(); return; }
             if (e.Key != Hotkey.Cancel) return;
             if (ctx.IsBuildMode && !modals.AnyOpen) return; // M7 handles Escape in build mode
             HandleCancel();
@@ -261,11 +264,24 @@ namespace HL.Game.UI
             if (loadMenu.IsOpen) { loadMenu.Close(); return; }
             if (settingsMenu.IsOpen) { settingsMenu.Close(); return; }
             if (help.IsOpen) { help.Close(); return; }
+            if (journal.IsOpen) { journal.Close(); return; }
             if (pauseMenu.IsOpen) { pauseMenu.Close(); return; }
             if (phase == GamePhase.Playing && !ctx.IsBuildMode) OpenPauseMenu();
         }
 
         // ------------------------------------------------------------------ API for panels
+
+        /// <summary>Opens or closes the seen-species journal (J, EDU-1 §5). Only while playing.</summary>
+        public void ToggleJournal()
+        {
+            if (journal.IsOpen) { journal.Close(); return; }
+            if (phase != GamePhase.Playing || ctx.IsBuildMode) return;
+            contextMenu.Close(false);
+            journal.Open();
+        }
+
+        /// <summary>The journal window (tests).</summary>
+        public SpeciesJournalWindow Journal { get { return journal; } }
 
         /// <summary>Opens or closes the help overlay (F2).</summary>
         public void ToggleHelp()

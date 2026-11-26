@@ -74,6 +74,7 @@ namespace HL.Game.Boot
             flow = GetOrAdd<GameFlow>();
             runner = GetOrAdd<SimulationRunner>();
             GetOrAdd<HotkeyRouter>();
+            Services.Register<ISpeciesService>(GetOrAdd<HL.Game.Species.SpeciesService>());   // EDU-1 species hover + journal
 
             settings.Initialize(simulation, hub);
             Services.Register<ISettingsService>(settings);

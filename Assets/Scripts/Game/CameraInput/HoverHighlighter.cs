@@ -39,6 +39,7 @@ namespace HL.Game.CameraInput
         private InputRouter input;
         private ClickResolver resolver;
         private ClickRaycaster raycaster;
+        private ISpeciesService species;
         private Camera cam;
 
         private IClickTarget hovered;
@@ -109,7 +110,13 @@ namespace HL.Game.CameraInput
             bool active = input != null && !input.IsBlocked && !input.IsPointerOverUI && !input.IsCameraDragging
                           && (resolver == null || resolver.LiveModeActive);
             ClickHit hit = default;
-            bool found = active && raycaster.Resolve(input.PointerRay, true, out hit) && hit.Target != null && hit.Kind != ClickTargetKind.Ground;
+            bool crown = false;
+            Vector3 crownCentre = default;
+            bool found = active && raycaster.Resolve(input.PointerRay, true, true, out hit, out crown, out crownCentre)
+                         && hit.Target != null && hit.Kind != ClickTargetKind.Ground;
+            // EDU-1: the same ray reports the nearest tree crown; residents and objects keep priority over the tree card
+            if (species == null) Services.TryGet(out species);
+            if (species != null) species.SetHoveredCrown(active && !found && crown, crownCentre);
             if (!found)
             {
                 if (hovered != null || hoveredKind != ClickTargetKind.None) SetHovered(null, default);

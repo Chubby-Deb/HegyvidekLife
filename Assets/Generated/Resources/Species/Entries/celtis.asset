@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d05d8f66d74c444bdba78405bb38549f, type: 3}
+  m_Name: celtis
+  m_EditorClassIdentifier: HL.Game::HL.Game.Species.SpeciesEntry
+  Id: celtis
+  Scientific: Celtis
+  Rank: genus
+  Kind: tree
+  NameHu: ostorfa
+  StatusHu: "A nyugati ostorfa nem \u0151shonos Magyarorsz\xE1gon, de a 269/2007. Korm. rendelet inv\xE1zi\xF3s list\xE1j\xE1n nem szerepel; az utcai f\xE1k faja nincs feljegyezve."
+  StatusCards:
+  - SPC-006
+  SentencesHu:
+  - "A ker\xFClet fasorainak jellemz\u0151 fafajai k\xF6z\xE9 tartozik."
+  - "Egy szegedi m\xE9r\xE9sben a n\xE9gy vizsg\xE1lt fa k\xF6z\xFCl a nyugati ostorfa \xE1rny\xE9kolt a legjobban: koron\xE1ja a napf\xE9ny medi\xE1nban 4%-\xE1t engedte \xE1t."
+  SentenceCards:
+  - MIN-012
+  - HEAT-006
+  Linked: []
+  Image: {fileID: 0}

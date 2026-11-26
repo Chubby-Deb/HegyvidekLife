@@ -609,7 +609,9 @@ namespace HL.Contracts
         /// <summary>F2. Handled by M8.</summary>
         ToggleHelp = 15,
         /// <summary>F5. Handled by M9 (saves to <see cref="GameConstants.ManualSaveSlot"/>).</summary>
-        QuickSave = 16
+        QuickSave = 16,
+        /// <summary>J. Opens or closes the seen-species journal "Látott fajok" (EDU-1 §5). Handled by M8.</summary>
+        ToggleJournal = 17
     }
 
     /// <summary>Style of a notification. Published by anyone in <see cref="NotificationPosted"/>; drawn by M8.</summary>

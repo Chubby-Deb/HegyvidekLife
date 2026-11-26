@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d05d8f66d74c444bdba78405bb38549f, type: 3}
+  m_Name: cameraria_ohridella
+  m_EditorClassIdentifier: HL.Game::HL.Game.Species.SpeciesEntry
+  Id: cameraria_ohridella
+  Scientific: Cameraria ohridella
+  Rank: species
+  Kind: insect
+  NameHu: "vadgesztenyelev\xE9l-akn\xE1z\xF3moly"
+  StatusHu: "Molylepke, amelynek herny\xF3i a vadgesztenye level\xE9ben \xE9lnek."
+  StatusCards:
+  - INSECT-019
+  SentencesHu:
+  - "\xC9vente h\xE1rom nemzed\xE9ke fejl\u0151d\xF6tt ki (Keszthely, 1995); b\xE1bk\xE9nt a lehullott levelekben telel."
+  - "A telel\u0151 b\xE1bok kb. 59%-a \xE9lte t\xFAl a telet."
+  SentenceCards:
+  - INSECT-019
+  - INSECT-021
+  Linked: []
+  Image: {fileID: 0}
