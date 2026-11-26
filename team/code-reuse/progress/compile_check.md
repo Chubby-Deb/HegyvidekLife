@@ -1,0 +1,6 @@
+# Compile check, Unity 6000.6.8f1 (hive Build build-mwxhrczj, 2026-11-26)
+Run: manifest + scratch editor smoke script (`-executeMethod`, script deleted after), log `Logs/reuse_check.log`; `tools/check.sh --tests` OK afterwards. No `warning CS` / `error CS` from any package.
+- `com.unity.localization` 1.5.14 (registry): OK. Resolves, compiles; `hu` locale exists (`Assets/Generated/Localization/hu.asset`, made by the EDU-1 importer) and is found by `LocalizationEditorSettings.GetLocale("hu")`.
+- `com.unity.splines` 2.9.2 (registry): OK. `SplineContainer` + `SplineExtrude` built a 336-vertex mesh, no errors.
+- `com.unity.cinemachine` "3.1.8" in the manifest: OK, BUT Unity 6.6 resolves it as the **built-in core package 6.6.0** (packages-lock: source builtin), not registry 3.1.8. `CinemachineCamera` + `CinemachineInputAxisController` added with no warning under the project's Input System 1.20.1. Scout: the licence verdict was for registry 3.1.8; re-check the built-in 6.6.0 package's licence files; the manifest pin is cosmetic.
+- LitMotion v2.0.2 (UPM git, pinned tag): OK. Pulled Burst 2.0.0 and Collections 6.6.0 (both built-in), Mathematics 1.4.0. `LMotion.Create(0f,1f,0.3f).Bind(...)` returned an active handle; no Burst or Unity 6 warning.
