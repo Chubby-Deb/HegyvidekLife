@@ -30,6 +30,10 @@ by text. No action is labelled good or bad, no "recommended" tag, no green tick 
   to `kevés` at once (cutting removes flowers immediately; this is the physical act, not an effect size). Visitors are shown only
   on days whose season has flowering for that strip (season data from Reality's ecology pack; until it exists: spring and summer
   days yes, autumn no). The regime carries over to the next episode.
+- **Street trees in flower (ecology pack, decided 2026-11-26):** every species whose `pollinators.cards` is non-empty in
+  `team/reality/ecology_pack_v1.json` shows `visitors` = `néhány` while flowering, **including fehér akác** (the pack's "many" is
+  changed to "some": SPC-009 ranks honey production, not visitors per tree, so no card supports ranking one species above
+  another; NS-2, EV-3). Species with `null` show no visitor state. Tree visitor states are fixed (no player action changes them).
 - **Visible:** grass height (3 steps), flower heads (3 densities), insect particles near flowers (3 densities); hover on the strip
   shows the state words and card ids.
 
