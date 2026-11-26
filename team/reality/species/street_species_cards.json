@@ -766,6 +766,186 @@
         "result": "quote/data found"
       },
       "notes": "Botanic-garden descriptions, not measurements; no Hungarian source found for the flowering months (web search 2026-11-26). Timing in Budapest may differ."
+    },
+    {
+      "id": "SPC-011",
+      "claim": "A District XII Green Office article (2023) on the bird-friendly demonstration garden in Csörsz park, made with the Hungarian bird conservation society MME, says pigeons, crows, blackbirds and redstarts forage undisturbed under the park's trees; blue tits are common in the area, black redstarts and spotted flycatchers common in the park; B-type nest boxes suit great tit, nuthatch and sparrows; a tawny owl box was added because the owl also nests in local attics.",
+      "names": {
+        "hu": [
+          "galamb",
+          "varjú",
+          "fekete rigó",
+          "házi rozsdafarkú",
+          "kék cinege",
+          "szürke légykapó",
+          "széncinege",
+          "csuszka",
+          "veréb",
+          "macskabagoly"
+        ],
+        "scientific": [
+          "Columba spp.",
+          "Corvus spp.",
+          "Turdus merula",
+          "Phoenicurus ochruros",
+          "Cyanistes caeruleus",
+          "Muscicapa striata",
+          "Parus major",
+          "Sitta europaea",
+          "Passer spp.",
+          "Strix aluco"
+        ],
+        "en": [
+          "pigeons",
+          "crows",
+          "blackbird",
+          "black redstart",
+          "blue tit",
+          "spotted flycatcher",
+          "great tit",
+          "nuthatch",
+          "sparrows",
+          "tawny owl"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "Csörsz park, District XII (about 1-2 km from Böszörményi út; not the street itself)",
+      "evidence_level": 1,
+      "source": {
+        "authors": "Hegyvidéki Zöld Iroda (with MME expert Lendvai Csaba quoted)",
+        "year": 2023,
+        "title": "Madárbarát mintakert a Csörsz parkban",
+        "journal_or_publisher": "zold.hegyvidek.hu, 2023-07-11",
+        "doi": null,
+        "url": "https://zold.hegyvidek.hu/lakossagi-programok/madarbarat-hegyvidek-220831/madarbarat-mintakert"
+      },
+      "quote": "a fák alatt, háborítatlanul „legelnek” a galambok, kutatnak eleség után a varjak, fekete rigók és rozsdafarkúak … Ilyen odúban fészkel a környéken gyakori kék cinege … Ez a típus a széncinege, a csuszka és a verebek számára optimális. A Csörsz parkban gyakori házi rozsdafarkú és a szürke légykapó",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "page fetched 2026-11-26, text extracted, quotes found",
+        "result": "quote/data found"
+      },
+      "notes": "Expert observation in a news article, not a survey or count. Species names as in the article ('veréb', 'varjú', 'galamb' unspecified)."
+    },
+    {
+      "id": "SPC-012",
+      "claim": "District XII's Green Office started the Bird-friendly Hegyvidék programme in 2022 and in early 2023 handed out 280 B-type nest boxes to district residents (one per address).",
+      "names": {
+        "hu": [
+          "madárodú"
+        ],
+        "scientific": [],
+        "en": [
+          "nest box"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "District XII",
+      "evidence_level": 1,
+      "source": {
+        "authors": "Hegyvidéki Zöld Iroda",
+        "year": 2023,
+        "title": "Madárodú a lakosságnak",
+        "journal_or_publisher": "zold.hegyvidek.hu, 2023-01-23",
+        "doi": null,
+        "url": "https://zold.hegyvidek.hu/lakossagnak/madarbarat-hegyvidek/madarodu-lakossagnak"
+      },
+      "quote": "A Hegyvidéki Zöld Iroda 2022-ben indította útjára a Madárbarát Hegyvidék programot … A program részeként 280 db „B típusú” madárodút osztunk ki a XII. kerületi lakók között.",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "page fetched 2026-11-26, quote found",
+        "result": "quote/data found"
+      },
+      "notes": "An offer (how many were taken up or occupied is not stated)."
+    },
+    {
+      "id": "SPC-013",
+      "claim": "Point counts at 72 sites in nine Hungarian and Romanian cities found bird species richness highest at forest edges and lower in city parks, with no significant difference in total abundance; insectivores declined from forest edges toward urban parks, and birds nesting higher up (e.g. cavity nesters) increased toward parks at the expense of ground nesters. Blackbird, collared dove and black redstart were indicator species of urban parks; the authors recommend keeping old trees with cavities, nest boxes at different heights and less mowing.",
+      "names": {
+        "hu": [
+          "fekete rigó",
+          "balkáni gerle",
+          "házi rozsdafarkú",
+          "házi veréb"
+        ],
+        "scientific": [
+          "Turdus merula",
+          "Streptopelia decaocto",
+          "Phoenicurus ochruros",
+          "Passer domesticus"
+        ],
+        "en": [
+          "blackbird",
+          "Eurasian collared dove",
+          "black redstart",
+          "house sparrow"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "nine cities in Hungary and Romania (Carpathian Basin)",
+      "evidence_level": 5,
+      "source": {
+        "authors": "Lakatos T., Báldi A., Gallé R., Korányi D., Kovács I., László Z., Papp E., Purger J. J., et al.",
+        "year": 2025,
+        "title": "Functional trait filtering and decline in species richness in urban parks hinder ground-breeding and insectivorous birds",
+        "journal_or_publisher": "Urban Forestry & Urban Greening 112:128988",
+        "doi": "10.1016/j.ufug.2025.128988",
+        "url": "https://real.mtak.hu/247670/1/UFUG_2025_Lakatos.pdf"
+      },
+      "quote": "Species richness peaked at forest edges and decreased from peri-urban areas toward city parks, whereas overall bird abundance did not significantly differ among habitats. The number of insectivores decreased toward urban parks from forest edges",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "full-text PDF (REAL repository) read 2026-11-26: abstract, results, discussion",
+        "result": "quote/data found"
+      },
+      "notes": "Hungarian names added by Claude (standard names). Whether Budapest is among the nine cities was not checked. Parks, not street rows."
+    },
+    {
+      "id": "SPC-014",
+      "claim": "Point counts at 100 sites in five western Hungarian cities found bird species richness fell with more sealed surface but did not change with building height, while bird abundance rose with building height; insectivorous nestling diet declined with sealing. Feral pigeon, blackbird and wood pigeon were the most common species.",
+      "names": {
+        "hu": [
+          "házi galamb",
+          "fekete rigó",
+          "örvös galamb"
+        ],
+        "scientific": [
+          "Columba livia",
+          "Turdus merula",
+          "Columba palumbus"
+        ],
+        "en": [
+          "feral pigeon",
+          "blackbird",
+          "common wood pigeon"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "five cities in western Hungary",
+      "evidence_level": 4,
+      "source": {
+        "authors": "Lakatos T., Jiménez-Albarral J. J., Purger T. J., Purger J. J., Sándor K., Seress G., et al.",
+        "year": 2026,
+        "title": "Sealed surfaces limit bird diversity, whereas tall structures may support abundance of some species, while both filter traits in urban landscapes",
+        "journal_or_publisher": "Basic and Applied Ecology 92:20-28",
+        "doi": "10.1016/j.baae.2026.03.002",
+        "url": "https://real.mtak.hu/247668/1/BAAE_2026_Lakatos.pdf"
+      },
+      "quote": "Species richness decreased with higher sealed surface, but was not affected by building height, while bird abundance increased with building height, but remained unaffected by sealed surface.",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "full-text PDF (REAL repository) read 2026-11-26: abstract and results",
+        "result": "quote/data found"
+      },
+      "notes": "Correlational; no effect size used in the game (EV-3: direction only)."
     }
   ],
   "review": {

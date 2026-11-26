@@ -53,7 +53,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": [
         {
@@ -112,7 +112,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": []
     },
@@ -143,7 +143,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": [
         {
@@ -206,7 +206,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": []
     },
@@ -230,7 +230,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": [
         {
@@ -275,7 +275,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": [
         {
@@ -321,7 +321,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": []
     },
@@ -352,7 +352,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": []
     },
@@ -383,7 +383,7 @@
       },
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": []
     },
@@ -411,7 +411,7 @@
       "leaf_fall": null,
       "birds": {
         "state": null,
-        "note": "not recorded: no verified card (bird cards are the next Reality item)"
+        "note": "no tree-species-specific bird card; use street_links.birds"
       },
       "other_links": []
     }
@@ -476,14 +476,77 @@
       ]
     },
     "birds": {
-      "state": null,
-      "note": "not recorded: no verified card"
+      "species_nearby": {
+        "list_hu": [
+          "galamb",
+          "varjú",
+          "fekete rigó",
+          "házi rozsdafarkú",
+          "kék cinege",
+          "szürke légykapó",
+          "széncinege",
+          "csuszka",
+          "veréb",
+          "macskabagoly"
+        ],
+        "cards": [
+          "SPC-011"
+        ],
+        "level": 1,
+        "note": "Csörsz park, District XII; expert observation, not a count. Use as 'birds that can appear', not as a street census."
+      },
+      "ground_foragers_under_trees": {
+        "list_hu": [
+          "galamb",
+          "varjú",
+          "fekete rigó",
+          "házi rozsdafarkú"
+        ],
+        "cards": [
+          "SPC-011"
+        ],
+        "level": 1
+      },
+      "state_default": "some",
+      "basis": "game convention (no street count; NS-2)",
+      "raises": [
+        "old trees with cavities",
+        "nest boxes (at different heights)",
+        "less mowing (more insects)"
+      ],
+      "raises_cards": [
+        "SPC-013",
+        "SPC-012"
+      ],
+      "raises_level": 5,
+      "lowers_richness": [
+        "more sealed surface"
+      ],
+      "lowers_cards": [
+        "SPC-014"
+      ],
+      "lowers_level": 4,
+      "insectivores": {
+        "note": "fewer insect-eating birds where sealing is higher / toward city centre parks",
+        "cards": [
+          "SPC-013",
+          "SPC-014"
+        ]
+      },
+      "district_programme": {
+        "note": "District XII handed out 280 nest boxes in 2023 (Bird-friendly Hegyvidék)",
+        "cards": [
+          "SPC-012"
+        ],
+        "level": 1
+      },
+      "rule": "direction only (EV-3); one action moves the state one step (NS-2)"
     }
   },
   "gaps": [
     "flowering months for lime, maple, rose, ash, poplar, horse chestnut",
     "leaf fall months except one horse chestnut",
-    "birds on the street (any species)",
-    "pollinator visitor counts on street trees (NS-2 states only)"
+    "pollinator visitor counts on street trees (NS-2 states only)",
+    "birds per tree species (only street-level bird links exist)"
   ]
 }
