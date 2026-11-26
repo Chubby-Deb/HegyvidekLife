@@ -589,6 +589,183 @@
         "result": "quote/data found"
       },
       "notes": "Native = WCVP lists Hungary without establishmentMeans; for C. occidentalis WCVP, GRIIS and DAISIE all give INTRODUCED. EU Union list status not checked for these taxa. Box elder is not recorded on Böszörményi út."
+    },
+    {
+      "id": "SPC-007",
+      "claim": "District XII's 2020 pollinator-friendly plant list recommends small-leaved and large-leaved lime, Japanese pagoda tree (japánakác), maple species (Norway, sycamore and Tatar maple named; box elder excluded) and rose species (dog rose named) as pollinator plants. White locust, horse chestnut, hackberry, ash and poplar are not on the list.",
+      "names": {
+        "hu": [
+          "kislevelű hárs",
+          "nagylevelű hárs",
+          "japánakác",
+          "juhar",
+          "zöld juhar",
+          "rózsa"
+        ],
+        "scientific": [
+          "Tilia cordata",
+          "Tilia platyphyllos",
+          "Styphnolobium japonicum",
+          "Acer spp.",
+          "Acer negundo",
+          "Rosa spp."
+        ],
+        "en": [
+          "small-leaved lime",
+          "large-leaved lime",
+          "Japanese pagoda tree",
+          "maple",
+          "box elder",
+          "rose"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "District XII (recommendation list, not a survey)",
+      "evidence_level": 1,
+      "source": {
+        "authors": "Donkó K. S., Rácz T. (NBGK), with Sütöriné Diószegi M., Csontos P., Sipos J.; Hegyvidéki Zöld Iroda",
+        "year": 2020,
+        "title": "Mit ültessünk? Beporzóbarát növények listája",
+        "journal_or_publisher": "Hegyvidéki Önkormányzat (Méhbarát Kerület program)",
+        "doi": null,
+        "url": "https://hegyvidek.hu/elet-hegyvideken/zold-hegyvidek/hzi-beporzok-lista-fuzet"
+      },
+      "quote": "Kislevelű hárs (Tilia cordata)* és Nagylevelű hárs (Tilia platyphyllos)* • Japánakác (Sophora japonica) vagy új nevén Közönséges pagodafa (Styphnolobium japonicum) … Juhar (Acer) fajok, például: Korai juhar (Acer platanoides)*, Hegyi juhar (Acer pseudoplatanus)*, Tatár juhar (Acer tataricum)*, kivéve: Zöld juhar (Acer negundo) … Rózsa (Rosa) fajok, például: Vadrózsa vagy Gyepűrózsa (Rosa canina)*",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "PDF downloaded from the URL and text extracted 2026-11-26 (pypdf); species names searched",
+        "result": "quote/data found"
+      },
+      "notes": "Same source as FLORA-015. A recommendation by experts, not a measurement of visitors. Absence from the list is not evidence of no pollinator value (white locust is Hungary's main honey plant, SPC-009). Silver lime (T. tomentosa) is not named; only T. cordata and T. platyphyllos."
+    },
+    {
+      "id": "SPC-008",
+      "claim": "The Hungarian Meteorological Service's 2017 plant-phenology observation guide says white locust flowers at the end of May and beginning of June, and lists start and end of flowering, start of leaf colouring and start of leaf fall as the phases to observe for white locust, small-leaved lime and horse chestnut.",
+      "names": {
+        "hu": [
+          "fehér akác",
+          "kislevelű hárs",
+          "vadgesztenye"
+        ],
+        "scientific": [
+          "Robinia pseudoacacia",
+          "Tilia cordata",
+          "Aesculus hippocastanum"
+        ],
+        "en": [
+          "white locust",
+          "small-leaved lime",
+          "horse chestnut"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "Hungary",
+      "evidence_level": 4,
+      "source": {
+        "authors": "Országos Meteorológiai Szolgálat (OMSZ)",
+        "year": 2017,
+        "title": "Útmutató növényfenológiai megfigyelésekre a MET-ÉSZ rendszerben",
+        "journal_or_publisher": "OMSZ",
+        "doi": null,
+        "url": "https://www.met.hu/ismertetok/Novenyfenologiai_utmutato.pdf"
+      },
+      "quote": "Virágzása május végén, június elején következik be.",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "PDF downloaded 2026-11-26, text extracted (pypdf), p. 9 (Fehér akác)",
+        "result": "quote/data found"
+      },
+      "notes": "Only white locust has a flowering time in this guide; the lime and horse-chestnut entries give no dates. A typical national timing, not a Böszörményi út observation; years vary."
+    },
+    {
+      "id": "SPC-009",
+      "claim": "A 2019 Hungarian study calls white locust Hungary's most important bee-pasture (honey) plant, with the highest honey yield and quality; 97.2% of the beekeepers who answered its survey produce acacia honey. It also names small-leaved and large-leaved lime among native trees with excellent honey-plant properties.",
+      "names": {
+        "hu": [
+          "fehér akác",
+          "kislevelű hárs",
+          "nagylevelű hárs"
+        ],
+        "scientific": [
+          "Robinia pseudoacacia",
+          "Tilia cordata",
+          "Tilia platyphyllos"
+        ],
+        "en": [
+          "white locust",
+          "small-leaved lime",
+          "large-leaved lime"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "Hungary",
+      "evidence_level": 4,
+      "source": {
+        "authors": "Meinhardt S.",
+        "year": 2019,
+        "title": "Egyes méhlegelő növények vizsgálata méhészeti érték és természetvédelmi helyzet, valamint konfliktusok alapján",
+        "journal_or_publisher": "Tájökológiai Lapok 17(1):16-22",
+        "doi": "10.56617/tl.3451",
+        "url": "https://real.mtak.hu/163011/1/02_Meinhardt.pdf"
+      },
+      "quote": "Hazánk legfontosabb méhlegelő növénye a fehér akác (Robinia pseudoacacia L.), amelynek méze, hozam és minőség alapján is a legkiemelkedőbb",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "REAL repository record + PDF read 2026-11-26 (abstract and results text)",
+        "result": "quote/data found"
+      },
+      "notes": "Honey bees (beekeeping), not wild pollinators. Survey of beekeepers, not a count on street trees. The same paper treats white locust as invasive (cf. SPC-002)."
+    },
+    {
+      "id": "SPC-010",
+      "claim": "Utrecht University Botanic Gardens says the Japanese pagoda tree flowers relatively late, from July to September, with white flowers that attract many bees (Dutch name 'honey tree'); the Belgrade University botanical garden calls it strongly melliferous.",
+      "names": {
+        "hu": [
+          "japánakác"
+        ],
+        "scientific": [
+          "Styphnolobium japonicum"
+        ],
+        "en": [
+          "Japanese pagoda tree"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "Netherlands; Serbia (botanic garden descriptions)",
+      "evidence_level": 5,
+      "source": [
+        {
+          "authors": "Botanische Tuinen Universiteit Utrecht",
+          "year": null,
+          "title": "Japanese pagoda tree",
+          "journal_or_publisher": "botanischetuinen.nl",
+          "doi": null,
+          "url": "https://www.botanischetuinen.nl/en/plant_en/1714/japanese-pagoda-tree"
+        },
+        {
+          "authors": "Institut za botaniku i botanička bašta Jevremovac, Univerzitet u Beogradu",
+          "year": null,
+          "title": "Japanski bagrem",
+          "journal_or_publisher": "jevremovac.bio.bg.ac.rs",
+          "doi": null,
+          "url": "https://jevremovac.bio.bg.ac.rs/edutable/japanski-bagrem/"
+        }
+      ],
+      "quote": "The Japanese pagoda tree flowers relatively late, from July to September, with white flowers that have a slightly sweet fragrance and attract many bees | biljka je izrazito medonosna",
+      "access_date": "2026-11-26",
+      "verified": true,
+      "verification": {
+        "how": "Both pages fetched 2026-11-26, quotes found",
+        "result": "quote/data found"
+      },
+      "notes": "Botanic-garden descriptions, not measurements; no Hungarian source found for the flowering months (web search 2026-11-26). Timing in Budapest may differ."
     }
   ],
   "review": {
