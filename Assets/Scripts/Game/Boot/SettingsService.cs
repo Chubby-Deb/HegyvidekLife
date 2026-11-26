@@ -19,6 +19,12 @@ namespace HL.Game.Boot
         /// <summary>When false, settings are applied but not written to PlayerPrefs (PlayMode tests keep the player's prefs intact).</summary>
         public static bool PersistToPlayerPrefs = true;
 
+        /// <summary>Owner rule 2026-11-26: automated runs are silent. True mutes all audio (tests set it); a -batchmode run is always muted.</summary>
+        public static bool MuteAll;
+
+        /// <summary>True when the game must make no sound (<see cref="MuteAll"/> or a -batchmode run).</summary>
+        public static bool Silent { get { return MuteAll || Application.isBatchMode; } }
+
         private readonly GameSettings current = new GameSettings();
         private ISimulation simulation;
         private IEventHub hub;
@@ -80,7 +86,7 @@ namespace HL.Game.Boot
 
         private void ApplyToRuntime()
         {
-            AudioListener.volume = current.MasterVolume;
+            AudioListener.volume = Silent ? 0f : current.MasterVolume;
             if (simulation == null) Services.TryGet(out simulation);
             if (simulation != null) simulation.HouseholdAutonomy = current.HouseholdAutonomy;
         }

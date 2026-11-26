@@ -85,7 +85,7 @@ namespace HL.Tests.PlayMode.Requests.Win1
 
         // ------------------------------------------------------------------ compressed 90-minute soak
 
-        [UnityTest, Timeout(1500000)]
+        [UnityTest, Timeout(1500000), Category("LongRun")]
         public IEnumerator Soak_NinetyMinuteSession_NoErrorsAndMemoryStays_Flat()
         {
             yield return GameTestUtil.LoadAndStartNewGame();

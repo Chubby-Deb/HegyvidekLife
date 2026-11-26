@@ -8,7 +8,7 @@ Source: docs/edu/visual/round-1/critique_round3.md, PM_DECISION_round2.md, BUILD
 | Continuity: no gaps/jumps in the street | yes | EditMode RoadContinuityTests Centreline_* (2), Crossings_* (1): world.json stations 0…length, ≤ 4.5 m apart, no jump, slope ≤ 6 %, turn ≤ 8° per step |
 | Continuity of the walkable/ground surface along the street | yes | PlayMode Street_CentrelineHasGroundEverywhere… (rays every 1 m, no hole, no step > 0.45 m) |
 | Continuity at junctions (Beethoven u. s 409, Királyhágó tér s 612) | yes | PlayMode Junctions_HaveNoHolesAndNoVerticalBreaks… (20 × 18 m grid per junction) |
-| Item 4 / round-4 #1: cycle lane jog behind the tram stop, wants a smooth taper | yes (mesh) | EditMode CycleLane_NeverStepsSidewaysInABlockyJog (Category RoadsMesh). Rasterises the `bike_red` triangles into street coordinates; fails if a lane moves > 0.35 m sideways per 0.5 m of length. **Expected RED until round 4 is built** (known defect, shot 09). |
+| Item 4 / round-4 #1: cycle lane swing-out behind the tram stop (shot 09) | partly (mesh) | EditMode LaneEdgeLines_NeverStepSidewaysInARightAngleJog (Category RoadsMesh). **Revised 2026-11-26** (the first version read `bike_red`, which the lane does not use outside crossings, so it could not see the jog and passed). Measured on the exported mesh in Blender: the yellow lane edge moves 2.5 m over ~12 m (worst slope 0.25), the car-lane asphalt edge 2.3 m over ~9 m (worst 0.33), in 3 m segments: a taper, not a right-angle step. The test proves "no step" (limit 0.7 m/m). Whether the taper looks smooth enough is **Art QA's call** (round-4 item 1), not testable as pass/fail without a card for taper length. |
 | Item 1 slab/asphalt seam is flush (0.20 m strip) | not reliably | visual → Art QA. A ray test cannot find the seam without the slab edge; `tramSlabHalfWidth` 3.1 is in world.json but the strip position is not. |
 | Item 2 Beethoven mouth rounded (4 m radius), car park gravel colour | visual → Art QA (close-up at 12 m height requested by the critique) |
 | Item 3 tree pits readable (mulch, dip, frame) | visual → Art QA |
@@ -24,8 +24,9 @@ Source: docs/edu/visual/round-1/critique_round3.md, PM_DECISION_round2.md, BUILD
 | Centreline_NoJumpsInPositionHeightOrDirection | PASS |
 | Centreline_StationsRunFromZeroToTheStreetLengthWithoutGaps | PASS |
 | Crossings_AreInsideTheStreetAndApartFromEachOther | PASS |
-| CycleLane_NeverStepsSidewaysInABlockyJog | PASS |
+| CycleLane_NeverStepsSidewaysInABlockyJog (old name, replaced) | PASS |
+| LaneEdgeLines_NeverStepSidewaysInARightAngleJog | PASS (rerun 2026-11-26 20:20 UTC+1, commit b2e7d9a; replaces the blind CycleLane test) |
 | Junctions_HaveNoHolesAndNoVerticalBreaksAcrossTheMouth | PASS |
 | Street_CentrelineHasGroundEverywhereAndNoVerticalBreak | PASS |
 
-_Run: 2026-11-26, hive Build (build-mwxhrczj), commit after 1fb37bf. EditMode 4/4, PlayMode RoadsSurface 2/2. NOTE: CycleLane_NeverStepsSidewaysInABlockyJog was expected RED (known jog in shot 09) but PASSES: either the round-3 export already tapers the lane within 0.35 m per 0.5 m, or the test does not see the jog. Needs Test Designer / Art QA to compare with shot 09 before it counts as proof. No kerb-sized step failure, so the uncalibrated 0.45 m tolerance did not trigger._
+_Run: 2026-11-26, hive Build (build-mwxhrczj), commit after 1fb37bf. EditMode 4/4, PlayMode RoadsSurface 2/2. NOTE: CycleLane_NeverStepsSidewaysInABlockyJog (old name, replaced) was expected RED (known jog in shot 09) but PASSES: either the round-3 export already tapers the lane within 0.35 m per 0.5 m, or the test does not see the jog. Needs Test Designer / Art QA to compare with shot 09 before it counts as proof. No kerb-sized step failure, so the uncalibrated 0.45 m tolerance did not trigger._
