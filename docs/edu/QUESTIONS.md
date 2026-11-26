@@ -83,6 +83,13 @@ Suggested answer: Build the Green Office budget only from these card-backed line
 public sources". In parallel, ask the Hegyvidéki Zöld Iroda (or you) for the real yearly budget and the unpublished Minerva
 layers; replace the partial total when a real figure arrives.
 
+Sharpened suggestion (HL · Mechanics, 2026-11-26, from GAME_SPINE §1, §7): one yearly Green Office envelope, the same in
+every episode, built only from card-backed lines and labelled "partial, from public sources": the 2026 wildlife lines, 45 M Ft
+(fence grant 23 + count 4 + deterrents 4 + camera traps 9 + equipment 5, FAUNA-004), plus about 31 M HUF a year municipal
+share of adaptation (GOV-004, 2018 draft): about 76 M Ft a year. No inflation or growth in the futures (no card; EV-2). Lines
+that were only ideas or rejected (300 M Ft front gardens, 100 M Ft János-hegyi út; EVIDENCE §11) are not in it. Money being
+short is part of the puzzle (spine §7). Pick: "use the sharpened suggestion" or write your own.
+
 Answer:
 
 ### Q7. Should wild boar be a population with a number, or a stream of visits and removals?
@@ -94,6 +101,12 @@ year in FAUNA-002 vs measured 3.8-4.3 in FAUNA-024).
 Suggested answer: Model visits and damage to gardens as events driven by the listed attractants and fence state (FAUNA-006,
 FAUNA-015), and removals as the real trap totals per period, with no on-screen population number. Where breeding is needed,
 use the measured 3.8-4.3 piglets per sow (FAUNA-024), not the municipal rule of thumb.
+
+Sharpened suggestion (HL · Mechanics, 2026-11-26, from GAME_SPINE §3 and rule NS-2): boar visits are events on the spring
+and autumn days, more likely with each attractant on or next to the plot and less likely behind a fence (FAUNA-006, FAUNA-015),
+shown as a state (few / some / many visits), never as a population. The present shows the real removal total, about 206-207
+since November 2025 (FAUNA-010); the futures show no removal number, since no card projects one. No breeding rate is used at all,
+so the FAUNA-002 vs FAUNA-024 conflict does not arise. Pick: "use the sharpened suggestion" or write your own.
 
 Answer:
 
@@ -107,6 +120,13 @@ Suggested answer: Yes. Keep the 21-35 °C day as one heatwave day, but draw each
 days, tropical nights and heatwave days match the observed present (SSP-003…005, SSP-007) and, in later episodes, the values
 chosen under Q1. The present must never be hotter than an episode in the future path.
 
+Sharpened suggestion (HL · Mechanics, 2026-11-26, from GAME_SPINE §2): only one summer day is played per episode, so it is
+always a heatwave day (the 21-35 °C curve), in the present and in every future. Calibration then lives in the year readout, not in
+the played day: the episode summary shows the year's hot days, tropical nights and heatwave days from CLIM-2 (present: 19 / 3 / 8,
+SSP-003…005; observed hot days 21.9, SSP-007). The day curve itself is not shifted for the future, because no card gives a
+heatwave-day curve per period (EV-2). Pick: "use the sharpened suggestion", or "shift the future heatwave day by the CLIM-1 summer
+change" (more felt difference, but a step no card gives).
+
 Answer:
 
 ### Q9. How should invasive plants spread when no local spread rate exists?
@@ -118,5 +138,10 @@ makes it resprout, while injection killed 86% in one trial (AGM6-006).
 Suggested answer: Use the warden grades (1 = 0-5% … 6 = 75-100% cover) as the state, let a grade change only between
 episodes, raise it on neglected plots and lower it only with a removal method that has a card (injection; cutting alone
 causes resprouting), and claim no yearly rate.
+
+Sharpened suggestion (HL · Mechanics, 2026-11-26, from GAME_SPINE §3): tree of heaven grows on one neglected plot next to the
+couple's home. Its warden grade (1-6, FLORA-011…013) rises one step per 20-year gap if nobody treats it (a game convention: no card
+gives a rate), stays the same if it is only cut (it resprouts, AGM6-006), and falls only after injection (AGM6-006: 86% killed in
+one trial). The player sees the grade as more or fewer shoots, never as a number. Pick: "use the sharpened suggestion" or write your own.
 
 Answer:
