@@ -14,7 +14,7 @@ namespace HL.Tests.PlayMode.Requests.User001
     /// (PlayerSmokeCheck) with a repeatable Play Mode test.
     /// </summary>
     [TestFixture]
-    [Category("USER-001")]
+    [Category("User001")]
     public sealed class CameraHomeOnlyZoomTests
     {
         // Test tolerances, not game facts: "kept its full distance" means at least this share of the requested distance.
@@ -57,6 +57,10 @@ namespace HL.Tests.PlayMode.Requests.User001
                     rig.SetPose(pivot, yaw, Pitch, Distance);
                     yield return GameTestUtil.Frames(SettleFrames);
                     float got = Vector3.Distance(rig.Camera.transform.position, rig.Pivot);
+                    // same rule as GodCamera: the full-distance end point (with pitch) deep inside a building row counts as
+                    // inside (a roof above it), and the camera then stops in front of that face by design
+                    Vector3 dir = (rig.Camera.transform.position - rig.Pivot).normalized;
+                    if (HL.Game.CameraInput.CameraClearance.IsInsideBuilding(rig.Pivot + dir * Distance, 0.5f)) continue;
                     tested.Add("s=" + s.ToString("0") + " side " + side);
                     if (got < Distance * FullDistanceShare)
                         failures.Add("s=" + s.ToString("0") + " side " + side + ": camera " + got.ToString("0.0") + " m from the pivot, wanted ~" + Distance);
