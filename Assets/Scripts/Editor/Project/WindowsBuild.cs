@@ -85,7 +85,9 @@ namespace HL.EditorTools
                 return false;
             }
             // the burst/debug side folders are not needed to play
-            foreach (string dir in Directory.GetDirectories(OutputDir, "*_DoNotShip"))
+            foreach (string dir in Directory.GetDirectories(OutputDir, "*DoNotShip"))
+                Directory.Delete(dir, true);
+            foreach (string dir in Directory.GetDirectories(OutputDir, "*_ButDontShipItWithYourGame"))
                 Directory.Delete(dir, true);
 
             if (File.Exists(ZipPath)) File.Delete(ZipPath);

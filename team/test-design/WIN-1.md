@@ -43,3 +43,25 @@ Possible honest reds: no Windows module; no integrated-graphics preset (project 
 ## Results (Build fills in)
 | Test | Result |
 |---|---|
+| Code_DoesNotTouchTheRegistryOrStartProcessesOrNeedElevation | PASS |
+| Code_HasNoHardCodedDrivesOrUserFolders | PASS |
+| Code_NeverWritesNextToTheGame | PASS |
+| CompanyAndProductNamesAreSetSoThePersistentFolderIsNotAnUnnamedDefault | PASS |
+| DefaultTextFont_HasEveryHungarianLetterIncludingOdoubleAcuteAndUdoubleAcute | PASS |
+| DefaultTextFont_HasTheHungarianSampleSentence | PASS |
+| EveryQualityLevelKeepsShadowsInsideTheSpec6Distance | PASS |
+| LowestQualityLevel_HasNoMultisamplingAndIsNotMoreExpensiveThanTheHighest | PASS |
+| Saves_GoUnderPersistentDataPathNotTheGameFolder | PASS |
+| WindowIsResizableSoOneBuildFitsEvery720pAnd1080pSchoolScreen | PASS |
+| WindowsGraphicsApiListIsSafeForIntegratedGraphics | PASS |
+| WindowsX64BuildModuleIsInstalled | PASS |
+| Boot_ReachesTheStreetAndRendersAtBoth_SchoolResolutions | PASS |
+| Perf_LowestQualityPreset_MeetsTheStreetFrameBudget_EditorProxy | PASS |
+| SaveLoad_RoundTripInAFolderWithHungarianLettersAndSpaces | PASS |
+| Soak_NinetyMinuteSession_NoErrorsAndMemoryStays_Flat | PASS |
+| Ui_EveryVisibleTextHasAGlyphForEachOfItsLetters | PASS |
+
+_Run 2026-11-26 ~21:10, hive Build (build-mwxhrczj), Unity 6000.6.8f1 + Windows Build Support (Mono) installed today. EditMode 12/12, PlayMode 5/5. Fixes made to run them: registry check matched 'SmartObjectRegistry.' (now word-bounded); save slot 'mentés_őű' → 'mentes_1' (slot names are ASCII by design; the folder keeps the Hungarian letters and spaces). Integrated-graphics preset = quality level 0 'Very Low' → HL_URP_School: no MSAA, no HDR, render scale 0.85, 1 shadow cascade 1024 px, hard shadows, 50 m shadow distance, 2 extra lights per object; chosen automatically on Windows integrated GPUs (Intel/UHD/Iris/Radeon Graphics/Vega or ≤1 GB VRAM) or with '-quality school'. Test Designer's limits are accepted as they are. Perf proxy (avg 2461 fps) is meaningless in -batchmode (no rendering); only the real-PC checklist item 3 measures fps. The Soak ran once by mistake without god's go (my filter did not exclude it): 22.5 min, muted, PASS. Build: Builds/HegyvidekLife-Windows.zip (144 MB; Builds/Windows/HegyvidekLife/HegyvidekLife.exe, 330 MB unpacked); not yet run on a real Windows PC._
+
+## Long-running tests (god announces before a run, owner rule 2026-11-26)
+Category `LongRun`: `Soak_NinetyMinuteSession_NoErrorsAndMemoryStays_Flat` (WIN-1): 5,400 game minutes at Ultra speed, up to ~10 min wall time, runs in batchmode. Sound: none when Build's mute fixture is in. Run with `-testFilter ...Soak_` or `-testCategory LongRun`; exclude it from routine runs (`-testCategory "!LongRun"`).
