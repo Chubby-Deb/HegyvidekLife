@@ -1,0 +1,226 @@
+{
+ "version": 1,
+ "owner": "HL · Mechanics",
+ "request": "docs/edu/requests/EDU-2-npc-interactions.md",
+ "status": "DRAFT 2026-11-26; Hungarian lines need a native check",
+ "switches": {
+  "O1": "A",
+  "O3": "A"
+ },
+ "balance": {
+  "source": "game balance",
+  "askRelationship": 3,
+  "helpRelationship": 10,
+  "wishMetRelationship": 5,
+  "moodlets": {
+   "Segítettünk egymásnak": {
+    "value": 8,
+    "hours": 6
+   },
+   "Végre!": {
+    "value": 10,
+    "hours": "while state"
+   },
+   "Bosszant": {
+    "value": -6,
+    "hours": "while state"
+   }
+  },
+  "accept": {
+   "base": 0.35,
+   "relWeight": 0.5,
+   "traitBonus": {
+    "GreenThumb": 0.2,
+    "Neat:kertemben": -0.2
+   },
+   "min": 0.05,
+   "max": 0.95
+  }
+ },
+ "situations": [
+  {
+   "id": "heat_night",
+   "requiresTrait": "HeatSensitive",
+   "wish": {
+    "interactionId": "invite_in",
+    "targetPlot": "self",
+    "condition": "invited in on the heatwave day"
+   },
+   "conflictsWith": [],
+   "scheme": null,
+   "cards": [
+    "SSP-004",
+    "HEAT-007"
+   ],
+   "hoverReadout": {
+    "quantity": "tropical_nights_year",
+    "rule": "CLIM-2",
+    "cardId": "SSP-004"
+   },
+   "lines_hu": {
+    "ask": [
+     "Alig alszom, éjjel sem hűl le."
+    ],
+    "help_done": [
+     "Köszönöm, itt bent kibírható."
+    ],
+    "invite_yes": [],
+    "invite_no": [],
+    "remember": [
+     "Emlékszel, amikor behívtatok a hőségben?"
+    ],
+    "wish_met": [
+     "Végre egy kis hűvös."
+    ],
+    "wish_broken": []
+   }
+  },
+  {
+   "id": "boar_garden",
+   "requiresTrait": null,
+   "wish": {
+    "interactionId": "collect_fruit",
+    "targetPlot": "next",
+    "condition": "no fallen fruit on the next plot for one day"
+   },
+   "conflictsWith": [
+    "fruit_tree"
+   ],
+   "scheme": "fence_grant",
+   "cards": [
+    "FAUNA-006",
+    "FAUNA-015",
+    "FAUNA-004"
+   ],
+   "lines_hu": {
+    "ask": [
+     "Megint feltúrták a vaddisznók a veteményest."
+    ],
+    "help_done": [
+     "Na, legalább a gyümölcs nem csalogatja őket."
+    ],
+    "invite_yes": [
+     "Beadom a kerítéspályázatot."
+    ],
+    "invite_no": [
+     "Most nem érek rá papírozni."
+    ],
+    "remember": [
+     "Emlékszel, amikor együtt szedtük a gyümölcsöt?"
+    ],
+    "wish_met": [
+     "Ma éjjel nem jártak itt."
+    ],
+    "wish_broken": []
+   }
+  },
+  {
+   "id": "fruit_tree",
+   "requiresTrait": null,
+   "wish": null,
+   "conflictsWith": [
+    "boar_garden"
+   ],
+   "scheme": "kertemben",
+   "cards": [
+    "FAUNA-006"
+   ],
+   "lines_hu": {
+    "ask": [
+     "Majd összeszedem egyszer."
+    ],
+    "help_done": [
+     "Ó, köszönöm, nem kellett volna."
+    ],
+    "invite_yes": [
+     "Rendben, akkor szedem rendszeresen."
+    ],
+    "invite_no": [
+     "Á, ráér az."
+    ],
+    "remember": [
+     "Emlékszel a szilvafára?"
+    ],
+    "wish_met": [],
+    "wish_broken": []
+   }
+  },
+  {
+   "id": "tidy_strip",
+   "requiresTrait": "Neat",
+   "wish": {
+    "interactionId": "mow_all",
+    "targetPlot": "street",
+    "condition": "strip mown short"
+   },
+   "conflictsWith": [
+    "flowers_on_strip"
+   ],
+   "scheme": null,
+   "cards": [
+    "INSECT-002",
+    "INSECT-003"
+   ],
+   "lines_hu": {
+    "ask": [
+     "Bezzeg régen rendes rövid volt itt a fű."
+    ],
+    "help_done": [
+     "Így mindjárt más."
+    ],
+    "invite_yes": [],
+    "invite_no": [],
+    "remember": [
+     "Emlékszel, milyen volt régen ez a fűsáv?"
+    ],
+    "wish_met": [
+     "Na, végre rendes."
+    ],
+    "wish_broken": [
+     "Ez a fű megint derékig ér."
+    ]
+   }
+  },
+  {
+   "id": "paved_yard",
+   "requiresTrait": null,
+   "wish": {
+    "interactionId": "rain_barrel|unseal",
+    "targetPlot": "self",
+    "condition": "yard runoff share <= 0.3 or barrel present"
+   },
+   "conflictsWith": [],
+   "scheme": "kertemben",
+   "cards": [
+    "HOME-017",
+    "FLORA-021"
+   ],
+   "hoverReadout": {
+    "quantity": "runoff_litres_last_storm",
+    "rule": "NS-1",
+    "cardId": "HOME-017"
+   },
+   "lines_hu": {
+    "ask": [
+     "Minden zápornál folyik ki a víz az utcára."
+    ],
+    "help_done": [
+     "Most legalább a hordóba megy."
+    ],
+    "invite_yes": [
+     "Jelentkezem a programba."
+    ],
+    "invite_no": [
+     "Nem hiszem, hogy az én udvarom érdekli őket."
+    ],
+    "remember": [
+     "Emlékszel, amikor felszedtük a burkolatot?"
+    ],
+    "wish_met": [
+     "Ma nem folyt ki semmi."
+    ],
+    "wish_broken": []
+   }
+  }
+ ]
+}

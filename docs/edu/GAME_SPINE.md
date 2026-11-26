@@ -13,7 +13,7 @@ switches between them. That gives two kinds of play: *institutional* (council se
 GO-1…5) and *personal* (your own plot, your neighbours, fast and certain).
 
 **Goal: what Böszörményi út is like to live on in 2080, and who still lives there.** There is no score. The goal is the
-street itself: how hot the tram stop feels at 15:00, whether the cellars flood after a storm, what flowers and visitors you see,
+street itself: how hot the tram stop feels at 15:00, how much storm water runs off the plots into the drains, what flowers and visitors you see,
 how often boar come through the gardens, and how the neighbours you know are doing. You do not win; you leave a street.
 
 ## 2. One 90-minute session (ages 14-18, solo)
@@ -69,9 +69,25 @@ each with its card id, and one line per neighbour you knew. No grade, no colours
 
 ## 6. How the player learns without being told
 
-By consequence, not by text: the shaded bench keeps a resident's heat bar up; the paved yard floods the cellar; the mosaic-mown verge
+By consequence, not by text: the shaded bench keeps a resident's heat bar up; storm water runs off the paved yard and stays in the barrel or the unsealed one; the mosaic-mown verge
 fills with visitors; the cut tree of heaven comes back; announcements that had no budget never show up. The hover card and journal
 reward looking. The comparison in the portrait makes the 20-year effects visible.
+
+## 7a. Economy: 25,000 Ft is a start, not a dead end (USER-002, USER-006)
+
+Start money 25,000 Ft (USER-002); household income 18,000 Ft a day at 18:00; a work-from-home session pays 6,000 Ft (GAME_SPEC
+5.5). **Proposed (game balance, no evidence claim):** daily household costs of 12,000 Ft at 18:00 (food and bills), so the couple
+nets 6,000 Ft a day plus whatever extra work they do. Each work session takes 2 game hours indoors, the same hours the player
+needs for the street and the neighbours: time, not only money, is the scarce resource.
+- **Free but slow:** asking and helping neighbours, mowing less, collecting fallen fruit and leaves cost only hours (EDU-2, EDU-3).
+  So the player can always act, even at 0 Ft.
+- **Paid infrastructure:** a rain barrel (proposed 15,000 Ft, about day 2), unsealing part of the yard (proposed 40,000 Ft, needs
+  saving across days or a reward), furniture (existing catalogue).
+- **Card-backed money from outside:** the "Kertemben a természet" recognition with 25,000 / 50,000 / 100,000 Ft vouchers for
+  near-natural gardens (FLORA-021), and the boar-fence grant up to 500,000 Ft per property (EVIDENCE §11, FAUNA-004). Earning
+  these needs several street actions together, which is the puzzle.
+- **No debt:** costs never take money below 0; the household simply cannot buy that day. Money carries over between episodes;
+  the 20-year gap adds nothing (no card).
 
 ## 7. Objectives and work as a puzzle (USER-006 seed, built later)
 
@@ -84,4 +100,5 @@ of CHARTER 1.3.
 ## 8. Gaps and next steps
 - **G1 (Reality):** a card for tree crown growth or shade by tree age, so a tree planted now gives the right shade in 2040/2060.
 - Q6-Q9 (budget, boar, present calibration, invasive spread) shape §3-§5 and are next in the Mechanics queue.
-- After owner approval: EDU requests for USER-003, USER-004 and USER-009, then Build's spine skeleton (episode select, readouts).
+- EDU-2 (neighbours, USER-003) and EDU-3 (street interactions, USER-004) are written with O1-O3 as switches; USER-009 and the
+  spine skeleton follow the owner's choices.
