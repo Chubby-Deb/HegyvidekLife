@@ -19,6 +19,10 @@ namespace HL.EditorTools
     {
         /// <summary>URP pipeline asset path.</summary>
         public const string PipelineAssetPath = "Assets/Settings/HL_URP.asset";
+        /// <summary>WIN-1 school-PC (integrated graphics) URP asset, used by quality level 0 (HL.Game.Boot.QualityPicker).</summary>
+        public const string SchoolPipelineAssetPath = "Assets/Settings/HL_URP_School.asset";
+        /// <summary>Shadow distance of the school-PC preset (WIN-1 design value, inside spec 6's 80 m).</summary>
+        public const float SchoolShadowDistance = 50f;
         /// <summary>URP renderer data path.</summary>
         public const string RendererAssetPath = "Assets/Settings/HL_URP_Renderer.asset";
         /// <summary>Scene lighting settings (realtime only, no baking).</summary>
@@ -32,8 +36,6 @@ namespace HL.EditorTools
         public const float ShadowDistance = 80f;
         /// <summary>Number of shadow cascades (ARCHITECTURE section 4).</summary>
         public const int ShadowCascades = 2;
-        /// <summary>Index of the quality level used on the Mac.</summary>
-        public const int DefaultQualityLevel = 0;
 
         private const string Ctx = "ProjectSettingsBuilder";
         private const string UrpPackageRoot = "Packages/com.unity.render-pipelines.universal";
@@ -46,8 +48,9 @@ namespace HL.EditorTools
             WritePlayerSettings();
             WriteActiveInputHandling();
             UniversalRenderPipelineAsset pipeline = CreateOrUpdatePipeline();
+            UniversalRenderPipelineAsset school = CreateOrUpdateSchoolPipeline(pipeline);
             AssignPipeline(pipeline);
-            WriteQualitySettings(pipeline);
+            WriteQualitySettings(pipeline, school);
             WriteNavMeshAgent();
             CreateOrUpdateLightingSettings();
             AssetDatabase.SaveAssets();
@@ -196,19 +199,51 @@ namespace HL.EditorTools
             return pipeline;
         }
 
+        /// <summary>
+        /// WIN-1: a copy of the full pipeline for integrated graphics on school PCs: no MSAA, no HDR, 85 % render scale,
+        /// one 1024 shadow cascade, hard shadows, 2 extra lights per object, 50 m shadows. Rebuilt from the full asset every run.
+        /// </summary>
+        private static UniversalRenderPipelineAsset CreateOrUpdateSchoolPipeline(UniversalRenderPipelineAsset full)
+        {
+            var school = AssetDatabase.LoadAssetAtPath<UniversalRenderPipelineAsset>(SchoolPipelineAssetPath);
+            if (school == null)
+            {
+                school = UnityEngine.Object.Instantiate(full);
+                school.name = "HL_URP_School";
+                AssetDatabase.CreateAsset(school, SchoolPipelineAssetPath);
+            }
+            else
+            {
+                EditorUtility.CopySerialized(full, school);
+                school.name = "HL_URP_School";
+            }
+            var so = new SerializedObject(school);
+            SerializedSettings.SetBool(so, "m_SupportsHDR", false, Ctx);
+            SerializedSettings.SetInt(so, "m_MSAA", (int)MsaaQuality.Disabled, Ctx);
+            SerializedSettings.SetFloat(so, "m_RenderScale", 0.85f, Ctx);
+            SerializedSettings.SetInt(so, "m_MainLightShadowmapResolution", (int)UnityEngine.Rendering.Universal.ShadowResolution._1024, Ctx);
+            SerializedSettings.SetInt(so, "m_AdditionalLightsPerObjectLimit", 2, Ctx);
+            SerializedSettings.SetFloat(so, "m_ShadowDistance", SchoolShadowDistance, Ctx);
+            SerializedSettings.SetInt(so, "m_ShadowCascadeCount", 1, Ctx);
+            SerializedSettings.SetBool(so, "m_SoftShadowsSupported", false, Ctx);
+            so.ApplyModifiedPropertiesWithoutUndo();
+            EditorUtility.SetDirty(school);
+            return school;
+        }
+
         private static void AssignPipeline(UniversalRenderPipelineAsset pipeline)
         {
             GraphicsSettings.defaultRenderPipeline = pipeline;
         }
 
-        private static void WriteQualitySettings(UniversalRenderPipelineAsset pipeline)
+        private static void WriteQualitySettings(UniversalRenderPipelineAsset pipeline, UniversalRenderPipelineAsset school)
         {
             int current = QualitySettings.GetQualityLevel();
             string[] names = QualitySettings.names;
             for (int i = 0; i < names.Length; i++)
             {
                 QualitySettings.SetQualityLevel(i, false);
-                QualitySettings.renderPipeline = pipeline;
+                QualitySettings.renderPipeline = i == 0 && school != null ? school : pipeline;
                 QualitySettings.vSyncCount = 1;
                 QualitySettings.lodBias = 1f;
                 QualitySettings.maximumLODLevel = 0;
@@ -216,14 +251,14 @@ namespace HL.EditorTools
                 QualitySettings.anisotropicFiltering = AnisotropicFiltering.Enable;
                 QualitySettings.realtimeReflectionProbes = false;
                 QualitySettings.softParticles = false;
-                QualitySettings.shadowDistance = ShadowDistance;
-                QualitySettings.shadowCascades = ShadowCascades;
+                QualitySettings.shadowDistance = i == 0 ? SchoolShadowDistance : ShadowDistance;
+                QualitySettings.shadowCascades = i == 0 ? 1 : ShadowCascades;
                 QualitySettings.skinWeights = SkinWeights.FourBones;
                 QualitySettings.asyncUploadBufferSize = 32;
             }
-            // One configuration for every level: the game ships a single tuned setup (spec 6), so whichever level a
-            // platform defaults to renders the same way.
-            QualitySettings.SetQualityLevel(current >= 0 && current < names.Length ? current : DefaultQualityLevel, false);
+            // One configuration for every level except level 0, the WIN-1 school-PC preset (QualityPicker chooses it on
+            // integrated GPUs); whichever other level a platform defaults to renders the same way (spec 6).
+            QualitySettings.SetQualityLevel(current > 0 && current < names.Length ? current : names.Length - 1, false); // never fall back to the school level
 
             // Write the pipeline reference into the asset as well, so it is on disk even if the API change stays in memory.
             SerializedObject quality = SerializedSettings.OpenProjectSettings("ProjectSettings/QualitySettings.asset");
@@ -234,10 +269,10 @@ namespace HL.EditorTools
             {
                 SerializedProperty level = levels.GetArrayElementAtIndex(i);
                 SerializedProperty rp = level.FindPropertyRelative("customRenderPipeline");
-                if (rp != null) rp.objectReferenceValue = pipeline;
+                if (rp != null) rp.objectReferenceValue = i == 0 && school != null ? school : pipeline;
                 else HLLog.Warn(Ctx + ": quality level " + i + " has no customRenderPipeline field");
-                SerializedSettings.SetRelativeFloat(level, "shadowDistance", ShadowDistance, Ctx);
-                SerializedSettings.SetRelativeInt(level, "shadowCascades", ShadowCascades, Ctx);
+                SerializedSettings.SetRelativeFloat(level, "shadowDistance", i == 0 ? SchoolShadowDistance : ShadowDistance, Ctx);
+                SerializedSettings.SetRelativeInt(level, "shadowCascades", i == 0 ? 1 : ShadowCascades, Ctx);
                 SerializedSettings.SetRelativeInt(level, "vSyncCount", 1, Ctx);
             }
             quality.ApplyModifiedPropertiesWithoutUndo();

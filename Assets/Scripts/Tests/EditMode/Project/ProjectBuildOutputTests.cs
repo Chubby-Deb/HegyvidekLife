@@ -66,7 +66,13 @@ namespace HL.Tests.EditMode.Project
             Assert.AreSame(pipeline, GraphicsSettings.defaultRenderPipeline, "Graphics settings use another pipeline");
             Assert.LessOrEqual(pipeline.shadowDistance, 80f, "spec 6: shadow distance ≤ 80 m");
             Assert.AreEqual(ProjectSettingsBuilder.ShadowCascades, pipeline.shadowCascadeCount);
-            for (int i = 0; i < QualitySettings.names.Length; i++)
+            // WIN-1: level 0 is the school-PC preset with its own cheaper pipeline; every other level uses the full one
+            var school = AssetDatabase.LoadAssetAtPath<UniversalRenderPipelineAsset>(ProjectSettingsBuilder.SchoolPipelineAssetPath);
+            Assert.IsNotNull(school, ProjectSettingsBuilder.SchoolPipelineAssetPath + " is missing");
+            Assert.AreSame(school, QualitySettings.GetRenderPipelineAssetAt(0), "quality level " + QualitySettings.names[0]);
+            Assert.AreEqual(1, school.msaaSampleCount, "school preset: no MSAA");
+            Assert.LessOrEqual(school.shadowDistance, pipeline.shadowDistance);
+            for (int i = 1; i < QualitySettings.names.Length; i++)
                 Assert.AreSame(pipeline, QualitySettings.GetRenderPipelineAssetAt(i), "quality level " + QualitySettings.names[i]);
         }
 

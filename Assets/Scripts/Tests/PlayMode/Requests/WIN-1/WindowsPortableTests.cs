@@ -21,7 +21,7 @@ namespace HL.Tests.PlayMode.Requests.Win1
     /// team/test-design/WIN-1.md (owner checklist). Tolerances are test tolerances, not card facts; the 30 fps street budget is docs/GAME_SPEC.md section 6.
     /// </summary>
     [TestFixture]
-    [Category("WIN-1")]
+    [Category("Win1")]
     public sealed class WindowsPortableTests
     {
         private const float StreetBudgetFps = 30f;           // spec 6, street view
@@ -138,7 +138,7 @@ namespace HL.Tests.PlayMode.Requests.Win1
                 int day = clock.Day, money = economy.Money;
                 string[] names = registry.Household.Select(r => r.FullName).ToArray();
 
-                const string slot = "mentés_őű";
+                const string slot = "mentes_1"; // slot names are ASCII by design (SaveLoadService.IsValidSlot); the folder carries the Hungarian letters
                 Assert.IsTrue(saves.Save(slot), "Save failed in " + folder);
                 Assert.IsTrue(saves.HasSave(slot));
                 string path = SaveLoadService.PathFor(slot);
@@ -159,7 +159,7 @@ namespace HL.Tests.PlayMode.Requests.Win1
 
         // ------------------------------------------------------------------ frame budget on the lowest preset
 
-        [UnityTest, Timeout(300000), Category("WIN-1-Perf")]
+        [UnityTest, Timeout(300000), Category("Win1Perf")]
         public IEnumerator Perf_LowestQualityPreset_MeetsTheStreetFrameBudget_EditorProxy()
         {
             yield return GameTestUtil.LoadAndStartNewGame();

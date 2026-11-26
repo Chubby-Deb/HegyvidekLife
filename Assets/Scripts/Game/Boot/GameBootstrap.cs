@@ -53,6 +53,7 @@ namespace HL.Game.Boot
                 return;
             }
             active = this;
+            QualityPicker.Apply();   // WIN-1: school-PC preset on integrated GPUs, before any renderer starts
 
             // A fresh registry and hub for this scene: nothing from an earlier scene may receive our events.
             Services.Clear();

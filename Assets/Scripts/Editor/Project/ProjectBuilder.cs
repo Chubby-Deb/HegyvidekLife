@@ -54,6 +54,7 @@ namespace HL.EditorTools
 
             // 1. Project settings: layers and tags must exist before any module builder assigns them.
             RunStep("ProjectSettingsBuilder", () => { ProjectSettingsBuilder.Build(); return true; });
+            RunStep("HungarianFontPrep", HungarianFontPrep.Run);   // WIN-1: ő/ű baked into the TMP fallback
 
             // 2. Module builders in the documented order, each isolated by ModuleBuildRunner.
             string[] order = BuilderNames.Order;
@@ -108,6 +109,12 @@ namespace HL.EditorTools
                 HLLog.Error(sb.ToString());
             }
             FinishBatch(LastBuildSucceeded);
+        }
+
+        /// <summary>Portable Windows x64 build into Builds/Windows + zip (see <see cref="WindowsBuild.Build"/>).</summary>
+        public static void BuildWindows()
+        {
+            WindowsBuild.Build();
         }
 
         /// <summary>Standalone macOS build into Builds/HegyvidekLife.app (see <see cref="MacBuild.Build"/>).</summary>
