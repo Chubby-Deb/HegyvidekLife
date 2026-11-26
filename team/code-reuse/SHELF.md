@@ -19,12 +19,14 @@ points to it, so the UCL terms below are my summary, not legal advice. Registry 
 |---|---|---|---|
 | `com.unity.localization` 1.5.14 | UCL "for Unity-dependent projects"; its Third Party Notices add MIT and Apache-2.0 parts | No: install from the registry (already in `Packages/manifest.json`); keep it there | OK, PM confirms UCL once |
 | `com.unity.splines` 2.9.2 | UCL (LICENSE.md, copyright Unity Technologies ApS 2024) | No: registry only | OK, same confirmation |
-| `com.unity.cinemachine` 3.1.8 | LICENSE.md says UCL; the package also ships `license.txt` = "Unity Companion Cinemachine Code License 1.0" (not read in full); notices add Clipper (Boost) | No: registry only | OK for use as a package; PM confirms, and the build session keeps both files in the package untouched |
+| `com.unity.cinemachine` 3.1.8 (**resolves to built-in 6.6.0 in Unity 6.6**) | LICENSE.md says UCL; the package also ships `license.txt` = "Unity Companion Cinemachine Code License 1.0" (not read in full); notices add Clipper (Boost) | No: registry only | OK for use as a package; PM confirms, and the build session keeps both files in the package untouched |
 | `com.unity.nuget.newtonsoft-json` 3.2.2 | Wrapper is UCL; the Newtonsoft code inside is MIT | No: registry only | OK |
 | `com.unity.addressables` 5.0.0, `com.unity.behavior` 1.0.17 | Official Unity packages, UCL expected; **licence files not opened yet** | No | Unverified: read the tarball `LICENSE.md` before adopting |
 | `UnityEngine.Pool` | Part of the engine | n/a | OK, nothing to install |
 | LitMotion v2.0.2 (annulusgames, 2026-05-10) | **MIT**, copyright 2023 Yusuke Nakada (LICENSE read) | **Yes**: copy with LICENSE into `Assets/ThirdParty/LitMotion/`, or UPM git URL pinned to tag `v2.0.2` (preferred: keeps the licence in the package) | OK. Needs Burst 1.6, Collections 1.5.1, Mathematics 1.0.1 (Unity registry packages) |
 | UniTask 2.5.11 (Cysharp) | **MIT**, copyright Cysharp (LICENSE head read) | Yes, same two routes | OK, only if async is wanted |
+
+**Cinemachine 6.6.0 (built-in) checked 2026-11-26:** read from `/Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/com.unity.cinemachine/`. Same files as registry 3.1.8: `LICENSE.md` = UCL; `license.txt` = Unity Companion Cinemachine Code License 1.0 (read in full: royalty-free use only for content made under a valid Unity Engine licence; our game stays ours; changes to Cinemachine's own code belong to Unity; keep the licence notice; Danish law); `Third Party Notices.md` = Clipper (Boost). Verdict unchanged: OK as a package, never copy sources. The manifest pin "3.1.8" is cosmetic; Build may change it to the built-in version.
 
 What the UCL means for us (summary): free to use and ship inside a Unity-built game; code may not be lifted out and used
 outside Unity. So official packages stay **packages from the registry**; we never copy their sources into `Assets/ThirdParty/`
