@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d05d8f66d74c444bdba78405bb38549f, type: 3}
+  m_Name: rosa
+  m_EditorClassIdentifier: HL.Game::HL.Game.Species.SpeciesEntry
+  Id: rosa
+  Scientific: Rosa
+  Rank: genus
+  Kind: shrub
+  NameHu: "r\xF3zsa"
+  StatusHu: Faja nincs feljegyezve.
+  StatusCards: []
+  SentencesHu:
+  - "A V\xE1rosh\xE1za el\u0151tti sz\xF6k\u0151k\xFAt melletti \xE1gy\xE1sban n\u0151."
+  - "A ker\xFClet beporz\xF3bar\xE1t n\xF6v\xE9nylist\xE1ja a r\xF3zsafajokat a beporz\xF3knak aj\xE1nlott n\xF6v\xE9nyek k\xF6z\xE9 sorolja."
+  SentenceCards:
+  - 
+  - SPC-007
+  Linked: []
+  Image: {fileID: 0}

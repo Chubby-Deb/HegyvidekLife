@@ -23,6 +23,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 44743cbedc4ae48d6b279d9268993e8e, type: 2}
   - {fileID: 11400000, guid: d29e5a04fee6a4ea098a8a26c2fff7de, type: 2}
   - {fileID: 11400000, guid: 7f8c4e230b30d4821abf936d7bdc8fe9, type: 2}
+  - {fileID: 11400000, guid: 1ca52048706e9419fac9215ddba824dd, type: 2}
   UnknownTitle: Utcai sorfa
   UnknownSentences:
   - "Ennek a f\xE1nak a faja nincs feljegyezve."
@@ -785,4 +786,4 @@ MonoBehaviour:
     Species: 
     SourceUrl: 
     SourceDate: 
-  ImportNote: '2026-11-26: 10 species, 94 street trees (94 matched, 3 with species, 3 from tree_positions.json)'
+  ImportNote: '2026-11-26: 11 species, 94 street trees (94 matched, 3 with species, 3 from tree_positions.json)'

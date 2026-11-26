@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "owner": "HL · Mechanics",
+ "request": "docs/edu/requests/EDU-3-street-interactions.md",
+ "status": "DRAFT 2026-11-26",
+ "switches": {
+  "O1": "A",
+  "O3": "A"
+ },
+ "interactions": [
+  {
+   "id": "mowing",
+   "targetKind": "grass_strip",
+   "actions": [
+    {
+     "id": "mow_all",
+     "label_hu": "Lenyírom az egészet",
+     "hours": 1,
+     "priceFt": 0
+    },
+    {
+     "id": "mow_mosaic",
+     "label_hu": "Mozaikosan nyírom",
+     "hours": 1,
+     "priceFt": 0
+    },
+    {
+     "id": "mow_none",
+     "label_hu": "Most nem nyírom",
+     "hours": 0,
+     "priceFt": 0
+    }
+   ],
+   "state": {
+    "names": [
+     "flowering",
+     "visitors"
+    ],
+    "values": [
+     "kevés",
+     "néhány",
+     "sok"
+    ],
+    "target": {
+     "mow_all": "kevés",
+     "mow_mosaic": "néhány",
+     "mow_none": "sok"
+    },
+    "stepPerDay": 1,
+    "visitorsSeasons": [
+     "spring",
+     "summer"
+    ]
+   },
+   "numbers": [],
+   "cards": [
+    "INSECT-002",
+    "INSECT-003",
+    "INSECT-004",
+    "INSECT-015",
+    "HOME-008"
+   ]
+  },
+  {
+   "id": "rainwater",
+   "targetKind": "yard_surface|gutter",
+   "actions": [
+    {
+     "id": "rain_barrel",
+     "label_hu": "Esővizes hordót teszek az ereszcsatorna alá",
+     "hours": 0.5,
+     "priceFt": 15000
+    },
+    {
+     "id": "unseal_gravel",
+     "label_hu": "Felbontom a burkolatot (murva)",
+     "hours": 3,
+     "priceFtPer10m2": 25000
+    },
+    {
+     "id": "unseal_grassgrid",
+     "label_hu": "Felbontom a burkolatot (gyeprács)",
+     "hours": 3,
+     "priceFtPer10m2": 40000
+    },
+    {
+     "id": "water_from_barrel",
+     "label_hu": "Meglocsolom a kertet a hordóból",
+     "hours": 1,
+     "priceFt": 0
+    }
+   ],
+   "numbers": [
+    {
+     "name": "runoff_asphalt",
+     "value": 0.85,
+     "range": [
+      0.8,
+      0.9
+     ],
+     "unit": "share",
+     "cardId": "HOME-017",
+     "level": 2
+    },
+    {
+     "name": "runoff_paving_on_sand",
+     "value": 0.7,
+     "range": [
+      0.7,
+      0.7
+     ],
+     "unit": "share",
+     "cardId": "WATER-014",
+     "level": 2
+    },
+    {
+     "name": "runoff_gravel",
+     "value": 0.3,
+     "range": [
+      0.3,
+      0.3
+     ],
+     "unit": "share",
+     "cardId": "WATER-014",
+     "level": 2
+    },
+    {
+     "name": "runoff_grassgrid",
+     "value": 0.1,
+     "range": [
+      0.1,
+      0.1
+     ],
+     "unit": "share",
+     "cardId": "WATER-014",
+     "level": 2
+    },
+    {
+     "name": "runoff_unpaved",
+     "value": 0.125,
+     "range": [
+      0.1,
+      0.15
+     ],
+     "unit": "share",
+     "cardId": "HOME-017",
+     "level": 2
+    },
+    {
+     "name": "barrel_volume",
+     "value": 300,
+     "range": [
+      300,
+      300
+     ],
+     "unit": "L",
+     "cardId": "HOME-021",
+     "level": 1
+    }
+   ],
+   "balance": {
+    "source": "game balance",
+    "stormMm": 10,
+    "stormMmNote": "threshold of heavy-rain days in SSP-011; size chosen by the game",
+    "stormTime": "17:00",
+    "stormDay": "summer"
+   },
+   "cards": [
+    "HOME-017",
+    "WATER-014",
+    "HOME-021",
+    "SSP-011"
+   ]
+  },
+  {
+   "id": "boar_attractants",
+   "targetKind": "attractant",
+   "actions": [
+    {
+     "id": "collect_fruit",
+     "label_hu": "Összeszedem a lehullott gyümölcsöt",
+     "hours": 1,
+     "priceFt": 0
+    },
+    {
+     "id": "remove_green_waste",
+     "label_hu": "Elviszem a zöldhulladékot",
+     "hours": 1,
+     "priceFt": 0
+    },
+    {
+     "id": "take_bowl_in",
+     "label_hu": "Beviszem a tálat",
+     "hours": 0.5,
+     "priceFt": 0
+    },
+    {
+     "id": "open_fence_call",
+     "label_hu": "Megnyitom a kerítéspályázatot",
+     "hours": 1,
+     "priceFt": 0,
+     "requiresRole": "green_office (O1=A)"
+    }
+   ],
+   "attractants": [
+    "fallen_fruit",
+    "green_waste",
+    "pet_food"
+   ],
+   "respawnDays": [
+    "spring",
+    "autumn"
+   ],
+   "state": {
+    "names": [
+     "boar_visits"
+    ],
+    "values": [
+     "kevés",
+     "néhány",
+     "sok"
+    ]
+   },
+   "balance": {
+    "source": "game balance",
+    "visitChanceBase": 0.05,
+    "visitChancePerAttractant": 0.1,
+    "fenceFactor": 0.2,
+    "neighbourPlotsCounted": 2
+   },
+   "numbers": [
+    {
+     "name": "removed_since_nov_2025",
+     "value": 206.5,
+     "range": [
+      206,
+      207
+     ],
+     "unit": "boar",
+     "cardId": "FAUNA-010",
+     "level": 1,
+     "episode": "present only"
+    }
+   ],
+   "cards": [
+    "FAUNA-006",
+    "FAUNA-015",
+    "FAUNA-004",
+    "FAUNA-010",
+    "HOME-002"
+   ]
+  }
+ ],
+ "rewards": {
+  "kertemben": {
+   "cardId": "FLORA-021",
+   "minPlotM2": 50,
+   "criteria": [
+    "flowering>=néhány",
+    "visitors>=néhány",
+    "rain kept on site"
+   ],
+   "vouchersFt": {
+    "2": 25000,
+    "3": 50000
+   },
+   "note": "100,000 Ft tier not given: other criteria not modelled"
+  },
+  "fence_grant": {
+   "cardId": "FAUNA-004",
+   "maxPerPropertyFt": 500000,
+   "envelopeFt": 23000000
+  }
+ }
+}

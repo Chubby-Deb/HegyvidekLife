@@ -207,6 +207,22 @@ MonoBehaviour:
     m_Key: species.celtis.s2
     m_Metadata:
       m_Items: []
+  - m_Id: 137614106550272
+    m_Key: species.rosa.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137614156881920
+    m_Key: species.rosa.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137614156881921
+    m_Key: species.rosa.s1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137614156881922
+    m_Key: species.rosa.s2
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

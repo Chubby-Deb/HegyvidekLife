@@ -210,6 +210,22 @@ MonoBehaviour:
     m_Localized: "Egy szegedi m\xE9r\xE9sben a n\xE9gy vizsg\xE1lt fa k\xF6z\xFCl a nyugati ostorfa \xE1rny\xE9kolt a legjobban: koron\xE1ja a napf\xE9ny medi\xE1nban 4%-\xE1t engedte \xE1t."
     m_Metadata:
       m_Items: []
+  - m_Id: 137614106550272
+    m_Localized: "r\xF3zsa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137614156881920
+    m_Localized: Faja nincs feljegyezve.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137614156881921
+    m_Localized: "A V\xE1rosh\xE1za el\u0151tti sz\xF6k\u0151k\xFAt melletti \xE1gy\xE1sban n\u0151."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137614156881922
+    m_Localized: "A ker\xFClet beporz\xF3bar\xE1t n\xF6v\xE9nylist\xE1ja a r\xF3zsafajokat a beporz\xF3knak aj\xE1nlott n\xF6v\xE9nyek k\xF6z\xE9 sorolja."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
