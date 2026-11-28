@@ -1,0 +1,235 @@
+{
+ "task": "A3 extension (cloud nightly)",
+ "updated": "2026-11-28",
+ "author": "cloud nightly worker (Claude)",
+ "status": "DRAFT for local merge; reviewer pass not done",
+ "note": "Card ids NC-xxx are provisional; local agents renumber/merge into street_species_cards.json new_cards. Euonymus not carded (inventory low confidence). Scite refused (paid plan), Crossref/mdpi blocked; all sources read via PubMed MCP.",
+ "species": [
+  {
+   "id": "SP-ACE",
+   "name_hu": "juhar",
+   "name_hu_source": "inventory row 'juhar' (Hegyvidék Klímastratégia 2022 p.28)",
+   "scientific": "Acer spp. (A. platanoides studied)",
+   "on_street": "district-typical only; no street-level record",
+   "functions": [
+    {
+     "text": "Spherical Norway maple cultivar is common in Budapest (1204 trees) and thrives with age.",
+     "card_ids": [
+      "NC-001",
+      "NC-002"
+     ],
+     "evidence_level": 3,
+     "place": "Budapest"
+    },
+    {
+     "text": "Norway maple leaves are damaged by road de-icing salt, field maple is not.",
+     "card_ids": [
+      "NC-004"
+     ],
+     "evidence_level": 5,
+     "place": "Warsaw"
+    },
+    {
+     "text": "Street trees intercept rainfall (mixed-species USA catchment).",
+     "card_ids": [
+      "NC-005"
+     ],
+     "evidence_level": 5,
+     "place": "Wisconsin"
+    }
+   ],
+   "existing_cards_to_link": [
+    "HEAT-014",
+    "FLORA-001"
+   ]
+  },
+  {
+   "id": "SP-CEL",
+   "name_hu": "ostorfa",
+   "name_hu_source": "inventory row 'ostorfa'",
+   "scientific": "Celtis occidentalis (likely; inventory says Celtis spp.)",
+   "on_street": "district-typical only",
+   "functions": [
+    {
+     "text": "Drought- and waterlogging-tolerant, but on the Hungarian invasive list since 2024.",
+     "card_ids": [
+      "NC-003"
+     ],
+     "evidence_level": 2,
+     "place": "Hungary"
+    },
+    {
+     "text": "Best health among spherical street trees in Budapest, but only 14 trees, none in District XII.",
+     "card_ids": [
+      "NC-002",
+      "NC-001"
+     ],
+     "evidence_level": 3,
+     "place": "Budapest"
+    }
+   ],
+   "existing_cards_to_link": [
+    "HEAT-006"
+   ]
+  }
+ ],
+ "new_cards": [
+  {
+   "id": "NC-001",
+   "claim": "FŐKERT's Budapest cadastre holds 1204 Acer platanoides 'Globosum' (spherical-crown) street trees, 10 of them in District XII; the whole spherical-crown dataset has 4676 trees in 8 taxa, 14 Celtis occidentalis 'Globosa' of which none are in District XII.",
+   "names": [
+    "Acer platanoides 'Globosum'",
+    "Celtis occidentalis 'Globosa'"
+   ],
+   "value": {
+    "AP_total": 1204,
+    "AP_XII": 10,
+    "CO_total": 14,
+    "CO_XII": 0,
+    "all_spherical": 4676
+   },
+   "unit": "trees",
+   "place": "Budapest; District XII",
+   "evidence_level": "3 (Budapest municipal-company cadastre, peer-reviewed)",
+   "source": {
+    "authors": "Szabó K., Tőke E., Gergely A.",
+    "year": 2025,
+    "title": "Evaluating Spherical Trees in the Urban Environment in Budapest (Hungary)",
+    "journal_or_publisher": "Plants 14(2):228",
+    "doi": "10.3390/plants14020228",
+    "url": "https://doi.org/10.3390/plants14020228",
+    "pmid": "39861581"
+   },
+   "quote": "the city's cadastral records include 4676 specimens with spherical crowns (Table 2, row XII.: AP 10, FO 64, RP 105; CO empty)",
+   "access_date": "2026-11-28",
+   "verified": true,
+   "verification": {
+    "how": "PubMed MCP: article metadata + abstract (PMC full text for NC-001..003) retrieved 2026-11-28",
+    "result": "quote/data found"
+   },
+   "notes": "Cultivars only (grafted spherical crowns, 3-5 m), NOT the large Acer/Celtis crowns. Do not use as evidence that Acer/Celtis stand on Boszormenyi ut; the row XII Robinia 105 / Fraxinus ornus 64 counts are district-wide too."
+  },
+  {
+   "id": "NC-002",
+   "claim": "Spherical Acer platanoides 'Globosum' improves in health with age in the Budapest cadastre and is among taxa with >70% of planted individuals in health classes 3-5; Celtis occidentalis 'Globosa' had the best health values (100% in classes 3-5) but few, mostly young trees.",
+   "names": [
+    "Acer platanoides",
+    "Celtis occidentalis"
+   ],
+   "value": {
+    "CO_good_health_share": 1.0,
+    "threshold": 0.7
+   },
+   "unit": "share in health classes 3-5",
+   "place": "Budapest",
+   "evidence_level": "3",
+   "source": {
+    "authors": "Szabó K., Tőke E., Gergely A.",
+    "year": 2025,
+    "title": "Evaluating Spherical Trees in the Urban Environment in Budapest (Hungary)",
+    "journal_or_publisher": "Plants 14(2):228",
+    "doi": "10.3390/plants14020228",
+    "url": "https://doi.org/10.3390/plants14020228",
+    "pmid": "39861581"
+   },
+   "quote": "the AP species improve with age (Figure 10) ... CO 100%",
+   "access_date": "2026-11-28",
+   "verified": true,
+   "verification": {
+    "how": "PubMed MCP: article metadata + abstract (PMC full text for NC-001..003) retrieved 2026-11-28",
+    "result": "quote/data found"
+   },
+   "notes": "'Proportionately, the CO species has the highest number of healthy or good condition specimens, although there are few young trees in Budapest overall.' Small sample (14 CO trees)."
+  },
+  {
+   "id": "NC-003",
+   "claim": "Celtis occidentalis (American origin, introduced to Hungary early 19th c.) is drought-tolerant, tolerates waterlogging and poor soil, is spread by birds and is on the Hungarian invasive list (Gov. Decree 282/2024 (IX.30.)), so it cannot be used for urban planting except horticultural varieties.",
+   "names": [
+    "Celtis occidentalis"
+   ],
+   "value": null,
+   "unit": null,
+   "place": "Hungary",
+   "evidence_level": "2 (as reported in a peer-reviewed Budapest study; decree text itself not opened)",
+   "source": {
+    "authors": "Szabó K., Tőke E., Gergely A.",
+    "year": 2025,
+    "title": "Evaluating Spherical Trees in the Urban Environment in Budapest (Hungary)",
+    "journal_or_publisher": "Plants 14(2):228",
+    "doi": "10.3390/plants14020228",
+    "url": "https://doi.org/10.3390/plants14020228",
+    "pmid": "39861581"
+   },
+   "quote": "Celtis occidentalis is also listed in a decree since last year (Government Decree 282/2024. (IX.30.)), so it cannot be used for urban planting, except for its horticultural varieties",
+   "access_date": "2026-11-28",
+   "verified": true,
+   "verification": {
+    "how": "PubMed MCP: article metadata + abstract (PMC full text for NC-001..003) retrieved 2026-11-28",
+    "result": "quote/data found"
+   },
+   "notes": "Decree reference taken from the paper; njt.hu not reachable tonight, verify decree text before UI quotes. Use for 'ostorfa' (district-typical per the climate strategy, p.28)."
+  },
+  {
+   "id": "NC-004",
+   "claim": "In a Polish urban experiment, Norway maple (Acer platanoides) leaves accumulated more Cl and Na from de-icing salt and were severely damaged, while field maple (A. campestre) leaves were undamaged under the same conditions.",
+   "names": [
+    "Acer platanoides",
+    "Acer campestre"
+   ],
+   "value": null,
+   "unit": null,
+   "place": "Warsaw, Poland (Central Europe)",
+   "evidence_level": "5",
+   "source": {
+    "authors": "Dmuchowski W. et al.",
+    "year": 2021,
+    "title": "Effect of salt stress in urban conditions on two Acer species with different sensitivity",
+    "journal_or_publisher": "PeerJ 9:e10577",
+    "doi": "10.7717/peerj.10577",
+    "pmid": "33575122",
+    "url": "https://doi.org/10.7717/peerj.10577"
+   },
+   "quote": "Under the same conditions, A. platanoides individuals contained more Cl and Na in their leaves and were seriously damaged.",
+   "access_date": "2026-11-28",
+   "verified": true,
+   "verification": {
+    "how": "PubMed MCP: article metadata + abstract (PMC full text for NC-001..003) retrieved 2026-11-28",
+    "result": "quote/data found"
+   },
+   "notes": "Abstract read via PubMed. Warsaw, not Budapest; game use: winter road-salt stress mechanic, lower confidence for XII. Which Acer species stand on the street is unknown."
+  },
+  {
+   "id": "NC-005",
+   "claim": "Removing 29 green ash and 2 Norway maple street trees from a residential catchment raised surface runoff by an estimated 198 m3 (4% of measured runoff); canopy interception was about 66 L per m2 of canopy and the runoff-reduction benefit about 6376 L per tree over a growing season (42 storms).",
+   "names": [
+    "Acer platanoides",
+    "Fraxinus pennsylvanica"
+   ],
+   "value": {
+    "runoff_increase_m3": 198,
+    "per_tree_L": 6376,
+    "per_m2_canopy_L": 66
+   },
+   "unit": "m3 / L",
+   "place": "Wisconsin, USA",
+   "evidence_level": "5 (mixed species, North America; not Acer-specific)",
+   "source": {
+    "authors": "Selbig W.R. et al.",
+    "year": 2022,
+    "title": "Quantifying the stormwater runoff volume reduction benefits of urban street tree canopy",
+    "journal_or_publisher": "Sci Total Environ 806:151296",
+    "doi": "10.1016/j.scitotenv.2021.151296",
+    "pmid": "34736755",
+    "url": "https://doi.org/10.1016/j.scitotenv.2021.151296"
+   },
+   "quote": "Runoff volume reduction benefit was estimated at 6376 L per tree.",
+   "access_date": "2026-11-28",
+   "verified": true,
+   "verification": {
+    "how": "PubMed MCP: article metadata + abstract (PMC full text for NC-001..003) retrieved 2026-11-28",
+    "result": "quote/data found"
+   },
+   "notes": "Abstract via PubMed. Mostly ash; only a generic street-tree function. Level 5 outside Central Europe: use only as 'trees intercept rain', never as Acer value or District XII number."
+  }
+ ]
+}
