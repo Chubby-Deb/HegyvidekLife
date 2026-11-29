@@ -1,0 +1,46 @@
+{
+  "task": "A3 extension, local fauna (cloud nightly)",
+  "updated": "2026-11-29",
+  "author": "cloud nightly worker (Claude)",
+  "status": "DRAFT for local merge; no reviewer pass yet",
+  "note": "Fauna entries in street_species_cards.json 'species' format. Only existing verified cards (FAUNA-018/019/021, research/cards/large_animals.json) plus 1 new provisional card NC-006 (PubMed-verified metadata and abstract). Presence in District XII follows street_fauna.json large_animals confidence (both 'medium'); neither is placed on a street spot (SP-2 unchanged). No place-level claim for Boszormenyi ut.",
+  "species": [
+    {
+      "id": "SP-ERI",
+      "name_hu": "keleti sün",
+      "scientific": "Erinaceus roumanicus",
+      "on_street": "Not placed on any street spot; Budapest urban presence only (street_fauna.json, medium)",
+      "functions": [
+        {"text": "A 2-year study in a central Budapest city park caught 247 hedgehogs (46 recaptures).", "card_ids": ["FAUNA-021"], "evidence_level": 2, "place": "central Budapest city park (not named; not District XII)"},
+        {"text": "Those hedgehogs carried 5063 ticks, 93.7% Ixodes ricinus, mean 26.5 ticks per infested animal (0-155), and 818 fleas.", "card_ids": ["FAUNA-021"], "evidence_level": 2, "place": "central Budapest city park"},
+        {"text": "In Budapest 2009-2011, 305 hedgehogs were captured; 51% carried fleas (1,251 fleas in total), almost all hedgehog fleas, the dog flea on only 3 animals.", "card_ids": ["NC-006"], "evidence_level": 2, "place": "Budapest (sites not stated in abstract)"}
+      ],
+      "caution": "Tick count differs between the two study years because anaesthesia in year 2 allowed more ticks to be removed (FAUNA-021 notes). Do not present as a per-garden rate. Földvári et al. 2014 (doi:10.3201/eid2003.130935, PMID 24565170, Budapest hedgehogs, pathogens in ticks) exists but only title/keywords were read (abstract unavailable); NOT carded."
+    },
+    {
+      "id": "SP-MAR",
+      "name_hu": "nyest",
+      "scientific": "Martes foina",
+      "on_street": "Not placed on any street spot; District XII presence 'medium' in street_fauna.json",
+      "functions": [
+        {"text": "Stone martens in Budapest ate mostly fruit: 37.3% of food (plum, grape, rose hip, cherry), then invertebrates 20.3%, birds 16.6%, small mammals 8.8%.", "card_ids": ["FAUNA-018"], "evidence_level": 2, "place": "Budapest"},
+        {"text": "Urban stone martens hold smaller territories than rural ones, 11 up to 100-150 ha, and may travel 4-5 km in a night.", "card_ids": ["FAUNA-019"], "evidence_level": 4, "place": "Hungary, literature summary"}
+      ],
+      "caution": "FAUNA-018 is a secondary summary of a 1998 study; FAUNA-019 is popular-science level. Earlier 'eats hackberry fruit' and mural claims were removed (street_fauna.json) and must not return."
+    }
+  ],
+  "new_cards": [
+    {
+      "id": "NC-006",
+      "claim": "Fleas on northern white-breasted hedgehogs were studied in Budapest 2009-2011: 305 hedgehogs captured, 1,251 fleas collected; fleas were on 51% of hedgehogs; two species, the hedgehog flea Archaeopsylla erinacei and the dog flea Ctenocephalides canis (the latter on only three hedgehogs).",
+      "place": "Budapest, Hungary (sites not stated in abstract)",
+      "evidence_level": 2,
+      "source": {"authors": "Dudek K, Földvári G, Majláthová V, Majláth I, Rigó K, Molnár V, Tóth M, Jankowiak L, Tryjanowski P", "year": 2017, "title": "Patterns in the distribution and directional asymmetry of fleas living on the northern white-breasted hedgehog Erinaceus roumanicus", "journal_or_publisher": "Folia Parasitologica 64", "doi": "10.14411/fp.2017.026", "url": "https://doi.org/10.14411/fp.2017.026", "pmid": "28783031"},
+      "quote": "A total of 305 white-breasted hedgehogs were captured and 1,251 fleas were collected.",
+      "access_date": "2026-11-29",
+      "verified": true,
+      "verification": {"how": "PubMed MCP metadata + abstract, 2026-11-29", "result": "numbers match abstract"},
+      "notes": "Abstract only; full text not opened. Likely the same research group/period as FAUNA-021 (overlap of animals not stated); do not add the two counts together."
+    }
+  ]
+}
