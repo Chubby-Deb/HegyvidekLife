@@ -71,3 +71,13 @@ all CC0, direct .glb, no login. Wide fit for residents of every age. Limit: one 
 
 ## Not done
 Side-by-side render; Humanoid-rig check of #1; 20 m gender readability test (needs Unity or Blender; Build/Art QA). Teen (non-chibi) and a non-chibi elderly woman still unsourced; Universal Base Characters (#4) has teen bodies but nude bases.
+
+## Decision 2026-12-08 (owner: "neither, keep searching; everyone from one realistic pack; implement, don't ask")
+Searched again (CC0 + realistic + all ages + one pack): **no such pack exists.** The only all-age sets found are chibi (Gobkit, Quaternius Ultimate) or
+paid/unclear-licence (City People Mega-Pack: licence unconfirmed, sold on Fab, not usable). Quaternius Universal Base Characters has teens but nude bases and no children.
+**Plan (one pack for everyone): Quaternius Ultimate Modular Women + Ultimate Modular Men (+ Animated Men/Women), flat low-poly adults, same author/style as the couple.**
+- Residents = adults of both genders, gender by name from these two packs (USER-008 mapping: women pack / men pack).
+- Age variety by Build via material tint: grey/white hair colour for elderly. Teens/children: NOT in the pack; use scaled-down adult (0.75 / 0.6) only if the owner accepts it, else leave out of v1.
+- Chibi Gobkit/Ultimate files in `candidates/` are now fallback only; do not import.
+Still blocked: Modular Women/Men and Animated Women/Men zips on Google Drive ("Quota exceeded", re-tested 2026-12-08). Owner/Build must download the folders by hand
+(ids above; Modular Men folder id not yet located: Modular Men has no page on quaternius.com, only the women page was found).
