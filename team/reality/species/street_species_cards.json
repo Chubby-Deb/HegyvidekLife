@@ -642,7 +642,7 @@
     },
     {
       "id": "SPC-008",
-      "claim": "The Hungarian Meteorological Service's 2017 plant-phenology observation guide says white locust flowers at the end of May and beginning of June, and lists start and end of flowering, start of leaf colouring and start of leaf fall as the phases to observe for white locust, small-leaved lime and horse chestnut.",
+      "claim": "The Hungarian Meteorological Service's 2017 plant-phenology observation guide says white locust flowers at the end of May and beginning of June; for small-leaved lime and horse chestnut it lists flowering, leaf colouring and leaf fall as phases to observe but gives no dates.",
       "names": {
         "hu": [
           "fehér akác",
@@ -683,7 +683,7 @@
     },
     {
       "id": "SPC-009",
-      "claim": "A 2019 Hungarian study calls white locust Hungary's most important bee-pasture (honey) plant, with the highest honey yield and quality; 97.2% of the beekeepers who answered its survey produce acacia honey. It also names small-leaved and large-leaved lime among native trees with excellent honey-plant properties.",
+      "claim": "A 2019 Hungarian study calls white locust Hungary's most important bee-pasture (honey) plant, with the highest honey yield and quality; 97.2% of the beekeepers who answered its survey produce acacia honey. It also names small-leaved and large-leaved lime among native trees whose excellent honey-plant properties could make them valuable honey plants in future.",
       "names": {
         "hu": [
           "fehér akác",
@@ -713,7 +713,7 @@
         "doi": "10.56617/tl.3451",
         "url": "https://real.mtak.hu/163011/1/02_Meinhardt.pdf"
       },
-      "quote": "Hazánk legfontosabb méhlegelő növénye a fehér akác (Robinia pseudoacacia L.), amelynek méze, hozam és minőség alapján is a legkiemelkedőbb",
+      "quote": "Hazánk legfontosabb méhlegelő növénye a fehér akác (Robinia pseudoacacia L.), amelynek méze, hozam és minőség alapján is a legkiemelkedőbb | A kitöltő méhészek legnagyobb arányban akácmézet állítanak elő, 97,2%-uk termel ilyen mézfajtát. | … számos olyan növény fellelhető …, amelyek kiváló mézelő tulajdonságaiknak köszönhetően akár potenciális, értékes mézelő fajokká is válhatnának a jövőben. Többek között egyes őshonos fáink (pl.: kislevelű hárs, nagylevelű hárs)",
       "access_date": "2026-11-26",
       "verified": true,
       "verification": {
@@ -820,7 +820,7 @@
         "doi": null,
         "url": "https://zold.hegyvidek.hu/lakossagi-programok/madarbarat-hegyvidek-220831/madarbarat-mintakert"
       },
-      "quote": "a fák alatt, háborítatlanul „legelnek” a galambok, kutatnak eleség után a varjak, fekete rigók és rozsdafarkúak … Ilyen odúban fészkel a környéken gyakori kék cinege … Ez a típus a széncinege, a csuszka és a verebek számára optimális. A Csörsz parkban gyakori házi rozsdafarkú és a szürke légykapó",
+      "quote": "a fák alatt, háborítatlanul „legelnek” a galambok, kutatnak eleség után a varjak, fekete rigók és rozsdafarkúak … Ilyen odúban fészkel a környéken gyakori kék cinege … Ez a típus a széncinege, a csuszka és a verebek számára optimális. A Csörsz parkban gyakori házi rozsdafarkú és a szürke légykapó … Helyet kapott az egyik fa derekán egy nagyméretű bagolylak is, ebbe – a madarász szerint – legnagyobb valószínűséggel macskabagoly költözhet, amely egyébként a környék padlásain is találhat magának fészkelőhelyet.",
       "access_date": "2026-11-26",
       "verified": true,
       "verification": {
@@ -897,7 +897,7 @@
         "doi": "10.1016/j.ufug.2025.128988",
         "url": "https://real.mtak.hu/247670/1/UFUG_2025_Lakatos.pdf"
       },
-      "quote": "Species richness peaked at forest edges and decreased from peri-urban areas toward city parks, whereas overall bird abundance did not significantly differ among habitats. The number of insectivores decreased toward urban parks from forest edges",
+      "quote": "Species richness peaked at forest edges and decreased from peri-urban areas toward city parks, whereas overall bird abundance did not significantly differ among habitats. The number of insectivores decreased toward urban parks from forest edges | The number of birds nesting at higher sites increased from peri-urban areas to urban parks, at the expense of species nesting on or close to the ground. | the common blackbird (Turdus merula), the Eurasian collared dove (Streptopelia decaocto), and the black redstart (Phoenicurus ochruros) were mainly present around the urban parks | urban park management should prioritise the retention of old trees with natural cavities, the installation of nest boxes at different heights, and the reduction of mowing intensity",
       "access_date": "2026-11-26",
       "verified": true,
       "verification": {
@@ -938,7 +938,7 @@
         "doi": "10.1016/j.baae.2026.03.002",
         "url": "https://real.mtak.hu/247668/1/BAAE_2026_Lakatos.pdf"
       },
-      "quote": "Species richness decreased with higher sealed surface, but was not affected by building height, while bird abundance increased with building height, but remained unaffected by sealed surface.",
+      "quote": "Species richness decreased with higher sealed surface, but was not affected by building height, while bird abundance increased with building height, but remained unaffected by sealed surface. | Community-weighted means (CWMs) of nestling diet indicated a decline in insectivores with increased sealing. | The most common species were the feral pigeon (Columba livia, 13.7 %), the common blackbird (Turdus merula, 9.8 %), and the common wood pigeon (Columba palumbus, 7.8 %)",
       "access_date": "2026-11-26",
       "verified": true,
       "verification": {
@@ -954,9 +954,8 @@
     "result": "22 items: 20 OK, 2 FIX (SP-AES light transmission 'one tree'; INSECT-022 counts adults not pupae), both applied"
   },
   "review_2026_11_26": {
-    "status": "PENDING",
-    "items": "SP-TILG, SP-ACE, SP-CEL, SPC-006 + hover tilia/acer/celtis (hu, en)",
-    "why": "OpenRouter free-models-per-day limit (HTTP 429) on 2026-11-26; rerun after 2026-11-27 00:00 UTC with team/reality/progress/HL-TREES-review-prompt-2026-11-26.txt",
-    "self_check": "author (Claude) checked each sentence against the cited card claims; not an independent review"
+    "status": "DONE 2026-12-08",
+    "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer)",
+    "result": "parts 1-3: SP-TILG/ACE/CEL, SPC-006/007/010/012, rosa hover all OK; 5 FIX: SPC-008 reworded (accepted); SPC-009/011/013/014 flagged details not in the quote: details are in the source text, so the quotes were extended with the supporting passages instead of cutting the claims (rejected as claim cuts)."
   }
 }

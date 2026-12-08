@@ -1,0 +1,44 @@
+1059559494 2020-08-20 {   "trees": [     {       "side": "right",       "distance": "mid",       "species": "Tilia sp.",       "confidence": "medium",       "cues": "broad simple leaves, street tree location near parking s
+1074409778 2020-09-01 {   "trees": [     {       "side": "right",       "distance": "mid",       "species": "pinnate: Robinia or Styphnolobium",       "confidence": "low",       "cues": "pinnate leaves visible in canopy ov
+1074481990 2020-09-01 {"trees": [{"side": "right", "distance": "mid", "species": "pinnate: Robinia or Styphnolobium", "confidence": "low", "cues": "pinnate leaves visible in canopy"}, {"side": "left", "distance": "far", "s
+1097322166 2020-09-19 {"trees": [{"side": "right", "distance": "mid", "species": "unknown", "confidence": "low", "cues": "broadleaf canopy, yellowing foliage"}]}
+1100447814 2020-09-21 {"trees": [{"side": "right", "distance": "mid(10-20m)", "species": "unknown", "confidence": "low", "cues": "broad crown, yellowing autumn foliage"}]}
+1800052105 2023-09-05 {"trees": [{"side": "right", "distance": "mid", "species": "unknown", "confidence": "low", "cues": "broadleaf canopy, green foliage"}, {"side": "left", "distance": "mid", "species": "unknown", "confid
+2630633127 2026-05-09 {"trees": [{"side": "left", "distance": "far", "species": "unknown", "confidence": "low", "cues": "distant broadleaf tree crowns along left sidewalk"}, {"side": "right", "distance": "mid", "species": 
+1800052137 2023-09-05 {   "trees": [     {       "side": "right",       "distance": "mid",       "species": "Tilia sp.",       "confidence": "medium",       "cues": "dense rounded crown, simple foliage consistent with lind
+2630633153 2026-05-09 {"trees": [{"side": "right", "distance": "mid", "species": "pinnate: Robinia or Styphnolobium", "confidence": "low", "cues": "pinnate compound leaves, young staked tree"}, {"side": "left", "distance":
+1800052185 2023-09-05 {"trees": [{"side": "right", "distance": "mid", "species": "Tilia sp.", "confidence": "medium", "cues": "Broad rounded crown, mature street tree location, grey bark"}, {"side": "right", "distance": "f
+2630633185 2026-05-09 {"trees": [{"side": "left", "distance": "near(<10m)", "species": "Tilia sp.", "confidence": "medium", "cues": "broad green leaves, rounded crown, street verge location"}, {"side": "left", "distance": 
+1800052217 2023-09-05 {"trees":[{"side":"left","distance":"mid","species":"Tilia sp.","confidence":"low","cues":"broad rounded crown"},{"side":"right","distance":"mid","species":"Tilia sp.","confidence":"low","cues":"large
+2630633206 2026-05-09 {"trees": [{"side": "left", "distance": "near(<10m)", "species": "Tilia sp.", "confidence": "medium", "cues": "broad ovate-cordate leaves overhead, thick trunk on sidewalk"}]}  <|end|>
+1800052281 2023-09-05 {"trees": [{"side": "right", "distance": "near(<10m)", "species": "Tilia sp.", "confidence": "medium", "cues": "trunk bark grey-brown vertically fissured"}, {"side": "left", "distance": "mid(10-20m)",
+2630633191 2026-05-09 {"trees": [{"side": "right", "distance": "mid", "species": "Tilia tomentosa", "confidence": "medium", "cues": "broad rounded canopy, simple serrated leaves typical of lime tree, urban street setting"}
+1800052313 2023-09-05 {"trees": [{"side": "left", "distance": "mid", "species": "Tilia sp.", "confidence": "medium", "cues": "Rounded crown, deciduous foliage visible on left side verge"}, {"side": "right", "distance": "fa
+2630633257 2026-05-09 {"trees":[]}
+1078166410 2020-09-04 {"trees": [{"side": "right", "distance": "near", "species": "Tilia sp.", "confidence": "medium", "cues": "Large tree trunk on right verge, broad canopy leaves typical of linden"}, {"side": "left", "di
+1078166406 2020-09-04 {   "trees": [     {       "side": "left",       "distance": "mid",       "species": "unknown",       "confidence": "low",       "cues": "tree trunk visible behind parked car, canopy overhead, severe 
+1078166398 2020-09-04 {   "trees": [     {       "side": "left",       "distance": "near(<10m)",       "species": "Tilia sp.",       "confidence": "medium",       "cues": "broad green leaves in canopy, street tree habit be
+1078166390 2020-09-04 {"trees": [{"side": "left", "distance": "near(<10m)", "species": "Tilia sp.", "confidence": "medium", "cues": "broadleaf canopy, thick trunk on sidewalk, typical urban street tree form"}, {"side": "le
+1052548342 2020-08-15 {"trees": [{"side": "left", "distance": "far", "species": "unknown", "confidence": "low", "cues": "distant canopy visible down the street"}]}
+1078166378 2020-09-04 {"trees": [{"side": "left", "distance": "mid", "species": "Tilia sp.", "confidence": "medium", "cues": "broad simple leaves, spreading crown"}, {"side": "left", "distance": "far", "species": "Tilia sp
+1110238486 2020-09-29 {"trees": []}
+1059559426 2020-08-20 {"trees": [{"side": "right", "distance": "mid", "species": "unknown", "confidence": "low", "cues": "large deciduous canopy visible above wall, no specific leaf/bark/flower details resolvable"}]}
+1074410098 2020-09-01 {"trees": [{"side": "right", "distance": "mid", "species": "Tilia sp.", "confidence": "medium", "cues": "broadleaf canopy, ovate serrated leaves typical of Tilia"}]} ]
+1074482378 2020-09-01 {"trees": [{"side": "right", "distance": "mid", "species": "Tilia sp.", "confidence": "medium", "cues": "large broadleaf canopy, urban street tree morphology"}, {"side": "left", "distance": "far", "sp
+1097321950 2020-09-19 {"trees": [{"side": "right", "distance": "near", "species": "Tilia sp.", "confidence": "medium", "cues": "broad cordate leaves, hanging fruit bracts"}]}
+1100448014 2020-09-21 {"trees": [{"side": "right", "distance": "near(<10m)", "species": "Tilia sp.", "confidence": "high", "cues": "simple serrated leaves, hanging fruit bracts typical of Tilia"}]}
+1800052089 2023-09-05 {"trees": [{"side": "right", "distance": "far", "species": "unknown", "confidence": "low", "cues": "distant street trees lining the road"}]}
+2630633132 2026-05-09 {   "trees": [     {       "side": "right",       "distance": "mid",       "species": "unknown",       "confidence": "low",       "cues": "broadleaf canopy, green foliage, street verge location"     }
+1800052153 2023-09-05 {"trees": [{"side": "right", "distance": "mid", "species": "Tilia sp.", "confidence": "medium", "cues": "cordate serrated leaves, large spreading canopy, typical street tree form"}, {"side": "right", 
+2630633240 2026-05-09 {"trees": [{"side": "left", "distance": "near(<10m)", "species": "Tilia sp.", "confidence": "medium", "cues": "broad serrated leaves, asymmetric leaf base visible on canopy"}, {"side": "left", "distan
+2630633294 2026-05-09 {"trees": []}
+1078166402 2020-09-04 {   "trees": [     {       "side": "right",       "distance": "near",       "species": "Tilia sp.",       "confidence": "medium",       "cues": "large trunk on right sidewalk, broad simple leaves form
+1110238546 2020-09-29 {"trees": []}
+1078144226 2020-09-04 {"trees": [{"side": "right", "distance": "mid", "species": "pinnate: Robinia or Styphnolobium", "confidence": "low", "cues": "pinnate leaves visible in canopy"}]}
+1092230186 2020-09-15 {"trees": [{"side": "right", "distance": "mid(10-20m)", "species": "Tilia sp.", "confidence": "medium", "cues": "broad rounded crown, simple leaves visible in canopy, street tree location"}]}  <|endof
+1553178265 2022-07-27 {"trees": []}
+2632139565 2026-07-22 {"trees": [{"side": "left", "distance": "far", "species": "unknown", "confidence": "low", "cues": "deciduous canopy, no specific leaf/bark/flower cues visible"}, {"side": "right", "distance": "mid", "
+1078144230 2020-09-04 {"trees": []}
+1092230194 2020-09-15 {"trees": []}
+1553178297 2022-07-27 {"trees": []}
+2632139567 2026-07-22 {"trees": [{"side": "right", "distance": "mid", "species": "unknown", "confidence": "low", "cues": "tree trunk visible on sidewalk near white car, dense canopy, no distinct bark/leaf/flower cues visib

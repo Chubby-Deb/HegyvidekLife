@@ -92,6 +92,9 @@
         "text": "Native status depends on the species: silver lime is native in Hungary; the species of the street trees is not recorded.",
         "cards": [
           "SPC-003"
+        ],
+        "sources": [
+          "team/reality/species/street_inventory.json not_found (no public tree cadastre) + tree_positions.json (genus-level photo IDs only)"
         ]
       },
       "sentences": [
@@ -303,6 +306,9 @@
         "text": "Native status depends on the species: Norway and field maple are native, box elder is invasive (Decree 269/2007); the species of the street trees is not recorded.",
         "cards": [
           "SPC-006"
+        ],
+        "sources": [
+          "team/reality/species/street_inventory.json not_found (no public tree cadastre) + tree_positions.json (genus-level photo IDs only)"
         ]
       },
       "sentences": [
@@ -335,6 +341,9 @@
         "text": "Common hackberry is not native in Hungary but is not on the invasive list of Decree 269/2007; the species of the street trees is not recorded.",
         "cards": [
           "SPC-006"
+        ],
+        "sources": [
+          "team/reality/species/street_inventory.json not_found (no public tree cadastre) + tree_positions.json (genus-level photo IDs only)"
         ]
       },
       "sentences": [
@@ -415,8 +424,8 @@
     ]
   },
   "review_2026_11_26": {
-    "status": "PENDING",
-    "items": "tilia, acer, celtis, rosa",
-    "why": "OpenRouter free daily limit (429); see street_species_cards.json review_2026_11_26"
+    "status": "DONE 2026-12-08",
+    "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer)",
+    "result": "tilia/acer/celtis/rosa: all sentences OK; status FIX x6 ('street species not recorded' not in SPC-003/006): kept, now sourced to street_inventory not_found + tree_positions.json via status.sources"
   }
 }

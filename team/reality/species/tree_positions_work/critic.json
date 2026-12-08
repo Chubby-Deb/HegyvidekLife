@@ -1,0 +1,266 @@
+{
+ "1059559494": {
+  "date": "2020-08-20",
+  "heading": "278.7",
+  "raw": "{\n  \"trees\": [\n    {\n      \"side\": \"right\",\n      \"distance\": \"mid\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"medium\",\n      \"cues\": \"broad simple leaves, street tree location near parking sign\"\n    },\n    {\n      \"side\": \"right\",\n      \"distance\": \"far\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"low\",\n      \"cues\": \"canopy visible further down the road on right\"\n    },\n    {\n      \"side\": \"left\",\n      \"distance\": \"far\",\n      \"species\": \"unknown\",\n      \"confidence\": \"low\",\n      \"cues\": \"distant trees on left verge\"\n    }\n  ]\n}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1074409778": {
+  "date": "2020-09-01",
+  "heading": "279.72",
+  "raw": "{\n  \"trees\": [\n    {\n      \"side\": \"right\",\n      \"distance\": \"mid\",\n      \"species\": \"pinnate: Robinia or Styphnolobium\",\n      \"confidence\": \"low\",\n      \"cues\": \"pinnate leaves visible in canopy overhanging road\"\n    }\n  ]\n}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1074481990": {
+  "date": "2020-09-01",
+  "heading": "278.7",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"pinnate: Robinia or Styphnolobium\", \"confidence\": \"low\", \"cues\": \"pinnate leaves visible in canopy\"}, {\"side\": \"left\", \"distance\": \"far\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"distant canopy along roadside\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1097322166": {
+  "date": "2020-09-19",
+  "heading": "104.98",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"broadleaf canopy, yellowing foliage\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1100447814": {
+  "date": "2020-09-21",
+  "heading": "104.98",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid(10-20m)\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"broad crown, yellowing autumn foliage\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1800052105": {
+  "date": "2023-09-05",
+  "heading": "12.83",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"broadleaf canopy, green foliage\"}, {\"side\": \"left\", \"distance\": \"mid\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"broadleaf canopy, green foliage\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633127": {
+  "date": "2026-05-09",
+  "heading": "3.87",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"far\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"distant broadleaf tree crowns along left sidewalk\"}, {\"side\": \"right\", \"distance\": \"mid\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"street tree crown along right sidewalk\"}, {\"side\": \"right\", \"distance\": \"far\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"distant street tree crowns along right sidewalk\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1800052137": {
+  "date": "2023-09-05",
+  "heading": "5.89",
+  "raw": "{\n  \"trees\": [\n    {\n      \"side\": \"right\",\n      \"distance\": \"mid\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"medium\",\n      \"cues\": \"dense rounded crown, simple foliage consistent with linden, street tree alignment\"\n    },\n    {\n      \"side\": \"right\",\n      \"distance\": \"far\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"low\",\n      \"cues\": \"part of the same row of street trees further down\"\n    },\n    {\n      \"side\": \"left\",\n      \"distance\": \"mid\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"low\",\n      \"cues\": \"broadleaf crown visible down the street verge\"\n    }\n  ]\n}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633153": {
+  "date": "2026-05-09",
+  "heading": "0",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"pinnate: Robinia or Styphnolobium\", \"confidence\": \"low\", \"cues\": \"pinnate compound leaves, young staked tree\"}, {\"side\": \"left\", \"distance\": \"mid\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"broadleaf tree canopy, distant\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1800052185": {
+  "date": "2023-09-05",
+  "heading": "20.23",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"Broad rounded crown, mature street tree location, grey bark\"}, {\"side\": \"right\", \"distance\": \"far\", \"species\": \"Tilia sp.\", \"confidence\": \"low\", \"cues\": \"Part of the row of street trees further down\"}, {\"side\": \"left\", \"distance\": \"far\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"Distant canopy behind parked cars\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633185": {
+  "date": "2026-05-09",
+  "heading": "13.06",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"near(<10m)\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"broad green leaves, rounded crown, street verge location\"}, {\"side\": \"left\", \"distance\": \"mid(10-20m)\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"distant tree canopy along sidewalk\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1800052217": {
+  "date": "2023-09-05",
+  "heading": "17.21",
+  "raw": "{\"trees\":[{\"side\":\"left\",\"distance\":\"mid\",\"species\":\"Tilia sp.\",\"confidence\":\"low\",\"cues\":\"broad rounded crown\"},{\"side\":\"right\",\"distance\":\"mid\",\"species\":\"Tilia sp.\",\"confidence\":\"low\",\"cues\":\"large spreading crown\"}]}\n}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633206": {
+  "date": "2026-05-09",
+  "heading": "9.45",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"near(<10m)\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"broad ovate-cordate leaves overhead, thick trunk on sidewalk\"}]}\n\n<|end|>",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1800052281": {
+  "date": "2023-09-05",
+  "heading": "12.37",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"near(<10m)\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"trunk bark grey-brown vertically fissured\"}, {\"side\": \"left\", \"distance\": \"mid(10-20m)\", \"species\": \"Tilia sp.\", \"confidence\": \"low\", \"cues\": \"canopy foliage and trunk visible\"}]}\n{\"trees\": [{\"side\": \"right\", \"distance\": \"near(<10m)\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"trunk bark grey-brown vertically fissured\"}, {\"side\": \"left\", \"distance\": \"mid(10-20m)\", \"species\": \"Tilia sp.\", \"confidence\": \"low\", \"cues\": \"canopy foliage and trunk visible\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633191": {
+  "date": "2026-05-09",
+  "heading": "7.22",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"Tilia tomentosa\", \"confidence\": \"medium\", \"cues\": \"broad rounded canopy, simple serrated leaves typical of lime tree, urban street setting\"}, {\"side\": \"left\", \"distance\": \"far\", \"species\": \"Tilia sp.\", \"confidence\": \"low\", \"cues\": \"street trees lining the road in the distance\"}]}\n```json\n{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"Tilia tomentosa\", \"confidence\": \"medium\", \"cues\": \"broad rounded canopy, simple serrated leaves typical of lime tree, urban street setting\"}, {\"side\": \"left\", \"distance\": \"far\", \"species\": \"Tilia sp.\", \"confidence\": \"low\", \"cues\": \"street trees lining the road in the distance\"}]}\n```",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1800052313": {
+  "date": "2023-09-05",
+  "heading": "12.87",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"mid\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"Rounded crown, deciduous foliage visible on left side verge\"}, {\"side\": \"right\", \"distance\": \"far\", \"species\": \"Tilia sp.\", \"confidence\": \"low\", \"cues\": \"Street trees lining the road in the background right\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633257": {
+  "date": "2026-05-09",
+  "heading": "57.61",
+  "raw": "{\"trees\":[]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1078166410": {
+  "date": "2020-09-04",
+  "heading": "291.86",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"near\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"Large tree trunk on right verge, broad canopy leaves typical of linden\"}, {\"side\": \"left\", \"distance\": \"mid\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"Trees lining left sidewalk behind parked cars, broad leaves forming canopy\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1078166406": {
+  "date": "2020-09-04",
+  "heading": "275.5",
+  "raw": "{\n  \"trees\": [\n    {\n      \"side\": \"left\",\n      \"distance\": \"mid\",\n      \"species\": \"unknown\",\n      \"confidence\": \"low\",\n      \"cues\": \"tree trunk visible behind parked car, canopy overhead, severe motion blur prevents leaf/bark/flower ID\"\n    },\n    {\n      \"side\": \"right\",\n      \"distance\": \"mid\",\n      \"species\": \"unknown\",\n      \"confidence\": \"low\",\n      \"cues\": \"canopy visible overhead, severe motion blur prevents leaf/bark/flower ID\"\n    }\n  ]\n}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1078166398": {
+  "date": "2020-09-04",
+  "heading": "232.53",
+  "raw": "{\n  \"trees\": [\n    {\n      \"side\": \"left\",\n      \"distance\": \"near(<10m)\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"medium\",\n      \"cues\": \"broad green leaves in canopy, street tree habit behind white car\"\n    },\n    {\n      \"side\": \"left\",\n      \"distance\": \"mid(10-20m)\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"medium\",\n      \"cues\": \"continuous canopy with adjacent tree, similar foliage\"\n    },\n    {\n      \"side\": \"right\",\n      \"distance\": \"mid(10-20m)\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"medium\",\n      \"cues\": \"tree trunk on right verge, canopy overhead\"\n    }\n  ]\n}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1078166390": {
+  "date": "2020-09-04",
+  "heading": "218.02",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"near(<10m)\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"broadleaf canopy, thick trunk on sidewalk, typical urban street tree form\"}, {\"side\": \"left\", \"distance\": \"mid(10-20m)\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"trunk near building/sidewalk, broadleaf canopy above awning\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1052548342": {
+  "date": "2020-08-15",
+  "heading": "128.39",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"far\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"distant canopy visible down the street\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1078166378": {
+  "date": "2020-09-04",
+  "heading": "214.42",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"mid\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"broad simple leaves, spreading crown\"}, {\"side\": \"left\", \"distance\": \"far\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"crown shape, row alignment\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1110238486": {
+  "date": "2020-09-29",
+  "heading": "173.2",
+  "raw": "{\"trees\": []}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1059559426": {
+  "date": "2020-08-20",
+  "heading": "284.18",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"large deciduous canopy visible above wall, no specific leaf/bark/flower details resolvable\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1074410098": {
+  "date": "2020-09-01",
+  "heading": "284.59",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"broadleaf canopy, ovate serrated leaves typical of Tilia\"}]}\n]",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1074482378": {
+  "date": "2020-09-01",
+  "heading": "284.18",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"large broadleaf canopy, urban street tree morphology\"}, {\"side\": \"left\", \"distance\": \"far\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"row of broadleaf trees lining the road\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1097321950": {
+  "date": "2020-09-19",
+  "heading": "117.56",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"near\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"broad cordate leaves, hanging fruit bracts\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1100448014": {
+  "date": "2020-09-21",
+  "heading": "117.56",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"near(<10m)\", \"species\": \"Tilia sp.\", \"confidence\": \"high\", \"cues\": \"simple serrated leaves, hanging fruit bracts typical of Tilia\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1800052089": {
+  "date": "2023-09-05",
+  "heading": "348.85",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"far\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"distant street trees lining the road\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633132": {
+  "date": "2026-05-09",
+  "heading": "2.76",
+  "raw": "{\n  \"trees\": [\n    {\n      \"side\": \"right\",\n      \"distance\": \"mid\",\n      \"species\": \"unknown\",\n      \"confidence\": \"low\",\n      \"cues\": \"broadleaf canopy, green foliage, street verge location\"\n    },\n    {\n      \"side\": \"right\",\n      \"distance\": \"far\",\n      \"species\": \"unknown\",\n      \"confidence\": \"low\",\n      \"cues\": \"row of trees along sidewalk\"\n    },\n    {\n      \"side\": \"left\",\n      \"distance\": \"far\",\n      \"species\": \"unknown\",\n      \"confidence\": \"low\",\n      \"cues\": \"trees visible across intersection\"\n    }\n  ]\n}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1800052153": {
+  "date": "2023-09-05",
+  "heading": "5.02",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"cordate serrated leaves, large spreading canopy, typical street tree form\"}, {\"side\": \"right\", \"distance\": \"far\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"continuation of the tree row along the sidewalk\"}, {\"side\": \"left\", \"distance\": \"far\", \"species\": \"Tilia sp.\", \"confidence\": \"low\", \"cues\": \"distant street tree canopy lining the left side\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633240": {
+  "date": "2026-05-09",
+  "heading": "12.69",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"near(<10m)\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"broad serrated leaves, asymmetric leaf base visible on canopy\"}, {\"side\": \"left\", \"distance\": \"mid(10-20m)\", \"species\": \"pinnate: Robinia or Styphnolobium\", \"confidence\": \"low\", \"cues\": \"young staked tree on sidewalk, light green compound/pinnate foliage, no flowers visible\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2630633294": {
+  "date": "2026-05-09",
+  "heading": "280.77",
+  "raw": "{\"trees\": []}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1078166402": {
+  "date": "2020-09-04",
+  "heading": "238.38",
+  "raw": "{\n  \"trees\": [\n    {\n      \"side\": \"right\",\n      \"distance\": \"near\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"medium\",\n      \"cues\": \"large trunk on right sidewalk, broad simple leaves forming canopy overhead\"\n    },\n    {\n      \"side\": \"left\",\n      \"distance\": \"mid\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"medium\",\n      \"cues\": \"tall straight trunks lining left sidewalk behind parked cars, dense canopy\"\n    },\n    {\n      \"side\": \"right\",\n      \"distance\": \"mid\",\n      \"species\": \"Tilia sp.\",\n      \"confidence\": \"medium\",\n      \"cues\": \"trees lining right side further down the street, visible trunks and canopy\"\n    }\n  ]\n}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1110238546": {
+  "date": "2020-09-29",
+  "heading": "43.41",
+  "raw": "{\"trees\": []}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1078144226": {
+  "date": "2020-09-04",
+  "heading": "77.1",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"pinnate: Robinia or Styphnolobium\", \"confidence\": \"low\", \"cues\": \"pinnate leaves visible in canopy\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1092230186": {
+  "date": "2020-09-15",
+  "heading": "69.31",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid(10-20m)\", \"species\": \"Tilia sp.\", \"confidence\": \"medium\", \"cues\": \"broad rounded crown, simple leaves visible in canopy, street tree location\"}]}\n\n<|endofthought|>",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1553178265": {
+  "date": "2022-07-27",
+  "heading": "64.41",
+  "raw": "{\"trees\": []}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2632139565": {
+  "date": "2026-07-22",
+  "heading": "66.65",
+  "raw": "{\"trees\": [{\"side\": \"left\", \"distance\": \"far\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"deciduous canopy, no specific leaf/bark/flower cues visible\"}, {\"side\": \"right\", \"distance\": \"mid\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"deciduous canopy, no specific leaf/bark/flower cues visible\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1078144230": {
+  "date": "2020-09-04",
+  "heading": "75.36",
+  "raw": "{\"trees\": []}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1092230194": {
+  "date": "2020-09-15",
+  "heading": "73.51",
+  "raw": "{\"trees\": []}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "1553178297": {
+  "date": "2022-07-27",
+  "heading": "71.68",
+  "raw": "{\"trees\": []}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ "2632139567": {
+  "date": "2026-07-22",
+  "heading": "70.59",
+  "raw": "{\"trees\": [{\"side\": \"right\", \"distance\": \"mid\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"tree trunk visible on sidewalk near white car, dense canopy, no distinct bark/leaf/flower cues visible in night lighting\"}, {\"side\": \"left\", \"distance\": \"far\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"silhouettes of trees along left sidewalk in distance, no distinct cues\"}, {\"side\": \"left\", \"distance\": \"near\", \"species\": \"unknown\", \"confidence\": \"low\", \"cues\": \"overhanging canopy in top left corner, no distinct cues\"}]}",
+  "model": "nvidia/nemotron-3.5-super-vl:free"
+ }
+}

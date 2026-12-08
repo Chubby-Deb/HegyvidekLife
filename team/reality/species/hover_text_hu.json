@@ -90,6 +90,9 @@
         "text": "Őshonossága fajtól függ: az ezüst hárs őshonos Magyarországon; az utcai fák faja nincs feljegyezve.",
         "cards": [
           "SPC-003"
+        ],
+        "sources": [
+          "team/reality/species/street_inventory.json not_found (no public tree cadastre) + tree_positions.json (genus-level photo IDs only)"
         ]
       },
       "sentences": [
@@ -294,6 +297,9 @@
         "text": "Őshonossága fajtól függ: a korai és a mezei juhar őshonos, a zöld juhar inváziós (269/2007. Korm. rendelet); az utcai fák faja nincs feljegyezve.",
         "cards": [
           "SPC-006"
+        ],
+        "sources": [
+          "team/reality/species/street_inventory.json not_found (no public tree cadastre) + tree_positions.json (genus-level photo IDs only)"
         ]
       },
       "sentences": [
@@ -325,6 +331,9 @@
         "text": "A nyugati ostorfa nem őshonos Magyarországon, de a 269/2007. Korm. rendelet inváziós listáján nem szerepel; az utcai fák faja nincs feljegyezve.",
         "cards": [
           "SPC-006"
+        ],
+        "sources": [
+          "team/reality/species/street_inventory.json not_found (no public tree cadastre) + tree_positions.json (genus-level photo IDs only)"
         ]
       },
       "sentences": [
@@ -409,8 +418,8 @@
     "result": "27 items: 23 OK, 4 FIX. Applied 3 (dropped 'norvég' (study place not stated in abstract); 13% sentence marked as one Szeged measurement; Aceria host given as Fraxinus pennsylvanica, rejected the suggested 'zöld kőris' since the Hungarian source calls F. pennsylvanica 'amerikai kőris'). Not applied: unknown_street_tree sentence 1 is sourced to the A1 not_found list, as the EDU-1 format allows 'sources'."
   },
   "review_2026_11_26": {
-    "status": "PENDING",
-    "items": "tilia, acer, celtis, rosa",
-    "why": "OpenRouter free daily limit (429); see street_species_cards.json review_2026_11_26"
+    "status": "DONE 2026-12-08",
+    "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer)",
+    "result": "tilia/acer/celtis/rosa: all sentences OK; status FIX x6 ('street species not recorded' not in SPC-003/006): kept, now sourced to street_inventory not_found + tree_positions.json via status.sources"
   }
 }
