@@ -26,6 +26,12 @@ namespace HL.EditorTools
         public const string NavMeshDataPath = "Assets/Scenes/Main/NavMesh.asset";
         /// <summary>Voxel size of the bake in metres (agent radius 0.25 → 2.5 voxels per radius; doors ≥ 0.9 m stay open).</summary>
         public const float NavMeshVoxelSize = 0.1f;
+        /// <summary>
+        /// Fingerprint of the bake inputs next to the NavMesh asset. The bake depends on collider order, so an unchanged
+        /// world re-baked in another order gave a different mesh (PlaytestTests stuck after c23b2a7). An unchanged
+        /// fingerprint keeps the stored NavMesh; set HL_REBAKE_NAVMESH=1 to force a bake.
+        /// </summary>
+        public const string NavMeshFingerprintPath = "Assets/Scenes/Main/NavMesh.fingerprint.txt";
 
         /// <summary>Problems found while building the scene (missing prefabs, failed bake). Empty after a clean build.</summary>
         public static readonly List<string> Problems = new List<string>();
@@ -144,6 +150,8 @@ namespace HL.EditorTools
         private static void BakeNavMesh(NavMeshSurface surface)
         {
             Physics.SyncTransforms();
+            string fingerprint = NavMeshInputFingerprint(surface);
+            if (TryKeepStoredNavMesh(surface, fingerprint)) return;
             try
             {
                 surface.BuildNavMesh();
@@ -182,7 +190,66 @@ namespace HL.EditorTools
 
             int triangles = CountTriangles();
             if (triangles == 0) Report("the baked NavMesh is empty");
-            else HLLog.Info("NavMesh baked: " + triangles + " triangles, bounds " + baked.sourceBounds.size);
+            else
+            {
+                HLLog.Info("NavMesh baked: " + triangles + " triangles, bounds " + baked.sourceBounds.size);
+                System.IO.File.WriteAllText(NavMeshFingerprintPath, fingerprint);
+                AssetDatabase.ImportAsset(NavMeshFingerprintPath);
+            }
+        }
+
+        /// <summary>
+        /// Keeps the stored NavMesh when the inputs are unchanged. A stored asset without a fingerprint file is kept once
+        /// and the fingerprint written (the committed asset is the reviewed one).
+        /// </summary>
+        private static bool TryKeepStoredNavMesh(NavMeshSurface surface, string fingerprint)
+        {
+            if (Environment.GetEnvironmentVariable("HL_REBAKE_NAVMESH") == "1") return false;
+            var stored = AssetDatabase.LoadAssetAtPath<NavMeshData>(NavMeshDataPath);
+            if (stored == null) return false;
+            string old = System.IO.File.Exists(NavMeshFingerprintPath) ? System.IO.File.ReadAllText(NavMeshFingerprintPath).Trim() : null;
+            if (old != null && old != fingerprint) return false;
+            surface.RemoveData();
+            surface.navMeshData = stored;
+            surface.AddData();
+            EditorUtility.SetDirty(surface);
+            int triangles = CountTriangles();
+            if (triangles == 0) { HLLog.Warn("the stored NavMesh is empty; baking"); surface.RemoveData(); surface.navMeshData = null; return false; }
+            if (old == null)
+            {
+                HLLog.Warn("NavMesh fingerprint missing: keeping the stored NavMesh and recording its inputs");
+                System.IO.File.WriteAllText(NavMeshFingerprintPath, fingerprint);
+                AssetDatabase.ImportAsset(NavMeshFingerprintPath);
+            }
+            HLLog.Info("NavMesh inputs unchanged: kept the stored NavMesh (" + triangles + " triangles)");
+            return true;
+        }
+
+        /// <summary>Order-independent hash of what the bake reads: colliders on the NavMesh layers, modifiers, settings.</summary>
+        public static string NavMeshInputFingerprint(NavMeshSurface surface)
+        {
+            var lines = new List<string>();
+            lines.Add("voxel " + surface.voxelSize.ToString("R") + " agent " + surface.agentTypeID + " mask " + surface.layerMask.value);
+            foreach (Collider c in UnityEngine.Object.FindObjectsByType<Collider>(FindObjectsInactive.Exclude))
+            {
+                if (!c.enabled || (surface.layerMask.value & (1 << c.gameObject.layer)) == 0) continue;
+                Bounds b = c.bounds;
+                string mesh = c is MeshCollider mc && mc.sharedMesh != null ? mc.sharedMesh.vertexCount + "/" + mc.sharedMesh.triangles.Length : "";
+                NavMeshModifier mod = c.GetComponentInParent<NavMeshModifier>();
+                string area = mod != null && mod.overrideArea ? "a" + mod.area : "";
+                lines.Add(c.GetType().Name + " L" + c.gameObject.layer + " " + R(b.center) + " " + R(b.size) + " " + mesh + " " + area + (c.isTrigger ? " trigger" : ""));
+            }
+            lines.Sort(StringComparer.Ordinal);
+            using (var sha = System.Security.Cryptography.SHA256.Create())
+            {
+                byte[] hash = sha.ComputeHash(System.Text.Encoding.UTF8.GetBytes(string.Join("\n", lines)));
+                return BitConverter.ToString(hash).Replace("-", "").ToLowerInvariant() + " (" + lines.Count + " colliders)";
+            }
+        }
+
+        private static string R(Vector3 v)
+        {
+            return Mathf.RoundToInt(v.x * 100f) + "," + Mathf.RoundToInt(v.y * 100f) + "," + Mathf.RoundToInt(v.z * 100f);
         }
 
         private static int CountTriangles()
