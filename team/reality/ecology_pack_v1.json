@@ -548,5 +548,22 @@
     "leaf fall months except one horse chestnut",
     "pollinator visitor counts on street trees (NS-2 states only)",
     "birds per tree species (only street-level bird links exist)"
-  ]
+  ],
+  "growth_by_age": {
+    "note": "G1: shade from a newly planted tree arrives over decades. Direction only (EV-3); no number on screen (NS-3).",
+    "cards": [
+      "SPC-015"
+    ],
+    "level": 5,
+    "evidence": "lime (Berlin) and horse chestnut (Munich): crown radius about 5 m only at ~100 years when planted at 10 cm stem diameter; both among the slowest-growing urban species studied; less unpaved ground slowed horse chestnut",
+    "suggested_states": {
+      "basis": "game convention for Mechanics to confirm; ordering only, from SPC-015 and Reality's non-evidence rerun in its notes",
+      "planted_2026": {
+        "2040": "small",
+        "2060": "medium",
+        "2080": "medium-large"
+      }
+    },
+    "paved_ground": "less unpaved ground around the trunk slows growth (horse chestnut, SPC-015)"
+  }
 }
