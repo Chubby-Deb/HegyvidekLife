@@ -2,7 +2,7 @@
  "version": 1,
  "owner": "HL · Mechanics",
  "request": "docs/edu/requests/EDU-2-npc-interactions.md",
- "status": "DRAFT 2026-11-26; Hungarian lines need a native check",
+ "status": "REVIEWED 2026-12-08 (PASS WITH FIXES applied); Hungarian lines need a native check",
  "switches": {
   "O1": "A",
   "O3": "A"
@@ -55,7 +55,9 @@
    "hoverReadout": {
     "quantity": "tropical_nights_year",
     "rule": "CLIM-2",
-    "cardId": "SSP-004"
+    "cardId": "SSP-004",
+    "label_hu": "Évente várható trópusi éjszakák: {N}",
+    "note": "fixed CLIM-2 value for the episode, not a yearly roll"
    },
    "lines_hu": {
     "ask": [
@@ -121,7 +123,7 @@
    "conflictsWith": [
     "boar_garden"
    ],
-   "scheme": "kertemben",
+   "scheme": null,
    "cards": [
     "FAUNA-006"
    ],
@@ -132,18 +134,22 @@
     "help_done": [
      "Ó, köszönöm, nem kellett volna."
     ],
-    "invite_yes": [
-     "Rendben, akkor szedem rendszeresen."
-    ],
-    "invite_no": [
-     "Á, ráér az."
-    ],
+    "invite_yes": [],
+    "invite_no": [],
     "remember": [
      "Emlékszel a szilvafára?"
     ],
     "wish_met": [],
     "wish_broken": []
-   }
+   },
+   "keepsCollecting": {
+    "after": "one Help",
+    "relationshipMin": 40,
+    "source": "game balance"
+   },
+   "owns": [
+    "pet_food"
+   ]
   },
   {
    "id": "tidy_strip",

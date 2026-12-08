@@ -28,8 +28,8 @@ by text. No action is labelled good or bad, no "recommended" tag, no green tick 
   (INSECT-002, L1; HOME-008 and INSECT-015, L2; INSECT-004, L5). The mosaic regime is District XII's own practice (INSECT-003, L1).
 - **Puzzle rules:** the state moves at most one step per played day towards the target (NS-2 convention). Mowing everything drops it
   to `kevés` at once (cutting removes flowers immediately; this is the physical act, not an effect size). Visitors are shown only
-  on days whose season has flowering for that strip (season data from Reality's ecology pack; until it exists: spring and summer
-  days yes, autumn no). The regime carries over to the next episode.
+  on days whose season has flowering for that strip (season data from Reality's ecology pack; until it exists: spring days and
+  the July summer day yes, autumn no; HOME-008/INSECT-015 report the August difference fading in drought). The regime carries over to the next episode.
 - **Street trees in flower (ecology pack, decided 2026-11-26):** every species whose `pollinators.cards` is non-empty in
   `team/reality/ecology_pack_v1.json` shows `visitors` = `néhány` while flowering, **including fehér akác** (the pack's "many" is
   changed to "some": SPC-009 ranks honey production, not visitors per tree, so no card supports ranking one species above
@@ -43,8 +43,9 @@ by text. No action is labelled good or bad, no "recommended" tag, no green tick 
 - **Numbers (NS-1):** runoff share by surface: asphalt/concrete 0.85 (HOME-017 range 0.80-0.90), paving stones on sand 0.7,
   stabilised gravel 0.3, grass-grid pavers 0.1 (WATER-014), unpaved/grass 0.10-0.15 (HOME-017, use 0.125). The unsealing action
   offers gravel and grass-grid only.
-- **The storm:** on the summer heatwave day of each episode, one storm of 10 mm falls at 17:00 (10 mm is the threshold of the
-  heavy-rain days counted in SSP-011; a game choice of size, labelled so). Runoff from the yard = 10 mm × yard area (m², from the
+- **The storm:** on the summer heatwave day of each episode, one storm of 10 mm falls at 17:00. Both are game choices for pacing,
+  labelled so in the data: 10 mm is the threshold of the heavy-rain days counted in SSP-011, and no card links heavy rain to
+  heatwave days. Runoff from the yard = 10 mm × yard area (m², from the
   world data) × runoff share, in litres. Roof water goes to the barrel first (roof area under that gutter × 10 mm, capped at 300 L),
   the rest to the drain.
 - **Visible:** water sheet on paving and a flow arrow to the street drain during the storm; barrel fill level; after the storm a
@@ -59,7 +60,8 @@ by text. No action is labelled good or bad, no "recommended" tag, no green tick 
   fence-grant call (§3).
 - **Attractant list:** only items named by FAUNA-006 (green waste, pet food left outside, fallen fruit, vegetable patches, garden
   ponds, pools, flower beds, irrigated lawns, abandoned plots). This request uses three: fallen fruit, green waste, pet food.
-  Fruit and green waste reappear each spring and autumn day; the pet bowl reappears if the neighbour who owns it is not invited (EDU-2).
+  Fruit and green waste reappear each spring and autumn day; the pet bowl belongs to the `fruit_tree` neighbour (EDU-2) and reappears each spring and autumn day until that
+  neighbour keeps collecting (EDU-2 §3).
 - **State:** boar visits per plot `kevés / néhány / sok` (NS-2). Each night after a spring or autumn day, a visit chance per plot
   rises with each attractant on that plot and its two neighbours and falls behind a fence (FAUNA-006, L1). Base chance and step
   are game balance in the data file (`visitChanceBase`, `visitChancePerAttractant`, `fenceFactor`), not evidence values. The
@@ -129,4 +131,6 @@ PlayMode:
 Trees (needs gap G1: shade by tree age), tree of heaven (needs owner answer Q9), leaf miner (next request).
 
 ## 9. Logic review
-Pending: free reviewer after 2026-11-27 00:00 UTC; findings and applied fixes will be listed here.
+Free reviewer Nemotron 3 Ultra (`--role reviewer`), 2026-12-08, with EDU-2: PASS WITH FIXES. Applied here: storm timing and
+size labelled as game choices (P3); visitor season placeholder limited to spring + July (P3); pet bowl owner defined (P3).
+Build note: EDU-3 phases A/B were built before these fixes; only the pet-bowl owner changes behaviour (data: `petBowlOwner`).

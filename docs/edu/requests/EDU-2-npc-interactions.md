@@ -35,9 +35,9 @@ shown on hover as +20 years per episode. Who moves away is not modelled (no card
 
 | id | Situation (for the student) | Wish | Pulls against | Cards |
 |---|---|---|---|---|
-| `heat_night` | Older, trait Heat-sensitive: "Alig alszom, éjjel sem hűl le." Count of tropical nights in the episode's year is shown on hover of their window (CLIM-2). | a cool place: Invite in (existing social) on the heatwave day; later, shade (trees, next request) | none | SSP-004, HEAT-007 |
+| `heat_night` | Older, trait Heat-sensitive: "Alig alszom, éjjel sem hűl le." Hover on their window shows the expected tropical nights per year for the episode's 30-year period ("Évente várható trópusi éjszakák: N", CLIM-2), a fixed climate value, not a weather roll. | a cool place: Invite in (existing social) on the heatwave day; later, shade (trees, next request) | none | SSP-004, HEAT-007 |
 | `boar_garden` | Has a vegetable patch: "Megint feltúrták a vaddisznók a veteményest." | fewer boar visits: Help collect fruit on the next plot, or the fence grant | `fruit_tree` | FAUNA-006, FAUNA-015, FAUNA-004 |
-| `fruit_tree` | Has a plum tree; fallen fruit lies under it: "Majd összeszedem egyszer." | none (indifferent); Invite → keeps fruit collected | `boar_garden` | FAUNA-006 |
+| `fruit_tree` | Has a plum tree; fallen fruit lies under it: "Majd összeszedem egyszer." | none (indifferent). No scheme: after one Help and relationship ≥ 40 (Friend) they keep collecting the fruit themselves (game convention). Owns the pet bowl of EDU-3 §2.3. | `boar_garden` | FAUNA-006 |
 | `tidy_strip` | Trait Neat: "Bezzeg régen rendes rövid volt itt a fű." | the strip mown short (EDU-3 mow all) | flowers on the strip (EDU-3 2.1) | INSECT-002, INSECT-003 |
 | `paved_yard` | Paved yard: storm water runs to the pavement in the storm (EDU-3 2.2). "Minden zápornál folyik ki a víz az utcára." | a barrel or unsealing; Invite to "Kertemben a természet" | none | HOME-017, FLORA-021 |
 
@@ -99,4 +99,7 @@ PlayMode:
 - Shade wish for `heat_night` waits for the tree request (gap G1).
 
 ## 9. Logic review
-Pending: free reviewer after 2026-11-27 00:00 UTC; findings and applied fixes will be listed here.
+Free reviewer Nemotron 3 Ultra (`--role reviewer`), 2026-12-08, EDU-2 and EDU-3 together: PASS WITH FIXES, 6 findings (P2-P3).
+Applied: `fruit_tree` has no scheme, keeps collecting after Help + Friend (P2); `heat_night` hover shows the episode's fixed
+CLIM-2 value, not a yearly roll (P2); pet bowl owned by `fruit_tree` (P3). Checked, no change: trait accept terms already sit in
+`balance{}` with `"source": "game balance"` (P3).

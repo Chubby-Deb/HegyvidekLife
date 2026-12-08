@@ -2,7 +2,7 @@
  "version": 1,
  "owner": "HL · Mechanics",
  "request": "docs/edu/requests/EDU-3-street-interactions.md",
- "status": "DRAFT 2026-11-26",
+ "status": "REVIEWED 2026-12-08 (PASS WITH FIXES applied)",
  "switches": {
   "O1": "A",
   "O3": "A"
@@ -163,7 +163,8 @@
     "stormMm": 10,
     "stormMmNote": "threshold of heavy-rain days in SSP-011; size chosen by the game",
     "stormTime": "17:00",
-    "stormDay": "summer"
+    "stormDay": "summer",
+    "stormDayNote": "storm on the heatwave day is a pacing choice; no card links heavy rain to heatwave days"
    },
    "cards": [
     "HOME-017",
@@ -248,7 +249,8 @@
     "FAUNA-004",
     "FAUNA-010",
     "HOME-002"
-   ]
+   ],
+   "petBowlOwner": "fruit_tree"
   }
  ],
  "rewards": {

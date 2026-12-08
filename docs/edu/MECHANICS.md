@@ -29,7 +29,7 @@ order found. No score, count, total, badge or reward. (The 1 s is a UI threshold
 
 ## CLIM: climate path across episodes (owner answers Q1 and Q2, 2026-11-26)
 
-**Status: DRAFT, logic review pending.** CLIM-1 reworked to the District XII range by owner decision CLIM-O1 (2026-11-26). The free reviewer (`call_model.py --role reviewer`) returned HTTP 429 (daily free cap) on 2026-11-26; review re-runs after the reset (2026-11-27 00:00 UTC). Not for implementation before then.
+**Status: APPROVED after logic review (2026-12-08).** Free reviewer Nemotron 3 Ultra (`call_model.py --role reviewer`): 1 P1 (GO-4 did not use GOV-011 as Q5 asks: fixed), 1 P2 (CLIM-2 frost-day wording: fixed), 1 P3 (keep the note on the discarded CLIM-1 method: kept as audit trail).
 
 Episodes: present, 2040, 2060, 2080 (CHARTER §1.6). The future episodes use the 30-year windows centred on them:
 District XII (KLIMADAT, SSP-001…006) 2026-2055 / 2046-2075 / 2066-2095; Western and Central Europe (IPCC AR6 region WCE,
@@ -57,7 +57,8 @@ median, SSP-007, SSP-002 notes); the game does not correct for this (EV-2).
 **CLIM-2 Day counts per path.** Hot days (Tmax ≥ 30 °C, SSP-003), tropical nights (Tmin > 20 °C, SSP-004), heatwave days
 (daily mean ≥ 25 °C, SSP-005) and frost days (Tmin < 0 °C, SSP-006) come from the District XII four-run minimum, median and
 maximum of the window. SSP2-4.5 = median; SSP1-2.6 = midpoint of minimum and median; SSP5-8.5 = midpoint of median and
-maximum (for frost days, which fall with warming, the two ends swap). Data label: "position chosen by the game, ordering
+maximum. For frost days, which fall with warming: SSP1-2.6 = midpoint of maximum and median; SSP2-4.5 = median;
+SSP5-8.5 = midpoint of minimum and median. Data label: "position chosen by the game, ordering
 from L5 (SSP-019…022)". No source gives the local split, and the four-run minimum is not necessarily the low-emission run
 (SSP-001 notes).
 
@@ -94,7 +95,7 @@ Open points:
 
 ## NS: what is simulated as a number and what as a state (owner answer Q3, 2026-11-26)
 
-**Status: DRAFT, logic review pending.** The free reviewer (`call_model.py --role reviewer`) returned HTTP 429 (daily free cap) on 2026-11-26; review re-runs after the reset (2026-11-27 00:00 UTC). Not for implementation before then.
+**Status: APPROVED after logic review (2026-12-08)**, see the CLIM status line.
 
 **NS-1 Numbers only where a card gives a bounded local value.** These quantities are simulated with numbers inside the card
 range, each parameter storing card id and evidence level:
@@ -127,7 +128,7 @@ NS-1's L4 Szeged values (HEAT-006, HEAT-007) are allowed by EV-1: no District XI
 
 ## EV: which evidence level a parameter may use (owner answer Q4, 2026-11-26)
 
-**Status: DRAFT, logic review pending** (same 429 block as CLIM/NS; review after 2026-11-27 00:00 UTC).
+**Status: APPROVED after logic review (2026-12-08)**, see the CLIM status line.
 
 **EV-1 First level that has data.** A parameter takes its value from the most local evidence level that has one, in the
 CHARTER §1 item 4 order (L1 District XII → L2 Budapest → L3 Central Hungary → L4 Hungary → L5 Central Europe; the cards use the AR6 Western and Central Europe region as L5). Every parameter stores its evidence level
@@ -144,7 +145,7 @@ the direction of a state (NS-2) and never sets a number from it.
 
 ## GO: substantive and performative commitments in the Green Office simulation (owner answer Q5, 2026-11-26)
 
-**Status: DRAFT, logic review pending** (same 429 block; review after 2026-11-27 00:00 UTC).
+**Status: APPROVED after logic review (2026-12-08)**, see the CLIM status line.
 
 **GO-1 Classification.** A statement is SUBSTANTIVE if it names at least one of: a budget amount, a deadline, or a
 responsible body or person; otherwise it is PERFORMATIVE (CHARTER §1 6a; the classification already applied in EVIDENCE §11).
@@ -160,13 +161,19 @@ timestamp (owner, Q5). Before a quote is shown with a real name, it is checked a
 world, with only the budget, date and responsible body it stated; anything it did not state is not shown and not invented.
 Example: the boar-fence grant, at most 500,000 Ft per property from a 23 M Ft envelope (V1 [01:43:59], FAUNA-004).
 
-**GO-4 Delivery is uncertain and depends on age.** Whether a scheduled change shows up on the street is drawn from the
-Budapest participatory-budget tracker (GOV-017, L2, chosen over GOV-011 L5 by EV-1): of 80 winning ideas, completed share by
-cycle as counted in 2026: 2020/21 13 of 15, 2021/22 15 of 18, 2022/23 8 of 18, 2023/24 0 of 13, 2024/25 0 of 16; 2 of 80
-could not be implemented. So a change is never delivered within its first two years, a little under half (8 of 18) after about three,
-and most after four to five; about 1 in 40 never is. A stated deadline does not change these odds (no card links deadlines to
-delivery; Böszörményi út's timetable already slipped, V1 [04:10:47]). GOV-011 (12 % of reported adaptation actions completed
-across EU Covenant of Mayors signatories, L5) is shown only as context, not used in the draw.
+**GO-4 Delivery is uncertain (GOV-017 and GOV-011, as the Q5 answer asks).** Whether a scheduled change shows up on the
+street is drawn from the delivery record that matches the kind of commitment (EV-1: the most local record for that kind):
+- **Council and city budget commitments** (grants, procurements, budget lines; e.g. the fence grant): the Budapest
+  participatory-budget tracker (GOV-017, L2). Of 80 winning ideas, completed share by cycle as counted in 2026: 2020/21 13 of 15,
+  2021/22 15 of 18, 2022/23 8 of 18, 2023/24 0 of 13, 2024/25 0 of 16; 2 of 80 could not be implemented. So such a change is
+  never delivered within its first two years, a little under half (8 of 18) after about three, most after four to five; about
+  1 in 40 never is.
+- **Measures of an adaptation or climate plan** (the district's SECAP-type actions, GOV-004): no Budapest or District XII
+  record exists, so the Covenant of Mayors record applies (GOV-011, L5): at the next episode 12 % are delivered, 40 % are
+  under way (shown as started, not finished) and 38 % have not started; the remaining 10 % are treated as not delivered
+  (derived: the card gives only those three shares).
+A stated deadline does not change these odds (no card links deadlines to delivery; Böszörményi út's timetable already slipped,
+V1 [04:10:47]).
 
 **GO-5 The student is not told which is which.** No label, colour or score marks a statement as substantive or performative.
 The student sees announcements and, later, what does or does not appear on the street.

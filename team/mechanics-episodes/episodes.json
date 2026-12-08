@@ -1,0 +1,403 @@
+{
+ "version": 1,
+ "owner": "HL · Mechanics",
+ "spec": "docs/edu/GAME_SPINE.md §2; MECHANICS.md CLIM-1…5",
+ "status": "2026-12-08; CLIM rules approved after review; O2 and Q8 pending (switches)",
+ "switches": {
+  "O2": "A",
+  "Q8": "A"
+ },
+ "switchHelp": {
+  "O2": {
+   "A": "present = 1-day prologue (July heatwave), 2040/2060/2080 = 3 days each (recommended)",
+   "B": "four equal episodes of 3 days each, present included"
+  },
+  "Q8": {
+   "A": "every summer day uses the GAME_SPEC 21-35 °C heatwave curve; year counts only in the episode summary (recommended)",
+   "B": "future summer days shifted by the CLIM-1 summer change vs 1991-2020 (no card gives this; owner override)"
+  }
+ },
+ "heatwaveCurve": {
+  "minC": 21,
+  "minHour": 5,
+  "maxC": 35,
+  "maxHour": 15,
+  "source": "GAME_SPEC 5.1"
+ },
+ "q8B_shiftC": {
+  "SSP1-2.6": {
+   "2040": 0.2,
+   "2060": 0.5,
+   "2080": 1.0
+  },
+  "SSP2-4.5": {
+   "2040": 0.5,
+   "2060": 1.2,
+   "2080": 1.6
+  },
+  "SSP5-8.5": {
+   "2040": 0.7,
+   "2060": 1.5,
+   "2080": 2.3
+  }
+ },
+ "pathRule": {
+  "setAt": "start of each future episode",
+  "from": "cumulative choices (CLIM-3; weights not defined yet, CLIM-O2)",
+  "default": "SSP2-4.5",
+  "fixedWithinEpisode": true
+ },
+ "sessionMinutes": {
+  "O2_A": {
+   "prologue": 15,
+   "2040": 22,
+   "2060": 22,
+   "2080": 22,
+   "portrait": 8
+  },
+  "O2_B": {
+   "present": 20,
+   "2040": 20,
+   "2060": 20,
+   "2080": 20,
+   "portrait": 8
+  },
+  "source": "GAME_SPINE §2 (target, not enforced)"
+ },
+ "episodes": [
+  {
+   "id": "present",
+   "year": 2026,
+   "label_hu": "Jelen",
+   "variants": {
+    "A": [
+     {
+      "season": "summer",
+      "month": 7,
+      "day": 15,
+      "dateSource": "GAME_SPEC 5.1 (July day)",
+      "startHour": 8,
+      "heatwaveCurve": true,
+      "events": [],
+      "note": "prologue: meet the couple and neighbours; no storm in the prologue"
+     }
+    ],
+    "B": [
+     {
+      "season": "spring",
+      "month": 5,
+      "day": 20,
+      "dateSource": "game choice",
+      "startHour": 8,
+      "events": [
+       "council_session",
+       "boar_night_after"
+      ],
+      "note": "plan, plant; fruit/green waste respawn"
+     },
+     {
+      "season": "summer",
+      "month": 7,
+      "day": 15,
+      "dateSource": "game choice",
+      "startHour": 8,
+      "heatwaveCurve": true,
+      "events": [
+       "storm_17h"
+      ],
+      "note": "heat and storm test (EDU-3 §2.2)"
+     },
+     {
+      "season": "autumn",
+      "month": 10,
+      "day": 10,
+      "dateSource": "game choice",
+      "startHour": 8,
+      "events": [
+       "voucher_letter",
+       "delivery_check",
+       "boar_night_after"
+      ],
+      "note": "results: GO-4 delivery, Kertemben voucher (EDU-3 §3)"
+     }
+    ]
+   },
+   "climate": {
+    "window": "1991-2020",
+    "rule": "CLIM (baseline)",
+    "annualMeanC": 10.3,
+    "summerMeanC": 20.3,
+    "hotDays": 19,
+    "tropicalNights": 3,
+    "heatwaveDays": 8,
+    "frostDays": 90,
+    "observedHotDays1996_2025": 21.9,
+    "cards": {
+     "annualMeanC": "SSP-001",
+     "summerMeanC": "SSP-002",
+     "hotDays": "SSP-003",
+     "tropicalNights": "SSP-004",
+     "heatwaveDays": "SSP-005",
+     "frostDays": "SSP-006",
+     "observedHotDays1996_2025": "SSP-007"
+    },
+    "note": "present calibration is owner question Q8 (pending)"
+   }
+  },
+  {
+   "id": "e2040",
+   "year": 2040,
+   "label_hu": "2040",
+   "days": [
+    {
+     "season": "spring",
+     "month": 5,
+     "day": 20,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "events": [
+      "council_session",
+      "boar_night_after"
+     ],
+     "note": "plan, plant; fruit/green waste respawn"
+    },
+    {
+     "season": "summer",
+     "month": 7,
+     "day": 15,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "heatwaveCurve": true,
+     "events": [
+      "storm_17h"
+     ],
+     "note": "heat and storm test (EDU-3 §2.2)"
+    },
+    {
+     "season": "autumn",
+     "month": 10,
+     "day": 10,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "events": [
+      "voucher_letter",
+      "delivery_check",
+      "boar_night_after"
+     ],
+     "note": "results: GO-4 delivery, Kertemben voucher (EDU-3 §3)"
+    }
+   ],
+   "climate": {
+    "window": "2026-2055",
+    "rule": "CLIM-1, CLIM-2",
+    "label_hu_source": "District XII KLIMADAT 4-run range; position chosen by the game, ordering from L5 (SSP-019…022)",
+    "byPath": {
+     "SSP1-2.6": {
+      "annualMeanC": 10.8,
+      "summerMeanC": 20.5,
+      "hotDays": 20,
+      "tropicalNights": 9,
+      "heatwaveDays": 13,
+      "frostDays": 80
+     },
+     "SSP2-4.5": {
+      "annualMeanC": 11.0,
+      "summerMeanC": 20.8,
+      "hotDays": 23,
+      "tropicalNights": 10,
+      "heatwaveDays": 14,
+      "frostDays": 74
+     },
+     "SSP5-8.5": {
+      "annualMeanC": 11.2,
+      "summerMeanC": 21.0,
+      "hotDays": 25,
+      "tropicalNights": 11,
+      "heatwaveDays": 16,
+      "frostDays": 69
+     }
+    },
+    "cards": {
+     "annualMeanC": "SSP-001",
+     "summerMeanC": "SSP-002",
+     "hotDays": "SSP-003",
+     "tropicalNights": "SSP-004",
+     "heatwaveDays": "SSP-005",
+     "frostDays": "SSP-006"
+    }
+   }
+  },
+  {
+   "id": "e2060",
+   "year": 2060,
+   "label_hu": "2060",
+   "days": [
+    {
+     "season": "spring",
+     "month": 5,
+     "day": 20,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "events": [
+      "council_session",
+      "boar_night_after"
+     ],
+     "note": "plan, plant; fruit/green waste respawn"
+    },
+    {
+     "season": "summer",
+     "month": 7,
+     "day": 15,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "heatwaveCurve": true,
+     "events": [
+      "storm_17h"
+     ],
+     "note": "heat and storm test (EDU-3 §2.2)"
+    },
+    {
+     "season": "autumn",
+     "month": 10,
+     "day": 10,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "events": [
+      "voucher_letter",
+      "delivery_check",
+      "boar_night_after"
+     ],
+     "note": "results: GO-4 delivery, Kertemben voucher (EDU-3 §3)"
+    }
+   ],
+   "climate": {
+    "window": "2046-2075",
+    "rule": "CLIM-1, CLIM-2",
+    "label_hu_source": "District XII KLIMADAT 4-run range; position chosen by the game, ordering from L5 (SSP-019…022)",
+    "byPath": {
+     "SSP1-2.6": {
+      "annualMeanC": 11.1,
+      "summerMeanC": 20.8,
+      "hotDays": 22,
+      "tropicalNights": 11,
+      "heatwaveDays": 15,
+      "frostDays": 75
+     },
+     "SSP2-4.5": {
+      "annualMeanC": 11.7,
+      "summerMeanC": 21.5,
+      "hotDays": 27,
+      "tropicalNights": 15,
+      "heatwaveDays": 19,
+      "frostDays": 64
+     },
+     "SSP5-8.5": {
+      "annualMeanC": 12.1,
+      "summerMeanC": 21.8,
+      "hotDays": 30,
+      "tropicalNights": 18,
+      "heatwaveDays": 22,
+      "frostDays": 55
+     }
+    },
+    "cards": {
+     "annualMeanC": "SSP-001",
+     "summerMeanC": "SSP-002",
+     "hotDays": "SSP-003",
+     "tropicalNights": "SSP-004",
+     "heatwaveDays": "SSP-005",
+     "frostDays": "SSP-006"
+    }
+   }
+  },
+  {
+   "id": "e2080",
+   "year": 2080,
+   "label_hu": "2080",
+   "days": [
+    {
+     "season": "spring",
+     "month": 5,
+     "day": 20,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "events": [
+      "council_session",
+      "boar_night_after"
+     ],
+     "note": "plan, plant; fruit/green waste respawn"
+    },
+    {
+     "season": "summer",
+     "month": 7,
+     "day": 15,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "heatwaveCurve": true,
+     "events": [
+      "storm_17h"
+     ],
+     "note": "heat and storm test (EDU-3 §2.2)"
+    },
+    {
+     "season": "autumn",
+     "month": 10,
+     "day": 10,
+     "dateSource": "game choice",
+     "startHour": 8,
+     "events": [
+      "voucher_letter",
+      "delivery_check",
+      "boar_night_after"
+     ],
+     "note": "results: GO-4 delivery, Kertemben voucher (EDU-3 §3)"
+    }
+   ],
+   "climate": {
+    "window": "2066-2095",
+    "rule": "CLIM-1, CLIM-2",
+    "label_hu_source": "District XII KLIMADAT 4-run range; position chosen by the game, ordering from L5 (SSP-019…022)",
+    "byPath": {
+     "SSP1-2.6": {
+      "annualMeanC": 11.6,
+      "summerMeanC": 21.3,
+      "hotDays": 26,
+      "tropicalNights": 15,
+      "heatwaveDays": 18,
+      "frostDays": 68
+     },
+     "SSP2-4.5": {
+      "annualMeanC": 12.3,
+      "summerMeanC": 21.9,
+      "hotDays": 32,
+      "tropicalNights": 19,
+      "heatwaveDays": 23,
+      "frostDays": 52
+     },
+     "SSP5-8.5": {
+      "annualMeanC": 12.8,
+      "summerMeanC": 22.6,
+      "hotDays": 36,
+      "tropicalNights": 27,
+      "heatwaveDays": 29,
+      "frostDays": 46
+     }
+    },
+    "cards": {
+     "annualMeanC": "SSP-001",
+     "summerMeanC": "SSP-002",
+     "hotDays": "SSP-003",
+     "tropicalNights": "SSP-004",
+     "heatwaveDays": "SSP-005",
+     "frostDays": "SSP-006"
+    }
+   }
+  }
+ ],
+ "gapYearsBetweenEpisodes": 20,
+ "notes": [
+  "Dates are game choices (no card); only the season matters to the rules.",
+  "Build's current stub (day 1 = prologue summer, then spring/summer/autumn per episode) equals O2 = A.",
+  "Money carries over; the 20-year gap adds nothing (GAME_SPINE §7a)."
+ ]
+}

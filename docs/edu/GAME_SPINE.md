@@ -98,6 +98,7 @@ game-set goals per episode ("cool the tram stop"), which is clearer but tells th
 of CHARTER 1.3.
 
 ## 8. Gaps and next steps
+- Episode and season data for Build: `team/mechanics-episodes/episodes.json` (O2 and Q8 as switches; climate per path from CLIM-1/2).
 - **G1 (Reality):** a card for tree crown growth or shade by tree age, so a tree planted now gives the right shade in 2040/2060.
 - Q6-Q9 (budget, boar, present calibration, invasive spread) shape §3-§5 and are next in the Mechanics queue.
 - EDU-2 (neighbours, USER-003) and EDU-3 (street interactions, USER-004) are written with O1-O3 as switches; USER-009 and the

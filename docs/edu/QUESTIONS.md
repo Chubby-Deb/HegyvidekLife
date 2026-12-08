@@ -21,6 +21,8 @@ game, ordering from L5 (SSP-019…022)", because no source gives the local split
 
 Answer: Use the suggested answer (owner, 2026-11-26, via the Munder Difflin ASK ME card).
 
+Follow-up CLIM-O1 (owner, 2026-11-26 15:56Z, via the Munder Difflin ASK ME card): "Local range for temperatures too": temperatures, like day counts, come from the District XII four-run range (MECHANICS.md CLIM-1), because baseline + Western/Central Europe change gave values above the highest District XII run in 9 of 18 cells.
+
 ### Q2. Should the player's choices change the climate itself, or only what the climate does to their street?
 
 Why it matters: the three scenarios barely differ in 2040 (1.2 / 1.4 / 1.8 °C) and only separate strongly by 2080
