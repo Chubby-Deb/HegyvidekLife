@@ -399,5 +399,25 @@
   "Dates are game choices (no card); only the season matters to the rules.",
   "Build's current stub (day 1 = prologue summer, then spring/summer/autumn per episode) equals O2 = A.",
   "Money carries over; the 20-year gap adds nothing (GAME_SPINE §7a)."
- ]
+ ],
+ "greenOfficeBudget": {
+  "yearlyFt": 76000000,
+  "label_hu": "részleges, nyilvános forrásokból",
+  "rule": "BUD-1",
+  "lines": [
+   {
+    "name": "wildlife lines 2026",
+    "ft": 45000000,
+    "cardId": "FAUNA-004",
+    "level": 1
+   },
+   {
+    "name": "municipal share of adaptation",
+    "ft": 31000000,
+    "cardId": "GOV-004",
+    "level": 1
+   }
+  ],
+  "sameEveryEpisode": true
+ }
 }

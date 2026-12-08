@@ -183,3 +183,16 @@ Open points:
   delivery record on the cards. A District XII delivery record would replace it (EV-1).
 - **GO-O2:** the delivery shares by age are read from one snapshot of a live tracker (GOV-017 notes); the card date is the
   reference.
+
+## BUD: the Green Office budget (owner answer Q6, sharpened suggestion, 2026-12-08)
+
+**BUD-1 One partial yearly envelope.** The Green Office has one yearly budget, the same in every episode, built only from
+card-backed lines and labelled "részleges, nyilvános forrásokból" (partial, from public sources):
+- the 2026 wildlife lines, 45 M Ft: fence grant 23 + wildlife count 4 + deterrent devices 4 + camera traps 9 + other equipment and
+  vehicles 5 (FAUNA-004, L1);
+- the municipal share of adaptation measures, about 31 M HUF a year (GOV-004, L1, 2018 SECAP draft for 2018-2030).
+Total about 76 M Ft a year. Lines that were only ideas or were voted down (300 M Ft front gardens, 100 M Ft János-hegyi út;
+EVIDENCE §11) are not in it. No inflation or growth in the futures (no card; EV-2). The 23 M Ft fence-grant line is the envelope of
+the fence grant in EDU-3 §3 (up to 500,000 Ft per property, V1 [01:43:59], EVIDENCE §11). If a real yearly budget of the Hegyvidéki Zöld Iroda becomes
+available, it replaces this total.
+**Status: APPROVED after logic review (2026-12-08).** Nemotron 3 Ultra: PASS WITH FIXES; one P2 (the fence-grant cross-reference lacked a source in the prompt): kept and given its source, V1 [01:43:59].

@@ -92,7 +92,7 @@ share of adaptation (GOV-004, 2018 draft): about 76 M Ft a year. No inflation or
 that were only ideas or rejected (300 M Ft front gardens, 100 M Ft János-hegyi út; EVIDENCE §11) are not in it. Money being
 short is part of the puzzle (spine §7). Pick: "use the sharpened suggestion" or write your own.
 
-Answer:
+Answer: Use the sharpened suggestion (owner, 2026-12-08, via the Munder Difflin ASK ME card).
 
 ### Q7. Should wild boar be a population with a number, or a stream of visits and removals?
 
