@@ -949,7 +949,7 @@
     },
     {
       "id": "SPC-015",
-      "claim": "In a six-city study of urban trees, small-leaved lime (Berlin) and horse chestnut (Munich) were among the slowest growers in stem diameter and crown radius. Projected from a 10 cm stem diameter (a usual planting size), their crown radius reaches about 5 m only at an age of about 100 years. The sampled Berlin limes (34-194 years old, mean 85) had crown radii of 2.5-9.5 m (mean 5.1 m). Restricted non-paved area significantly reduced the growth of horse chestnut.",
+      "claim": "In a study of six tree species in six cities, small-leaved lime (Berlin) and horse chestnut (Munich) stayed on a lower level of stem-diameter and crown-radius growth than the fastest species (Quercus nigra, Khaya senegalensis). Projected from a 10 cm stem diameter (a usual planting size), their crown radius reaches about 5 m only at an age of about 100 years. The sampled Berlin limes (34-194 years old, mean 85) had crown radii of 2.5-9.5 m (mean 5.1 m). Restricted non-paved area significantly reduced the growth of horse chestnut.",
       "names": {
         "hu": [
           "kislevelű hárs",
@@ -980,14 +980,19 @@
         "doi": "10.3390/f7060111",
         "url": "https://www.mdpi.com/1999-4907/7/6/111"
       },
-      "quote": "Tilia cordata and Aesculus hippocastanum remain on a lower level. A significant reduction of tree growth due to restricted non-paved area was found for Aesculus hippocastanum | As a common initial value we chose ba t0 = 78.54 cm², which corresponds to a diameter at breast height of 10 cm, a size at which urban trees are often planted. | at the same time [age of 100 years] the species A. cunninghamii in Brisbane, T. cordata in Berlin, and A. hippocastanum in Munich have crown radii of about 5 m | Table 2, Tilia cordata: cr 2.5 / 5.1 / 9.5 m (min/mean/max), tree age 34 / 85 / 194 years",
+      "quote": "The present study investigated the allometric relationships of stem diameter, tree height, and crown radius for six different tree species in six metropolises worldwide. | Quercus nigra and Khaya senegalensis have the highest growth rates for stem diameter and crown radius, whereas Tilia cordata and Aesculus hippocastanum remain on a lower level. A significant reduction of tree growth due to restricted non-paved area was found for Aesculus hippocastanum | As a common initial value we chose ba t0 = 78.54 cm², which corresponds to a diameter at breast height of 10 cm, a size at which urban trees are often planted. | at the same time [age of 100 years] the species A. cunninghamii in Brisbane, T. cordata in Berlin, and A. hippocastanum in Munich have crown radii of about 5 m | Table 2, Tilia cordata: cr 2.5 / 5.1 / 9.5 m (min/mean/max), tree age 34 / 85 / 194 years",
       "access_date": "2026-12-08",
       "verified": true,
       "verification": {
         "how": "open-access PDF read 2026-12-08 (abstract, methods, Tables 2-5, results 3.1); OpenAlex record",
         "result": "quote/data found"
       },
-      "notes": "Gap G1 (GAME_SPINE). The paper gives crown radius by age only as a curve (Fig. 1c) and the 100-year value in text; it gives no value for 15, 35 or 55 years. Reality rerun of the paper's Eq. 11 + 13 with Tables 3/5 (NOT a source value; EV-2): lime crown radius about 3.5 m at 14 y, 4.2 m at 34 y, 4.6 m at 54 y, 5.3 m at 100 y; horse chestnut 3.1 / 3.9 / 4.5 / 5.5 m. The rerun matches the paper's ~5 m crown at 100 y but not its stated 42 cm lime diameter (rerun 51 cm), so use it at most as a coarse ordering (crown grows over decades, most slowly late), never as an on-screen number. Germany = L5 (no Hungarian urban crown-growth card found)."
+      "notes": "Gap G1 (GAME_SPINE). The paper gives crown radius by age only as a curve (Fig. 1c) and the 100-year value in text; it gives no value for 15, 35 or 55 years. EXTERNAL ANALYSIS, not from the source text and not evidence: Reality reran the paper's Eq. 11 + 13 with its Tables 3/5 parameters: lime crown radius about 3.5 m at 14 y, 4.2 m at 34 y, 4.6 m at 54 y, 5.3 m at 100 y; horse chestnut 3.1 / 3.9 / 4.5 / 5.5 m. The rerun matches the paper's ~5 m crown at 100 y but not its stated 42 cm lime diameter (rerun 51 cm), so use it at most as a coarse ordering (crown grows over decades, most slowly late), never as an on-screen number. Germany = L5 (no Hungarian urban crown-growth card found).",
+      "review": {
+        "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer)",
+        "date": "2026-12-08",
+        "result": "claim FIX (six cities / 'slowest' not in quote): quote extended with the abstract sentences, wording softened to 'lower level'; notes FIX: rerun relabelled as EXTERNAL ANALYSIS, not evidence; value/range/unit OK"
+      }
     }
   ],
   "review": {
