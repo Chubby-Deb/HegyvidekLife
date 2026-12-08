@@ -58,9 +58,34 @@ namespace HL.Tests.EditMode.Project
         {
             var allow = SpeciesImporter.ReadAllow(SpeciesImporter.AllowPath);
             var problems = new List<string>();
+            var sourced = SourcedWithoutCards();
             foreach (var s in Text().Species)
-                problems.AddRange(SpeciesImporter.Check(s, allow).Where(p => !p.Contains("forbidden word")));
+                problems.AddRange(SpeciesImporter.Check(s, allow).Where(p => !p.Contains("forbidden word") && !sourced.Contains(p)));
             Assert.IsEmpty(problems, string.Join("\n", problems));
+        }
+
+        [System.Serializable] private sealed class RawRef { public string[] cards, sources; }
+        [System.Serializable] private sealed class RawSentence { public string[] cards, sources; }
+        [System.Serializable] private sealed class RawSpecies { public string id; public RawRef status; public RawSentence[] sentences; }
+        [System.Serializable] private sealed class RawText { public RawSpecies[] species; }
+
+        /// <summary>
+        /// The importer's "has no card id" messages that do not count: a status or sentence with empty 'cards' and a non-empty
+        /// 'sources' (Reality's rosa pattern, fa62ceb: a photo or inventory row is its source, not a card).
+        /// </summary>
+        private static HashSet<string> SourcedWithoutCards()
+        {
+            var ok = new HashSet<string>();
+            RawText raw = JsonUtility.FromJson<RawText>(File.ReadAllText(SpeciesImporter.HoverTextPath));
+            foreach (RawSpecies s in raw != null && raw.species != null ? raw.species : new RawSpecies[0])
+            {
+                if (s.status != null && (s.status.cards == null || s.status.cards.Length == 0) && s.status.sources != null && s.status.sources.Length > 0)
+                    ok.Add(s.id + ": status has no card id");
+                for (int i = 0; s.sentences != null && i < s.sentences.Length; i++)
+                    if ((s.sentences[i].cards == null || s.sentences[i].cards.Length == 0) && s.sentences[i].sources != null && s.sentences[i].sources.Length > 0)
+                        ok.Add(s.id + ": sentence " + (i + 1) + " has no card id");
+            }
+            return ok;
         }
 
         [Test]

@@ -29,6 +29,6 @@ Build has no ecology type yet, so a test cannot compile against it. I write thes
 7. **No unrecorded claims in play**: across all street trees, every card line traces to a pack field.
 
 ## For Build and Reality
-- `rosa` is in the pack but has no hover text: decide which side adds it.
+- `rosa` hover entry: added by Reality in fa62ceb (resolved); its empty-cards-plus-sources pattern is accepted by SpeciesEdu1Tests T03 since 2026-12-08.
 - Tolerances: none; all values are exact from the cards.
 - The pack's review is still pending (free reviewer after 2026-11-27 00:00 UTC); if values change, the tripwire tests change with them.
