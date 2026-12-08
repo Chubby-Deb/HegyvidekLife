@@ -2,6 +2,7 @@
 
 **State:** READY FOR TEST DESIGN AND BUILD (2026-11-26), DRAFT rules (logic review after 2026-11-27 00:00 UTC; changes from it
 will be listed in §9). Owner choices O1-O3 (`docs/edu/GAME_SPINE.md`) are **switches**, not blockers.
+**O1 decided (owner, 2026-12-08): A, split roles** (only the Green Office partner opens grant calls and invites to schemes).
 **Owner request:** USER-003 (NPC interactions are "very poor").
 **Implementation owner:** HL · Build. Only the build session touches `Assets/`.
 **Rules:** GAME_SPINE §4; `docs/edu/MECHANICS.md` NS-2/NS-3, EV-1; CHARTER 1.3 and 6a; depends on EDU-3 for the shared actions.

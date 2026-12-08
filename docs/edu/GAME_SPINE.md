@@ -6,8 +6,9 @@ Fun comes from the mechanics. Evidence rules still hold: no card, no effect; the
 
 ## 1. Who you are and what you are after
 
-You play a **couple, a woman and a man** (USER-009), living in the ground-floor flat at Böszörményi út 16-16/a. **[O1]**
-recommended: **she heads the District XII Green Office (Zöld Iroda); he runs the home, the garden strip and the neighbours.**
+You play a **couple, a woman and a man** (USER-009), living in the ground-floor flat at Böszörményi út 16-16/a. **[O1] decided
+by the owner 2026-12-08 ("Split roles"): she heads the District XII Green Office (Zöld Iroda); he runs the home, the garden
+strip and the neighbours.**
 They share one budget (starting money: USER-002) and one home, but each has their own day, needs and contacts. The player
 switches between them. That gives two kinds of play: *institutional* (council sessions, grants, public space, slow and uncertain:
 GO-1…5) and *personal* (your own plot, your neighbours, fast and certain).
