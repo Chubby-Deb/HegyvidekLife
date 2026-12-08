@@ -1,0 +1,208 @@
+{
+  "source": "Reality, 2026-12-08, for EDU-3 / Art QA (team/qa/EDU-3_critique.md). Coordinates in world.json metres (x east, y north; Unity x,z). Plots = Build's PlotHouses rule (home + nearest front houses south/north on the east side) rerun on world.json.",
+  "finding": "None of the four houses has a front garden: all stand directly on the pavement, with shops on the ground floor. The only soil in front of them is the street-tree pits (public) and, at No. 16, a narrow hedge bed. Yards are behind the buildings and not recorded. EDU-3 garden objects therefore belong either in the tree pits / hedge bed in front, or in an unseen back yard, not on open pavement.",
+  "evidence_keys": {
+    "observed": "seen in a dated public photo",
+    "mapped": "in OpenStreetMap",
+    "measured": "from world.json / OSM geometry",
+    "estimate": "Reality's estimate, shown as such",
+    "not recorded": "no source; leave the game placeholder or show nothing"
+  },
+  "checks": {
+    "osm": "API 0.6 map call, bbox 19.018799,47.494490,19.020261,47.495704 (2026-12-08): no leisure=garden, landuse=grass or surface polygon touches the four houses' fronts",
+    "overpass": "overpass-api.de refused this machine; the OSM API was used instead"
+  },
+  "plots": [
+    {
+      "id": "n_south2",
+      "household": false,
+      "house": {
+        "osmId": 250516320,
+        "address": "Böszörményi út 18",
+        "footprintM2": 209,
+        "levels": 5,
+        "source": "world.json buildings (from OSM way 250516320)"
+      },
+      "roofM2": 209,
+      "roofM2_note": "whole building roof from the OSM footprint (measured); the household's share is a game decision",
+      "frontGarden": {
+        "present": false,
+        "areaM2": 0,
+        "evidence": "observed",
+        "source": "KartaView photo 611359802 (2020-03-31; 3.2 m from the door), CC BY-SA 4.0, viewed 2026-12-08",
+        "text": "building front stands at the back edge of the pavement (ground-floor shops/entrances); no front garden"
+      },
+      "streetTreePits": {
+        "note": "street trees stand in soil pits in the pavement in front of the house (public land, FŐKERT); seen in the photos",
+        "source": "KartaView photo 611359802 (2020-03-31; 3.2 m from the door), CC BY-SA 4.0, viewed 2026-12-08"
+      },
+      "yard": {
+        "areaM2": null,
+        "evidence": "not recorded",
+        "text": "any yard or courtyard is behind the building; no public photo or cadastre data shows its size or surface"
+      },
+      "naturalSoilM2": null,
+      "surface": null,
+      "fenced": null,
+      "nearbyGreen": {
+        "osmId": 1279706622,
+        "tags": "leisure=garden, garden:type=community, barrier=fence",
+        "areaM2": 2502,
+        "polygon": [
+          [
+            37.2,
+            -56.89
+          ],
+          [
+            54.4,
+            -33.99
+          ],
+          [
+            5.79,
+            17.11
+          ],
+          [
+            -20.48,
+            -16.91
+          ],
+          [
+            37.2,
+            -56.89
+          ]
+        ],
+        "evidence": "mapped (OSM)",
+        "text": "a fenced community garden behind the block (about 19 m from the door); not this plot's own yard",
+        "source": "OpenStreetMap way 1279706622, API 0.6 map call 2026-12-08, ODbL"
+      }
+    },
+    {
+      "id": "n_south",
+      "household": false,
+      "house": {
+        "osmId": 250516314,
+        "address": "Böszörményi út 18/a",
+        "footprintM2": 218,
+        "levels": 5,
+        "source": "world.json buildings (from OSM way 250516314)"
+      },
+      "roofM2": 218,
+      "roofM2_note": "whole building roof from the OSM footprint (measured); the household's share is a game decision",
+      "frontGarden": {
+        "present": false,
+        "areaM2": 0,
+        "evidence": "observed",
+        "source": "KartaView photos 611359790/611359802 (2020-03-31; 13-16 m away, same block front), viewed 2026-12-08",
+        "text": "building front stands at the back edge of the pavement (ground-floor shops/entrances); no front garden"
+      },
+      "streetTreePits": {
+        "note": "street trees stand in soil pits in the pavement in front of the house (public land, FŐKERT); seen in the photos",
+        "source": "KartaView photos 611359790/611359802 (2020-03-31; 13-16 m away, same block front), viewed 2026-12-08"
+      },
+      "yard": {
+        "areaM2": null,
+        "evidence": "not recorded",
+        "text": "any yard or courtyard is behind the building; no public photo or cadastre data shows its size or surface"
+      },
+      "naturalSoilM2": null,
+      "surface": null,
+      "fenced": null
+    },
+    {
+      "id": "bosz16",
+      "household": true,
+      "house": {
+        "osmId": 250516315,
+        "address": "Böszörményi út 16-16/a",
+        "footprintM2": 372,
+        "levels": 5,
+        "source": "world.json buildings (from OSM way 250516315)"
+      },
+      "roofM2": 372,
+      "roofM2_note": "whole building roof from the OSM footprint (measured); the household's share is a game decision",
+      "frontGarden": {
+        "present": false,
+        "areaM2": 0,
+        "evidence": "observed",
+        "source": "KartaView photo 611359790 (2020-03-31; 5.6 m from the door), CC BY-SA 4.0, viewed 2026-12-08 by Reality",
+        "text": "building front stands at the back edge of the pavement (ground-floor shops/entrances); no front garden"
+      },
+      "streetTreePits": {
+        "note": "street trees stand in soil pits in the pavement in front of the house (public land, FŐKERT); seen in the photos",
+        "source": "KartaView photo 611359790 (2020-03-31; 5.6 m from the door), CC BY-SA 4.0, viewed 2026-12-08 by Reality"
+      },
+      "yard": {
+        "areaM2": null,
+        "evidence": "not recorded",
+        "text": "any yard or courtyard is behind the building; no public photo or cadastre data shows its size or surface"
+      },
+      "naturalSoilM2": {
+        "value": 26.3,
+        "evidence": "estimate",
+        "text": "hedge bed only, upper-bound estimate; yard unknown"
+      },
+      "surface": null,
+      "fenced": null,
+      "plantingBed": {
+        "evidence": "estimate",
+        "polygon": [
+          [
+            51.94,
+            68.28
+          ],
+          [
+            35.51,
+            47.72
+          ],
+          [
+            34.73,
+            48.34
+          ],
+          [
+            51.16,
+            68.9
+          ]
+        ],
+        "areaM2": 26.3,
+        "text": "a low hedge bed about 1 m deep runs in front of the shop windows behind a low railing (photo); polygon = the house's street-facing footprint edge pushed 1 m outward; depth and length are ESTIMATES; UPPER BOUND: the photo shows the bed along only part of the 26 m front (left of the café), so the real bed is smaller",
+        "source": "KartaView photo 611359790 (2020-03-31; 5.6 m from the door), CC BY-SA 4.0, viewed 2026-12-08 by Reality"
+      }
+    },
+    {
+      "id": "n_north",
+      "household": false,
+      "house": {
+        "osmId": 250265285,
+        "address": "Királyhágó utca 5b",
+        "footprintM2": 770,
+        "levels": 5,
+        "source": "world.json buildings (from OSM way 250265285)"
+      },
+      "roofM2": 770,
+      "roofM2_note": "whole building roof from the OSM footprint (measured); the household's share is a game decision",
+      "frontGarden": {
+        "present": false,
+        "areaM2": 0,
+        "evidence": "observed",
+        "source": "KartaView 360° photo 2627889661 (2025-12-04; 15 m from the door), CC BY-SA 4.0, viewed 2026-12-08",
+        "text": "building front stands at the back edge of the pavement (ground-floor shops/entrances); no front garden"
+      },
+      "streetTreePits": {
+        "note": "street trees stand in soil pits in the pavement in front of the house (public land, FŐKERT); seen in the photos",
+        "source": "KartaView 360° photo 2627889661 (2025-12-04; 15 m from the door), CC BY-SA 4.0, viewed 2026-12-08"
+      },
+      "yard": {
+        "areaM2": null,
+        "evidence": "not recorded",
+        "text": "any yard or courtyard is behind the building; no public photo or cadastre data shows its size or surface"
+      },
+      "naturalSoilM2": null,
+      "surface": null,
+      "fenced": null
+    },
+    {
+      "id": "n_north2",
+      "house": null,
+      "note": "no front house within 120 m north of the home on the east side in world.json (Build's PlotHouses rule), so there is no real plot to describe; keep it a game placeholder or drop it"
+    }
+  ]
+}
