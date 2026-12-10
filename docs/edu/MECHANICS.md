@@ -273,9 +273,11 @@ neighbour count and season gate be marked invented in the rule text itself (done
 the data file (done).
 
 ## TRAM: trams as travel points (USER-005, request `docs/edu/requests/EDU-5-trams.md`, 2026-12-10)
-**TRAM-1 Only carded facts about the line.** The game uses the 6 stops in `world.json` and shows no line number, stop name,
-timetable or fare until a card gives them (switch T1). Stop hover shows only HOME-016 and HOME-005 as observations.
-**TRAM-2 A ride costs time, not money.** Wait 5 game minutes, then 2 game minutes per stop pair passed; no fare. The rider's needs
+**TRAM-1 Only carded facts about the line.** The game uses the 6 stops in `world.json`. Switch T1 = B (2026-12-10): stop names
+Kiss János altábornagy utca, Királyhágó tér, Kék Golyó utca (BKK-001) and lines 59 / 59A / 59B (BKK-002) are shown; no fare card,
+so no fare. Stop hover shows only HOME-016 and HOME-005 as observations.
+**TRAM-2 A ride costs time, not money.** Wait half the timetabled headway at that hour (4, 5 or 10 min, BKK-003), then 2 game
+minutes per stop pair passed (BKK-003: 1-2 min); no fare. The rider's needs
 keep running. Neighbours are not directable and get no ride command.
 **TRAM-3 Field trips add observations, nothing else.** A trip to one of four District XII places (switch T2) takes 3 game hours
 off the map and adds that place's card lines to the journal. It changes no street value and unlocks no action.
@@ -288,8 +290,9 @@ Source notes (PROV-1):
   30 m³, Öröm utca 20 m³), FLORA-018 and INSECT-001 (Istenhegyi út urban meadow; 800 m² of bee pasture; 101 bee, 14 hoverfly,
   18 butterfly species), AGM6-001 (János-hegy 3-5 °C cooler than Széna tér, shown as the range), WATER-007 (general infiltration
   ban, shown next to WATER-001). All L1 District XII.
-- **Invented here:** (1) 5 min wait and 2 min per stop pair: no timetable card; chosen so the clock visibly runs and a ride is
-  quicker than walking 300-370 m. (2) No fare: no price card, and a fare would add a money choice the cards cannot ground.
+- **Invented here:** (1) the peak hour bands 07-09 and 15-18 (BKK-003 names peaks without hours) and treating every played day
+  as a weekday; the waits themselves are half of BKK-003's headways and 2 min per pair is the card's upper end. Lines and stop
+  names: BKK-001/002 (L1, BKK GTFS). (2) No fare: no price card, and a fare would add a money choice the cards cannot ground.
   (3) 3 h per trip (45 + 90 + 45 min): no travel-time card; about a quarter of a played day. (4) Stops and rides exist in all
   episodes: no card on the future network. (5) The 08:50 walk to the stop. All values sit with a `provenance` field in
   `team/mechanics-trams/trams.json`.
@@ -319,3 +322,25 @@ Source notes (PROV-1):
   first boar visit or a neighbour's line): a pacing choice so schemes are found, not announced. (4) The OBJ-4 check uses the
   game-balance prices of EDU-3 and GAME_SPINE §7a, which are not ecological values.
 **Status: APPROVED after logic review (2026-12-10).** Nemotron free: PASS, arithmetic checked; one P3 wording fix in EDU-6 §3.3 (done).
+
+## INV: tree of heaven (owner question Q9, decided by team under owner rule 2026-12-10, basis: suggested answer)
+**INV-1 A grade, not a rate.** Tree of heaven grows on one neglected plot next to the couple's home. Its state is the warden grade
+1-6 (1 = 0-5 %, 2 = 5-10 %, 3 = 10-25 %, 4 = 25-50 %, 5 = 50-75 %, 6 = 75-100 % cover; FLORA-011…013), starting at 2 in the present
+(FLORA-012, Kis-Sváb-hegy). The player sees more or fewer shoots, never the number.
+**INV-2 Untreated it rises one grade per 20-year gap; cutting does not lower it.** "Kivágom" (3 h, either partner) leaves the grade
+unchanged, because cut trees resprout (AGM6-006). The grade changes only between episodes.
+**INV-3 Only injection lowers it.** "Injektáltatom" is a Green Office action (her, paid from the BUD-1 envelope). The next episode's
+cover is the current grade's upper bound × 0.14 (AGM6-006: 86 % killed), mapped back to a grade (e.g. 4 -> 7 % -> grade 2).
+
+Source notes (PROV-1):
+- **Used from the literature:** FLORA-011…013 (L1, Budapest 2021 warden survey): the grade scale and cover bands. FLORA-012:
+  tree of heaven at grade 2 on Kis-Sváb-hegy, a District XII reserve; used as the start grade. FLORA-007 (L3, Southern Börzsöny):
+  tree of heaven is found most often in neglected public green (38 %) and neglected gardens (21 %); used for putting it on a
+  neglected plot. AGM6-006 (L4, a Hungarian national park trial): cutting or bark stripping makes it sprout vigorously; injecting
+  15 % herbicide near ground level killed 86 %; used for "cut = no change" and the × 0.14 factor.
+- **Invented here:** (1) +1 grade per 20-year gap untreated: no card gives a spread rate (FLORA-007, Q9); one step per gap makes
+  the plot reach grade 5 by 2080 if nobody acts. (2) Using a reserve's grade for a street plot. (3) One plot. (4) 3 h for cutting.
+  (5) Injection paid from the Green Office envelope, since no card gives a household price. Values with `provenance` in
+  `team/mechanics-street/street_interactions.json` (`treeOfHeaven`).
+**Status: APPROVED after logic review (2026-12-10).** Nemotron free: PASS (INV and the T1 = B TRAM update); P3: cutting at 0 Ft is
+also a game convention (no price needed: own labour).

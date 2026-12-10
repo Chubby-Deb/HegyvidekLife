@@ -11,7 +11,9 @@
  },
  "decided": {
   "O1": "A, owner 2026-12-08 (Split roles)",
-  "O2": "A, owner 2026-12-10 (prologue + 3 episodes of about 22 min)"
+  "O2": "A, owner 2026-12-10 (prologue + 3 episodes of about 22 min)",
+  "O3": "A, decided by team under owner rule 2026-12-10, basis: suggested answer",
+  "C1": "A, decided by team under owner rule 2026-12-10, basis: suggested answer"
  },
  "partners": [
   {

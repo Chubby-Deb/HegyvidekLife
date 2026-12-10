@@ -49,7 +49,7 @@ contact with the neighbours** (O1 = A).
 
 - **O2:** the days played per episode come from `episodes.json` (A = one-day present prologue; B = three days in every episode).
 - **O3:** A = no objectives list (wishes only in the journal); B = an objectives list with done marks.
-- **C1, does the couple age?** (owner choice, proposed separately): A = the couple does not age; the street and the neighbours
+- **C1, does the couple age? DECIDED: A** (decided by team under owner rule 2026-12-10, basis: suggested answer): A = the couple does not age; the street and the neighbours
   do (+20 years per episode); B = they age with the street (aged about 35 in 2026, 89 in 2080), and she hands over the Green Office
   in 2060, after which both play as residents. **Default for the build: A** (simplest, keeps both roles in every episode).
 

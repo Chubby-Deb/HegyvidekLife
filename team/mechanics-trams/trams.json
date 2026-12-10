@@ -4,27 +4,83 @@
  "request": "docs/edu/requests/EDU-5-trams.md",
  "rules": "docs/edu/MECHANICS.md TRAM-1..4",
  "status": "2026-12-10",
- "switches": {"T1": "A", "T2": "A"},
+ "switches": {
+  "T1": "B",
+  "T2": "A"
+ },
  "switchMeaning": {
   "T1": "A = generic labels (no line number, no stop names); B = real names once Reality cards the BKK stop list",
   "T2": "A = field trips on; B = off (street rides and commute only)"
  },
  "ride": {
-  "waitMin": 5,
+  "waitMinByHour": [
+   {
+    "from": "07:00",
+    "to": "09:00",
+    "min": 4
+   },
+   {
+    "from": "09:00",
+    "to": "15:00",
+    "min": 5
+   },
+   {
+    "from": "15:00",
+    "to": "18:00",
+    "min": 4
+   },
+   {
+    "from": "18:00",
+    "to": "21:00",
+    "min": 5
+   },
+   {
+    "from": "21:00",
+    "to": "24:00",
+    "min": 10
+   }
+  ],
   "minPerPairPassed": 2,
   "fareFt": 0,
-  "provenance": "Invented here (game convention, TRAM-2): no card gives a timetable, frequency, ride time or fare for Böszörményi út. 5 min wait makes the clock visibly run without a timetable claim; 2 min per stop pair keeps a ride shorter than walking the same 300-370 m (about 4-5 min) so riding is not pointless; fare 0 avoids an uncarded price. Source: none."
+  "provenance": "Used from the literature: BKK-003 (L1, Dec 2026 weekday timetable): 8 trams/h in the peaks, 6/h midday and early evening, 3/h after 21:00; ride between neighbouring pairs 1-2 min. Wait = half the headway, rounded up (60/8/2 = 3.75 -> 4; 60/6/2 = 5; 60/3/2 = 10). Ride = 2 min per pair (upper end of the card). Invented here: the peak band edges 07-09 and 15-18 (the card names peaks without hours); every played day is treated as a weekday; fare 0 (no fare card; the household is assumed to hold passes, no price shown)."
  },
  "labels": {
-  "lineName": null,
+  "lineName": "59 / 59A / 59B",
   "stopLabel_hu": "Villamosmegálló",
   "stopPairs": [
-   {"id": "south", "s": [190.284, 219.388], "label_hu": null},
-   {"id": "middle", "s": [558.873, 630.886], "label_hu": null},
-   {"id": "north", "s": [874.006, 908.931], "label_hu": null}
+   {
+    "id": "south",
+    "s": [
+     190.284,
+     219.388
+    ],
+    "label_hu": "Kiss János altábornagy utca",
+    "card": "BKK-001"
+   },
+   {
+    "id": "middle",
+    "s": [
+     558.873,
+     630.886
+    ],
+    "label_hu": "Királyhágó tér",
+    "card": "BKK-001"
+   },
+   {
+    "id": "north",
+    "s": [
+     874.006,
+     908.931
+    ],
+    "label_hu": "Kék Golyó utca",
+    "card": "BKK-001"
+   }
   ],
   "pairLabelRule": "label_hu null = Build shows 'Villamosmegálló (<nearest house numbers>)' from world.json buildings addr",
-  "provenance": "Stops and positions: Assets/World/world.json street.tramStops. Pair ids south/middle/north are by s only (s = 0 end called south as a label, not a compass claim). Names stay null until a Reality card exists (T1)."
+  "provenance": "Stop names and stop mapping: BKK-001 (L1, each game stop 3-8 m from a BKK stop). Lines: BKK-002 (59 all day, 59A evenings about 19:35-24:00, 59B weekday mornings about 06:25-09:05). Pair ids south/middle/north follow BKK-001's south-to-north order.",
+  "lineCards": [
+   "BKK-002"
+  ]
  },
  "commute": {
   "role": "green_office",
@@ -35,17 +91,62 @@
   "provenance": "Office block 09-13 is EDU-4 §2 (game convention); the walk to the middle stop at 08:50 is a game convention so she is off the map at 09:00."
  },
  "trips": [
-  {"id": "pagony_raingarden", "label_hu": "Pagony utcai kutyafuttató, esőkert", "cards": ["WATER-001"], "offMapHours": 3},
-  {"id": "diana_cistern", "label_hu": "Diana utca – Gyöngyvirág út, ciszterna", "cards": ["WATER-003"], "offMapHours": 3},
-  {"id": "istenhegyi_meadow", "label_hu": "Istenhegyi úti rézsű, kísérleti városi rét", "cards": ["FLORA-018", "INSECT-001"], "offMapHours": 3},
-  {"id": "janoshegy", "label_hu": "János-hegy", "cards": ["AGM6-001"], "offMapHours": 3, "showAsRange": [3, 5]}
+  {
+   "id": "pagony_raingarden",
+   "label_hu": "Pagony utcai kutyafuttató, esőkert",
+   "cards": [
+    "WATER-001"
+   ],
+   "offMapHours": 3
+  },
+  {
+   "id": "diana_cistern",
+   "label_hu": "Diana utca – Gyöngyvirág út, ciszterna",
+   "cards": [
+    "WATER-003"
+   ],
+   "offMapHours": 3
+  },
+  {
+   "id": "istenhegyi_meadow",
+   "label_hu": "Istenhegyi úti rézsű, kísérleti városi rét",
+   "cards": [
+    "FLORA-018",
+    "INSECT-001"
+   ],
+   "offMapHours": 3
+  },
+  {
+   "id": "janoshegy",
+   "label_hu": "János-hegy",
+   "cards": [
+    "AGM6-001"
+   ],
+   "offMapHours": 3,
+   "showAsRange": [
+    3,
+    5
+   ]
+  }
  ],
  "tripPairs": [
-  {"if": ["pagony_raingarden"], "alsoShowCard": "WATER-007", "note": "infiltration vs the general District XII infiltration ban; shown side by side, no comment"}
+  {
+   "if": [
+    "pagony_raingarden"
+   ],
+   "alsoShowCard": "WATER-007",
+   "note": "infiltration vs the general District XII infiltration ban; shown side by side, no comment"
+  }
  ],
  "tripProvenance": "Used from the literature: each place and its observation lines come only from the listed cards (all L1, District XII). Invented here (game convention, TRAM-3): 3 h off the map (45 min each way + 1 h 30 min at the place), because no card gives a travel time and a trip should cost about a quarter of a played day; the route is never named. Lines are written in Hungarian by Build from the card claims, numbers unchanged.",
  "hover": {
-  "stopCards": ["HOME-016", "HOME-005"],
+  "stopCards": [
+   "HOME-016",
+   "HOME-005"
+  ],
   "provenance": "HOME-016 (L2, BKV 2024): about 148 g CO2 less per passenger-km than by car. HOME-005 (L2, BKK 2024 preliminary): 32 % of trip length in Budapest by public transport. Shown as observations with card id."
+ },
+ "decided": {
+  "T1": "B, real names from BKK-001..003 (Reality, L1 BKK GTFS), 2026-12-10"
  }
 }

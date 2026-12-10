@@ -1,5 +1,9 @@
 # EDU-5 (trams): request to the build session
 
+**Update 2026-12-10:** T1 = B. Real stop names and lines from BKK-001…003 (`research/cards/local_trams.json`); waits now follow
+BKK-003 (see `trams.json` `ride.waitMinByHour`). Where this file says "5 game minutes" or "no line number", `trams.json` and
+TRAM-1/2 now win. Test 5 becomes: line and stop names shown match BKK-001/002 exactly.
+
 **State:** READY FOR TEST DESIGN AND BUILD (2026-12-10), with switches T1 (real stop and line names, waits for a Reality card)
 and T2 (field trips on or off). Neither blocks the build.
 **Owner request:** USER-005 ("trams to travel around (Böszörményi út tram line; stops as travel points)").

@@ -290,7 +290,8 @@
   }
  },
  "decided": {
-  "O1": "A, owner 2026-12-08 (Split roles)"
+  "O1": "A, owner 2026-12-08 (Split roles)",
+  "O3": "A, decided by team under owner rule 2026-12-10, basis: suggested answer"
  },
  "locations": {
   "decided": "2026-12-10, EDU-3 §1a",
@@ -347,6 +348,57 @@
    "usedFromLiterature": "team/reality/street_plots_world.json: no front gardens (observed), community garden 2,502 m² (OSM), hedge bed 26.3 m² (estimate), roof 372 m² (measured)",
    "invented": "4 parcels x 120 m², back yard 60 m² asphalt, roof share 40 m²: no source gives them; chosen to fit the mapped garden and give a barrel overflow puzzle",
    "rule": "EDU-3 §1a, PROV-1"
+  }
+ },
+ "treeOfHeaven": {
+  "rule": "MECHANICS INV-1..3",
+  "plot": "one neglected plot next to the couple's home (game layout)",
+  "startGrade": 2,
+  "gradeCoverPct": {
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    5,
+    10
+   ],
+   "3": [
+    10,
+    25
+   ],
+   "4": [
+    25,
+    50
+   ],
+   "5": [
+    50,
+    75
+   ],
+   "6": [
+    75,
+    100
+   ]
+  },
+  "untreatedStepPerEpisodeGap": 1,
+  "cut": {
+   "label_hu": "Kivágom a bálványfát",
+   "hours": 3,
+   "priceFt": 0,
+   "gradeChange": 0
+  },
+  "inject": {
+   "label_hu": "Injektáltatom a bálványfát",
+   "requiresRole": "green_office",
+   "budget": "BUD-1 envelope",
+   "killShare": 0.86,
+   "newCoverPct": "upper bound of current grade x 0.14, mapped to grade"
+  },
+  "display": "more or fewer shoots; never a number",
+  "provenance": {
+   "usedFromLiterature": "FLORA-011..013 (L1, Budapest 2021 warden survey): grades 1-6 and their cover bands; FLORA-012: tree of heaven grade 2 on Kis-Sváb-hegy, District XII, used as start grade; FLORA-007 (L3): tree of heaven most often in neglected public green and neglected gardens, used for placing it on a neglected plot; AGM6-006 (L4, Hungarian national park trial): cutting makes it resprout (grade unchanged), injection killed 86% (cover x 0.14)",
+   "invented": "+1 grade per 20-year gap untreated (no card gives a spread rate, FLORA-007/Q9); applying a reserve grade to a street plot; one plot; 3 h for cutting; injection as a Green Office action paid from the BUD-1 envelope (no price card for a household)",
+   "rule": "Q9 decided, PROV-1"
   }
  }
 }

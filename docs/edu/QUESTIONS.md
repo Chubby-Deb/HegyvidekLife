@@ -129,7 +129,7 @@ SSP-003…005; observed hot days 21.9, SSP-007). The day curve itself is not shi
 heatwave-day curve per period (EV-2). Pick: "use the sharpened suggestion", or "shift the future heatwave day by the CLIM-1 summer
 change" (more felt difference, but a step no card gives).
 
-Answer:
+Answer: sharpened suggestion (the played summer day is always a heatwave day; calibration lives in the year readout), decided by team under owner rule 2026-12-10, basis: suggested answer.
 
 ### Q9. How should invasive plants spread when no local spread rate exists?
 
@@ -146,4 +146,4 @@ couple's home. Its warden grade (1-6, FLORA-011…013) rises one step per 20-yea
 gives a rate), stays the same if it is only cut (it resprouts, AGM6-006), and falls only after injection (AGM6-006: 86% killed in
 one trial). The player sees the grade as more or fewer shoots, never as a number. Pick: "use the sharpened suggestion" or write your own.
 
-Answer:
+Answer: sharpened suggestion (warden grade +1 per 20-year gap untreated, unchanged if only cut, down only after injection), decided by team under owner rule 2026-12-10, basis: suggested answer. Rules: MECHANICS INV-1..3.

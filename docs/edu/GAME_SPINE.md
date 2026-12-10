@@ -92,7 +92,7 @@ needs for the street and the neighbours: time, not only money, is the scarce res
 
 ## 7. Objectives and work as a puzzle (USER-006 seed, built later)
 
-**[O3]** recommended: objectives come **from inside the world**: neighbours' wishes (§4), the couple's own needs, and real agenda
+**[O3] DECIDED: A** (decided by team under owner rule 2026-12-10, basis: suggested answer; rules OBJ-1..4, EDU-6). Objectives come **from inside the world**: neighbours' wishes (§4), the couple's own needs, and real agenda
 items of the council. The player picks which to pursue; limits make it hard: each partner has only so many hours a day, money is
 short (USER-002), council votes can fail (EVIDENCE §11), and slow effects need planning across episodes. Alternative: explicit
 game-set goals per episode ("cool the tram stop"), which is clearer but tells the student what to do and needs an owner override
