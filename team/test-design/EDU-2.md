@@ -28,7 +28,7 @@ Rule from god: rules, not numbers. Relationship deltas, moodlet sizes and accept
 - **PlayMode 9-11**: Ask all 5 → 5 journal notes in their words; boar visits on the two plots over 3 seeded nights with vs without Help (EDU-3 test 11); episode switch greeting. 12 screenshots: Art QA.
 
 ## Part B status (2026-12-10, Build API 8f251fd)
-Written: `Requests/EDU-2/NeighbourRulesTests.cs` (24 EditMode, category `Edu2Code`) and `PlayMode/Requests/EDU-2/NeighbourLiveStateTests.cs` (2 PlayMode, `Edu2Live`). Build's `NeighbourModelTests` (T1-T7) and `NeighbourPlayTests` (T09-T12) are not repeated: mine are properties over seeds and days.
+Written: `Requests/EDU-2/NeighbourRulesTests.cs` (23 EditMode, category `Edu2Code`; all 23 + 2 live passed in Build's run at 88d64c0) and `PlayMode/Requests/EDU-2/NeighbourLiveStateTests.cs` (2 PlayMode, `Edu2Live`). Build's `NeighbourModelTests` (T1-T7) and `NeighbourPlayTests` (T09-T12) are not repeated: mine are properties over seeds and days.
 | Spec test | Covered by |
 |---|---|
 | 1 assignment | over 60 seeds and trait-holder patterns: 5 distinct neighbours, each situation once, trait met or added (never to a holder), too few neighbours, seeded |
