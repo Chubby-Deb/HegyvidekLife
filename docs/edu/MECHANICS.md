@@ -271,3 +271,27 @@ Source notes (PROV-1):
 **Status: APPROVED after logic review (2026-12-10).** Nemotron 3 Ultra: PASS WITH FIXES; P0-P2 asked that the parcel layout,
 neighbour count and season gate be marked invented in the rule text itself (done); P3 asked for provenance next to the values in
 the data file (done).
+
+## TRAM: trams as travel points (USER-005, request `docs/edu/requests/EDU-5-trams.md`, 2026-12-10)
+**TRAM-1 Only carded facts about the line.** The game uses the 6 stops in `world.json` and shows no line number, stop name,
+timetable or fare until a card gives them (switch T1). Stop hover shows only HOME-016 and HOME-005 as observations.
+**TRAM-2 A ride costs time, not money.** Wait 5 game minutes, then 2 game minutes per stop pair passed; no fare. The rider's needs
+keep running. Neighbours are not directable and get no ride command.
+**TRAM-3 Field trips add observations, nothing else.** A trip to one of four District XII places (switch T2) takes 3 game hours
+off the map and adds that place's card lines to the journal. It changes no street value and unlocks no action.
+**TRAM-4 Her commute uses the middle stop.** The Green Office block (EDU-4 §2) starts and ends at the middle stop pair.
+
+Source notes (PROV-1):
+- **Used from the literature:** `world.json` stop positions (map data). HOME-016 (L2, BKV 2024, about 148 g CO2 less per
+  passenger-km than by car) and HOME-005 (L2, BKK 2024, 32 % of trip length by public transport), shown on stop hover. Trip
+  places and their lines: WATER-001 (Pagony utca rain garden, about 65 m³, about 4,000 plants), WATER-003 (Diana utca cistern
+  30 m³, Öröm utca 20 m³), FLORA-018 and INSECT-001 (Istenhegyi út urban meadow; 800 m² of bee pasture; 101 bee, 14 hoverfly,
+  18 butterfly species), AGM6-001 (János-hegy 3-5 °C cooler than Széna tér, shown as the range), WATER-007 (general infiltration
+  ban, shown next to WATER-001). All L1 District XII.
+- **Invented here:** (1) 5 min wait and 2 min per stop pair: no timetable card; chosen so the clock visibly runs and a ride is
+  quicker than walking 300-370 m. (2) No fare: no price card, and a fare would add a money choice the cards cannot ground.
+  (3) 3 h per trip (45 + 90 + 45 min): no travel-time card; about a quarter of a played day. (4) Stops and rides exist in all
+  episodes: no card on the future network. (5) The 08:50 walk to the stop. All values sit with a `provenance` field in
+  `team/mechanics-trams/trams.json`.
+**Status: APPROVED after logic review (2026-12-10).** Nemotron free: PASS; two P3 build-polish notes (no doubled "Villamosmegálló"
+label; Build keeps the fallback values from EDU-5 §5).
