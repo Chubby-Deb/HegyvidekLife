@@ -32,6 +32,8 @@ namespace HL.Contracts
         public float LastYardDrainL, LastRoofDrainL, LastBarrelInL;
         /// <summary>Day of the last storm on this plot (0 = none yet).</summary>
         public int LastStormDay;
+        /// <summary>A fence built with the fence grant (EDU-2 invite; counts like a layout fence).</summary>
+        public bool GrantFence;
     }
 
     /// <summary>EDU-3 street part of a save (<see cref="SaveGame.Street"/>).</summary>

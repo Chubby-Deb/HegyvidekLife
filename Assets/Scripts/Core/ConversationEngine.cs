@@ -314,7 +314,8 @@ namespace HL.Core
                 case SocialKind.TellJoke: topic = TopicId.Joke; line = Pick(TopicLibrary.Get(topic).Lines); break;
                 case SocialKind.Compliment: topic = TopicId.Compliment; line = Pick(TopicLibrary.Get(topic).Lines); break;
                 case SocialKind.ComplainAboutHeat: topic = TopicId.Heat; line = Pick(TopicLibrary.HeatComplaintLines); c.ComplaintTurn = true; break;
-                case SocialKind.AskAboutDay: topic = TopicId.Family; line = Pick(TopicLibrary.AskAboutDayLines); break;
+                case SocialKind.AskAboutDay:
+                case SocialKind.AskSituation: topic = TopicId.Family; line = Pick(TopicLibrary.AskAboutDayLines); break;
                 case SocialKind.InviteIn: topic = TopicId.FoodAndCafes; line = Pick(TopicLibrary.InviteInLines); c.InviteTurn = true; break;
                 default:
                     topic = ChooseTopic(speaker, listenerId, c);

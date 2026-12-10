@@ -97,6 +97,7 @@ namespace HL.Game.Street
                         Label = a.label_hu,
                         DurationMinutes = Mathf.Max(1f, a.hours * 60f),
                         Anim = ResidentAnim.Use,
+                        IconKey = IconKeys.Interaction(InteractionIds.WaterPlant), // a gardening icon, not the unknown-id fallback (Art QA fix 8)
                         Gains = new NeedDelta[0],
                         Cost = model.Count > 0 ? model.Price(home, a) : 0,
                         AllowAutonomy = false
@@ -135,6 +136,8 @@ namespace HL.Game.Street
                     AddTarget(i, SmartObjectKind.YardSurface, view.Yard, "rainwater", "unseal_gravel", "unseal_grassgrid");
                     AddTarget(i, SmartObjectKind.Gutter, view.Gutter, "rainwater", "rain_barrel", "water_from_barrel");
                 }
+                else if (model.Area(i).situation == "paved_yard")
+                    AddTarget(i, SmartObjectKind.Gutter, view.Gutter, "rainwater", "rain_barrel"); // EDU-2 Help on the neighbour's plot
                 AddTarget(i, SmartObjectKind.Attractant, view.AttractantArea, "boar_attractants");
             }
             RefreshAll();
@@ -156,7 +159,11 @@ namespace HL.Game.Street
                 Position = t.position,
                 RoomId = -1,
                 OwnerRef = plot,
-                Slots = new[] { new SmartSlot { ApproachPosition = use, UsePosition = use, UseYaw = Quaternion.LookRotation(-t.parent.forward).eulerAngles.y, Posture = Posture.Standing } },
+                Slots = new[] // two: EDU-2 Help does the action with the neighbour
+                {
+                    new SmartSlot { ApproachPosition = use, UsePosition = use, UseYaw = Quaternion.LookRotation(-t.parent.forward).eulerAngles.y, Posture = Posture.Standing },
+                    new SmartSlot { ApproachPosition = use + t.parent.right * 0.8f, UsePosition = use + t.parent.right * 0.8f, UseYaw = Quaternion.LookRotation(-t.parent.forward).eulerAngles.y, Posture = Posture.Standing }
+                },
                 Interactions = ids.ToArray()
             };
             int id = registry != null ? registry.Register(so) : 0;
@@ -282,6 +289,16 @@ namespace HL.Game.Street
         }
 
         // ---------- show ----------
+
+        /// <summary>The click target of a plot and kind, or null (EDU-2 Help).</summary>
+        public StreetTarget TargetOf(int plot, SmartObjectKind kind)
+        {
+            foreach (StreetTarget t in targets) if (t.Plot == plot && t.Kind == kind) return t;
+            return null;
+        }
+
+        /// <summary>Re-shows a plot after an outside change to the model (EDU-2 schemes).</summary>
+        public void RefreshPlot(int plot) { if (plot >= 0 && plot < model.Count) Refresh(plot); }
 
         /// <summary>Hover text of a target (state words and card ids).</summary>
         public string Hover(int plot, SmartObjectKind kind) { return model.Hover(plot, kind, Day); }

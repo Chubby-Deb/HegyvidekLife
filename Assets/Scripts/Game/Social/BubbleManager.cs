@@ -206,6 +206,9 @@ namespace HL.Game.Social
             if (bubble == null) return;
             Begin(bubble, residentId, conversationId, gameMinutes, reuse);
             bubble.Show(icons.GetSprite(iconKey), line);
+            if (conversationId != 0) return;
+            SpeechBubble bye = FindSpeech(residentId, true); // a line outside any conversation replaces a goodbye
+            if (bye != null) Close(bye);
         }
 
         /// <summary>Shows the goodbye line over a resident who leaves a conversation.</summary>
@@ -300,11 +303,16 @@ namespace HL.Game.Social
 
         private void OnConversationLeft(ConversationLeft e)
         {
+            bool keepLine = false;
             for (int i = 0; i < active.Count; i++)
             {
                 BubbleView b = active[i];
-                if (b.ResidentId == e.ResidentId && !b.IsGoodbye && b.Kind != BubbleKind.Thought) Close(b);
+                if (b.ResidentId != e.ResidentId || b.IsGoodbye || b.Kind == BubbleKind.Thought) continue;
+                // a line outside any conversation (EDU-2 neighbour answer) stays and replaces the goodbye
+                if (b.Kind == BubbleKind.Speech && b.ConversationId == 0 && !b.Closing) { keepLine = true; continue; }
+                Close(b);
             }
+            if (keepLine) return;
             if (views == null) ResolveServices(false);
             IResidentView view = views != null ? views.Get(e.ResidentId) : null;
             if (view != null && view.IsVisible) ShowGoodbye(e.ResidentId, e.ConversationId);

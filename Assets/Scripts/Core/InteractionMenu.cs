@@ -44,6 +44,9 @@ namespace HL.Core
                 case SocialKind.ComplainAboutHeat: return "Complain about the heat";
                 case SocialKind.AskAboutDay: return "Ask about their day";
                 case SocialKind.InviteIn: return "Invite in";
+                case SocialKind.AskSituation: return "Megkérdezem, hogy van";
+                case SocialKind.HelpNeighbour: return "Segítek neki";
+                case SocialKind.InviteScheme: return "Meghívom a programba";
                 case SocialKind.SayGoodbye: return "Say goodbye";
                 default: return kind.ToString();
             }
@@ -124,6 +127,7 @@ namespace HL.Core
                 }
                 into.Add(option);
             }
+            if (!target.IsHousehold) NeighbourGates.AddOptions(actor.Id, target.Id, into); // EDU-2 Ask / Help / Invite
         }
 
         private static void Disable(MenuOption option, string reason)

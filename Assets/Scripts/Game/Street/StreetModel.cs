@@ -144,8 +144,11 @@ namespace HL.Game.Street
         public float BoarChance(int plot)
         {
             StreetData.Interaction b = Boar;
-            return StreetRules.BoarChance(b != null ? b.balance : null, AttractantsAround(plot), layout.plots[plot].fenced);
+            return StreetRules.BoarChance(b != null ? b.balance : null, AttractantsAround(plot), Fenced(plot));
         }
+
+        /// <summary>Whether a plot is fenced (layout fence or one built with the fence grant).</summary>
+        public bool Fenced(int plot) { return layout.plots[plot].fenced || plots[plot].GrantFence; }
 
         /// <summary>Boar visit level of a plot.</summary>
         public StreetLevel BoarLevel(int plot) { return (StreetLevel)plots[plot].BoarLevel; }

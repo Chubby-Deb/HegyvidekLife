@@ -64,7 +64,15 @@ namespace HL.Game.Residents
         /// <inheritdoc/>
         public int TargetId { get { return ResidentId; } }
         /// <inheritdoc/>
-        public string DisplayName { get { return resident != null ? resident.FullName : name; } }
+        public string DisplayName
+        {
+            get
+            {
+                if (resident == null) return name;
+                string extra = NeighbourGates.HoverLine(resident.Id);
+                return string.IsNullOrEmpty(extra) ? resident.FullName : resident.FullName + "\n" + extra;
+            }
+        }
         /// <inheritdoc/>
         public Bounds HighlightBounds
         {

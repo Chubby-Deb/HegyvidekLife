@@ -18,7 +18,7 @@ namespace HL.Game.Street
         [Serializable]
         public sealed class Plot
         {
-            public string id, surface, regime;
+            public string id, surface, regime, situation;
             public bool household, fenced, fruit, greenWaste, petBowl;
             public float yardM2, roofM2, naturalSoilM2;
         }
@@ -34,6 +34,14 @@ namespace HL.Game.Street
                 for (int i = 0; i < plots.Length; i++) if (plots[i] != null && plots[i].household) return i;
                 return -1;
             }
+        }
+
+        /// <summary>Index of the plot where the EDU-2 neighbour with this situation lives, or -1.</summary>
+        public int PlotOfSituation(string situation)
+        {
+            if (string.IsNullOrEmpty(situation)) return -1;
+            for (int i = 0; i < plots.Length; i++) if (plots[i] != null && plots[i].situation == situation) return i;
+            return -1;
         }
 
         /// <summary>Parses the JSON text; null on error (logged).</summary>

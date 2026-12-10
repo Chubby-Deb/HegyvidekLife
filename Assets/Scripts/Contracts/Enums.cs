@@ -132,7 +132,13 @@ namespace HL.Contracts
         /// <summary>Negative, after a complaint or being interrupted.</summary>
         Annoyed = 14,
         /// <summary>Positive, after relaxing on a seat.</summary>
-        Relaxed = 15
+        Relaxed = 15,
+        /// <summary>EDU-2: helped a neighbour together (both sides).</summary>
+        HelpedEachOther = 16,
+        /// <summary>EDU-2: a neighbour's wish is met (while the state lasts).</summary>
+        Finally = 17,
+        /// <summary>EDU-2: the opposite of a neighbour's wish is visible (while the state lasts).</summary>
+        Bothered = 18
     }
 
     /// <summary>Relationship bands for a value −100…100 (spec 5.3). Computed by M1 (see <see cref="GameConstants.LevelFor"/>); shown by M8.</summary>
@@ -220,7 +226,13 @@ namespace HL.Contracts
         /// <summary>Asks a neighbour to visit the flat; on success M1 queues <see cref="ActionKind.VisitHome"/> for them.</summary>
         InviteIn = 5,
         /// <summary>Ends the conversation the actor is in.</summary>
-        SayGoodbye = 6
+        SayGoodbye = 6,
+        /// <summary>EDU-2: ask a situation neighbour how they are (they tell their situation).</summary>
+        AskSituation = 7,
+        /// <summary>EDU-2: help a situation neighbour with their wish (queues the EDU-3 action for both).</summary>
+        HelpNeighbour = 8,
+        /// <summary>EDU-2: invite a neighbour to a District XII scheme.</summary>
+        InviteScheme = 9
     }
 
     /// <summary>Result of <see cref="IConversationService.TryStart"/>. Produced by M1; read by M3.</summary>

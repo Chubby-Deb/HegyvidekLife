@@ -47,7 +47,7 @@ namespace HL.Core
 
         private static MoodletDef[] Build()
         {
-            var d = new MoodletDef[16];
+            var d = new MoodletDef[19];
             d[0] = Def(MoodletId.None, "", 0, 0f, Feeling.Fine);
             d[(int)MoodletId.NiceChat] = Def(MoodletId.NiceChat, "Nice chat", 10, 240f, Feeling.Cheerful);
             d[(int)MoodletId.AwkwardChat] = Def(MoodletId.AwkwardChat, "Awkward chat", -8, 180f, Feeling.Embarrassed);
@@ -64,6 +64,10 @@ namespace HL.Core
             d[(int)MoodletId.Embarrassed] = Def(MoodletId.Embarrassed, "Embarrassed", -6, 120f, Feeling.Embarrassed);
             d[(int)MoodletId.Annoyed] = Def(MoodletId.Annoyed, "Annoyed", -6, 120f, Feeling.Annoyed);
             d[(int)MoodletId.Relaxed] = Def(MoodletId.Relaxed, "Relaxed", 5, 120f, Feeling.Relaxed);
+            // EDU-2 (values and durations are overridden from team/mechanics-npc/neighbour_situations.json balance)
+            d[(int)MoodletId.HelpedEachOther] = Def(MoodletId.HelpedEachOther, "Segítettünk egymásnak", 8, 360f, Feeling.Cheerful);
+            d[(int)MoodletId.Finally] = Def(MoodletId.Finally, "Végre!", 10, 0f, Feeling.Cheerful);
+            d[(int)MoodletId.Bothered] = Def(MoodletId.Bothered, "Bosszant", -6, 0f, Feeling.Annoyed);
             return d;
         }
 

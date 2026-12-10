@@ -123,6 +123,8 @@ namespace HL.Contracts
         public SpeciesJournalSave Species = new SpeciesJournalSave();
         /// <summary>Street plots of EDU-3 (mowing, rainwater, boar). Missing in older saves: then the start state.</summary>
         public StreetStateSave Street = new StreetStateSave();
+        /// <summary>EDU-2 situation neighbours, their memory and the journal notes. Missing in older saves: assigned afresh.</summary>
+        public NeighbourStateSave Neighbours = new NeighbourStateSave();
     }
 
     /// <summary>

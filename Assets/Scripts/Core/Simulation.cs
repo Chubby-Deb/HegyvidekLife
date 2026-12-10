@@ -391,6 +391,43 @@ namespace HL.Core
             for (int i = 0; i < all.Count; i++) if (all[i].Id != residentId) all[i].FailSocialTowards(residentId);
         }
 
+        /// <summary>
+        /// EDU-2: gives a resident a moodlet with a value and duration from data (minutes &lt;= 0 keeps the catalogue duration).
+        /// Returns false for an unknown resident.
+        /// </summary>
+        public bool GiveMoodlet(int residentId, MoodletId id, int value, float minutes)
+        {
+            Resident r = residents.Find(residentId);
+            if (r == null) return false;
+            r.AddMoodlet(id, value);
+            if (minutes > 0f)
+            {
+                IReadOnlyList<Moodlet> list = r.Moodlets;
+                for (int i = 0; i < list.Count; i++)
+                    if (list[i].Id == id) { list[i].RemainingMinutes = minutes; list[i].TotalMinutes = minutes; }
+            }
+            return true;
+        }
+
+        /// <summary>EDU-2: a moodlet that lasts while a world state lasts (added when active, removed when not).</summary>
+        public void SetStateMoodlet(int residentId, MoodletId id, bool active, int value)
+        {
+            Resident r = residents.Find(residentId);
+            if (r != null) r.SetConditional(id, active, value);
+        }
+
+        /// <summary>EDU-2: makes sure a resident has a trait (replaces the last one when three are set). Returns true when added.</summary>
+        public bool EnsureTrait(int residentId, Trait trait)
+        {
+            Resident r = residents.Find(residentId);
+            if (r == null || r.HasTrait(trait)) return false;
+            var list = new List<Trait>(r.Traits);
+            if (list.Count >= 3) list.RemoveAt(list.Count - 1);
+            list.Insert(0, trait);
+            r.SetTraits(list);
+            return r.HasTrait(trait);
+        }
+
         internal void Notify(string text, NotificationKind kind, string iconKey, int residentId)
         {
             hub.Publish(new NotificationPosted(text, kind, iconKey, residentId));
@@ -479,6 +516,9 @@ namespace HL.Core
                 case SocialKind.AskAboutDay: return "Ask " + name + " about their day";
                 case SocialKind.InviteIn: return "Invite " + name + " in";
                 case SocialKind.SayGoodbye: return "Say goodbye to " + name;
+                case SocialKind.AskSituation: return "Megkérdezem " + name + ", hogy van";
+                case SocialKind.HelpNeighbour: return "Segítek: " + name;
+                case SocialKind.InviteScheme: return "Meghívom a programba: " + name;
                 default: return "Chat with " + name;
             }
         }

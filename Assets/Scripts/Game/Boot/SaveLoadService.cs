@@ -192,7 +192,8 @@ namespace HL.Game.Boot
                     Home = CaptureHome(),
                     Settings = settings != null ? settings.Current.Clone() : new GameSettings(),
                     Species = CaptureSpecies(),
-                    Street = CaptureStreet()
+                    Street = CaptureStreet(),
+                    Neighbours = CaptureNeighbours()
                 };
                 string json = JsonUtility.ToJson(game, true);
                 Directory.CreateDirectory(SaveDirectory);
@@ -231,6 +232,18 @@ namespace HL.Game.Boot
             {
                 HLLog.Exception("capturing the street plots failed; saving the start state", e);
                 return new StreetStateSave();
+            }
+        }
+
+        private static NeighbourStateSave CaptureNeighbours()
+        {
+            INeighbourService neighbours;
+            if (!Services.TryGet(out neighbours)) return new NeighbourStateSave();
+            try { return neighbours.Capture() ?? new NeighbourStateSave(); }
+            catch (Exception e)
+            {
+                HLLog.Exception("capturing the neighbours failed; saving them empty", e);
+                return new NeighbourStateSave();
             }
         }
 
@@ -288,6 +301,13 @@ namespace HL.Game.Boot
             {
                 try { street.Restore(game.Street); }
                 catch (Exception e) { HLLog.Exception("restoring the street plots from slot '" + slot + "' failed", e); }
+            }
+
+            INeighbourService neighbourService;
+            if (Services.TryGet(out neighbourService))
+            {
+                try { neighbourService.Restore(game.Neighbours); }
+                catch (Exception e) { HLLog.Exception("restoring the neighbours from slot '" + slot + "' failed", e); }
             }
 
             HLLog.Info("loaded slot '" + slot + "' (day " + game.Sim.Clock.Day + ", " + GameConstants.FormatClock(game.Sim.Clock.MinuteOfDay) + ")");
