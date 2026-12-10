@@ -1,6 +1,6 @@
 {
   "task": "A3",
-  "updated": "2026-11-26",
+  "updated": "2026-12-10",
   "author": "HL · Reality & species (Claude Code, Opus 5.5)",
   "note": "Species entries reuse research/cards ids; new cards SPC-001..005 below in research/cards format. Covers A1 'present/planned' trees plus genus entries for lime, maple and hackberry (2026-11-26). Not carded (no verified function or low confidence): Rosa, Brassicaceae, Euonymus, fauna.",
   "species": [
@@ -992,6 +992,153 @@
         "by": "nvidia/nemotron-3-ultra-550b-a55b:free (--role reviewer)",
         "date": "2026-12-08",
         "result": "claim FIX (six cities / 'slowest' not in quote): quote extended with the abstract sentences, wording softened to 'lower level'; notes FIX: rerun relabelled as EXTERNAL ANALYSIS, not evidence; value/range/unit OK"
+      }
+    },
+    {
+      "id": "SPC-016",
+      "claim": "A Hungarian beekeeping-dendrology article series (Lászka, Magyar Mezőgazdaság 2019-2020) gives flowering times: small-leaved lime flowers in the second half of June, sometimes until mid-July; large-leaved lime from the end of June; silver lime flowers late (no month given); sycamore maple in the second half of April and May; Norway maple in April, before its leaves; manna ash after leafing, from April to as late as July depending on site; Japanese pagoda tree at the end of July and in August; horse chestnut in April-May, sometimes early June.",
+      "names": {
+        "hu": [
+          "kislevelű hárs",
+          "nagylevelű hárs",
+          "ezüsthárs",
+          "hegyi juhar",
+          "korai juhar",
+          "virágos kőris",
+          "japánakác",
+          "vadgesztenye"
+        ],
+        "scientific": [
+          "Tilia cordata",
+          "Tilia platyphyllos",
+          "Tilia tomentosa",
+          "Acer pseudoplatanus",
+          "Acer platanoides",
+          "Fraxinus ornus",
+          "Styphnolobium japonicum (Sophora japonica)",
+          "Aesculus hippocastanum"
+        ],
+        "en": [
+          "small-leaved lime",
+          "large-leaved lime",
+          "silver lime",
+          "sycamore maple",
+          "Norway maple",
+          "manna ash",
+          "Japanese pagoda tree",
+          "horse chestnut"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "Hungary (general descriptions for beekeepers, not Budapest observations)",
+      "evidence_level": 4,
+      "source": [
+        {
+          "authors": "Lászka István Attila",
+          "year": 2019,
+          "title": "Méhészeti dendrológia 2. rész – Kora tavaszi fás hordásnövények",
+          "journal_or_publisher": "Magyar Mezőgazdaság (weekly), series \"Méhészeti dendrológia / Hazai méhlegelők\"",
+          "doi": null,
+          "url": "https://magyarmezogazdasag.hu/2019/06/30/meheszeti-dendrologia-2-resz-kora-tavaszi-fas-hordasnovenyek"
+        },
+        {
+          "authors": "Lászka István Attila",
+          "year": 2019,
+          "title": "Méhészeti dendrológia 6. rész – Nyári aszpektus fás hordásnövényei",
+          "journal_or_publisher": "Magyar Mezőgazdaság (weekly), series \"Méhészeti dendrológia / Hazai méhlegelők\"",
+          "doi": null,
+          "url": "https://magyarmezogazdasag.hu/2019/11/17/meheszeti-dendrologia-6-resz-nyari-aszpektus-fas-hordasnovenyei"
+        },
+        {
+          "authors": "Lászka István Attila",
+          "year": 2019,
+          "title": "Méhészeti dendrológia 7. rész – Nyári aszpektus fás hordásnövényei II.",
+          "journal_or_publisher": "Magyar Mezőgazdaság (weekly), series \"Méhészeti dendrológia / Hazai méhlegelők\"",
+          "doi": null,
+          "url": "https://magyarmezogazdasag.hu/2019/12/11/meheszeti-dendrologia-7-resz-nyari-aszpektus-fas-hordasnovenyei-ii"
+        },
+        {
+          "authors": "Lászka István Attila",
+          "year": 2019,
+          "title": "Méhészeti dendrológia 8. rész – Idegenhonos fás hordásnövények",
+          "journal_or_publisher": "Magyar Mezőgazdaság (weekly), series \"Méhészeti dendrológia / Hazai méhlegelők\"",
+          "doi": null,
+          "url": "https://magyarmezogazdasag.hu/2019/12/26/meheszeti-dendrologia-8-resz-idegenhonos-fas-hordasnovenyek"
+        },
+        {
+          "authors": "Lászka István Attila",
+          "year": 2020,
+          "title": "Magyar méhlegelők – Idegenhonos fás hordásnövények VI.",
+          "journal_or_publisher": "Magyar Mezőgazdaság (weekly), series \"Méhészeti dendrológia / Hazai méhlegelők\"",
+          "doi": null,
+          "url": "https://magyarmezogazdasag.hu/2020/07/08/magyar-mehlegelok-idegenhonos-fas-hordasnovenyek-vi"
+        }
+      ],
+      "quote": "[hegyi juhar] Méhészeti jelentősége Április második felében, májusban nyílnak a 8-10 cm hosszú, sokvirágú, függő fürtökben csoportosuló virágai. | [korai juhar] Lombfakadás előtt nyílik. ... Áprilisban virágzik, a juharok közül a leghamarabb, ez a névadó jellegzetessége. | [kislevelű hárs] Méhészeti jelentősége Lombfakadás után június második felében virágzik, ez elhúzódhat akár július közepéig is, de a klímaváltozás miatt inkább egyre korábbra tolódik. | [nagylevelű hárs] A hársak közül a legkorábban, június végén virágzik. | [ezüsthárs] Az ezüsthárs a méhlegelő javítására az egyik legjobban alkalmazható fafaj, kései virágzása, tág termőhelyi tűrőképessége és az egyre melegedő, már-már mediterránba hajló klímánk miatt. | [virágos kőris] Lombfakadás után áprilistól akár júliusig virít (termőhelytől függően). | [japán akác] Méhészeti jelentősége Július végén – augusztusban virágzik. | [vadgesztenye] Április-májusban, olykor június elején nyílnak.",
+      "access_date": "2026-12-10",
+      "verified": true,
+      "verification": {
+        "how": "All five article pages fetched 2026-12-10; text extracted; each quote found in the section for the named species (section order checked: kislevelű before nagylevelű hárs in part 6; hegyi before korai juhar in part 2)",
+        "result": "quote/data found"
+      },
+      "notes": "Level 4 (Hungary): no District XII or Budapest flowering dates found (searched OMSZ guide, Szabó et al. 2016 Int J Biometeorol [full text restricted], Hunkár et al. EMS 2013 abstract [maps only], Verbényiné Neumann 2024 PhD [no street species], INSIGNIA 2023 pollen study [lime pollen in one round, round not stated]). A practitioner series, not a measurement; years vary, and town trees can flower earlier. The street's maple and ash species are not recorded, so the genus months take only what the named species share. The large-leaved lime sentence says 'earliest of the limes, at the end of June', which sits oddly with the small-leaved 'second half of June'; both point to June-July.",
+      "review": {
+        "by": "tools/ext/call_model.py --role reviewer (nvidia/nemotron-3-ultra-550b-a55b:free)",
+        "date": "2026-12-10",
+        "result": "SPC-016 OK (claim supported, section attributions match). SPC-017 FIX applied: claim now says the medians are Reality's own computation. Pack flowering/leaf_fall fields all OK (robinia flowering not re-reviewed: SPC-008 reviewed 2026-12-08)."
+      }
+    },
+    {
+      "id": "SPC-017",
+      "claim": "Medians computed by Reality (not published by DWD) from the German Weather Service's open phenology reports for 2024-2026: autumn leaf fall of horse chestnut (about 50% of leaves fallen) has a median of 22 October, with 80% of reports between 4 October and 6 November; flowering starts at a median of 25 April for horse chestnut, 3 April for Norway maple, 8 April for ash, 17 May for black locust and 11 June for large-leaved lime. Among the pack species DWD records leaf fall only for horse chestnut.",
+      "names": {
+        "hu": [
+          "vadgesztenye",
+          "korai juhar",
+          "magas kőris",
+          "fehér akác",
+          "nagylevelű hárs"
+        ],
+        "scientific": [
+          "Aesculus hippocastanum",
+          "Acer platanoides",
+          "Fraxinus excelsior",
+          "Robinia pseudoacacia",
+          "Tilia platyphyllos"
+        ],
+        "en": [
+          "horse chestnut",
+          "Norway maple",
+          "common ash",
+          "black locust",
+          "large-leaved lime"
+        ]
+      },
+      "value": null,
+      "unit": "date (day of year; medians and 10th-90th percentiles across station-year reports)",
+      "place": "Germany (Central Europe)",
+      "evidence_level": 5,
+      "source": {
+        "authors": "Deutscher Wetterdienst (DWD), Climate Data Center",
+        "year": 2026,
+        "title": "Phänologie, Jahresmelder, wildwachsende Pflanzen, recent (PH_Jahresmelder_Wildwachsende_Pflanze_<Art>_akt.txt) and phase definitions",
+        "journal_or_publisher": "DWD open data",
+        "doi": null,
+        "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/wild/recent/"
+      },
+      "quote": "122 ; Rosskastanie ; 32 ; herbstlicher Blattfall ; etwa 50% der Blätter der Rosskastanie sind abgefallen",
+      "access_date": "2026-12-10",
+      "verified": true,
+      "verification": {
+        "how": "Files for Rosskastanie, Sommer-Linde, Winter-Linde, Spitz-Ahorn, Esche, Robinie downloaded 2026-12-10; phase definitions file read (quote); medians computed by Reality (Python, all rows, reference years 2024-2026)",
+        "result": "quote found; values are Reality's computation from the data"
+      },
+      "notes": "EXTERNAL ANALYSIS: the dates are Reality's own medians from DWD raw reports (horse chestnut leaf fall n=1713; flowering n=1634-2212), not numbers DWD publishes. Germany is cooler than Budapest, so Hungarian dates are likely earlier for spring phases; use for direction and month only (EV-3). Winter-Linde file held almost no rows; no DWD leaf-fall phase exists for lime, maple, ash, black locust, pagoda tree, poplar, hackberry or rose.",
+      "review": {
+        "by": "tools/ext/call_model.py --role reviewer (nvidia/nemotron-3-ultra-550b-a55b:free)",
+        "date": "2026-12-10",
+        "result": "SPC-016 OK (claim supported, section attributions match). SPC-017 FIX applied: claim now says the medians are Reality's own computation. Pack flowering/leaf_fall fields all OK (robinia flowering not re-reviewed: SPC-008 reviewed 2026-12-08)."
       }
     }
   ],

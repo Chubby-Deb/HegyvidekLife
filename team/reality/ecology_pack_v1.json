@@ -49,7 +49,7 @@
       "shade": null,
       "leaf_fall": {
         "months": null,
-        "note": "not recorded: no verified card (phase observed nationally, no date: SPC-008)"
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
       },
       "birds": {
         "state": null,
@@ -77,11 +77,15 @@
       "scientific": "Tilia",
       "on_street": "planned 2022; one young lime seen 2026 (T42)",
       "flowering": {
-        "months": null,
-        "note": "not recorded: no verified card for months; flowering limes are visited by bumblebees (SPC-005)",
+        "months": [
+          6,
+          7
+        ],
+        "text": "second half of June to mid-July (small-leaved lime); large-leaved lime from end of June",
         "cards": [
-          "SPC-005"
-        ]
+          "SPC-016"
+        ],
+        "level": 4
       },
       "pollinators": {
         "visitors_when_flowering": "some",
@@ -108,7 +112,7 @@
       },
       "leaf_fall": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
       },
       "birds": {
         "state": null,
@@ -123,7 +127,10 @@
       "on_street": "announced Nov 2022 (MIN-014), positions unknown",
       "flowering": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: a Hungarian source says silver lime flowers late, after the other limes, but gives no month (SPC-016)",
+        "cards": [
+          "SPC-016"
+        ]
       },
       "pollinators": {
         "visitors_when_flowering": "some",
@@ -139,7 +146,7 @@
       "shade": null,
       "leaf_fall": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
       },
       "birds": {
         "state": null,
@@ -163,14 +170,15 @@
       "flowering": {
         "months": [
           7,
-          8,
-          9
+          8
         ],
-        "text": "July - September (late; when little else flowers)",
+        "text": "end of July - August (late; when little else flowers)",
         "cards": [
+          "SPC-016",
           "SPC-010"
         ],
-        "level": 5
+        "level": 4,
+        "note": "Hungarian source (L4) used over the botanic-garden July-September (SPC-010, L5) per EV-1"
       },
       "pollinators": {
         "visitors_when_flowering": "some",
@@ -202,7 +210,7 @@
       },
       "leaf_fall": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
       },
       "birds": {
         "state": null,
@@ -216,8 +224,15 @@
       "scientific": "Fraxinus",
       "on_street": "planned 2022; one seen 2026 (T45)",
       "flowering": {
-        "months": null,
-        "note": "not recorded: no verified card"
+        "months": [
+          4
+        ],
+        "text": "starts in April (manna ash after leafing, HU; common ash early April, DE); the street's ash species is not recorded",
+        "cards": [
+          "SPC-016",
+          "SPC-017"
+        ],
+        "level": 4
       },
       "pollinators": {
         "visitors_when_flowering": null,
@@ -226,7 +241,7 @@
       "shade": null,
       "leaf_fall": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
       },
       "birds": {
         "state": null,
@@ -248,8 +263,16 @@
       "scientific": "Aesculus hippocastanum",
       "on_street": "low-confidence presence only; no street tree assigned",
       "flowering": {
-        "months": null,
-        "note": "not recorded: no verified card (phase observed nationally, no date: SPC-008)"
+        "months": [
+          4,
+          5
+        ],
+        "text": "April - May, sometimes early June",
+        "cards": [
+          "SPC-016",
+          "SPC-017"
+        ],
+        "level": 4
       },
       "pollinators": {
         "visitors_when_flowering": null,
@@ -269,9 +292,11 @@
         ],
         "text": "one Szeged tree: light through the crown rose from 0.03 (4 July) to 0.47 (late October) as leaves fell",
         "cards": [
-          "HEAT-006"
+          "HEAT-006",
+          "SPC-017"
         ],
-        "level": 4
+        "level": 4,
+        "note": "Central Europe (DWD, L5): about half the leaves are down by a median 22 October, 80% of reports 4 Oct - 6 Nov (SPC-017)"
       },
       "birds": {
         "state": null,
@@ -308,7 +333,7 @@
       "on_street": "present (medium)",
       "flowering": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no verified card (searched Hungarian beekeeping, phenology and DWD sources 2026-12-10)"
       },
       "pollinators": {
         "visitors_when_flowering": null,
@@ -317,7 +342,7 @@
       "shade": null,
       "leaf_fall": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
       },
       "birds": {
         "state": null,
@@ -331,8 +356,16 @@
       "scientific": "Acer",
       "on_street": "district-typical only",
       "flowering": {
-        "months": null,
-        "note": "not recorded: no verified card"
+        "months": [
+          4,
+          5
+        ],
+        "text": "Norway maple in April before its leaves; sycamore maple second half of April - May; the street's maple species is not recorded",
+        "cards": [
+          "SPC-016",
+          "SPC-017"
+        ],
+        "level": 4
       },
       "pollinators": {
         "visitors_when_flowering": "some",
@@ -348,7 +381,7 @@
       "shade": null,
       "leaf_fall": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
       },
       "birds": {
         "state": null,
@@ -363,7 +396,7 @@
       "on_street": "district-typical only",
       "flowering": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no verified card (searched Hungarian beekeeping, phenology and DWD sources 2026-12-10)"
       },
       "pollinators": {
         "visitors_when_flowering": null,
@@ -379,7 +412,7 @@
       },
       "leaf_fall": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
       },
       "birds": {
         "state": null,
@@ -394,7 +427,7 @@
       "on_street": "present at the Town Hall fountain (high)",
       "flowering": {
         "months": null,
-        "note": "not recorded: no verified card"
+        "note": "not recorded: no verified card (street rose is a garden rose of unknown kind; searched 2026-12-10)"
       },
       "pollinators": {
         "visitors_when_flowering": "some",
@@ -408,7 +441,10 @@
         "level": 1
       },
       "shade": null,
-      "leaf_fall": null,
+      "leaf_fall": {
+        "months": null,
+        "note": "not recorded: no Hungarian or Central European source with leaf-fall dates for this species (DWD records leaf fall only for horse chestnut among pack species: SPC-017)"
+      },
       "birds": {
         "state": null,
         "note": "not recorded: no tree-species-specific bird card; street-level birds are in street_links.birds"
@@ -544,10 +580,11 @@
     }
   },
   "gaps": [
-    "flowering months for lime, maple, rose, ash, poplar, horse chestnut",
-    "leaf fall months except one horse chestnut",
+    "flowering months for silver lime, Lombardy poplar, hackberry and rose (no verified card; searched 2026-12-10)",
+    "leaf-fall months for every species except horse chestnut (no Hungarian or DWD phase for them)",
+    "Budapest or District XII phenology dates for any species (all months are Hungary-wide L4 or Germany L5)",
     "pollinator visitor counts on street trees (NS-2 states only)",
-    "birds per tree species (only street-level bird links exist)"
+    "birds per tree species (no source found 2026-12-10; only street-level bird links exist)"
   ],
   "growth_by_age": {
     "note": "G1: shade from a newly planted tree arrives over decades. Direction only (EV-3); no number on screen (NS-3).",
