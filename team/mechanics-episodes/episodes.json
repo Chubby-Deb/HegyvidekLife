@@ -422,5 +422,9 @@
  },
  "decided": {
   "O2": "A, owner 2026-12-10 (prologue + 3 episodes of about 22 min)"
+ },
+ "provenance": {
+  "usedFromLiterature": "climate values from SSP-001…006 via CLIM-1/2; ordering from SSP-019…022; budget from FAUNA-004 + GOV-004 (BUD-1)",
+  "invented": "day dates (20 May, 15 July, 10 October), the 09:00 start, event placement per day, path placement at midpoints (CLIM-1/2 notes)"
  }
 }

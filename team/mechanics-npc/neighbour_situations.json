@@ -35,6 +35,10 @@
    },
    "min": 0.05,
    "max": 0.95
+  },
+  "provenance": {
+   "usedFromLiterature": "none: relationship, moodlet and acceptance values are social game mechanics, not ecological data",
+   "invented": "all values (relationship +3/+10/+5, moodlets, accept chance 0.35 + 0.5 x relationship/100 + trait bonus, clamp 0.05-0.95), chosen so a friendly neighbour usually accepts and a stranger rarely does"
   }
  },
  "situations": [

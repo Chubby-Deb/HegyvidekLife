@@ -34,6 +34,8 @@ at tree 40, kőris (genus) at tree 45 and hárs (genus) at tree 42. The other 91
 
 **SP-3 Seen-species journal.** The first time a species card stays open for 1 s, the species is added to a list in the
 order found. No score, count, total, badge or reward. (The 1 s is a UI threshold, not an evidence value.)
+Source notes (PROV-1): used from the literature: none (a UI rule). Invented here: the 1 s threshold, so a pointer passing over a
+tree does not count as looking.
 
 ## CLIM: climate path across episodes (owner answers Q1 and Q2, 2026-11-26)
 
@@ -69,6 +71,10 @@ maximum. For frost days, which fall with warming: SSP1-2.6 = midpoint of maximum
 SSP5-8.5 = midpoint of minimum and median. Data label: "position chosen by the game, ordering
 from L5 (SSP-019…022)". No source gives the local split, and the four-run minimum is not necessarily the low-emission run
 (SSP-001 notes).
+Source notes (PROV-1) for CLIM-1 and CLIM-2: used from the literature: District XII four-run minimum, median and maximum per
+30-year window (SSP-001…006, quotes); the ordering SSP1-2.6 < SSP2-4.5 < SSP5-8.5 (SSP-019…022). Invented here: placing the
+low and high paths at the midpoints between minimum/maximum and median (no source gives the local split; midpoints keep the paths
+inside the range and evenly ordered); rounding days to whole numbers.
 
 | Days a year (SSP1-2.6 / SSP2-4.5 / SSP5-8.5) | 1991-2020 | 2040 | 2060 | 2080 |
 |---|---|---|---|---|
@@ -129,6 +135,8 @@ néhány / sok": few / some / many) with no number on screen. The direction of a
   rooting are the most reported damage types (FAUNA-015, L2).
 Because no card gives an effect size, one player action moves a state by at most one step (a game convention, not an
 evidence value).
+Source notes (PROV-1): used from the literature: the direction of each state change (INSECT-002, INSECT-004, FAUNA-006, FAUNA-015).
+Invented here: three state words (kevés / néhány / sok) and the one-step-per-action limit, because no card gives an effect size.
 
 **NS-3 No number on screen without a card.** Every number the student sees (climate value, day count, PET, runoff share,
 volume) comes from CLIM-1, CLIM-2 or NS-1 and can show its card id. NS-2 states never show a number.
@@ -182,6 +190,9 @@ street is drawn from the delivery record that matches the kind of commitment (EV
   (derived: the card gives only those three shares).
 A stated deadline does not change these odds (no card links deadlines to delivery; Böszörményi út's timetable already slipped,
 V1 [04:10:47]).
+Source notes (PROV-1): used from the literature: GOV-017 completed shares by cycle age; GOV-011 shares (12 % completed, 40 %
+ongoing, 38 % not started). Invented here: treating the missing 10 % of GOV-011 as not delivered; applying GOV-011 at the next
+episode (the card gives no age); reading GOV-017 cycle ages as years since adoption.
 
 **GO-5 The student is not told which is which.** No label, colour or score marks a statement as substantive or performative.
 The student sees announcements and, later, what does or does not appear on the street.
@@ -204,6 +215,8 @@ EVIDENCE §11) are not in it. No inflation or growth in the futures (no card; EV
 the fence grant in EDU-3 §3 (up to 500,000 Ft per property, V1 [01:43:59], EVIDENCE §11). If a real yearly budget of the Hegyvidéki Zöld Iroda becomes
 available, it replaces this total.
 **Status: APPROVED after logic review (2026-12-08).** Nemotron 3 Ultra: PASS WITH FIXES; one P2 (the fence-grant cross-reference lacked a source in the prompt): kept and given its source, V1 [01:43:59].
+Source notes (PROV-1): used from the literature: FAUNA-004 budget lines, GOV-004 adaptation share. Invented here: keeping the
+same total in every future episode (no source projects it); adding the two sources into one envelope.
 
 ## TREE: how fast a planted tree's shade arrives (gap G1, card SPC-015, 2026-12-10)
 
@@ -220,6 +233,10 @@ drawn smaller, with no number.
 pit is enlarged (direction only; SPC-015 reports this for horse chestnut only, so other species are not slowed; EV-3).
 **Status: APPROVED after logic review (2026-12-10).** Nemotron 3 Ultra: PASS WITH FIXES; one P0 (the full-shade threshold was
 not labelled a game convention): fixed.
+Source notes (PROV-1) for TREE-1 and TREE-2: used from the literature: SPC-015 (crown radius about 5 m at ~100 years for lime and
+horse chestnut planted at 10 cm; restricted unpaved area slows horse chestnut). Invented here: the three intermediate states and
+their episode years (an ordering; Reality's rerun of the paper's equations, 3.5 / 4.2 / 4.6 m, is not evidence); the full-shade
+threshold at medium-large; "one state behind" as the size of the slowdown.
 
 ## BOAR: wild boar as visits, not a population (owner answer Q7, sharpened suggestion, 2026-12-10)
 
