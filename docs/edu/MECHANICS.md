@@ -295,3 +295,27 @@ Source notes (PROV-1):
   `team/mechanics-trams/trams.json`.
 **Status: APPROVED after logic review (2026-12-10).** Nemotron free: PASS; two P3 build-polish notes (no doubled "Villamosmegálló"
 label; Build keeps the fallback values from EDU-5 §5).
+
+## OBJ: objectives and work as a puzzle (USER-006, request `docs/edu/requests/EDU-6-objectives-puzzle.md`, 2026-12-10)
+**OBJ-1 Objectives come from the world (switch O3, default A).** Things to pursue appear in the journal only after the couple met
+their source: a neighbour's words (EDU-2), a real scheme's conditions as the card states them (FLORA-021, FAUNA-004), the
+council's agenda (GO), a place seen (EDU-5), a species seen (SP-3). Nothing is ranked, scored or coloured. O3 = B adds an
+unordered "Célok" page with done marks; no game-set goals in either variant (CHARTER 1.3).
+**OBJ-2 Work competes with the street.** At most 2 work-from-home sessions a day (2 h, 6,000 Ft each). Money and hours are the
+same budget seen twice.
+**OBJ-3 Kertemben judging uses the last shown visitors state** of the episode, since visitors are not shown on the autumn day.
+**OBJ-4 The puzzle must stay possible and tight.** With the default data, one three-day episode cannot pay for every priced item
+(barrel + whole-yard unsealing = 165,000 Ft against at most 79,000 Ft from start money, net income and the work cap), and the
+EDU-6 §4 plan reaches the 50,000 Ft voucher. A data change that breaks either is a design change and comes back to Mechanics.
+
+Source notes (PROV-1):
+- **Used from the literature:** FLORA-021 (L1: "Kertemben a természet", at least 50 m², natural soil, seven criteria, vouchers
+  25,000 / 50,000 / 100,000 Ft), shown as the card states it; FAUNA-004 (L1: 23 M Ft fence grant line in the 2026 budget); the
+  500,000 Ft per-property cap comes from EDU-3 §3 (council video V1 [01:43:59], not a card field). All other limits are earlier
+  rules (EDU-2/3/4/5, GO, TREE, BOAR) and keep their own source notes.
+- **Invented here:** (1) the cap of 2 work sessions a day: no card (social and economic game balance, not ecological data); it
+  keeps work at no more than 4 h a day so money always costs street hours. (2) "last shown visitors state" for judging: needed
+  because EDU-3 shows visitors only on spring and summer days. (3) When scheme entries appear (after her first office block, a
+  first boar visit or a neighbour's line): a pacing choice so schemes are found, not announced. (4) The OBJ-4 check uses the
+  game-balance prices of EDU-3 and GAME_SPINE §7a, which are not ecological values.
+**Status: APPROVED after logic review (2026-12-10).** Nemotron free: PASS, arithmetic checked; one P3 wording fix in EDU-6 §3.3 (done).

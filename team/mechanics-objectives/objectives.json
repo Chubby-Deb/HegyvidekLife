@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "owner": "HL · Mechanics",
+ "request": "docs/edu/requests/EDU-6-objectives-puzzle.md",
+ "rules": "docs/edu/MECHANICS.md OBJ-1..4",
+ "status": "2026-12-10",
+ "switches": {"O3": "A"},
+ "switchMeaning": {"O3": "A = no goal list, journal only (default, owner answer pending); B = also a 'Célok' page with done marks, unordered, no score"},
+ "pages": [
+  {"id": "neighbours", "label_hu": "Szomszédok", "appearsWhen": "after EDU-2 Ask with that neighbour", "source": "EDU-2"},
+  {"id": "schemes", "label_hu": "Lehetőségek", "appearsWhen": {"kertemben": "after her first office block OR the paved_yard neighbour's line", "fence_grant": "after the first boar visit on any parcel OR the boar_garden neighbour's line"}, "source": "FLORA-021, FAUNA-004, EDU-3 §3"},
+  {"id": "council", "label_hu": "Testület", "appearsWhen": "after she attends the council session", "source": "GO-1..5"},
+  {"id": "places", "label_hu": "Látott helyek", "appearsWhen": "after a field trip returns", "source": "EDU-5 §3.2"},
+  {"id": "species", "label_hu": "Fajok", "appearsWhen": "species seen", "source": "SP-3"},
+  {"id": "goals", "label_hu": "Célok", "appearsWhen": "O3 = B only; mirrors neighbours wishes + schemes", "source": "EDU-6 §1"}
+ ],
+ "work": {
+  "maxSessionsPerDay": 2,
+  "hoursPerSession": 2,
+  "payFt": 6000,
+  "provenance": "Pay and session length: GAME_SPEC 5.5 (game balance). Invented here (OBJ-2): the cap of 2 sessions a day, so money cannot be ground out of the desk and every forint costs street hours; 2 keeps at most 4 of the day's hours on work. Not ecological data; no card."
+ },
+ "judging": {
+  "kertembenVisitorsState": "last shown",
+  "provenance": "Invented here (OBJ-3): visitors show only on spring and summer days (EDU-3), but Kertemben is judged on the autumn day, so the last shown visitors state of the episode counts. The criteria themselves come from FLORA-021 via EDU-3 §3."
+ }
+}
