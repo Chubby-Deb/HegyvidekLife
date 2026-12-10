@@ -59,3 +59,6 @@ Biggest unblocker: owner answers QUESTIONS Q1 (OI-44 → OI-26, OI-27, OI-25).
 
 ## Limits of this file
 Built from files and the edu PM chat's user lines only; the Antigravity and Buzz chats were not re-read, and Buzz channels were not queried. Rows marked "not checked"/"unverified" need one file check by their area.
+
+| OI-46 | 11-26 | MD | Play-test: keep roofs, status signals, NPC status; starting money to 1% (USER-002); deepen NPC interactions (USER-003); more non-NPC interaction (USER-004); later trams (USER-005); then objectives + work as a puzzle (USER-006) | open | team/REFINEMENT_LOOP.md | queued in REFINEMENT_LOOP order |
+| OI-47 | 11-26 | MD | Play-test 2: map great, mechanics poor -> focus on enjoyable mechanics; better character designs (USER-007); gender follows the name (USER-008); the two playable characters a woman-and-man couple (USER-009) | open | team/REFINEMENT_LOOP.md | queued |
