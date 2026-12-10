@@ -179,16 +179,17 @@ namespace HL.Tests.PlayMode
             Assert.GreaterOrEqual(s.Model.Of(yard).SchemeEpisode, 0, "invite accepted at full relationship");
             Assert.IsTrue(street.Model.Plot(yardPlot).HasBarrel, "the scheme puts a barrel on the yard");
 
-            int nextEpisodeDay = 2 + 3 * StreetModel.EpisodeOfDay(sim.Clock.Day);
-            yield return ToDay(nextEpisodeDay);
-            Assert.AreEqual(StreetModel.EpisodeOfDay(nextEpisodeDay), StreetModel.EpisodeOfDay(sim.Clock.Day));
-            Assert.IsTrue(street.Model.Plot(yardPlot).HasBarrel, "the invited neighbour's plot keeps its barrel");
-
+            // listen from here: the couple may meet the neighbour on their own while the days pass, which uses up the
+            // once-per-episode greeting before the test's own meeting
             string remember = s.Model.Data.Find("boar_garden").lines_hu.remember[0];
             string heard = null;
             System.Action<SpeechSpoken> onSpeech = e => { if (e.SpeakerId == boar && e.Line == remember) heard = e.Line; };
             Services.Events.Subscribe(onSpeech);
-            Services.Events.Publish(new ConversationStarted(0, he.Id, boar));
+            int nextEpisodeDay = 2 + 3 * StreetModel.EpisodeOfDay(sim.Clock.Day);
+            yield return ToDay(nextEpisodeDay);
+            Assert.AreEqual(StreetModel.EpisodeOfDay(nextEpisodeDay), StreetModel.EpisodeOfDay(sim.Clock.Day));
+            Assert.IsTrue(street.Model.Plot(yardPlot).HasBarrel, "the invited neighbour's plot keeps its barrel");
+            if (heard == null) Services.Events.Publish(new ConversationStarted(0, he.Id, boar));
             yield return null;
             Services.Events.Unsubscribe(onSpeech);
             Assert.AreEqual(remember, heard, "greeting refers to the earlier help");
