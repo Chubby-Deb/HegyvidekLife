@@ -1,0 +1,89 @@
+{
+ "version": 1,
+ "owner": "HL · Mechanics",
+ "request": "docs/edu/requests/EDU-4-playable-couple.md",
+ "status": "2026-12-10",
+ "switches": {
+  "O1": "A",
+  "O2": "A",
+  "O3": "A",
+  "C1": "A"
+ },
+ "decided": {
+  "O1": "A, owner 2026-12-08 (Split roles)"
+ },
+ "partners": [
+  {
+   "role": "green_office",
+   "gender": "female",
+   "givenNamePool": "residents data, female (USER-008)",
+   "traitsFixed": [],
+   "ageStart": 35
+  },
+  {
+   "role": "home",
+   "gender": "male",
+   "givenNamePool": "residents data, male (USER-008)",
+   "traitsFixed": [],
+   "ageStart": 35
+  }
+ ],
+ "familyNameShared": true,
+ "officeBlock": {
+  "role": "green_office",
+  "days": [
+   "spring",
+   "autumn"
+  ],
+  "from": 9,
+  "to": 13,
+  "label_hu": "A Zöld Irodában",
+  "source": "game balance"
+ },
+ "roleActions": {
+  "green_office": [
+   "open_fence_call",
+   "invite_scheme",
+   "council_session"
+  ],
+  "home": [
+   "work_from_home"
+  ],
+  "both": [
+   "mow_all",
+   "mow_mosaic",
+   "mow_none",
+   "rain_barrel",
+   "unseal_gravel",
+   "unseal_grassgrid",
+   "water_from_barrel",
+   "collect_fruit",
+   "remove_green_waste",
+   "take_bowl_in",
+   "ask",
+   "help"
+  ]
+ },
+ "workFromHome": {
+  "role": "home",
+  "payFt": 6000,
+  "hours": 2,
+  "label_hu": "Otthonról dolgozom",
+  "source": "GAME_SPEC 5.5"
+ },
+ "greenOfficeBudgetRule": "BUD-1 (episodes.json greenOfficeBudget); never the household purse",
+ "startRelationship": 80,
+ "eveningTalk": {
+  "label_hu": "Megbeszéljük a napot",
+  "fromHour": 19,
+  "hours": 0.5,
+  "moodlet": "Megbeszéltük",
+  "value": 6,
+  "durationH": 4,
+  "source": "game balance"
+ },
+ "c1": {
+  "A": "couple does not age; street and neighbours +20 years per episode",
+  "B": "couple ages +20 per episode; Green Office actions end from 2060"
+ }
+}

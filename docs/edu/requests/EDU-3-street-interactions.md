@@ -19,6 +19,28 @@ pet bowl). Clicking one with a household member selected opens the usual radial 
 does is shown by the world changing (grass height, flowers and insects, water on the paving, a barrel filling, boar tracks), not
 by text. No action is labelled good or bad, no "recommended" tag, no green tick (CHARTER 1.3).
 
+## 1a. Where the actions live (decision, 2026-12-10, after Reality's plot check)
+
+Reality found (`team/reality/street_plots_world.json`) that none of the four houses has a front garden: they stand at the
+pavement with shops; in front there are only public street-tree pits and, at No. 16, a hedge bed of at most 26.3 m² (estimate);
+back yards are not recorded; a fenced community garden of 2,502 m² (OSM way 1279706622, mapped) lies behind No. 18.
+Decision, so nothing is placed on open pavement and nothing is invented as fact:
+
+| Action group | Where | Area Build uses | Evidence status shown on hover |
+|---|---|---|---|
+| Mowing (2.1), boar attractants (2.3), Kertemben recognition (3) | **the community garden behind No. 18**: one parcel per household (4) + a shared meadow | OSM polygon; parcels 4 × 120 m² along the fence, the rest shared meadow (game layout) | "közösségi kert (OSM)"; parcel split = game layout |
+| Rain barrel and roof water (2.2) | **No. 16's back yard**, under one downpipe | roof share 40 m² of the 372 m² roof (game); barrel 300 L (HOME-021) | roof share "becslés" (estimate) |
+| Yard surface and unsealing (2.2) | **No. 16's back yard** (exists behind the building; size and surface not recorded) | 60 m² asphalt at start (game placeholder) | "az udvar mérete és burkolata nincs feljegyezve" |
+| Looking, leaf collection (later), tree-pit enlarging (Green Office, later) | **street-tree pits and the hedge bed in front of No. 16** | world.json tree positions; hedge-bed polygon 26.3 m² | pits: public land (FŐKERT); hedge bed: estimate |
+
+Why this is fun and honest: the community garden is a real, mapped place where the four households meet, so the
+neighbour conflicts of EDU-2 (vegetables vs fallen fruit, tidy vs flowering strip) play out side by side; the back yard keeps the
+household's own water puzzle; the front stays public, which is where the Green Office partner acts. Whether a community-garden
+parcel qualifies for "Kertemben a természet" is not stated by FLORA-021; the game treats the parcel as the household's garden
+(game convention, shown on the voucher letter as "a közösségi kert parcellája"). The 40 m² roof share makes one 10 mm storm
+give 400 L, so the 300 L barrel overflows by 100 L unless it was emptied: the puzzle of §2.2.
+Data: `locations` block in `team/mechanics-street/street_interactions.json`.
+
 ## 2. The three interactions
 
 ### 2.1 Mowing the grass strip
@@ -135,3 +157,5 @@ Trees (needs gap G1: shade by tree age), tree of heaven (needs owner answer Q9),
 Free reviewer Nemotron 3 Ultra (`--role reviewer`), 2026-12-08, with EDU-2: PASS WITH FIXES. Applied here: storm timing and
 size labelled as game choices (P3); visitor season placeholder limited to spring + July (P3); pet bowl owner defined (P3).
 Build note: EDU-3 phases A/B were built before these fixes; only the pet-bowl owner changes behaviour (data: `petBowlOwner`).
+Second pass 2026-12-10 (Nemotron 3 Ultra), §1a locations + EDU-4 + TREE-1/2: PASS WITH FIXES; the one fix was in TREE-1
+(full-shade threshold labelled a game convention); §1a and EDU-4 needed no change.

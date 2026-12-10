@@ -276,5 +276,57 @@
  },
  "decided": {
   "O1": "A, owner 2026-12-08 (Split roles)"
+ },
+ "locations": {
+  "decided": "2026-12-10, EDU-3 §1a",
+  "source": "team/reality/street_plots_world.json",
+  "communityGarden": {
+   "osmWay": 1279706622,
+   "areaM2": 2502,
+   "evidence": "mapped",
+   "hosts": [
+    "mowing",
+    "boar_attractants",
+    "kertemben"
+   ],
+   "parcels": {
+    "count": 4,
+    "areaM2Each": 120,
+    "owners": [
+     "bosz16",
+     "n_south",
+     "n_south2",
+     "n_north"
+    ],
+    "source": "game layout"
+   },
+   "sharedMeadow": "remainder of the polygon"
+  },
+  "backYard_bosz16": {
+   "hosts": [
+    "rainwater"
+   ],
+   "areaM2": 60,
+   "surfaceStart": "runoff_asphalt",
+   "evidence": "not recorded",
+   "source": "game placeholder",
+   "label_hu": "az udvar mérete és burkolata nincs feljegyezve"
+  },
+  "gutter_bosz16": {
+   "roofShareM2": 40,
+   "roofTotalM2": 372,
+   "source": "game estimate",
+   "label_hu": "becslés"
+  },
+  "front_bosz16": {
+   "hedgeBedM2": 26.3,
+   "evidence": "estimate",
+   "streetTreePits": "world.json trees, public land (FŐKERT)",
+   "hosts": [
+    "look",
+    "leaf_collection (later)",
+    "pit_enlarging (later, Green Office)"
+   ]
+  }
  }
 }

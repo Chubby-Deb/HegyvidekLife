@@ -196,3 +196,19 @@ EVIDENCE §11) are not in it. No inflation or growth in the futures (no card; EV
 the fence grant in EDU-3 §3 (up to 500,000 Ft per property, V1 [01:43:59], EVIDENCE §11). If a real yearly budget of the Hegyvidéki Zöld Iroda becomes
 available, it replaces this total.
 **Status: APPROVED after logic review (2026-12-08).** Nemotron 3 Ultra: PASS WITH FIXES; one P2 (the fence-grant cross-reference lacked a source in the prompt): kept and given its source, V1 [01:43:59].
+
+## TREE: how fast a planted tree's shade arrives (gap G1, card SPC-015, 2026-12-10)
+
+**TREE-1 Growth states by episode.** A tree planted in the present shows its crown as a state, never as a number on screen
+(NS-2, NS-3): 2040 small, 2060 medium, 2080 medium-large; "large" (crown radius about 5 m) only at about 100 years, i.e. after
+the game ends (SPC-015, L5: small-leaved lime in Berlin and horse chestnut in Munich, planted at 10 cm stem diameter, among the
+slowest-growing urban species studied). Reality's ordering is confirmed: the card gives the ~100-year value and its measured
+range; the three intermediate states are an ordering, not values (Reality's rerun of the paper's equations is noted on the card
+as not evidence). Species without their own growth card use the same states (no scaling from another species, EV-2).
+Shade under a crown (HEAT-006, HEAT-007) applies in full only at "medium-large" (game convention: the cards measure
+shade under adult trees, not by age); at "small" and "medium" the shaded area is
+drawn smaller, with no number.
+**TREE-2 Paved ground slows horse chestnut.** A horse chestnut in a small paved tree pit stays one state behind TREE-1 until its
+pit is enlarged (direction only; SPC-015 reports this for horse chestnut only, so other species are not slowed; EV-3).
+**Status: APPROVED after logic review (2026-12-10).** Nemotron 3 Ultra: PASS WITH FIXES; one P0 (the full-shade threshold was
+not labelled a game convention): fixed.
