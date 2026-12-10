@@ -102,3 +102,22 @@ Drive limits are not bypassed; the owner downloads in the browser (right-click f
    - Clips: names for Idle and Walk (the Animated packs bake clips into each FBX; expect names like Idle, Walk, Run); note if Idle/Walk are missing.
    - Scale (height ~1.7 m) and facing; textures present (one palette PNG per FBX).
 4. **Then** Characters writes the final import list; Build imports (assets only by Build) and adds a row to `docs/ASSETS.md`.
+
+## FINAL import list for Build (2026-12-10; files verified from the owner's Drive downloads)
+Files now in `team/art-characters/candidates/quaternius/` (outside `Assets/`; licence CC0 per pack pages, each pack's `License.txt` copied beside its FBX).
+Rig/clip names read from the FBX files (strings in the binary; not opened in Unity):
+
+| Pack | Files | Rig | Clips |
+|---|---|---|---|
+| `animated_men/` | Male_Casual, Male_LongSleeve, Male_Shirt, Male_Suit (+ `Smooth_` twins) | `HumanArmature`, 44 nodes, Hips/Abdomen/Torso/Neck/Head/UpperArm.L... | `Man_Idle, Man_Walk, Man_Run, Man_Sitting, Man_Standing, Man_Clapping, Man_Jump, Man_RunningJump, Man_Punch, Man_SwordSlash, Man_Death` |
+| `animated_women/` | Female_Casual, Female_Dress, Female_TankTop, Female_Alternative (+ `Smooth_`) | **identical skeleton** to the men | `Female_Idle, Female_Walk, Female_Run, ...` same 11 names with `Female_` prefix |
+| `modular_women/generic` / `humanoid` | Casual, Formal, Suit, Worker | **different rig**: `CharacterArmature`, 84 nodes (fingers); `humanoid/` copy has 56 nodes and no clips (for retargeting) | 24 clips: `Idle, Walk, Run, Wave, Interact, ...` |
+
+**Recommendation (changes my earlier pick):** use **Animated Men + Animated Women for everyone, including the couple.** They share one skeleton and clip set, so one Animator controller
+(Idle/Walk/Run/Sitting) serves every resident and both player characters; Modular Women needs a second controller or Humanoid retargeting. Same flat low-poly style and 2019 author.
+- Couple (USER-009): woman = `Female_Casual` (light-blue top / shorts model; Female_Dress as the alternative), man = `Male_Casual` (check Preview.jpg for the light-blue tee). Modular Women white tee/trousers is a fallback if the owner prefers it; then retarget Animated clips via Humanoid.
+- Gender by name (USER-008): women = Female_* models, men = Male_* models; models differ in skin tone and hair (the preview shows dark, light, blonde, bob), pick 4+4, use `Smooth_` or plain consistently.
+- Elderly (owner): grey/white hair by tinting the hair material (hair is a separate colour in the palette texture; Build checks).
+- **Children (owner: include):** no child models exist in any CC0 realistic-style pack found. v1 approach: the same Animated models scaled to 0.65 (age ~8-10) and 0.85 (teen) on the root; tell the owner heads/hands will look proportionally big for adults. Real child models need a different, non-matching pack (Gobkit chibi ones are in `candidates/gobkit/` but clash in style).
+- Import steps for Build: FBX in `Assets/` (Build only), Rig = Humanoid (or Generic with the shared avatar), loop Idle/Walk/Run, apply `Man_`/`Female_` clips by name, copy `License.txt` beside the asset, row in `docs/ASSETS.md`.
+- Not checked: Unity import (Humanoid mapping of `Shoulder/Palm/MiddleHand` bones), real height, texture embedding. 20 m readability: test in Unity by Art QA.
