@@ -1,6 +1,6 @@
 # EDU-4 (the playable couple): request to the build session
 
-**State:** READY FOR TEST DESIGN AND BUILD (2026-12-10). O1 decided (split roles, owner 2026-12-08). O2 (episode lengths),
+**State:** READY FOR TEST DESIGN AND BUILD (2026-12-10). O1 decided (split roles, owner 2026-12-08); O2 decided (prologue + 3 episodes, owner 2026-12-10).
 O3 (objectives) and C1 (does the couple age, §5) are **switches**, not blockers.
 **Owner request:** USER-009 ("the two playable characters become a couple: one woman and one man").
 **Implementation owner:** HL · Build. Only the build session touches `Assets/`.

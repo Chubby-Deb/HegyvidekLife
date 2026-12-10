@@ -27,7 +27,7 @@ how often boar come through the gardens, and how the neighbours you know are doi
 | Episode 2080 | ~22 min | 3 played days. The clearest differences (CLIM-1/2). |
 | Street portrait | ~8 min | End state (§5). |
 
-**[O2]** recommended: the present is a short prologue and the three futures are the full episodes (CHARTER's 4 episodes, with
+**[O2] decided by the owner 2026-12-10 ("Prologue + 3 episodes of about 22 min"): the present is a short prologue and the three futures are the full episodes (CHARTER's 4 episodes, with
 the first one short). Alternative: four equal episodes of about 20 min, which leaves less time per future.
 
 **Each episode = 3 days of one year:** a *spring day* (plan, plant, council session), a *summer heatwave day* (heat and a storm test
