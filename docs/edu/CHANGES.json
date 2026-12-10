@@ -1,1 +1,18 @@
-{"significant_additions_since_last_visual": 0, "changes": []}
+{
+ "significant_additions_since_last_visual": 1,
+ "changes": [
+  {
+   "date": "2026-12-10",
+   "id": "EDU-2",
+   "area": "HL · Build",
+   "commit": "8f251fd",
+   "summary": "Neighbours worth talking to: Ask/Help/Invite on 5 situation neighbours, wishes (Végre!/Bosszant), remember greeting, Szomszédok journal section, heat_night tropical-nights hover; neighbour answers survive the goodbye bubble",
+   "screens": [
+    "docs/edu/visual/round-1/edu2_ask_bubble.png",
+    "docs/edu/visual/round-1/edu2_invite_menu.png",
+    "docs/edu/visual/round-1/edu2_journal.png"
+   ],
+   "release": "https://github.com/Chubby-Deb/HegyvidekLife/releases/tag/v0.2-edu2"
+  }
+ ]
+}
