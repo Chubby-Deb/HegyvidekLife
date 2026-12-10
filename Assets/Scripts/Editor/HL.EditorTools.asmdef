@@ -21,7 +21,8 @@
         "Unity.Localization",
         "Unity.Localization.Editor",
         "Unity.Addressables",
-        "Unity.Addressables.Editor"
+        "Unity.Addressables.Editor",
+        "UnityUtils"
     ],
     "includePlatforms": [
         "Editor"

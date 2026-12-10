@@ -13,6 +13,13 @@
     "docs/edu/visual/round-1/edu2_journal.png"
    ],
    "release": "https://github.com/Chubby-Deb/HegyvidekLife/releases/tag/v0.2-edu2"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "ARCH-UU-1",
+   "area": "HL · Build",
+   "summary": "Unity-Utils (adammyhre) adopted as the shared code base, pinned to a6416dda30; referenced by Game, EditorTools and tests, never Core; guard tests green",
+   "screens": []
   }
  ]
 }

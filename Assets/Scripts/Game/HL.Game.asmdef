@@ -10,7 +10,8 @@
         "Unity.TextMeshPro",
         "UnityEngine.UI",
         "Unity.AI.Navigation",
-        "Unity.Localization"
+        "Unity.Localization",
+        "UnityUtils"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

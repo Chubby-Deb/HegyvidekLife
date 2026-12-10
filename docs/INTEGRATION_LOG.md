@@ -189,3 +189,10 @@
 - UiTooltip.Position: in camera-space canvases (screenshot capture) the pointer is converted with the canvas camera; before, the card was placed off-screen and hover_01.png showed no card. T11 now re-queues the pointer in capture pixels and asserts the card is shown at capture time.
 - check.sh --tests OK; EditMode 173/173 (+4 WIN-1 tests red by design, not EDU-1); PlayMode EDU-1 9/9 (SpeciesHoverTests 6 + Requests.Edu1 3). Screens: docs/edu/visual/edu1/hover_01.png, hover_02_not_recorded.png, journal_01.png.
 - Reviewer pass (--role reviewer) pending: free cap until 2026-11-27 00:00 UTC.
+
+## 2026-12-10 ARCH-UU-1: adopt Unity-Utils @ a6416dda30 (Build)
+- Packages/manifest.json: `com.gitamend.unityutils` from https://github.com/adammyhre/Unity-Utils.git#a6416dda307ebfcd0243c58876a101af9a6e5d14 (whole package, v1.0.23, pinned); packages-lock.json updated by Unity.
+- asmdef reference `UnityUtils` added to HL.Game, HL.EditorTools, HL.Tests.EditMode, HL.Tests.PlayMode; not HL.Core or HL.Contracts.
+- Unity compile: 0 errors, no CS0618 from our code; check.sh --editor --tests OK.
+- Guard tests (Test Designer, Requests/ARCH-UU-1, category ArchUu1): 6/6. Full EditMode 346/346; PlayMode !LongRun 48/49 then 49/49 after a T11 listener-timing fix (separate commit).
+- Not yet used by any code: Co-builder replaces duplicate helpers module by module.

@@ -11,6 +11,13 @@
       },
       "hash": "0b4c588ee75a07198841d92aab653e6b39445089"
     },
+    "com.gitamend.unityutils": {
+      "version": "https://github.com/adammyhre/Unity-Utils.git#a6416dda307ebfcd0243c58876a101af9a6e5d14",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "a6416dda307ebfcd0243c58876a101af9a6e5d14"
+    },
     "com.unity.addressables": {
       "version": "2.11.2",
       "depth": 1,
