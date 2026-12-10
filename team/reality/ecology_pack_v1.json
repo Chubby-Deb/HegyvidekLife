@@ -142,11 +142,16 @@
       "scientific": "Tilia tomentosa",
       "on_street": "announced Nov 2022 (MIN-014), positions unknown",
       "flowering": {
-        "months": null,
-        "note": "not recorded: a Hungarian source says silver lime flowers late, after the other limes, but gives no month (SPC-016)",
+        "months": [
+          6,
+          7
+        ],
+        "text": "June - July; later than the other limes",
         "cards": [
+          "SPC-018",
           "SPC-016"
-        ]
+        ],
+        "level": 4
       },
       "pollinators": {
         "visitors_when_flowering": "some",
@@ -436,8 +441,20 @@
       "scientific": "Celtis",
       "on_street": "district-typical only",
       "flowering": {
-        "months": null,
-        "note": "not recorded: no verified card (searched Hungarian beekeeping, phenology and DWD sources 2026-12-10)"
+        "months": [
+          4,
+          5
+        ],
+        "text": "April - May, after leafing; months are common hackberry's (the street's hackberry is recorded only as 'ostorfa', genus level); small greenish flowers",
+        "cards": [
+          "SPC-019"
+        ],
+        "level": 4,
+        "provenance": {
+          "usedFromLiterature": "SPC-019: common hackberry usually flowers in April or May after leafing; one of the most common street trees in Hungarian settlements",
+          "invented": "using the common hackberry months for the genus entry 'ostorfa' (street species recorded at genus level only)",
+          "rule": "EV-1, PROV-1"
+        }
       },
       "pollinators": {
         "visitors_when_flowering": null,
@@ -631,7 +648,7 @@
     }
   },
   "gaps": [
-    "flowering months for silver lime, Lombardy poplar, hackberry and rose (no verified card; searched 2026-12-10)",
+    "flowering months for Lombardy poplar and rose (no verified card; searched 2026-12-10)",
     "leaf-fall months for every species except horse chestnut (no Hungarian or DWD phase for them)",
     "Budapest or District XII phenology dates for any species (all months are Hungary-wide L4 or Germany L5)",
     "pollinator visitor counts on street trees (NS-2 states only)",

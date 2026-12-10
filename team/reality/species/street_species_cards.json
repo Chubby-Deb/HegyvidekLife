@@ -1140,6 +1140,87 @@
         "date": "2026-12-10",
         "result": "SPC-016 OK (claim supported, section attributions match). SPC-017 FIX applied: claim now says the medians are Reality's own computation. Pack flowering/leaf_fall fields all OK (robinia flowering not re-reviewed: SPC-008 reviewed 2026-12-08)."
       }
+    },
+    {
+      "id": "SPC-018",
+      "claim": "The University of Sopron botanic garden says silver lime flowers in June-July, with yellowish-white, scented flowers that are an important food source for many pollinating insects.",
+      "names": {
+        "hu": [
+          "ezüsthárs",
+          "ezüst hárs"
+        ],
+        "scientific": [
+          "Tilia tomentosa"
+        ],
+        "en": [
+          "silver lime"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "Hungary (botanic-garden species page, Sopron)",
+      "evidence_level": 4,
+      "source": {
+        "authors": "Soproni Egyetem Botanikus Kert",
+        "year": null,
+        "title": "Tilia tomentosa - ezüst hárs",
+        "journal_or_publisher": "botanikuskert.uni-sopron.hu",
+        "doi": null,
+        "url": "https://botanikuskert.uni-sopron.hu/tilia-tomentosa"
+      },
+      "quote": "Virágai június–júliusban nyílnak. | A sárgásfehér, illatos virágok 5–10 tagú bókoló virágzatokban helyezkednek el. | Ökológiai jelentősége nagy: virágzása idején jelentős táplálékforrást biztosít számos beporzó rovar számára",
+      "access_date": "2026-12-10",
+      "verified": true,
+      "verification": {
+        "how": "page fetched 2026-12-10, text extracted, quotes found",
+        "result": "quote/data found"
+      },
+      "notes": "A species description, not a Budapest observation. Agrees with SPC-016 ('late flowering', no month). Page undated.",
+      "review": {
+        "by": "tools/ext/call_model.py --role reviewer (nvidia/nemotron-3-ultra-550b-a55b:free)",
+        "date": "2026-12-10",
+        "result": "FIX applied: quote extended with the 'sárgásfehér, illatos' sentence"
+      }
+    },
+    {
+      "id": "SPC-019",
+      "claim": "The Hungarian knowledge base on invasive alien species says common hackberry usually flowers in April or May, after leafing, and is one of the most often used street trees in settlements because it tolerates towns well.",
+      "names": {
+        "hu": [
+          "nyugati ostorfa"
+        ],
+        "scientific": [
+          "Celtis occidentalis"
+        ],
+        "en": [
+          "common hackberry"
+        ]
+      },
+      "value": null,
+      "unit": null,
+      "place": "Hungary",
+      "evidence_level": 4,
+      "source": {
+        "authors": "Czitor Beáta (compiler)",
+        "year": null,
+        "title": "Nyugati ostorfa",
+        "journal_or_publisher": "Idegenhonos inváziós fajok tudásbázisa (invaziosfajok.hu)",
+        "doi": null,
+        "url": "http://www.invaziosfajok.hu/hu/invazios-fajok/73"
+      },
+      "quote": "Lombfakadás után, rendszerint áprilisban vagy májusban virágzik. | településeken az egyik leggyakrabban alkalmazott sorfánk, jó várostűrő képességének köszönhetően",
+      "access_date": "2026-12-10",
+      "verified": true,
+      "verification": {
+        "how": "page fetched 2026-12-10, text extracted, quotes found; page cites Csiszár (ed.) Inváziós növényfajok Magyarországon and Botta-Dukát & Mihály (eds.) Özönnövények II",
+        "result": "quote/data found"
+      },
+      "notes": "The street's hackberry species is recorded only as 'ostorfa' (District XII list, genus level); common hackberry is the street tree this page describes. Flowers are small and greenish; flowering is not a pollinator claim.",
+      "review": {
+        "by": "tools/ext/call_model.py --role reviewer (nvidia/nemotron-3-ultra-550b-a55b:free)",
+        "date": "2026-12-10",
+        "result": "FIX rejected: reviewer read 'lombfakadás' as leaf fall; it means leaf-out (bud burst), so 'after leafing' is correct. Genus FIX handled in the pack text and provenance (months are common hackberry's; street species recorded as genus only)"
+      }
     }
   ],
   "review": {
