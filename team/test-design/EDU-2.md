@@ -26,3 +26,18 @@ Rule from god: rules, not numbers. Relationship deltas, moodlet sizes and accept
 - **7 no score**: journal "Szomszédok" lists only said lines with dates; no count, tick or total (O3 = A); O3 = B adds an objectives list.
 - **Missing/broken data file**: one warning, neighbours behave as today, no crash.
 - **PlayMode 9-11**: Ask all 5 → 5 journal notes in their words; boar visits on the two plots over 3 seeded nights with vs without Help (EDU-3 test 11); episode switch greeting. 12 screenshots: Art QA.
+
+## Part B status (2026-12-10, Build API 8f251fd)
+Written: `Requests/EDU-2/NeighbourRulesTests.cs` (24 EditMode, category `Edu2Code`) and `PlayMode/Requests/EDU-2/NeighbourLiveStateTests.cs` (2 PlayMode, `Edu2Live`). Build's `NeighbourModelTests` (T1-T7) and `NeighbourPlayTests` (T09-T12) are not repeated: mine are properties over seeds and days.
+| Spec test | Covered by |
+|---|---|
+| 1 assignment | over 60 seeds and trait-holder patterns: 5 distinct neighbours, each situation once, trait met or added (never to a holder), too few neighbours, seeded |
+| 2 Ask / journal | every line from the situation's own set, once per day for every situation, notes in order, refused Ask adds no note, journal has exactly Name/Line/When (O3 = A: no score or count), no digit in a note |
+| 3 Help | every situation but heat_night gives a plot and an EDU-3 action; tidy_strip -> household strip mow_all; HelpCount, event and note per help; events capped at 8 |
+| 4 Invite | chance rises with relationship, GreenThumb raises, Neat lowers only for kertemben; answers reproducible after save and load; accepted scheme not offered again, refusal leaves none; fence grant stays, barrel acts in the accepted episode and the next only |
+| 5 wishes | heat_night met only on the heatwave day invited in; wish bonus once per episode for all five; wish lines only for a state that happened |
+| 6 remember | greeting only after an earlier-episode event, once per episode, survives a save |
+| save / data | round trip exact; empty save asks for fresh assignment; EpisodeClimate data-driven, clamps past the end, never falls, empty when broken; hover readout only with data and only on heat_night; broken data file gives null/no neighbours, no crash |
+| live | service Capture/Restore round trip with Ask still used up; no UseObject option on a neighbour |
+Not covered: O1 = B in a live game (data switch tested in Build's T4), episode switch from episodes.json (Build's next item; the tests will move with its API), screenshots (Art QA).
+Expected-red candidates for Build to look at: the live menu test assumes a neighbour menu never holds a UseObject command; Greeting repeats once per episode while the last event stays old (my test only checks the first repeat is blocked).
