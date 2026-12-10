@@ -81,3 +81,24 @@ paid/unclear-licence (City People Mega-Pack: licence unconfirmed, sold on Fab, n
 - Chibi Gobkit/Ultimate files in `candidates/` are now fallback only; do not import.
 Still blocked: Modular Women/Men and Animated Women/Men zips on Google Drive ("Quota exceeded", re-tested 2026-12-08). Owner/Build must download the folders by hand
 (ids above; Modular Men folder id not yet located: Modular Men has no page on quaternius.com, only the women page was found).
+
+## Source links and owner import checklist (2026-12-10)
+**Men: Quaternius "Ultimate Modular Men" has no page on quaternius.com (all URL variants return the site shell). Use Animated Men instead.**
+- Animated Men page https://quaternius.com/packs/animatedmen.html -> Drive folder `17LibivOaUidsQhSkcxP3YYvDr0n7wIwu`
+  (https://drive.google.com/drive/folders/17LibivOaUidsQhSkcxP3YYvDr0n7wIwu). Contents: Blends/FBX/OBJ, License.txt, Preview.jpg.
+- Women (matching style): Modular Women https://quaternius.com/packs/ultimatemodularwomen.html -> `1720N9IGyQHXYvtvZJzazhxtTTlz-y2Vf`;
+  Animated Women https://quaternius.com/packs/animatedwomen.html -> `1c13R--fMqdR6r2MRlcKKsbPky0__T-yJ`.
+Drive limits are not bypassed; the owner downloads in the browser (right-click folder -> Download).
+
+### Checklist (one page)
+1. **Unzip to** `/Users/csabadebreceni/Unity Projects/HegyvidekLife/team/art-characters/candidates/quaternius/{animated_men,modular_women,animated_women}/` (NOT `Assets/`). Keep each pack's `License.txt` beside its files.
+2. **Files to keep (FBX only):**
+   - Men: `Male_Casual`, `Male_LongSleeve`, `Male_Shirt`, `Male_Suit` (+ `Smooth_` variants = same character, smoother shading; pick one set).
+   - Women: Modular Women `Individual Characters/FBX` (Casual, Formal, Suit, Worker; skip Adventurer/Medieval/Punk/SciFi/Soldier/Witch) and
+     `Humanoid Rigs/Individual Characters/FBX` copy of the same; Animated Women `Female_Casual`, `Female_Dress`, `Female_TankTop`, `Female_Alternative` (+ Smooth).
+   - Couple (USER-009): woman = Modular Women Casual (white tee/trousers), man = Animated Men light-blue tee model (likely `Male_Casual`; confirm on Preview.jpg).
+3. **Check, then tell Characters (file a note in this folder):**
+   - Rig: Humanoid-mappable skeleton (Hips, Spine, Head, arms/legs) in each FBX; do the men's and women's skeletons match? Only the Modular Women has a separate "Humanoid Rigs" copy; the others may be Generic.
+   - Clips: names for Idle and Walk (the Animated packs bake clips into each FBX; expect names like Idle, Walk, Run); note if Idle/Walk are missing.
+   - Scale (height ~1.7 m) and facing; textures present (one palette PNG per FBX).
+4. **Then** Characters writes the final import list; Build imports (assets only by Build) and adds a row to `docs/ASSETS.md`.
