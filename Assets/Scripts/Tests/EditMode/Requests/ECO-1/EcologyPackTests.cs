@@ -187,12 +187,14 @@ namespace HL.Tests.EditMode.Requests.Eco1
                 { "styphnolobium_japonicum", new[] { 7, 8 } },     // SPC-016 over SPC-010 per EV-1
                 { "fraxinus", new[] { 4 } },                       // SPC-016, SPC-017
                 { "aesculus_hippocastanum", new[] { 4, 5 } },
-                { "acer", new[] { 4, 5 } }
+                { "acer", new[] { 4, 5 } },
+                { "tilia_tomentosa", new[] { 6, 7 } },             // SPC-018 (Reality 35ab153)
+                { "celtis", new[] { 4, 5 } }                       // SPC-019
             };
             foreach (Species s in Load().species)
             {
                 if (expected.ContainsKey(s.id)) CollectionAssert.AreEqual(expected[s.id], s.flowering.months, s.id);
-                else Assert.IsTrue(s.flowering.months == null || s.flowering.months.Length == 0, s.id + ": months appeared that this test does not know; check the card (SPC-008/010/016/017)");
+                else Assert.IsTrue(s.flowering.months == null || s.flowering.months.Length == 0, s.id + ": months appeared that this test does not know; check the card (SPC-008/010/016/017/018/019)");
             }
         }
 
