@@ -59,7 +59,12 @@
     "INSECT-004",
     "INSECT-015",
     "HOME-008"
-   ]
+   ],
+   "provenance": {
+    "usedFromLiterature": "INSECT-002, HOME-008, INSECT-015, INSECT-004: less mowing, more flowering plants and visitors (direction); INSECT-003: District XII mosaic mowing of about 30%",
+    "invented": "three states and one step per day (no effect size on any card); visitors shown on spring and July days only (placeholder until Reality's season data)",
+    "rule": "NS-2, EV-3, PROV-1"
+   }
   },
   {
    "id": "rainwater",
@@ -171,7 +176,12 @@
     "WATER-014",
     "HOME-021",
     "SSP-011"
-   ]
+   ],
+   "provenance": {
+    "usedFromLiterature": "HOME-017 and WATER-014 runoff shares; HOME-021 300 L barrel; SSP-011 defines heavy-rain days as >10 mm",
+    "invented": "one 10 mm storm at 17:00 on the summer day (pacing; no card links storms to heatwave days); prices 15,000 / 25,000 / 40,000 Ft (game balance)",
+    "rule": "NS-1, PROV-1"
+   }
   },
   {
    "id": "boar_attractants",
@@ -250,7 +260,12 @@
     "FAUNA-010",
     "HOME-002"
    ],
-   "petBowlOwner": "fruit_tree"
+   "petBowlOwner": "fruit_tree",
+   "provenance": {
+    "usedFromLiterature": "FAUNA-006 attractant list and direction; FAUNA-015 damage types (fence 49%, rooting 45%); FAUNA-010 removal total (present only); HOME-002 feeding ban",
+    "invented": "visitChanceBase 0.05, +0.10 per attractant, x0.2 behind a fence, two neighbouring parcels counted, 3-night window (0 kevés / 1 néhány / 2-3 sok), visits only after spring and autumn days: no card gives rates, distances or seasons; chosen so no attractants = rare, 3+ = likely within an episode, fence = rare",
+    "rule": "BOAR-1..3, PROV-1"
+   }
   }
  ],
  "rewards": {
@@ -327,6 +342,11 @@
     "leaf_collection (later)",
     "pit_enlarging (later, Green Office)"
    ]
+  },
+  "provenance": {
+   "usedFromLiterature": "team/reality/street_plots_world.json: no front gardens (observed), community garden 2,502 m² (OSM), hedge bed 26.3 m² (estimate), roof 372 m² (measured)",
+   "invented": "4 parcels x 120 m², back yard 60 m² asphalt, roof share 40 m²: no source gives them; chosen to fit the mapped garden and give a barrel overflow puzzle",
+   "rule": "EDU-3 §1a, PROV-1"
   }
  }
 }

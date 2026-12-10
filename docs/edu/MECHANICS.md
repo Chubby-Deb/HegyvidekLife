@@ -3,6 +3,14 @@
 Owner of this file: HL · Mechanics. Every rule cites its evidence. A rule that would depend on an unanswered question
 in `docs/edu/QUESTIONS.md` (Q1–Q9) is not written here until the owner answers it.
 
+## PROV: every invented value says so (owner, 2026-12-10, with the Q7 answer; applies to all rules)
+
+**PROV-1 Source notes.** Every rule or data value that is not taken straight from a card carries a short "Source notes" block
+with two parts: **Used from the literature** (card ids, what each card says, and how the rule uses it) and **Invented here**
+(each game value or convention, why it was needed, and how it was chosen). In data files the same goes into a `provenance`
+field next to the value. Owner, 2026-12-10: "add a few clear notes to explain what original literature was used and how and what
+was invented here and how. Save this instruction to follow with all ecological data that needs to be invented in any way."
+
 ## SP: street species (backlog A7, request `docs/edu/requests/EDU-1-species-hover.md`)
 
 **SP-1 Hover card.** Pointing at a street tree, a plant or an animal object shows its Hungarian name, scientific name,
@@ -212,3 +220,37 @@ drawn smaller, with no number.
 pit is enlarged (direction only; SPC-015 reports this for horse chestnut only, so other species are not slowed; EV-3).
 **Status: APPROVED after logic review (2026-12-10).** Nemotron 3 Ultra: PASS WITH FIXES; one P0 (the full-shade threshold was
 not labelled a game convention): fixed.
+
+## BOAR: wild boar as visits, not a population (owner answer Q7, sharpened suggestion, 2026-12-10)
+
+**BOAR-1 Visits as events, shown as states.** On the nights after spring and autumn days (season gate invented, see Source
+notes), each garden parcel (the community-garden parcels are a game layout, EDU-3 §1a; FAUNA-006 speaks of District XII gardens
+in general) may get a boar visit. The chance rises with each attractant on that parcel and its two neighbouring parcels (neighbour
+count invented) and falls behind a fence (direction from FAUNA-006; sizes invented). The invented values and their provenance sit
+next to each value in `team/mechanics-street/street_interactions.json` (`provenance`).
+A visited parcel shows rooted turf and a bent fence section next morning. Visits per parcel are shown as "kevés / néhány / sok"
+(few / some / many), never as a number of animals.
+**BOAR-2 Removals only as the real present-day total.** The present episode shows the real removal total on a trap sign: about
+206-207 boar trapped and removed since November 2025 with nine traps (FAUNA-010). The future episodes show no removal number.
+**BOAR-3 No population, no breeding rate.** The game has no boar population and uses no breeding rate.
+
+Source notes (PROV-1):
+- **Used from the literature:** FAUNA-006 (L1, District XII): the municipality's list of what draws boar into gardens (green
+  waste, pet food left out, fallen fruit, vegetable patches, ponds, pools, flower beds, irrigated lawns, abandoned plots); used for
+  which objects count as attractants and for the direction "more attractants, more visits". FAUNA-015 (L2, Buda): of 47 resident
+  reports, fence damage 49 % and rooting 45 % were the most common damage types; used for what a visit leaves behind.
+  FAUNA-010 (L1): about 206-207 removed since November 2025, nine traps; shown as the real present total. FAUNA-005 and AGM4-007:
+  no boar count with a method exists; the reason there is no population. FAUNA-002 (municipal 6-8 piglets per sow per year) and
+  FAUNA-024 (L5, a Polish study: 3.8 forest vs 4.3 urban piglets per sow) conflict; the reason no breeding rate is used.
+  HOME-002 (L1): feeding wild animals is banned in District XII; the reason there is no "feed" action.
+- **Invented here:** (1) the visit chance per night: a base of 0.05, plus 0.10 per attractant on the parcel and its two
+  neighbours, times 0.2 behind a fence (`team/mechanics-street/street_interactions.json`). No card gives visit rates or the effect
+  size of an attractant or a fence; the values were chosen so a parcel with no attractants is rarely visited, three or more
+  attractants make a visit likely within one episode, and a fence makes visits rare. Only the direction comes from FAUNA-006.
+  (2) Counting the two neighbouring parcels: boar move between gardens, but no card gives a distance; two neighbours was chosen so
+  one household's fallen fruit can affect the next parcel (the EDU-2 conflict). (3) The few/some/many thresholds: visits in the
+  last three nights, 0 = kevés, 1 = néhány, 2-3 = sok (game convention). (4) Visits only after spring and autumn days: the game
+  plays one summer day and rolls nothing after it; no card gives a seasonal pattern for District XII gardens.
+**Status: APPROVED after logic review (2026-12-10).** Nemotron 3 Ultra: PASS WITH FIXES; P0-P2 asked that the parcel layout,
+neighbour count and season gate be marked invented in the rule text itself (done); P3 asked for provenance next to the values in
+the data file (done).

@@ -110,7 +110,7 @@ shown as a state (few / some / many visits), never as a population. The present 
 since November 2025 (FAUNA-010); the futures show no removal number, since no card projects one. No breeding rate is used at all,
 so the FAUNA-002 vs FAUNA-024 conflict does not arise. Pick: "use the sharpened suggestion" or write your own.
 
-Answer:
+Answer: Use the sharpened suggestion, with clear notes on which literature was used and how, and what was invented and how; the same for all ecological data that has to be invented (owner, 2026-12-10, via the Munder Difflin ASK ME card).
 
 ### Q8. Should the present-day episode be calibrated to District XII's real yearly heat counts?
 
