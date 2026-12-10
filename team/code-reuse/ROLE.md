@@ -34,3 +34,5 @@ already-written GitHub code (`python3 tools/ext/reuse_metric.py`; baseline 2026-
 - One Unity at a time: you never start Unity; the build session compiles (`tools/check.sh`, `tools/unity.sh`).
 - **Quota:** you are on the owner's GitHub Copilot. Bounded tasks, no timers under 60 minutes, no polling. Wait for mentions.
 - Write progress to `team/code-reuse/progress/<task>.md` so a cut-off turn resumes.
+
+- **Unity-Utils first (owner, ARCH-UU-1, 2026-12-10):** `adammyhre/Unity-Utils` (MIT) is the adopted shared code base. Every candidates note checks it before any other library and says what in it covers the task. Its Singletons are banned (ARCHITECTURE §0.3); HL.Core must not reference it.
