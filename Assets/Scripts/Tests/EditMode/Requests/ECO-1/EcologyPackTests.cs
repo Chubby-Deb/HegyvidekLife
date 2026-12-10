@@ -183,12 +183,16 @@ namespace HL.Tests.EditMode.Requests.Eco1
             var expected = new Dictionary<string, int[]>
             {
                 { "robinia_pseudoacacia", new[] { 5, 6 } },
-                { "styphnolobium_japonicum", new[] { 7, 8, 9 } }
+                { "tilia", new[] { 6, 7 } },                       // SPC-016 (Reality 68f7d6a)
+                { "styphnolobium_japonicum", new[] { 7, 8 } },     // SPC-016 over SPC-010 per EV-1
+                { "fraxinus", new[] { 4 } },                       // SPC-016, SPC-017
+                { "aesculus_hippocastanum", new[] { 4, 5 } },
+                { "acer", new[] { 4, 5 } }
             };
             foreach (Species s in Load().species)
             {
                 if (expected.ContainsKey(s.id)) CollectionAssert.AreEqual(expected[s.id], s.flowering.months, s.id);
-                else Assert.IsTrue(s.flowering.months == null || s.flowering.months.Length == 0, s.id + ": months appeared that this test does not know; check the card (SPC-008/010)");
+                else Assert.IsTrue(s.flowering.months == null || s.flowering.months.Length == 0, s.id + ": months appeared that this test does not know; check the card (SPC-008/010/016/017)");
             }
         }
 

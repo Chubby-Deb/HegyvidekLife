@@ -12,7 +12,7 @@ Rules: MECHANICS NS-1..NS-3, EV-1..EV-3. Tests: `Assets/Scripts/Tests/EditMode/R
 | OnlyTwoFieldsAreNumbers | the only `*_value` keys are `transmissivity_value` (exactly HEAT-006, L4, range 0.04-0.21) and `pet_reduction_value` (exactly HEAT-007, -9.3). NS-3. |
 | ShadeValues_AreExactlyTheRecordedOnes | tilia 0.08, japánakác 0.13, vadgesztenye 0.21, celtis 0.04; no other species has a shade number |
 | Pollinator_IsAStateWord | none/few/some/many, never a number; a state has cards, groups and a "game convention"/SPC basis; null has a "not recorded" note |
-| MissingFloweringMonths... / FloweringMonths_AreExactly... | only robinia (5,6) and japánakác (7,8,9) have months; null months carry "not recorded" |
+| MissingFloweringMonths... / FloweringMonths_AreExactly... | only robinia (5,6), tilia (6,7), japánakác (7,8), fraxinus (4), aesculus (4,5) and acer (4,5) have months (Reality 68f7d6a, SPC-016/017; was robinia and japánakác 7,8,9); null months carry "not recorded" |
 | Birds_AreNotRecordedAnywhere | no bird state anywhere until Reality adds cards (then this test and the layer test change together) |
 | Boar_HasADefaultState... | state in the 4 words, cards FAUNA-014/001, attractants listed, rule "one step" |
 
@@ -22,7 +22,7 @@ The "exactly the recorded ones" tests are deliberate tripwires: a new number or 
 Build has no ecology type yet, so a test cannot compile against it. I write these once the API name is known. The contract they will assert:
 1. **Data-driven**: the layer reads the pack (or Build's import of it); changing a state in the data changes what is shown, with no code change. Test: load a modified copy, expect the changed text.
 2. **Nulls stay hidden**: for a species with null flowering months / null pollinators / null shade / null birds the hover card has NO line for it (no "unknown", no number, no 0). Checked for every null in the pack.
-3. **Season-aware**: flowering shown only in its months (robinia May-June, japánakác Jul-Sep); pollinator state shown only while flowering, `some` for every species with pollinator cards incl. fehér akác (EDU-3 decision 2026-11-26; the pack still says many); outside the months the line is absent. Boundary months (4/5/6/7 and 6/7, 9/10) tested on the game clock.
+3. **Season-aware**: flowering shown only in its months (robinia May-June, tilia Jun-Jul, japánakác Jul-Aug, fraxinus Apr, aesculus and acer Apr-May); pollinator state shown only while flowering, `some` for every species with pollinator cards incl. fehér akác (EDU-3 decision 2026-11-26; the pack still says many); outside the months the line is absent. Boundary months (3/4, 4/5, 5/6, 6/7, 7/8, 8/9) tested on the game clock.
 4. **Shade numbers**: shown only for the four species with HEAT-006 values, with card id and level; felt heat (-9.3) only for japánakác with HEAT-007. No other number appears on any ecology card.
 5. **Boar**: default state `some`; one player action changes it at most one step; never a number.
 6. **Hover card**: pointer on a street tree of a species shows the ecology lines under the species text; pointer off clears it (same service pattern as EDU-1 `SetHoveredCrown`).
