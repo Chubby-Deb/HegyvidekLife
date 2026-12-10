@@ -1,0 +1,135 @@
+{
+ "topic": "local trams: Böszörményi út tram lines, stops and timetable (USER-005 / EDU-5)",
+ "updated": "2026-12-10",
+ "cards": [
+  {
+   "id": "BKK-001",
+   "claim": "The three tram stop pairs on the modelled stretch of Böszörményi út are, from south to north, Kiss János altábornagy utca, Királyhágó tér and Kék Golyó utca. Each of the 6 stops in the game world lies 3-8 m from a BKK tram stop position: s=190 west F02306, s=219 east F02307, s=559 east F02421, s=631 west F02414, s=874 west F02408, s=909 east F02407.",
+   "names": {
+    "hu": [
+     "Kiss János altábornagy utca",
+     "Királyhágó tér",
+     "Kék Golyó utca",
+     "Böszörményi út"
+    ],
+    "scientific": null,
+    "en": null
+   },
+   "value": null,
+   "range": [
+    3,
+    8
+   ],
+   "unit": "m, game stop to BKK stop position",
+   "place": "Böszörményi út, District XII",
+   "evidence_level": 1,
+   "source": {
+    "authors": "BKK Budapesti Közlekedési Központ Zrt.",
+    "year": 2026,
+    "title": "BKK GTFS (budapest_gtfs.zip), feed_version 2896.20261210, valid 2026-12-07 to 2027-02-01",
+    "journal_or_publisher": "BKK open data",
+    "doi": null,
+    "url": "https://go.bkk.hu/api/static/v1/public-gtfs/budapest_gtfs.zip"
+   },
+   "quote": "F02306,Kiss János altábornagy utca,47.492273,19.016461 | F02307,Kiss János altábornagy utca,47.492498,19.016647 | F02421,Királyhágó tér,47.495042,19.019295 | F02414,Királyhágó tér,47.495545,19.019706 | F02408,Kék Golyó utca,47.497571,19.020891 | F02407,Kék Golyó utca,47.497814,19.021129",
+   "access_date": "2026-12-10",
+   "verified": true,
+   "verification": {
+    "how": "GTFS downloaded 2026-12-10 (68.8 MB); stops.txt, routes.txt, trips.txt, calendar_dates.txt and stop_times.txt read with Python by Reality; game stop positions from Assets/World/world.json street.tramStops converted with team/reality/species/tree_positions_work/origin.json",
+    "result": "quote rows found in stops.txt; distances computed by Reality"
+   },
+   "notes": "Distances are Reality's computation (world.json metres). West-side stops (F02306, F02414, F02408) serve trams towards Márton Áron tér; east-side stops serve the other direction. Bus stops with the same names also exist nearby (lines 102, 212, 105, 21, 221, 39); they are not tram stops.",
+   "review": {
+    "by": "tools/ext/call_model.py --role reviewer (nvidia/nemotron-3-ultra-550b-a55b:free)",
+    "date": "2026-12-10",
+    "result": "all fields OK"
+   }
+  },
+  {
+   "id": "BKK-002",
+   "claim": "Three tram lines serve the street's stops: 59 (Szent János Kórház / Márton Áron tér) through the day, 59A (Széll Kálmán tér M / Márton Áron tér) in the evening (about 19:35-24:00), and 59B (Hűvösvölgy / Márton Áron tér) on weekday mornings only (about 06:25-09:05). A few late 59 trips end at Budagyöngye.",
+   "names": {
+    "hu": [
+     "59-es villamos",
+     "59A",
+     "59B",
+     "Márton Áron tér",
+     "Szent János Kórház",
+     "Széll Kálmán tér",
+     "Hűvösvölgy",
+     "Budagyöngye"
+    ],
+    "scientific": null,
+    "en": [
+     "tram 59"
+    ]
+   },
+   "value": null,
+   "unit": null,
+   "place": "Böszörményi út, District XII",
+   "evidence_level": 1,
+   "source": {
+    "authors": "BKK Budapesti Közlekedési Központ Zrt.",
+    "year": 2026,
+    "title": "BKK GTFS (budapest_gtfs.zip), feed_version 2896.20261210, valid 2026-12-07 to 2027-02-01",
+    "journal_or_publisher": "BKK open data",
+    "doi": null,
+    "url": "https://go.bkk.hu/api/static/v1/public-gtfs/budapest_gtfs.zip"
+   },
+   "quote": "BKK,3590,59,,0,Szent János Kórház / Márton Áron tér | BKK,3591,59A,,0,Széll Kálmán tér M / Márton Áron tér | BKK,3592,59B,,0,Hűvösvölgy / Márton Áron tér",
+   "access_date": "2026-12-10",
+   "verified": true,
+   "verification": {
+    "how": "GTFS downloaded 2026-12-10 (68.8 MB); stops.txt, routes.txt, trips.txt, calendar_dates.txt and stop_times.txt read with Python by Reality; game stop positions from Assets/World/world.json street.tramStops converted with team/reality/species/tree_positions_work/origin.json",
+    "result": "routes.txt rows found (route_type 0 = tram); service hours from stop_times.txt for Wed 16, Sat 19 and Sun 20 Dec 2026"
+   },
+   "notes": "Timetable valid 7 Dec 2026 - 1 Feb 2027 (winter). 59B runs on weekdays only. Line numbers and ends can change with later timetables; this is the present network only, no card on the future network.",
+   "review": {
+    "by": "tools/ext/call_model.py --role reviewer (nvidia/nemotron-3-ultra-550b-a55b:free)",
+    "date": "2026-12-10",
+    "result": "all fields OK"
+   }
+  },
+  {
+   "id": "BKK-003",
+   "claim": "In the December 2026 timetable each tram stop on the street has 119 tram departures per direction on a weekday and about 81-86 on Saturday or Sunday. On weekdays that is 8 trams an hour in the morning and afternoon peaks, 6 an hour around midday and early evening, and 3 an hour after 21:00; at weekends 5 an hour from about 09:00 to 21:00. The timetabled ride between neighbouring stop pairs takes 1-2 minutes.",
+   "names": {
+    "hu": [
+     "59-es villamos",
+     "Királyhágó tér"
+    ],
+    "scientific": null,
+    "en": null
+   },
+   "value": null,
+   "range": [
+    3,
+    8
+   ],
+   "unit": "tram departures per hour per direction (lines 59, 59A, 59B together)",
+   "place": "Böszörményi út, District XII",
+   "evidence_level": 1,
+   "source": {
+    "authors": "BKK Budapesti Közlekedési Központ Zrt.",
+    "year": 2026,
+    "title": "BKK GTFS (budapest_gtfs.zip), feed_version 2896.20261210, valid 2026-12-07 to 2027-02-01",
+    "journal_or_publisher": "BKK open data",
+    "doi": null,
+    "url": "https://go.bkk.hu/api/static/v1/public-gtfs/budapest_gtfs.zip"
+   },
+   "quote": "Királyhágó tér F02421, weekday 16 Dec 2026, trams per hour: 5:4 6:6 7:8 8:8 9:8 10:6 11:6 12:6 13:6 14:6 15:7 16:8 17:8 18:8 19:7 20:6 21:3 22:3 23:3 24:2 (total 119) | F02414: 4:2 5:4 6:8 7:8 8:8 9:6 ... 15:8 16:8 17:8 18:8 19:6 20:6 21:3 22:3 23:3 (total 119) | first trips: F02307 05:00, F02421 05:01, F02407 05:03; F02408 04:37, F02414 04:38, F02306 04:39",
+   "access_date": "2026-12-10",
+   "verified": true,
+   "verification": {
+    "how": "GTFS downloaded 2026-12-10 (68.8 MB); stops.txt, routes.txt, trips.txt, calendar_dates.txt and stop_times.txt read with Python by Reality; game stop positions from Assets/World/world.json street.tramStops converted with team/reality/species/tree_positions_work/origin.json",
+    "result": "counts computed by Reality from stop_times.txt (the quote is Reality's tally, not text in the feed)"
+   },
+   "notes": "EXTERNAL ANALYSIS: the hourly counts and ride times are Reality's tally of the official timetable, not figures BKK publishes. Planned timetable, not real-time punctuality. Sample days: Wed 16, Sat 19 and Sun 20 December 2026; holidays differ. The same counts hold at all three pairs (one line, same trips).",
+   "review": {
+    "by": "tools/ext/call_model.py --role reviewer (nvidia/nemotron-3-ultra-550b-a55b:free)",
+    "date": "2026-12-10",
+    "result": "all fields OK"
+   }
+  }
+ ]
+}
