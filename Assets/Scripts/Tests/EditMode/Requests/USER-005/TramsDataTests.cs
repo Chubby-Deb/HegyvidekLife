@@ -43,6 +43,23 @@ namespace HL.Tests.EditMode.Requests.User005
                 Assert.IsTrue(string.IsNullOrEmpty(t.labels.lineName), "TRAM-1: no line number until a card exists");
                 foreach (Pair p in t.labels.stopPairs) Assert.IsTrue(string.IsNullOrEmpty(p.label_hu), "no stop name for pair " + p.id);
             }
+            else RealNames_AreTheCardedOnes();
+        }
+
+        /// <summary>
+        /// T1 = B (Reality carded the line and stops: research/cards/local_trams.json). BKK-001: the pairs from south to north are
+        /// Kiss János altábornagy utca, Királyhágó tér, Kék Golyó utca. BKK-002: lines 59, 59A, 59B. The data cites both card ids.
+        /// </summary>
+        private void RealNames_AreTheCardedOnes()
+        {
+            string[] names = { "Kiss János altábornagy utca", "Királyhágó tér", "Kék Golyó utca" };
+            for (int i = 0; i < 3; i++) StringAssert.Contains(names[i], t.labels.stopPairs[i].label_hu, "pair " + t.labels.stopPairs[i].id + " is named as BKK-001 says");
+            Assert.IsFalse(string.IsNullOrEmpty(t.labels.lineName), "the line is named once BKK-002 exists");
+            StringAssert.Contains("59", t.labels.lineName);
+            string raw = EduDataKit.Read("team/mechanics-trams/trams.json");
+            StringAssert.Contains("BKK-001", raw, "stop names cite their card");
+            StringAssert.Contains("BKK-002", raw, "line names cite their card");
+            Assert.IsTrue(EduDataKit.CardIds().Contains("BKK-001") && EduDataKit.CardIds().Contains("BKK-002"));
         }
 
         [Test]
@@ -136,7 +153,7 @@ namespace HL.Tests.EditMode.Requests.User005
                 StringAssert.DoesNotContain("vonal", s.ToLowerInvariant(), "no line or route claim (TRAM-1)");
             }
             Assert.AreEqual("Villamosmegálló", t.labels.stopLabel_hu);
-            Assert.IsFalse(t.labels.stopLabel_hu.Any(char.IsDigit), "no line number in the stop label");
+            if (t.switches.T1 == "A") Assert.IsFalse(t.labels.stopLabel_hu.Any(char.IsDigit), "no line number in the stop label");
         }
     }
 }

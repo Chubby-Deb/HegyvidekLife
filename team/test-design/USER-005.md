@@ -20,7 +20,7 @@ The old Part B below is replaced by §6 as follows (code-bound, wait for Build's
 | 2 only stops | the API refuses a ride from or to a non-stop position |
 | 3 clock | clock advance = waitMin + minPerPairPassed x pairs passed, read from trams.json (not hard-coded); needs decay as when standing |
 | 4 no fare | household money equal before and after a ride and a trip |
-| 5 no numbers | lineName null: no digit beside "villamos", no hh:mm timetable on stop hover or menu; forbidden words pass |
+| 5 no numbers | T1 = A (lineName null): no digit beside "villamos", no hh:mm timetable on stop hover or menu; forbidden words pass |
 | 6 neighbours | no ride or trip option for a neighbour |
 | 7 trip journal | the place is in "Látott helyek" with every card id of trams.json; no street value differs from a run without the trip (same seed); WATER-007 beside WATER-001 |
 | 8 commute | spring day: at the middle stop by 09:00, off the map 09:00-13:00, back on the sidewalk there at 13:00; summer day: no commute |
@@ -40,3 +40,6 @@ Extra from the spec: missing or broken trams.json gives the fallbacks (wait 5, 2
 8. No money below zero if a fare exists (same floor as `Economy.TrySpend`).
 
 Open: spec from Mechanics (what a ride is for: objectives, USER-006). Not testable until then.
+
+## T1 flip (god, 2026-12-10 21:54)
+Reality carded the line (research/cards/local_trams.json, BKK-001..003). `TramsDataTests` now has both branches: T1 = A as before; T1 = B: pair labels contain Kiss János altábornagy utca, Királyhágó tér, Kék Golyó utca in that order (BKK-001), lineName contains 59 (BKK-002), the data cites both card ids and both exist. The stop-label no-digit check applies to T1 = A only. EDU-5 §6 test 5 (no digit beside "villamos", no hh:mm timetable) also applies to T1 = A only; with T1 = B a timetable still needs a card (BKK-003 gives departures per hour; if Mechanics uses it, the code-bound test checks the shown number equals the card's). Waiting for Mechanics' commit to confirm the real field names.
