@@ -88,7 +88,9 @@ namespace HL.Tests.EditMode.Requests.RoadsR3
 
         private const string StreetFile = "world_street.fbx";
         private const float BinLength = 1.5f;          // m along the street
-        private const float MaxLaneEdgeSlope = 0.7f;   // m sideways per m along (35 degrees). Measured on the round-3 export: worst 0.5 (the tram-stop swing-outs, a 2.3-2.5 m shift over about 10-12 m). A right-angle jog is far above.
+        private const float MaxLaneEdgeSlope = 0.5f;   // m sideways per m along (27 degrees). A 9 m taper of 2.5 m is 0.28 and the measured worst is 0.33, so every 9-12 m taper passes; a right-angle corner is far above.
+        private const float FlatShift = 0.05f;          // m: a bin that moves less than this sideways is flat
+        private const int MaxStairFlatBins = 3;         // flat bins (4.5 m) between two same-direction moves still count as one staircase
         private const float LaneSearchLo = 2.5f, LaneSearchHi = 8.0f; // |offset| window of the cycle lane and its edge lines
 
         /// <summary>
@@ -142,25 +144,101 @@ namespace HL.Tests.EditMode.Requests.RoadsR3
             }
             Assert.Greater(bins.Count, 100, "the lane edge lines produced too few samples; the test cannot see the lanes");
 
+            List<string> failures = JogFailures(bins);
+            Assert.IsEmpty(failures, "lane edge line steps sideways:\n" + string.Join("\n", failures.Take(15).ToArray()));
+        }
+
+
+        // ------------------------------------------------------------------ the detector (also self-tested below)
+
+        /// <summary>
+        /// Two signatures of a blocky jog on lane edge lines binned along the street (bin -> sideways offsets):
+        /// (1) a single step steeper than MaxLaneEdgeSlope; (2) a staircase: the line moves sideways, stays flat for 1-3 bins, then
+        /// moves the same way again (right-angle corners). A smooth taper of 9-12 m, however long, shows neither.
+        /// </summary>
+        private static List<string> JogFailures(SortedDictionary<int, List<float>> bins)
+        {
             var failures = new List<string>();
+            var tracks = new List<List<KeyValuePair<int, float>>>();   // one list of (bin, offset) per physical line
+            var open = new Dictionary<int, int>();                      // offset index in the previous bin -> track
             int prevBin = int.MinValue;
             List<float> prev = null;
             foreach (var kv in bins)
             {
-                if (prev != null && kv.Key - prevBin <= 2)
+                var nextOpen = new Dictionary<int, int>();
+                for (int i = 0; i < kv.Value.Count; i++)
                 {
-                    float dist = (kv.Key - prevBin) * BinLength;
-                    foreach (float o in kv.Value)
+                    float o = kv.Value[i];
+                    int track = -1;
+                    if (prev != null && kv.Key - prevBin <= 2 && prev.Count > 0)
                     {
-                        float nearest = prev.OrderBy(x => Mathf.Abs(x - o)).First();
-                        float slope = Mathf.Abs(o - nearest) / dist;
+                        int ni = 0;
+                        for (int j = 1; j < prev.Count; j++) if (Mathf.Abs(prev[j] - o) < Mathf.Abs(prev[ni] - o)) ni = j;
+                        float dist = (kv.Key - prevBin) * BinLength;
+                        float slope = Mathf.Abs(o - prev[ni]) / dist;
                         if (slope > MaxLaneEdgeSlope)
-                            failures.Add("s = " + (kv.Key * BinLength).ToString("0.0") + " m: lane edge line moves " + (o - nearest).ToString("0.00") + " m sideways in " + dist.ToString("0.0") + " m (slope " + slope.ToString("0.00") + ")");
+                            failures.Add("s = " + (kv.Key * BinLength).ToString("0.0") + " m: lane edge line moves " + (o - prev[ni]).ToString("0.00") + " m sideways in " + dist.ToString("0.0") + " m (slope " + slope.ToString("0.00") + ")");
+                        else if (open.ContainsKey(ni) && !nextOpen.ContainsValue(open[ni])) track = open[ni];
                     }
+                    if (track < 0) { tracks.Add(new List<KeyValuePair<int, float>>()); track = tracks.Count - 1; }
+                    tracks[track].Add(new KeyValuePair<int, float>(kv.Key, o));
+                    nextOpen[i] = track;
                 }
-                prev = kv.Value; prevBin = kv.Key;
+                open = nextOpen; prev = kv.Value; prevBin = kv.Key;
             }
-            Assert.IsEmpty(failures, "lane edge line steps sideways:\n" + string.Join("\n", failures.Take(15).ToArray()));
+            foreach (var t in tracks)
+            {
+                int lastMoveBin = int.MinValue; int lastSign = 0;
+                for (int i = 1; i < t.Count; i++)
+                {
+                    float d = t[i].Value - t[i - 1].Value;
+                    if (Mathf.Abs(d) < FlatShift || t[i].Key - t[i - 1].Key != 1) continue;
+                    int sign = d > 0 ? 1 : -1;
+                    int flat = t[i - 1].Key - lastMoveBin;   // bins between the previous move and this one, counted from the bin the previous move ended on
+                    if (lastSign == sign && flat >= 1 && flat <= MaxStairFlatBins)
+                        failures.Add("s = " + (t[i].Key * BinLength).ToString("0.0") + " m: lane edge line moves, stays flat for " + (flat * BinLength).ToString("0.0") + " m, then moves the same way again (a staircase, not a taper)");
+                    lastMoveBin = t[i].Key; lastSign = sign;
+                }
+            }
+            return failures;
+        }
+
+        private static SortedDictionary<int, List<float>> Synthetic(float totalShift, float taperLength)
+        {
+            var bins = new SortedDictionary<int, List<float>>();
+            for (int b = 0; b < 80; b++)
+            {
+                float along = (b - 20) * BinLength;
+                float off = along <= 0 ? 0f : along >= taperLength ? totalShift : totalShift * along / taperLength;
+                bins[b] = new List<float> { 4f + off };
+            }
+            return bins;
+        }
+
+        [Test]
+        public void Detector_AcceptsA9MAnd12MTaper_AndALongOne()
+        {
+            Assert.IsEmpty(JogFailures(Synthetic(2.5f, 9f)), "2.5 m over 9 m");
+            Assert.IsEmpty(JogFailures(Synthetic(2.5f, 12f)), "2.5 m over 12 m");
+            Assert.IsEmpty(JogFailures(Synthetic(2.3f, 9f)), "2.3 m over 9 m (the car-lane edge measured on the export)");
+        }
+
+        [Test]
+        public void Detector_RejectsARightAngleStep()
+        {
+            var bins = Synthetic(2.5f, 0.1f);   // 2.5 m in one bin
+            Assert.IsNotEmpty(JogFailures(bins), "a one-bin step must fail");
+        }
+
+        [Test]
+        public void Detector_RejectsAStaircaseOfStepsWithFlatsBetween()
+        {
+            // 2.4 m in six 0.4 m steps, each one bin (slope 0.27, so the slope check alone passes), 3 bins of flat between:
+            // right-angle corners spread over about 25 m
+            var bins = new SortedDictionary<int, List<float>>();
+            for (int b = 0; b < 60; b++)
+                bins[b] = new List<float> { 4f + 0.4f * Mathf.Clamp(Mathf.Floor((b - 6) / 4f) + 1f, 0f, 6f) };
+            Assert.IsNotEmpty(JogFailures(bins), "steps with flats between must fail even when each step is small");
         }
 
         // ------------------------------------------------------------------ helpers

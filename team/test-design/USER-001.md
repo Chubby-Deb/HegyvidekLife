@@ -14,7 +14,9 @@ Evidence cards: none (a behaviour request). Request file: docs/requests/USER-001
 | In the street scene the camera keeps its distance behind other buildings and trees (≥ 90 % of 30 m at every 25 m along the street, both sides) | CameraHomeOnlyZoomTests.OtherBuildings_NeverPullTheStreetCameraIn | PlayMode |
 | With the home between pivot and camera the camera pulls in (8 directions, closest < 90 %) | CameraHomeOnlyZoomTests.PlayersHouse_PullsTheStreetCameraIn | PlayMode |
 
-EditMode 9 new tests, PlayMode 2. Positions where the camera end point lies inside a building are skipped on purpose: GodCamera stops in front of that face by design (comment in `PlaceCamera`).
+| Close zoom anywhere away from the home never switches to home view; the same zoom at the home does (OI-29, added 2026-12-10) | HomeViewOnlyAtHomeTests (2) | PlayMode |
+
+EditMode 9 new tests, PlayMode 4. **OI-29 verification status:** the first 11 tests PASSED in Build's run 2026-11-26 (results below), so the camera half was verified; Change Review 1 flagged it unverified because no STATUS line named OI-29. The 2 new tests cover the other half (home-view entry) and have not been run yet. Positions where the camera end point lies inside a building are skipped on purpose: GodCamera stops in front of that face by design (comment in `PlaceCamera`).
 
 ## Not testable here (Art QA / owner)
 Whether the zoom *feels* right when orbiting; home-view entry by zooming onto the house (covered by the built-player smoke, not by these tests).
