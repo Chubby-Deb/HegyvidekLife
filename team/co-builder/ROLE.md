@@ -14,7 +14,7 @@ Rigidbody, Renderer, LayerMask, List, Enumerable, String, Number, Color, Bounds,
 VisualElement and UQuery, plus `Helpers`, `VectorMath`, `WaitFor`, `FrameRateLimiter`, `AllocCounter`, Singletons and editor hotkeys.
 It has its own asmdefs (`UnityUtils`, `UnityUtils.Editor`, `UnityUtils.Hotkeys`).
 Install: the whole package as a UPM git dependency **pinned to commit `a6416dda30`** (the repo has no tags):
-`"com.gitamend.unityutils": "https://github.com/adammyhre/Unity-Utils.git#a6416dda30…"` (full SHA: a6416dda307ebfcd0243c58876a101af9a6e5d14).
+`"com.gitamend.unityutils": "https://github.com/adammyhre/Unity-Utils.git#a6416dda307ebfcd0243c58876a101af9a6e5d14"` (full SHA: a6416dda307ebfcd0243c58876a101af9a6e5d14).
 Why this one: it is a general helper layer that every module can use without changing the binding architecture
 (docs/ARCHITECTURE.md: Services registry, EventHub, asmdef layering). A framework like QFramework, GameFramework or VContainer
 would replace that architecture, and a snippet collection like UnityCommunity/UnityLibrary has no single style.
