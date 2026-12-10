@@ -1,6 +1,6 @@
 {
   "version": "ecology_pack_v1",
-  "updated": "2026-11-26",
+  "updated": "2026-12-10",
   "author": "Reality (hive agent, Claude Opus 5.5)",
   "for": "Build ECOLOGY LAYER v1 (team/REFINEMENT_LOOP.md); rules docs/edu/MECHANICS.md NS-1/NS-2/NS-3, EV-1..3",
   "how_to_read": {
@@ -15,7 +15,8 @@
     },
     "null": "null = not recorded; show nothing, do not invent",
     "game_convention": "fields with basis 'game convention' are not evidence (MECHANICS NS-2); Mechanics may change them",
-    "review": "PENDING: free reviewer (--role reviewer) after 2026-11-27 00:00 UTC"
+    "review": "PENDING: free reviewer (--role reviewer) after 2026-11-27 00:00 UTC",
+    "provenance": "PROV-1: every value not taken straight from a card has a 'provenance' block next to it: usedFromLiterature (cards and what they say), invented (the game choice and why), rule"
   },
   "species": [
     {
@@ -44,7 +45,12 @@
           "SPC-009"
         ],
         "level": 4,
-        "note": "not on the District XII pollinator list (SPC-007)"
+        "note": "not on the District XII pollinator list (SPC-007)",
+        "provenance": {
+          "usedFromLiterature": "SPC-009: white locust is Hungary's main honey plant (honey bees use it; national, not per tree)",
+          "invented": "the state 'some' itself: no card counts visitors on a street tree, so EDU-3 §2.1 shows every flowering species that has pollinator cards as 'some' (one middle state, no ranking between species)",
+          "rule": "NS-2, EV-3, PROV-1"
+        }
       },
       "shade": null,
       "leaf_fall": {
@@ -85,7 +91,12 @@
         "cards": [
           "SPC-016"
         ],
-        "level": 4
+        "level": 4,
+        "provenance": {
+          "usedFromLiterature": "SPC-016: small-leaved lime second half of June to mid-July; large-leaved lime from end of June",
+          "invented": "using the months the two named lime species share for the genus entry, because the street's lime species is not recorded per tree",
+          "rule": "EV-1, PROV-1"
+        }
       },
       "pollinators": {
         "visitors_when_flowering": "some",
@@ -99,7 +110,12 @@
           "SPC-009",
           "SPC-005"
         ],
-        "level": 1
+        "level": 1,
+        "provenance": {
+          "usedFromLiterature": "SPC-007: lime on the District XII pollinator list; SPC-009: excellent honey plant; SPC-005: bumblebees visit flowering limes",
+          "invented": "the state 'some' itself: no card counts visitors on a street tree, so EDU-3 §2.1 shows every flowering species that has pollinator cards as 'some' (one middle state, no ranking between species)",
+          "rule": "NS-2, EV-3, PROV-1"
+        }
       },
       "shade": {
         "transmissivity_value": 0.08,
@@ -141,7 +157,12 @@
         "cards": [
           "SPC-005"
         ],
-        "level": 5
+        "level": 5,
+        "provenance": {
+          "usedFromLiterature": "SPC-005: bumblebees visit flowering limes (genus level; silver lime itself not on the district list)",
+          "invented": "the state 'some' itself: no card counts visitors on a street tree, so EDU-3 §2.1 shows every flowering species that has pollinator cards as 'some' (one middle state, no ranking between species)",
+          "rule": "NS-2, EV-3, PROV-1"
+        }
       },
       "shade": null,
       "leaf_fall": {
@@ -190,7 +211,12 @@
           "SPC-007",
           "SPC-010"
         ],
-        "level": 1
+        "level": 1,
+        "provenance": {
+          "usedFromLiterature": "SPC-007: on the District XII pollinator list; SPC-010: 'attracts many bees' (botanic-garden description)",
+          "invented": "the state 'some' itself: no card counts visitors on a street tree, so EDU-3 §2.1 shows every flowering species that has pollinator cards as 'some' (one middle state, no ranking between species)",
+          "rule": "NS-2, EV-3, PROV-1"
+        }
       },
       "shade": {
         "transmissivity_value": 0.13,
@@ -232,7 +258,12 @@
           "SPC-016",
           "SPC-017"
         ],
-        "level": 4
+        "level": 4,
+        "provenance": {
+          "usedFromLiterature": "SPC-016: manna ash April to as late as July; SPC-017: common ash starts a median 8 April (DE)",
+          "invented": "genus month = April only, the month both ash species share; later months left out because the street's ash species is not recorded",
+          "rule": "EV-1, PROV-1"
+        }
       },
       "pollinators": {
         "visitors_when_flowering": null,
@@ -365,7 +396,12 @@
           "SPC-016",
           "SPC-017"
         ],
-        "level": 4
+        "level": 4,
+        "provenance": {
+          "usedFromLiterature": "SPC-016: Norway maple April, sycamore maple second half of April-May; SPC-017: Norway maple starts a median 3 April (DE)",
+          "invented": "genus months = April-May, the span of the two named maples; the street's maple species is not recorded",
+          "rule": "EV-1, PROV-1"
+        }
       },
       "pollinators": {
         "visitors_when_flowering": "some",
@@ -376,7 +412,12 @@
         "cards": [
           "SPC-007"
         ],
-        "level": 1
+        "level": 1,
+        "provenance": {
+          "usedFromLiterature": "SPC-007: maples on the District XII pollinator list (box elder excluded)",
+          "invented": "the state 'some' itself: no card counts visitors on a street tree, so EDU-3 §2.1 shows every flowering species that has pollinator cards as 'some' (one middle state, no ranking between species)",
+          "rule": "NS-2, EV-3, PROV-1"
+        }
       },
       "shade": null,
       "leaf_fall": {
@@ -438,7 +479,12 @@
         "cards": [
           "SPC-007"
         ],
-        "level": 1
+        "level": 1,
+        "provenance": {
+          "usedFromLiterature": "SPC-007: rose on the District XII pollinator list",
+          "invented": "the state 'some' itself: no card counts visitors on a street tree, so EDU-3 §2.1 shows every flowering species that has pollinator cards as 'some' (one middle state, no ranking between species)",
+          "rule": "NS-2, EV-3, PROV-1"
+        }
       },
       "shade": null,
       "leaf_fall": {
@@ -483,7 +529,12 @@
       "damage_cards": [
         "FAUNA-015"
       ],
-      "rule": "one action moves the state one step (MECHANICS NS-2)"
+      "rule": "one action moves the state one step (MECHANICS NS-2)",
+      "provenance": {
+        "usedFromLiterature": "FAUNA-014: two GPS-collared sows spent 85-93% of fixes in the built-up district; FAUNA-001; FAUNA-006 attractants raise visits (direction); FAUNA-015 damage types",
+        "invented": "default state 'some' (no card gives a visit rate for one street); 'one action moves the state one step' (no effect size on any card)",
+        "rule": "NS-2, EV-3, PROV-1"
+      }
     },
     "stone_marten": {
       "note": "eats mostly fruit (plum, grape, rose hip, cherry), then invertebrates and birds",
@@ -599,6 +650,11 @@
         "2040": "small",
         "2060": "medium",
         "2080": "medium-large"
+      },
+      "provenance": {
+        "usedFromLiterature": "SPC-015 (Dahlhausen et al. 2016): lime and horse chestnut reach about 5 m crown radius only at about 100 years when planted at 10 cm stem diameter; less unpaved ground slows horse chestnut",
+        "invented": "the three state words for 2040/2060/2080 (small / medium / medium-large): ordering only, chosen so shade arrives slowly; Reality's rerun of the paper's model (SPC-015 notes, EXTERNAL ANALYSIS) was used to check the order, not as evidence; confirmed by Mechanics as TREE-1/2 (2026-12-10)",
+        "rule": "EV-3, NS-3, PROV-1"
       }
     },
     "paved_ground": "less unpaved ground around the trunk slows growth (horse chestnut, SPC-015)"

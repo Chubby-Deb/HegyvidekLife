@@ -73,6 +73,11 @@
         "evidence": "mapped (OSM)",
         "text": "a fenced community garden behind the block (about 19 m from the door); not this plot's own yard",
         "source": "OpenStreetMap way 1279706622, API 0.6 map call 2026-12-08, ODbL"
+      },
+      "roofM2_provenance": {
+        "usedFromLiterature": "OSM footprint area (measured)",
+        "invented": "nothing invented here; the household's share of the roof is left to Mechanics/Build",
+        "rule": "PROV-1"
       }
     },
     {
@@ -105,7 +110,12 @@
       },
       "naturalSoilM2": null,
       "surface": null,
-      "fenced": null
+      "fenced": null,
+      "roofM2_provenance": {
+        "usedFromLiterature": "OSM footprint area (measured)",
+        "invented": "nothing invented here; the household's share of the roof is left to Mechanics/Build",
+        "rule": "PROV-1"
+      }
     },
     {
       "id": "bosz16",
@@ -138,7 +148,12 @@
       "naturalSoilM2": {
         "value": 26.3,
         "evidence": "estimate",
-        "text": "hedge bed only, upper-bound estimate; yard unknown"
+        "text": "hedge bed only, upper-bound estimate; yard unknown",
+        "provenance": {
+          "usedFromLiterature": "same photo as plantingBed",
+          "invented": "26.3 m² = the plantingBed upper-bound estimate; the yard's soil is unknown and not added",
+          "rule": "PROV-1"
+        }
       },
       "surface": null,
       "fenced": null,
@@ -164,7 +179,17 @@
         ],
         "areaM2": 26.3,
         "text": "a low hedge bed about 1 m deep runs in front of the shop windows behind a low railing (photo); polygon = the house's street-facing footprint edge pushed 1 m outward; depth and length are ESTIMATES; UPPER BOUND: the photo shows the bed along only part of the 26 m front (left of the café), so the real bed is smaller",
-        "source": "KartaView photo 611359790 (2020-03-31; 5.6 m from the door), CC BY-SA 4.0, viewed 2026-12-08 by Reality"
+        "source": "KartaView photo 611359790 (2020-03-31; 5.6 m from the door), CC BY-SA 4.0, viewed 2026-12-08 by Reality",
+        "provenance": {
+          "usedFromLiterature": "KartaView photo 611359790 (2020): a low hedge bed behind a railing in front of the shop windows, along part of the front; OSM footprint edge of the house",
+          "invented": "the polygon: footprint edge pushed out 1 m (depth guessed from the photo) along the whole 26 m front, so 26.3 m² is an upper bound; no measurement exists",
+          "rule": "PROV-1"
+        }
+      },
+      "roofM2_provenance": {
+        "usedFromLiterature": "OSM footprint area (measured)",
+        "invented": "nothing invented here; the household's share of the roof is left to Mechanics/Build",
+        "rule": "PROV-1"
       }
     },
     {
@@ -197,12 +222,22 @@
       },
       "naturalSoilM2": null,
       "surface": null,
-      "fenced": null
+      "fenced": null,
+      "roofM2_provenance": {
+        "usedFromLiterature": "OSM footprint area (measured)",
+        "invented": "nothing invented here; the household's share of the roof is left to Mechanics/Build",
+        "rule": "PROV-1"
+      }
     },
     {
       "id": "n_north2",
       "house": null,
       "note": "no front house within 120 m north of the home on the east side in world.json (Build's PlotHouses rule), so there is no real plot to describe; keep it a game placeholder or drop it"
     }
-  ]
+  ],
+  "provenance": {
+    "usedFromLiterature": "OSM building footprints via world.json (house, roofM2: measured); KartaView street photos 611359790, 611359802, 2627889661 (front gardens absent: observed); OSM community garden way 1279706622 (nearbyGreen)",
+    "invented": "which houses are the plots: Build's PlotHouses game rule (home + nearest front houses south/north on the east side within range), not a real ownership boundary; n_north2 has no house in range and stays a game placeholder",
+    "rule": "PROV-1"
+  }
 }
