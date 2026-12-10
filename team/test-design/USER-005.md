@@ -11,7 +11,25 @@ Owner: "trams to travel around (Böszörményi út tram line; stops as travel po
 | EveryStop_HasAShelter | stops = shelters (6 = 6) |
 | Shelters_Face... | unit tangent, perpendicular side normal |
 
-## Part B: contract for Build's code (written once a spec and API exist)
+## Update 2026-12-10: Mechanics' spec EDU-5 is in (494ab45)
+Spec `docs/edu/requests/EDU-5-trams.md` §6 (10 EditMode + 2 PlayMode), data `team/mechanics-trams/trams.json`, rules TRAM-1..4. Part A grew by `Requests/USER-005/TramsDataTests.cs` (8 EditMode, category `User005`): switches T1/T2 (T1 = A: no line name, no stop names); the pairs cover exactly the 6 stops of world.json as 3 ordered pairs, one stop each side; fare 0, wait 5 and 2 min per pair as the request states, provenance note present; the commute is the green_office partner's, through the middle pair, leaves before and matches the couple.json office block; the 4 trips with their exact cards, 3 h, János-hegy as the range 3-5; all cards exist (also WATER-007 and the hover cards HOME-016/005); the WATER-007 pairing; no route claim, no digit in stop labels, forbidden words.
+The old Part B below is replaced by §6 as follows (code-bound, wait for Build's tram API):
+| EDU-5 §6 | Test |
+|---|---|
+| 1 ends on a stop | ride from each stop to each other pair: arrives at a stop of the destination pair, on a walkable sidewalk point, outdoors |
+| 2 only stops | the API refuses a ride from or to a non-stop position |
+| 3 clock | clock advance = waitMin + minPerPairPassed x pairs passed, read from trams.json (not hard-coded); needs decay as when standing |
+| 4 no fare | household money equal before and after a ride and a trip |
+| 5 no numbers | lineName null: no digit beside "villamos", no hh:mm timetable on stop hover or menu; forbidden words pass |
+| 6 neighbours | no ride or trip option for a neighbour |
+| 7 trip journal | the place is in "Látott helyek" with every card id of trams.json; no street value differs from a run without the trip (same seed); WATER-007 beside WATER-001 |
+| 8 commute | spring day: at the middle stop by 09:00, off the map 09:00-13:00, back on the sidewalk there at 13:00; summer day: no commute |
+| 9 save/load | mid-ride and mid-trip: rider state and remaining time restored, same seed same result |
+| 10 T2 = B | no trip offered; rides and commute still work |
+| 11, 12 PlayMode | ride to the far pair and off on the sidewalk; a trip takes 3 h and returns the partner (screenshots: Art QA) |
+Extra from the spec: missing or broken trams.json gives the fallbacks (wait 5, 2 per pair, fare 0, trips off) and one warning; the pair label is not a doubled "Villamosmegálló" (reviewer P3).
+
+## Part B (first draft, 2026-12-10 morning; superseded by the table above)
 1. A ride goes from one stop to another on the same line in either direction; the rider ends at the destination stop, outdoors on the sidewalk, never inside a building or off the walkable points.
 2. Only stops are travel points: no ride starts or ends elsewhere.
 3. Time passes by the game clock during a ride (no free teleport); the household member's needs keep running; neighbours keep their schedule.
